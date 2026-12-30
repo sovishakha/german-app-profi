@@ -1,0 +1,27 @@
+# k19 | Die Auszählung | C1 | Ein Name steht nicht mehr auf dem Stimmzettel.
+==
+Am Morgen der Wahl hing ein Zettel an der Kantinentür. = On the morning of the election a note hung on the canteen door.
+„Hiermit ziehe ich meine Kandidatur zurück. Carla Lindner.“ = “I hereby withdraw my candidacy. Carla Lindner.”
+Eine Begründung fehlte, und so erfand jeder seine eigene. = No reason was given, and so everybody made up their own.
+==
+Um zehn stieg Heinrich Lindner noch einmal auf die Bühne. = At ten Heinrich Lindner stepped onto the stage once more.
+Er sprach über den Kredit, den verseuchten Boden und die ungleichen Gehälter, und er beschönigte nichts. = He spoke about the loan, the contaminated soil and the unequal salaries, and he did not gloss over anything.
+„Ich wollte, dass mich jemand ablöst, bevor es herauskommt“, sagte er heiser. = “I wanted somebody to take over from me before it came out,” he said hoarsely.
+==
+Niemand klatschte, aber es pfiff auch niemand. = Nobody clapped, but nobody whistled either.
+„Dafür verdient er keinen Respekt“, sagte die Frau aus der Montage, „doch dass er es ausspricht, rechne ich ihm an.“ = “He doesn’t deserve respect for that,” said the woman from assembly, “but I give him credit for saying it.”
+Dann bildete sich vor der Wahlurne eine lange Schlange. = Then a long queue formed in front of the ballot box.
+==
+Olbrich war sich seiner Sache so sicher, dass er schon Sekt kalt gestellt hatte. = Olbrich was so sure of himself that he had already put sparkling wine on ice.
+Gisela zählte laut, und Emil machte Striche an die Tafel. = Gisela counted aloud, and Emil made marks on the board.
+Nach hundert Stimmen lagen beide gleichauf. = After a hundred votes the two were level.
+==
+Von den letzten zwölf Zetteln waren zwei leer. = Of the last twelve slips two were blank.
+Alle übrigen trugen denselben Namen. = All the others bore the same name.
+„Sechzig zu fünfzig“, sagte Gisela und nahm die Brille ab. = “Sixty to fifty,” said Gisela and took off her glasses.
+„Frau Aydın, nehmen Sie die Wahl an?“ = “Ms Aydın, do you accept the election?”
+==
+Mehtap ging zur Bühne, wo noch immer der Stuhl stand. = Mehtap walked to the stage, where the chair was still standing.
+Sie legte die Hand auf die Lehne, setzte sich aber nicht. = She put her hand on the back of it, but did not sit down.
+„Unter einer Bedingung“, sagte sie. = “On one condition,” she said.
+K 4.1 | Wie viele der letzten zwölf Stimmen bekam Mehtap? | Zehn. ; Zwei. ; Zwölf. | Zwei Zettel waren leer, „alle übrigen“ sind also zehn. Bei hundert stand es fünfzig zu fünfzig, am Ende sechzig zu fünfzig.

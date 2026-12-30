@@ -1629,3 +1629,35 @@ k10 5.1 hat gefragt=Perfekt|perfect|asked
 + k09 0.1 haben
 + k10 2.0 haben
 ! k06 2.0 sammle=sammeln|Präsens|present, ich
++ k12 1.2 haben
++ k12 3.1 verkaufen verdienen
++ k13 1.1 machen
++ k14 4.0 halten
++ k15 3.0 bringen
++ k16 0.2 verlängern
+! k11 5.1 nehme=annehmen|Präsens|present, ich
+! k12 3.2 erwähnt=erwähnen|Partizip II|past participle
+! k13 3.2 werde=werden|Konjunktiv I|reported speech
+! k13 4.1 verschickt=verschicken|Partizip II|past participle
+! k14 1.1 gebe=geben|Konjunktiv I|reported speech
+! k15 3.1 eröffnet=eröffnen|Partizip II|past participle
+! k15 3.1 werde=werden|Konjunktiv I|reported speech
+! k15 4.1 vereinbart=vereinbaren|Partizip II|past participle
+! k16 0.1 gehe=gehen|Konjunktiv I|reported speech
+! k17 1.2 laufe=auslaufen|Konjunktiv I|reported speech
+! k17 1.2 reiche=reichen|Konjunktiv I|reported speech
+! k17 2.2 verbreite=verbreiten|Konjunktiv I|reported speech
+! k17 2.2 schade=schaden|Konjunktiv I|reported speech
+! k17 3.1 Unterschrieben=unterschreiben|Partizip II|past participle
+! k18 0.1 habe=haben|Konjunktiv I|reported speech
+! k18 0.2 habe=haben|Konjunktiv I|reported speech
+! k18 0.2 verklickt=verklicken|Partizip II|past participle
+! k18 4.2 habe=haben|Konjunktiv I|reported speech
+! k20 3.2 bekomme=bekommen|Konjunktiv I|reported speech
+! k20 3.1 erlebt=erleben|Partizip II|past participle
+! k20 5.2 unterschrieben=unterschreiben|Partizip II|past participle
++ k18 3.1 haben
++ k18 5.0 müssen
++ k19 4.3 nehmen
++ k20 3.0 überzeugen
++ k20 4.1 verstehen

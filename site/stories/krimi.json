@@ -5,6 +5,7 @@
   "level": "B1",
   "theme": "Krimi",
   "blurb": "Samiras erster Tag, und an ihrem Platz hängt noch eine fremde Jacke.",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -14,6 +15,7 @@
   "level": "B1",
   "theme": "Krimi",
   "blurb": "Im Keller arbeitet seit Jahren niemand mehr. Wer hat dann angerufen?",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -23,6 +25,7 @@
   "level": "B1",
   "theme": "Krimi",
   "blurb": "Eine Firma schickt jeden Monat eine Rechnung. Aber was macht sie eigentlich?",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -32,6 +35,7 @@
   "level": "B1+",
   "theme": "Krimi",
   "blurb": "Die Firma feiert Geburtstag, und um neun Uhr geht das Licht aus.",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -41,6 +45,7 @@
   "level": "B1+",
   "theme": "Krimi",
   "blurb": "Kommissarin Demir stellt kurze Fragen und bekommt eine sehr genaue Antwort.",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -50,6 +55,7 @@
   "level": "B2",
   "theme": "Krimi",
   "blurb": "Ines ist nicht am Strand. Sie sitzt im Café und hat etwas zu erzählen.",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -59,6 +65,7 @@
   "level": "B2",
   "theme": "Krimi",
   "blurb": "Die Firma soll verkauft werden, und Renate schreibt mit.",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -68,6 +75,7 @@
   "level": "C1",
   "theme": "Krimi",
   "blurb": "Ein Arbeitszeugnis klingt freundlich, und genau das ist das Problem.",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -77,6 +85,7 @@
   "level": "C1",
   "theme": "Krimi",
   "blurb": "Renate darf endlich tun, was sie am besten kann: tratschen.",
+  "s": 1,
   "color": "#f0503c",
   "cover": 1
  },
@@ -86,7 +95,108 @@
   "level": "C1",
   "theme": "Krimi",
   "blurb": "Der Dieb ist gefasst. Nur der Plan ist immer noch weg.",
+  "s": 1,
   "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k11",
+  "title": "Der leere Stuhl",
+  "level": "B2",
+  "theme": "Drama",
+  "blurb": "Der alte Chef hört auf. Seine Nachfolge regelt er anders, als alle denken.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k12",
+  "title": "Hinter ihrem Rücken",
+  "level": "B2",
+  "theme": "Drama",
+  "blurb": "In der Teeküche wird geredet, und Mehtap steht hinter der Tür.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k13",
+  "title": "An alle",
+  "level": "B2",
+  "theme": "Drama",
+  "blurb": "Eine E-Mail zeigt, was jeder verdient. Abgeschickt wurde sie im Versand.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k14",
+  "title": "Unter vier Augen",
+  "level": "B2",
+  "theme": "Drama",
+  "blurb": "Carla macht ein Angebot, das fast zu gut ist.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k15",
+  "title": "Achttausend Lampen",
+  "level": "B2",
+  "theme": "Drama",
+  "blurb": "Ein Großauftrag soll die Wahl entscheiden.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k16",
+  "title": "Bis zum Dreißigsten",
+  "level": "C1",
+  "theme": "Drama",
+  "blurb": "Die Bank ist freundlich. Das ist kein gutes Zeichen.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k17",
+  "title": "Klartext",
+  "level": "C1",
+  "theme": "Drama",
+  "blurb": "Drei Reden in der Kantine. Nur eine davon ist unbequem.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k18",
+  "title": "Im Drucker vergessen",
+  "level": "C1",
+  "theme": "Drama",
+  "blurb": "Emil gesteht, und Mehtap ahnt, wer noch etwas gestehen müsste.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k19",
+  "title": "Die Auszählung",
+  "level": "C1",
+  "theme": "Drama",
+  "blurb": "Ein Name steht nicht mehr auf dem Stimmzettel.",
+  "s": 2,
+  "color": "#2fa99b",
+  "cover": 1
+ },
+ {
+  "id": "k20",
+  "title": "Ein runder Tisch",
+  "level": "C1",
+  "theme": "Drama",
+  "blurb": "Eine Bedingung, ein Tag Zeit und ein Banker, der Lampen mag.",
+  "s": 2,
+  "color": "#2fa99b",
   "cover": 1
  }
 ]

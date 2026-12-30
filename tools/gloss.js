@@ -64,7 +64,7 @@ for(const {id} of ['index','krimi'].flatMap(f=>JSON.parse(fs.readFileSync(dir+'/
   else if(process.argv[2]&&/^to |^had|^was|^is$|^could/.test(g.m))console.log('   --',id,i+'.'+j,w,'|',g.h);
   pos++;const e=[g.h,g.m],key=e.join('|');if(!ix.has(key)){ix.set(key,list.length);list.push(e)}
   const nw=g.n&&!marked.has(g.h)&&!(l.level==='C1'&&taught.has(g.h))&&!(id[0]==='k'&&told.has(g.h));if(nw){if(id[0]==='k')told.add(g.h);else if(l.level!=='C1')taught.add(g.h);marked.add(g.h);n++}return nw?-ix.get(key)-1:ix.get(key)})});count.push(n)});
- if(id==='k10')for(const k in kri)if(!krUsed.has(k)){console.log('UNUSED k',k);bad++}
+ if(id==='k20')for(const k in kri)if(!krUsed.has(k)){console.log('UNUSED k',k);bad++}
  for(const k in own)if(!used.has(k)){console.log('UNUSED',id,k);bad++}
  l.words=list;l.forms=forms;delete l.verbs;fs.writeFileSync(f,JSON.stringify(l,null,1));console.log(id,list.length,'entries, underlined per scene',count.join(' '));
 }

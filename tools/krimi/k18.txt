@@ -1,0 +1,28 @@
+# k18 | Im Drucker vergessen | C1 | Emil gesteht, und Mehtap ahnt, wer noch etwas gestehen müsste.
+==
+„Die Gehaltsliste kam von mir“, sagte Emil. = “The salary list came from me,” said Emil.
+Er habe sie an jenem Morgen im Drucker gefunden und eingescannt, um sie Gisela zu schicken. = He had found it in the printer that morning and scanned it in order to send it to Gisela.
+Im Verteiler habe er sich verklickt, und statt an eine Person sei sie an hundertzwölf gegangen. = He had clicked on the wrong thing in the mailing list, and instead of to one person it had gone to a hundred and twelve.
+==
+„Warum hast du das nicht gleich gesagt?“, fragte Mehtap. = “Why didn’t you say so straight away?” asked Mehtap.
+„Weil ich in der Probezeit bin.“ = “Because I am in my probationary period.”
+Sie atmete tief durch, denn wochenlang hatte man ihr diese E-Mail angelastet. = She took a deep breath, because for weeks she had been blamed for that e-mail.
+==
+Dann fiel ihr etwas auf. = Then something struck her.
+„Welcher Drucker war es denn?“ = “Which printer was it, then?”
+„Der im zweiten Stock, gegenüber vom Chefbüro.“ = “The one on the second floor, opposite the boss’s office.”
+Dort druckte außer Heinrich Lindner niemand, und Lindner vergaß nie etwas. = Nobody except Heinrich Lindner printed there, and Lindner never forgot anything.
+==
+Er saß im Dunkeln, als sie eintrat, und nur die grüne Lampe brannte. = He was sitting in the dark when she came in, and only the green lamp was on.
+„Sie haben die Liste absichtlich liegen lassen“, sagte sie. = “You left the list lying there on purpose,” she said.
+„Vierzig Jahre lang habe ich gewusst, dass sie ungerecht ist“, erwiderte er, „und vierzig Jahre lang hatte ich nicht den Mut, sie zu ändern.“ = “For forty years I knew that it was unfair,” he replied, “and for forty years I didn’t have the courage to change it.”
+==
+„Und die Hausmeisterwohnung?“ = “And the caretaker’s flat?”
+Lindner öffnete eine Schublade voller Briefe. = Lindner opened a drawer full of letters.
+In dem Keller unter der Wohnung habe man früher Lacke gelagert, und der Boden sei bis heute verseucht. = In the cellar below the flat they used to store varnishes, and the soil was contaminated to this day.
+Die Behörde wisse Bescheid, die Belegschaft nicht. = The authorities knew, the workforce did not.
+==
+„Das müssen Sie den Leuten selbst sagen, und zwar vor der Wahl“, verlangte Mehtap. = “You have to tell people that yourself, and before the election,” demanded Mehtap.
+Der alte Mann schaltete die Lampe aus. = The old man switched off the lamp.
+„Ich hatte gehofft, Sie würden es für mich tun“, sagte er. = “I had hoped you would do it for me,” he said.
+K 2.3 | Was schließt Mehtap aus dem Drucker? | Die Liste sollte gefunden werden. ; Emil lügt noch immer. ; Der Drucker ist defekt. | Dort druckt nur Lindner, und er „vergaß nie etwas“. Also hat er die Liste nicht vergessen, sondern mit Absicht liegen lassen.

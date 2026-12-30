@@ -1,0 +1,1243 @@
+{
+ "id": "k18",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "„Die Gehaltsliste kam von mir“, sagte Emil.",
+    "Er habe sie an jenem Morgen im Drucker gefunden und eingescannt, um sie Gisela zu schicken.",
+    "Im Verteiler habe er sich verklickt, und statt an eine Person sei sie an hundertzwölf gegangen."
+   ],
+   "enS": [
+    "“The salary list came from me,” said Emil.",
+    "He had found it in the printer that morning and scanned it in order to send it to Gisela.",
+    "He had clicked on the wrong thing in the mailing list, and instead of to one person it had gone to a hundred and twelve."
+   ],
+   "en": "“The salary list came from me,” said Emil. He had found it in the printer that morning and scanned it in order to send it to Gisela. He had clicked on the wrong thing in the mailing list, and instead of to one person it had gone to a hundred and twelve.",
+   "f": [
+    {
+     "2": 0,
+     "5": 1
+    },
+    {
+     "1": 2,
+     "8": 3,
+     "10": 4,
+     "15": 5
+    },
+    {
+     "2": 2,
+     "5": 6,
+     "11": 7,
+     "15": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     9,
+     19,
+     20,
+     21
+    ],
+    [
+     13,
+     -23,
+     8,
+     7,
+     23,
+     24,
+     16,
+     25,
+     26,
+     27,
+     28,
+     29,
+     9,
+     26,
+     30,
+     31
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Warum hast du das nicht gleich gesagt?“, fragte Mehtap.",
+    "„Weil ich in der Probezeit bin.“",
+    "Sie atmete tief durch, denn wochenlang hatte man ihr diese E-Mail angelastet."
+   ],
+   "enS": [
+    "“Why didn’t you say so straight away?” asked Mehtap.",
+    "“Because I am in my probationary period.”",
+    "She took a deep breath, because for weeks she had been blamed for that e-mail."
+   ],
+   "en": "“Why didn’t you say so straight away?” asked Mehtap. “Because I am in my probationary period.” She took a deep breath, because for weeks she had been blamed for that e-mail.",
+   "f": [
+    {
+     "6": 9,
+     "7": 10
+    },
+    {},
+    {
+     "1": 11,
+     "3": 12,
+     "6": 13,
+     "11": 14
+    }
+   ],
+   "w": [
+    [
+     32,
+     8,
+     33,
+     34,
+     35,
+     36,
+     5,
+     37,
+     38
+    ],
+    [
+     39,
+     40,
+     41,
+     42,
+     -44,
+     44
+    ],
+    [
+     45,
+     46,
+     46,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     -55
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann fiel ihr etwas auf.",
+    "„Welcher Drucker war es denn?“",
+    "„Der im zweiten Stock, gegenüber vom Chefbüro.“",
+    "Dort druckte außer Heinrich Lindner niemand, und Lindner vergaß nie etwas."
+   ],
+   "enS": [
+    "Then something struck her.",
+    "“Which printer was it, then?”",
+    "“The one on the second floor, opposite the boss’s office.”",
+    "Nobody except Heinrich Lindner printed there, and Lindner never forgot anything."
+   ],
+   "en": "Then something struck her. “Which printer was it, then?” “The one on the second floor, opposite the boss’s office.” Nobody except Heinrich Lindner printed there, and Lindner never forgot anything.",
+   "f": [
+    {
+     "1": 15,
+     "4": 16
+    },
+    {
+     "2": 17
+    },
+    {},
+    {
+     "1": 18,
+     "8": 19
+    }
+   ],
+   "w": [
+    [
+     55,
+     56,
+     51,
+     57,
+     56
+    ],
+    [
+     58,
+     14,
+     59,
+     60,
+     61
+    ],
+    [
+     62,
+     13,
+     63,
+     64,
+     65,
+     65,
+     66
+    ],
+    [
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     16,
+     71,
+     73,
+     74,
+     57
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Er saß im Dunkeln, als sie eintrat, und nur die grüne Lampe brannte.",
+    "„Sie haben die Liste absichtlich liegen lassen“, sagte sie.",
+    "„Vierzig Jahre lang habe ich gewusst, dass sie ungerecht ist“, erwiderte er, „und vierzig Jahre lang hatte ich nicht den Mut, sie zu ändern.“"
+   ],
+   "enS": [
+    "He was sitting in the dark when she came in, and only the green lamp was on.",
+    "“You left the list lying there on purpose,” she said.",
+    "“For forty years I knew that it was unfair,” he replied, “and for forty years I didn’t have the courage to change it.”"
+   ],
+   "en": "He was sitting in the dark when she came in, and only the green lamp was on. “You left the list lying there on purpose,” she said. “For forty years I knew that it was unfair,” he replied, “and for forty years I didn’t have the courage to change it.”",
+   "f": [
+    {
+     "1": 20,
+     "6": 21,
+     "12": 22
+    },
+    {
+     "1": 23,
+     "5": 24,
+     "6": 25,
+     "7": 1
+    },
+    {
+     "3": 26,
+     "5": 27,
+     "9": 28,
+     "10": 29,
+     "16": 13,
+     "23": 30
+    }
+   ],
+   "w": [
+    [
+     7,
+     75,
+     76,
+     76,
+     77,
+     9,
+     78,
+     16,
+     79,
+     0,
+     80,
+     81,
+     82
+    ],
+    [
+     45,
+     8,
+     0,
+     83,
+     84,
+     85,
+     85,
+     5,
+     9
+    ],
+    [
+     86,
+     87,
+     88,
+     8,
+     40,
+     89,
+     90,
+     9,
+     91,
+     92,
+     93,
+     7,
+     16,
+     86,
+     87,
+     88,
+     49,
+     40,
+     35,
+     94,
+     95,
+     9,
+     20,
+     96
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Und die Hausmeisterwohnung?“",
+    "Lindner öffnete eine Schublade voller Briefe.",
+    "In dem Keller unter der Wohnung habe man früher Lacke gelagert, und der Boden sei bis heute verseucht.",
+    "Die Behörde wisse Bescheid, die Belegschaft nicht."
+   ],
+   "enS": [
+    "“And the caretaker’s flat?”",
+    "Lindner opened a drawer full of letters.",
+    "In the cellar below the flat they used to store varnishes, and the soil was contaminated to this day.",
+    "The authorities knew, the workforce did not."
+   ],
+   "en": "“And the caretaker’s flat?” Lindner opened a drawer full of letters. In the cellar below the flat they used to store varnishes, and the soil was contaminated to this day. The authorities knew, the workforce did not.",
+   "f": [
+    {},
+    {
+     "1": 31
+    },
+    {
+     "6": 2,
+     "10": 32,
+     "14": 7
+    },
+    {
+     "2": 33
+    }
+   ],
+   "w": [
+    [
+     16,
+     0,
+     97
+    ],
+    [
+     71,
+     98,
+     27,
+     99,
+     100,
+     101
+    ],
+    [
+     41,
+     102,
+     103,
+     104,
+     42,
+     105,
+     8,
+     50,
+     106,
+     107,
+     -109,
+     16,
+     62,
+     109,
+     29,
+     110,
+     110,
+     -112
+    ],
+    [
+     0,
+     112,
+     113,
+     113,
+     0,
+     -115,
+     35
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Das müssen Sie den Leuten selbst sagen, und zwar vor der Wahl“, verlangte Mehtap.",
+    "Der alte Mann schaltete die Lampe aus.",
+    "„Ich hatte gehofft, Sie würden es für mich tun“, sagte er."
+   ],
+   "enS": [
+    "“You have to tell people that yourself, and before the election,” demanded Mehtap.",
+    "The old man switched off the lamp.",
+    "“I had hoped you would do it for me,” he said."
+   ],
+   "en": "“You have to tell people that yourself, and before the election,” demanded Mehtap. The old man switched off the lamp. “I had hoped you would do it for me,” he said.",
+   "f": [
+    {
+     "1": 34,
+     "6": 35,
+     "12": 36
+    },
+    {
+     "3": 37,
+     "6": 38
+    },
+    {
+     "1": 13,
+     "2": 39,
+     "8": 40,
+     "9": 1
+    }
+   ],
+   "w": [
+    [
+     115,
+     116,
+     45,
+     117,
+     118,
+     119,
+     5,
+     16,
+     120,
+     121,
+     42,
+     122,
+     123,
+     38
+    ],
+    [
+     62,
+     124,
+     125,
+     126,
+     0,
+     81,
+     126
+    ],
+    [
+     40,
+     49,
+     127,
+     45,
+     128,
+     60,
+     129,
+     130,
+     131,
+     5,
+     7
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Im Drucker vergessen",
+ "level": "C1",
+ "blurb": "Emil gesteht, und Mehtap ahnt, wer noch etwas gestehen müsste.",
+ "clue": {
+  "at": [
+   2,
+   3
+  ],
+  "q": "Was schließt Mehtap aus dem Drucker?",
+  "o": [
+   "Die Liste sollte gefunden werden.",
+   "Emil lügt noch immer.",
+   "Der Drucker ist defekt."
+  ],
+  "x": "Dort druckt nur Lindner, und er „vergaß nie etwas“. Also hat er die Liste nicht vergessen, sondern mit Absicht liegen lassen."
+ },
+ "words": [
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Gehaltsliste, -n",
+   "salary list"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "Emil",
+   "a first name"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "an",
+   "on"
+  ],
+  [
+   "jener",
+   "that (literary)"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Drucker, -",
+   "printer"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "einscannen",
+   "to scan"
+  ],
+  [
+   "um … zu",
+   "in order to"
+  ],
+  [
+   "Gisela",
+   "a first name"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "schicken",
+   "to send"
+  ],
+  [
+   "der Verteiler, -",
+   "mailing list"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "sich verklicken",
+   "to click on the wrong thing"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "an",
+   "to"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "hundertzwölf",
+   "a hundred and twelve"
+  ],
+  [
+   "gehen",
+   "to go"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "gleich",
+   "straight away"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Mehtap",
+   "a first name"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Probezeit, -en",
+   "probationary period"
+  ],
+  [
+   "sein",
+   "am"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "tief durchatmen",
+   "to take a deep breath"
+  ],
+  [
+   "denn",
+   "because"
+  ],
+  [
+   "wochenlang",
+   "for weeks"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die E-Mail, -s",
+   "e-mail"
+  ],
+  [
+   "jemandem etwas anlasten",
+   "to blame somebody for something"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "jemandem auffallen",
+   "to strike somebody, to catch somebody’s attention"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "denn",
+   "then (makes a question friendlier)"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Stock, Stockwerke",
+   "floor, storey"
+  ],
+  [
+   "gegenüber von",
+   "opposite"
+  ],
+  [
+   "das Chefbüro, -s",
+   "boss’s office"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "drucken",
+   "to print"
+  ],
+  [
+   "außer",
+   "except"
+  ],
+  [
+   "Heinrich",
+   "a first name"
+  ],
+  [
+   "Lindner",
+   "a surname"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "vergessen",
+   "to forget"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "im Dunkeln",
+   "in the dark"
+  ],
+  [
+   "als",
+   "when"
+  ],
+  [
+   "eintreten",
+   "to enter"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "grün",
+   "green"
+  ],
+  [
+   "die Lampe, -n",
+   "lamp"
+  ],
+  [
+   "brennen",
+   "to burn, here: to be on"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "absichtlich",
+   "on purpose, deliberately"
+  ],
+  [
+   "liegen lassen",
+   "to leave lying there"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "lang",
+   "for (a period)"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "ungerecht",
+   "unfair, unjust"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "erwidern",
+   "to reply"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Mut",
+   "courage"
+  ],
+  [
+   "ändern",
+   "to change"
+  ],
+  [
+   "die Hausmeisterwohnung, -en",
+   "caretaker’s flat"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "die Schublade, -n",
+   "drawer"
+  ],
+  [
+   "voller",
+   "full of"
+  ],
+  [
+   "der Brief, -e",
+   "letter"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Keller, -",
+   "basement, cellar"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "die Wohnung, -en",
+   "flat"
+  ],
+  [
+   "früher",
+   "in the past, formerly"
+  ],
+  [
+   "der Lack, -e",
+   "varnish, paint"
+  ],
+  [
+   "lagern",
+   "to store"
+  ],
+  [
+   "der Boden, ¨-",
+   "ground, soil"
+  ],
+  [
+   "bis heute",
+   "to this day"
+  ],
+  [
+   "verseucht",
+   "contaminated"
+  ],
+  [
+   "die Behörde, -n",
+   "authority, public office"
+  ],
+  [
+   "Bescheid wissen",
+   "to know about it"
+  ],
+  [
+   "die Belegschaft, -en",
+   "workforce, staff"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "müssen",
+   "to have to, must"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Leute (plural)",
+   "people"
+  ],
+  [
+   "selbst",
+   "yourself"
+  ],
+  [
+   "und zwar",
+   "namely, and to be exact"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "die Wahl, -en",
+   "election"
+  ],
+  [
+   "verlangen",
+   "to demand, to require"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "der Mann, ¨-er",
+   "man"
+  ],
+  [
+   "ausschalten",
+   "to switch off"
+  ],
+  [
+   "hoffen",
+   "to hope"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "tun",
+   "to do"
+  ]
+ ],
+ "forms": [
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "finden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "einscannen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schicken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verklicken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "gehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchatmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchatmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anlasten",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "auffallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "auffallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "drucken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vergessen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "eintreten",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "brennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "liegen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "wissen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erwidern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ändern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "öffnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lagern",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "wissen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verlangen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausschalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausschalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hoffen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "tun",
+   "Infinitiv",
+   "base form",
+   0
+  ]
+ ]
+}

@@ -1062,3 +1062,45 @@ zupfen|zupft|zupfte|hat gezupft
 wickeln|wickelt|wickelte|hat gewickelt
 mithören|hört mit|hörte mit|hat mitgehört
 beitragen|trägt bei|trug bei|hat beigetragen
+vererben|vererbt|vererbte|hat vererbt
+einstecken|steckt ein|steckte ein|hat eingesteckt
+husten|hustet|hustete|hat gehustet
+ausbreiten|breitet aus|breitete aus|hat ausgebreitet
+blättern|blättert|blätterte|hat geblättert
+feststehen|steht fest|stand fest|hat festgestanden
+einstufen|stuft ein|stufte ein|hat eingestuft
+versammeln|versammelt|versammelte|hat versammelt
+verkünden|verkündet|verkündete|hat verkündet
+herumreden|redet herum|redete herum|hat herumgeredet
+zurückziehen|zieht zurück|zog zurück|hat zurückgezogen
+einschalten|schaltet ein|schaltete ein|hat eingeschaltet
+fortfahren|fährt fort|fuhr fort|hat fortgefahren
+einhandeln|handelt ein|handelte ein|hat eingehandelt
+präsentieren|präsentiert|präsentierte|hat präsentiert
+festliegen|liegt fest|lag fest|hat festgelegen
+einwenden|wendet ein|wandte ein|hat eingewandt
+protestieren|protestiert|protestierte|hat protestiert
+abwinken|winkt ab|winkte ab|hat abgewinkt
+ausrichten|richtet aus|richtete aus|hat ausgerichtet
+umstimmen|stimmt um|stimmte um|hat umgestimmt
+durchrechnen|rechnet durch|rechnete durch|hat durchgerechnet
+zerreißen|zerreißt|zerriss|hat zerrissen
+auslaufen|läuft aus|lief aus|ist ausgelaufen
+aufspringen|springt auf|sprang auf|ist aufgesprungen
+zerdrücken|zerdrückt|zerdrückte|hat zerdrückt
+gestehen|gesteht|gestand|hat gestanden
+einscannen|scannt ein|scannte ein|hat eingescannt
+verklicken|verklickt|verklickte|hat verklickt
+anlasten|lastet an|lastete an|hat angelastet
+brennen|brennt|brannte|hat gebrannt
+lagern|lagert|lagerte|hat gelagert
+hoffen|hofft|hoffte|hat gehofft
+ablösen|löst ab|löste ab|hat abgelöst
+herauskommen|kommt heraus|kam heraus|ist herausgekommen
+klatschen|klatscht|klatschte|hat geklatscht
+pfeifen|pfeift|pfiff|hat gepfiffen
+aussprechen|spricht aus|sprach aus|hat ausgesprochen
+anrechnen|rechnet an|rechnete an|hat angerechnet
+angleichen|gleicht an|glich an|hat angeglichen
+ausreden|redet aus|redete aus|hat ausgeredet
+auskennen|kennt aus|kannte aus|hat ausgekannt

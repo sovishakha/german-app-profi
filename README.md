@@ -13,9 +13,9 @@ Plain HTML/CSS/JS, no framework. `site/` is the whole app and can go on any stat
 - `tools/test.js`, `tools/sync.js`: browser tests. `tools/play.js`: plays every exercise of every story and checks the layout at 320 and 390 px.
 - `tools/fit.js`: checks at eight screen sizes that drawing and text of each scene fit on one screen. `tools/speed.js`: reading aloud.
 - `tools/look.js`: type scale (five sizes, `--t1` to `--t5` in app.css), one-line descriptions, shrinking bar.
-- Last APK: versionCode 20, 0.20. Raise both for the next one.
+- Last APK: versionCode 21, 0.21. Raise both for the next one.
 New version in the repository: `tools/dev/togit.sh` (after `ship.sh`) copies and commits it without key, password or APKs.
-Android: `android/build.sh <code> <name> <out.apk>` wraps `site/` in a WebView app (de.wortschatz.geschichten) with the phone's own German voice. Raise the code each time. Keep `android/wortschatz.keystore` (not in this repository, nor is its password; see the top of build.sh): without the same key an update can't be installed over the old app and progress is lost.
+Android: `android/build.sh <code> <name> <out.apk>` wraps `site/` in a WebView app (de.wortschatz.geschichten) with the phone's own German voice. Raise the code each time. Keep `android/wortschatz.keystore` (neither the key nor its password is in the repository; see the top of build.sh): without the same key an update can't be installed over the old app and progress is lost.
 Flow: read and save words, quiz on them after the story, `session('today')` = up to 12 due words + new words + one grammar topic. Five right answers (0, 1, 3, 7, 21 days) move a word to Gelernt; a mistake anywhere puts it back to the start. Settings, today's count and grammar topics sit in `S.text` (`_set`, `_day`, `gr.<id>`).
 Word-list coverage by the 86 stories (rough automatic matching): Goethe B1 list about 59 %, B2 workbook about 1,700 words missing (some are scan errors).
 Progress: localStorage key `wortschatz_app_v1`; on claude.ai also the page's db at data/users/<id>/progress.
@@ -25,12 +25,12 @@ Not carried over yet: phase 00 "Wiederbegegnung" (reuses words from stories outs
 Speeds 1x, 1.25x and 1.5x (`SPEED`). The voice is chosen in the profile (`voiceRow()`): German voices on the device, best quality first, at most eight, kept per device and not synced. Android: `voices()`, `voice(name)`, `moreVoices()` in `Main.java`. Without a choice, the best installed voice is used. Test: `node tools/dev/voice.js`. Recorded voices are not wanted for now.
 
 ## Android build, from 0.17
-The first test phone (its own "Viruses & risks" scan) marked 0.16 as a high-risk virus; 0.15 was not marked. The 0.16 file held exactly what the source builds. 0.17 drops what scanners distrust: no INTERNET permission (the pages come from the APK through `shouldInterceptRequest`, which WebView asks before it would block the network), no start with the phone, no reflection, built against Android 14 instead of 6 with aapt2. The reminder is set again each time the app is opened, so after a restart of the phone it waits for the next visit. Don't add these back: The first test phone accepted 0.17 without a warning.
+The first test phone (its own "Viruses & risks" scan) marked 0.16 as a high-risk virus; 0.15 was not marked. The 0.16 file held exactly what the source builds. 0.17 drops what scanners distrust: no INTERNET permission (the pages come from the APK through `shouldInterceptRequest`, which WebView asks before it would block the network), no start with the phone, no reflection, built against Android 14 instead of 6 with aapt2. The reminder is set again each time the app is opened, so after a restart of the phone it waits for the next visit. Don't add these back: Anurag's phone accepted 0.17 without a warning.
 
 ## The Krimi "Nebenstelle 117" (0.17)
 A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes each.
 - Text: `tools/krimi/k01.txt` to `k10.txt` (format at the top of `tools/krimi.js`). Line `K` is the clue: scene.sentence, question, right answer first, two wrong ones, explanation. Meanings: `tools/gloss/k.txt` and `k01.txt` to `k10.txt`. Drawings: `tools/art/y-1.js` to `y-3.js`.
-- App: `krimi()` is the episode list, `kCard()` the card on the home page, `clue()`/`guess()` the question before the last scene, `EACH` how many finished stories open the next episode (2). Progress is `S.done.kNN.read` and `.clue`. Episodes are in `KRIMI`, never in `INDEX`, so they don't count as stories.
+- App: `krimi()` is the episode list, `kCard()` the card on the home page, `clue()`/`guess()` the question before the last scene, `EACH` how many finished stories open the next episode (3). Progress is `S.done.kNN.read` and `.clue`. Episodes are in `KRIMI`, never in `INDEX`, so they don't count as stories.
 - Test: `node tools/dev/krimi.js [folder for screenshots]`.
 
 ## Added in 0.15 and 0.16
@@ -68,6 +68,11 @@ A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes 
 - `tools/build/*.txt` + `tools/build.js`: pieces and notes for "Sätze bauen" (the notes in the original file were often wrong); `own-en.txt` holds the English notes of w01 to w16.
 - `plan()` adds no words from beyond the stories while more than 20 reviews are due.
 - Tests: `dev/english.js [dir]` (the switch), `dev/weeks.js <level> <days> <share right>` (follows a learner over weeks and checks streak, reviews, Krimi, reset).
+
+## Added in 0.21
+- **Büro-Serien**: the Krimi page is now a page of seasons (`SERIES` in app.js; `s` in `stories/krimi.json`). Season 1 is "Nebenstelle 117" (k01 to k10), season 2 "Wer wird hier Chef?" (k11 to k20, office drama, B2 to C1). One chain: three finished stories open the next episode, season 2 follows season 1.
+- A further season: `tools/krimi/k21.txt` onwards, meanings in `tools/gloss/`, drawings in `tools/art/`, one more entry in `SERIES`, and the season numbers at the end of `tools/stories.js`.
+- Drawings of season 2: `tools/art/z-1.js`.
 
 ## Added in 0.20
 - **A word marks its object, not the person.** `ONLY` in `tools/art.js` names 58 words and the part of the figure they mean (`front` what is held, `glasses`, `cap`, `torso`, `hand`, `rest` …). A new hot that names a thing held or worn by a figure needs an entry there. `tools/dev/hots.js` lists all hots.

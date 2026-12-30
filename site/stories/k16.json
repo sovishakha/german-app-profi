@@ -1,0 +1,1158 @@
+{
+ "id": "k16",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "„Fechner, Handelsbank“, meldete sich eine höfliche Stimme.",
+    "Eigentlich wolle er Herrn Lindner sprechen, doch der gehe seit Tagen nicht ans Telefon.",
+    "„Richten Sie ihm bitte aus, dass wir die Kreditlinie nicht über den Dreißigsten hinaus verlängern.“"
+   ],
+   "enS": [
+    "“Fechner, Handelsbank,” a polite voice said.",
+    "Actually he wanted to speak to Mr Lindner, but he hadn’t been answering the phone for days.",
+    "“Please tell him that we will not be extending the line of credit beyond the thirtieth.”"
+   ],
+   "en": "“Fechner, Handelsbank,” a polite voice said. Actually he wanted to speak to Mr Lindner, but he hadn’t been answering the phone for days. “Please tell him that we will not be extending the line of credit beyond the thirtieth.”",
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "1": 1,
+     "5": 2,
+     "8": 3
+    },
+    {
+     "0": 4,
+     "4": 5,
+     "14": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     14,
+     14
+    ],
+    [
+     -19,
+     19,
+     20,
+     21,
+     18,
+     22,
+     23,
+     24,
+     -26,
+     17,
+     26,
+     27,
+     28,
+     26,
+     29
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Mehtap sah auf den Kalender.",
+    "Am Neunundzwanzigsten wurde gewählt.",
+    "Wer immer den Stuhl gewann, hätte also genau einen Tag Zeit, um eine Bank umzustimmen."
+   ],
+   "enS": [
+    "Mehtap looked at the calendar.",
+    "The election was on the twenty-ninth.",
+    "So whoever won the chair would have exactly one day to change a bank’s mind."
+   ],
+   "en": "Mehtap looked at the calendar. The election was on the twenty-ninth. So whoever won the chair would have exactly one day to change a bank’s mind.",
+   "f": [
+    {
+     "1": 7
+    },
+    {
+     "2": 8,
+     "3": 9
+    },
+    {
+     "4": 10,
+     "5": 11,
+     "14": 12
+    }
+   ],
+   "w": [
+    [
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    [
+     35,
+     36,
+     37,
+     38
+    ],
+    [
+     39,
+     39,
+     33,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     16,
+     46,
+     47,
+     3,
+     48,
+     -50
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Noch am selben Abend rechnete sie mit Emil und Gisela alles durch.",
+    "Ohne Kredit konnte die Firma zwar die Löhne zahlen, nicht aber das Material.",
+    "Spätestens in acht Wochen wäre sie zahlungsunfähig."
+   ],
+   "enS": [
+    "That very evening she went through all the figures with Emil and Gisela.",
+    "Without the loan the company could pay the wages, but not the materials.",
+    "In eight weeks at the latest it would be insolvent."
+   ],
+   "en": "That very evening she went through all the figures with Emil and Gisela. Without the loan the company could pay the wages, but not the materials. In eight weeks at the latest it would be insolvent.",
+   "f": [
+    {
+     "4": 13,
+     "11": 14
+    },
+    {
+     "2": 15,
+     "8": 16
+    },
+    {
+     "4": 17
+    }
+   ],
+   "w": [
+    [
+     50,
+     50,
+     50,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     51
+    ],
+    [
+     58,
+     59,
+     60,
+     24,
+     61,
+     62,
+     63,
+     64,
+     65,
+     17,
+     66,
+     67,
+     68
+    ],
+    [
+     69,
+     70,
+     71,
+     72,
+     73,
+     52,
+     -75
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Das ist kein Führungswechsel, das ist eine Übergabe von Schulden“, sagte Gisela.",
+    "Wer bei drohender Insolvenz zu lange wartet, macht sich nämlich strafbar.",
+    "Haften würde die Geschäftsführung, und zwar die neue."
+   ],
+   "enS": [
+    "“This is not a change of leadership, this is a handover of debts,” said Gisela.",
+    "For anybody who waits too long when insolvency threatens is committing an offence.",
+    "It is the management that would be liable, namely the new one."
+   ],
+   "en": "“This is not a change of leadership, this is a handover of debts,” said Gisela. For anybody who waits too long when insolvency threatens is committing an offence. It is the management that would be liable, namely the new one.",
+   "f": [
+    {
+     "1": 18,
+     "5": 18,
+     "10": 19
+    },
+    {
+     "6": 20,
+     "7": 21
+    },
+    {
+     "0": 22
+    }
+   ],
+   "w": [
+    [
+     75,
+     76,
+     77,
+     78,
+     67,
+     76,
+     3,
+     -80,
+     80,
+     81,
+     82,
+     56
+    ],
+    [
+     83,
+     84,
+     -86,
+     -87,
+     87,
+     88,
+     89,
+     -91,
+     90,
+     91,
+     90
+    ],
+    [
+     92,
+     93,
+     24,
+     94,
+     55,
+     95,
+     96,
+     97
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jetzt begriff Mehtap auch, weshalb Lindner am ersten Tag so erleichtert gelächelt hatte.",
+    "Er hatte keine Nachfolgerin gesucht, sondern jemanden, der für ihn den Kopf hinhielt.",
+    "Und seine eigene Tochter hatte es gewusst."
+   ],
+   "enS": [
+    "Now Mehtap also understood why Lindner had smiled with such relief on the first day.",
+    "He had not been looking for a successor, but for somebody to take the blame for him.",
+    "And his own daughter had known."
+   ],
+   "en": "Now Mehtap also understood why Lindner had smiled with such relief on the first day. He had not been looking for a successor, but for somebody to take the blame for him. And his own daughter had known.",
+   "f": [
+    {
+     "1": 23,
+     "11": 24,
+     "12": 25
+    },
+    {
+     "1": 25,
+     "4": 26,
+     "12": 27
+    },
+    {
+     "4": 25,
+     "6": 28
+    }
+   ],
+   "w": [
+    [
+     98,
+     99,
+     30,
+     100,
+     101,
+     10,
+     102,
+     103,
+     16,
+     104,
+     105,
+     106,
+     107
+    ],
+    [
+     8,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     -115,
+     115,
+     114,
+     114,
+     114
+    ],
+    [
+     55,
+     116,
+     117,
+     118,
+     107,
+     119,
+     120
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Und jetzt?“, fragte Emil.",
+    "Vor ihr lag der Entwurf ihrer Rede für den nächsten Tag, freundlich und harmlos.",
+    "Mehtap zerriss ihn sorgfältig in vier Teile."
+   ],
+   "enS": [
+    "“And now?” asked Emil.",
+    "In front of her lay the draft of her speech for the next day, friendly and harmless.",
+    "Mehtap tore it carefully into four pieces."
+   ],
+   "en": "“And now?” asked Emil. In front of her lay the draft of her speech for the next day, friendly and harmless. Mehtap tore it carefully into four pieces.",
+   "f": [
+    {
+     "2": 29
+    },
+    {
+     "2": 30
+    },
+    {
+     "1": 31
+    }
+   ],
+   "w": [
+    [
+     55,
+     98,
+     121,
+     54
+    ],
+    [
+     122,
+     123,
+     124,
+     113,
+     125,
+     126,
+     127,
+     128,
+     33,
+     129,
+     16,
+     130,
+     55,
+     131
+    ],
+    [
+     30,
+     132,
+     115,
+     133,
+     70,
+     134,
+     135
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Bis zum Dreißigsten",
+ "level": "C1",
+ "blurb": "Die Bank ist freundlich. Das ist kein gutes Zeichen.",
+ "clue": {
+  "at": [
+   1,
+   2
+  ],
+  "q": "Welches Problem hätte die neue Geschäftsführung?",
+  "o": [
+   "Kaum gewählt, müsste sie sofort die Bank überzeugen.",
+   "Sie müsste einen Tag auf die Wahl warten.",
+   "Sie müsste eine neue Bank gründen."
+  ],
+  "x": "Gewählt wird am 29., der Kredit endet am 30. „umstimmen“ heißt: jemanden dazu bringen, seine Meinung zu ändern."
+ },
+ "words": [
+  [
+   "Fechner",
+   "a surname"
+  ],
+  [
+   "Handelsbank",
+   "the name of a bank"
+  ],
+  [
+   "sich melden",
+   "here: to answer the phone"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "höflich",
+   "polite"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "wollen",
+   "to want"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "der Herr, -en",
+   "Mr"
+  ],
+  [
+   "Lindner",
+   "a surname"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "ans Telefon gehen",
+   "to answer the phone"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "ausrichten",
+   "to pass on (a message)"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "bitte",
+   "please"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Kreditlinie, -n",
+   "line of credit"
+  ],
+  [
+   "über … hinaus",
+   "beyond"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Dreißigste",
+   "the thirtieth"
+  ],
+  [
+   "verlängern",
+   "to extend"
+  ],
+  [
+   "Mehtap",
+   "a first name"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "auf",
+   "at"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Kalender, -",
+   "calendar, diary"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Neunundzwanzigste",
+   "the twenty-ninth"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "wählen",
+   "to vote, to elect"
+  ],
+  [
+   "wer immer",
+   "whoever"
+  ],
+  [
+   "der Stuhl, ¨-e",
+   "chair"
+  ],
+  [
+   "gewinnen",
+   "to gain, to win"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "um … zu",
+   "in order to"
+  ],
+  [
+   "die Bank, -en",
+   "bank"
+  ],
+  [
+   "umstimmen",
+   "to change somebody’s mind"
+  ],
+  [
+   "noch am selben Abend",
+   "that very evening"
+  ],
+  [
+   "durchrechnen",
+   "to go through the figures"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "Emil",
+   "a first name"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "Gisela",
+   "a first name"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der Kredit, -e",
+   "loan"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "zwar … nicht aber",
+   "it is true that … but not"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Lohn, ¨-e",
+   "wage"
+  ],
+  [
+   "zahlen",
+   "to pay"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Material, -ien",
+   "material"
+  ],
+  [
+   "spätestens",
+   "at the latest"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "zahlungsunfähig",
+   "insolvent, unable to pay"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "der Führungswechsel, -",
+   "change of leadership"
+  ],
+  [
+   "die Übergabe, -n",
+   "handover"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Schulden",
+   "debts"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "bei",
+   "in the case of"
+  ],
+  [
+   "drohend",
+   "threatening, impending"
+  ],
+  [
+   "die Insolvenz, -en",
+   "insolvency"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "warten",
+   "to wait"
+  ],
+  [
+   "sich strafbar machen",
+   "to commit an offence"
+  ],
+  [
+   "nämlich",
+   "because, you see"
+  ],
+  [
+   "haften",
+   "to be liable"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "die Geschäftsführung, -en",
+   "management"
+  ],
+  [
+   "und zwar",
+   "namely, and to be exact"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "begreifen",
+   "to understand, to grasp"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "weshalb",
+   "why"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "erleichtert",
+   "relieved"
+  ],
+  [
+   "lächeln",
+   "to smile"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Nachfolgerin, -nen",
+   "successor (f.)"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search for"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "jemand",
+   "somebody · accusative"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "für jemanden den Kopf hinhalten",
+   "to take the blame for somebody"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "die Tochter, ¨-",
+   "daughter"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "der Entwurf, ¨-e",
+   "draft"
+  ],
+  [
+   "ihr",
+   "her · dative feminine"
+  ],
+  [
+   "die Rede, -n",
+   "speech"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "freundlich",
+   "friendly, in a friendly way"
+  ],
+  [
+   "harmlos",
+   "harmless"
+  ],
+  [
+   "zerreißen",
+   "to tear up"
+  ],
+  [
+   "sorgfältig",
+   "careful, carefully"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "der Teil, -e",
+   "part, piece"
+  ]
+ ],
+ "forms": [
+  [
+   "melden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sprechen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "gehen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "ausrichten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ausrichten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verlängern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wählen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "gewinnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   0
+  ],
+  [
+   "umstimmen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "durchrechnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchrechnen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zahlen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "warten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haften",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "begreifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lächeln",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "suchen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "hinhalten",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "wissen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zerreißen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

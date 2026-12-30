@@ -1,0 +1,1191 @@
+{
+ "id": "k19",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Morgen der Wahl hing ein Zettel an der Kantinentür.",
+    "„Hiermit ziehe ich meine Kandidatur zurück. Carla Lindner.“",
+    "Eine Begründung fehlte, und so erfand jeder seine eigene."
+   ],
+   "enS": [
+    "On the morning of the election a note hung on the canteen door.",
+    "“I hereby withdraw my candidacy. Carla Lindner.”",
+    "No reason was given, and so everybody made up their own."
+   ],
+   "en": "On the morning of the election a note hung on the canteen door. “I hereby withdraw my candidacy. Carla Lindner.” No reason was given, and so everybody made up their own.",
+   "f": [
+    {
+     "4": 0
+    },
+    {
+     "1": 1,
+     "5": 2
+    },
+    {
+     "2": 3,
+     "5": 4
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     2,
+     8
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     10,
+     14,
+     15
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um zehn stieg Heinrich Lindner noch einmal auf die Bühne.",
+    "Er sprach über den Kredit, den verseuchten Boden und die ungleichen Gehälter, und er beschönigte nichts.",
+    "„Ich wollte, dass mich jemand ablöst, bevor es herauskommt“, sagte er heiser."
+   ],
+   "enS": [
+    "At ten Heinrich Lindner stepped onto the stage once more.",
+    "He spoke about the loan, the contaminated soil and the unequal salaries, and he did not gloss over anything.",
+    "“I wanted somebody to take over from me before it came out,” he said hoarsely."
+   ],
+   "en": "At ten Heinrich Lindner stepped onto the stage once more. He spoke about the loan, the contaminated soil and the unequal salaries, and he did not gloss over anything. “I wanted somebody to take over from me before it came out,” he said hoarsely.",
+   "f": [
+    {
+     "2": 5
+    },
+    {
+     "1": 6,
+     "14": 7
+    },
+    {
+     "1": 8,
+     "5": 9,
+     "8": 10,
+     "9": 11
+    }
+   ],
+   "w": [
+    [
+     25,
+     26,
+     27,
+     28,
+     15,
+     29,
+     29,
+     27,
+     30,
+     31
+    ],
+    [
+     32,
+     33,
+     34,
+     35,
+     36,
+     35,
+     37,
+     38,
+     19,
+     39,
+     40,
+     41,
+     19,
+     32,
+     -43,
+     43
+    ],
+    [
+     11,
+     44,
+     45,
+     46,
+     47,
+     -49,
+     49,
+     50,
+     51,
+     52,
+     32,
+     53
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Niemand klatschte, aber es pfiff auch niemand.",
+    "„Dafür verdient er keinen Respekt“, sagte die Frau aus der Montage, „doch dass er es ausspricht, rechne ich ihm an.“",
+    "Dann bildete sich vor der Wahlurne eine lange Schlange."
+   ],
+   "enS": [
+    "Nobody clapped, but nobody whistled either.",
+    "“He doesn’t deserve respect for that,” said the woman from assembly, “but I give him credit for saying it.”",
+    "Then a long queue formed in front of the ballot box."
+   ],
+   "en": "Nobody clapped, but nobody whistled either. “He doesn’t deserve respect for that,” said the woman from assembly, “but I give him credit for saying it.” Then a long queue formed in front of the ballot box.",
+   "f": [
+    {
+     "1": 12,
+     "4": 13
+    },
+    {
+     "1": 14,
+     "5": 11,
+     "15": 15,
+     "16": 16,
+     "19": 17
+    },
+    {
+     "1": 18
+    }
+   ],
+   "w": [
+    [
+     54,
+     -56,
+     56,
+     50,
+     -58,
+     58,
+     54
+    ],
+    [
+     59,
+     60,
+     32,
+     61,
+     62,
+     52,
+     30,
+     63,
+     64,
+     2,
+     65,
+     66,
+     45,
+     32,
+     50,
+     67,
+     -69,
+     11,
+     69,
+     68
+    ],
+    [
+     70,
+     71,
+     71,
+     72,
+     2,
+     -74,
+     16,
+     74,
+     75
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Olbrich war sich seiner Sache so sicher, dass er schon Sekt kalt gestellt hatte.",
+    "Gisela zählte laut, und Emil machte Striche an die Tafel.",
+    "Nach hundert Stimmen lagen beide gleichauf."
+   ],
+   "enS": [
+    "Olbrich was so sure of himself that he had already put sparkling wine on ice.",
+    "Gisela counted aloud, and Emil made marks on the board.",
+    "After a hundred votes the two were level."
+   ],
+   "en": "Olbrich was so sure of himself that he had already put sparkling wine on ice. Gisela counted aloud, and Emil made marks on the board. After a hundred votes the two were level.",
+   "f": [
+    {
+     "1": 19,
+     "12": 20,
+     "13": 21
+    },
+    {
+     "1": 22,
+     "5": 23
+    },
+    {
+     "3": 24
+    }
+   ],
+   "w": [
+    [
+     76,
+     77,
+     -79,
+     78,
+     78,
+     20,
+     78,
+     45,
+     32,
+     79,
+     80,
+     81,
+     81,
+     82
+    ],
+    [
+     83,
+     84,
+     85,
+     19,
+     86,
+     87,
+     88,
+     89,
+     30,
+     90
+    ],
+    [
+     91,
+     92,
+     93,
+     94,
+     95,
+     -97
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Von den letzten zwölf Zetteln waren zwei leer.",
+    "Alle übrigen trugen denselben Namen.",
+    "„Sechzig zu fünfzig“, sagte Gisela und nahm die Brille ab.",
+    "„Frau Aydın, nehmen Sie die Wahl an?“"
+   ],
+   "enS": [
+    "Of the last twelve slips two were blank.",
+    "All the others bore the same name.",
+    "“Sixty to fifty,” said Gisela and took off her glasses.",
+    "“Ms Aydın, do you accept the election?”"
+   ],
+   "en": "Of the last twelve slips two were blank. All the others bore the same name. “Sixty to fifty,” said Gisela and took off her glasses. “Ms Aydın, do you accept the election?”",
+   "f": [
+    {
+     "5": 25
+    },
+    {
+     "2": 26
+    },
+    {
+     "3": 11,
+     "6": 27,
+     "9": 28
+    },
+    {
+     "2": 29,
+     "6": 30
+    }
+   ],
+   "w": [
+    [
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104
+    ],
+    [
+     105,
+     106,
+     107,
+     108,
+     109
+    ],
+    [
+     110,
+     111,
+     112,
+     52,
+     83,
+     19,
+     113,
+     30,
+     114,
+     113
+    ],
+    [
+     63,
+     115,
+     116,
+     117,
+     30,
+     3,
+     116
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Mehtap ging zur Bühne, wo noch immer der Stuhl stand.",
+    "Sie legte die Hand auf die Lehne, setzte sich aber nicht.",
+    "„Unter einer Bedingung“, sagte sie."
+   ],
+   "enS": [
+    "Mehtap walked to the stage, where the chair was still standing.",
+    "She put her hand on the back of it, but did not sit down.",
+    "“On one condition,” she said."
+   ],
+   "en": "Mehtap walked to the stage, where the chair was still standing. She put her hand on the back of it, but did not sit down. “On one condition,” she said.",
+   "f": [
+    {
+     "1": 31,
+     "9": 32
+    },
+    {
+     "1": 33,
+     "7": 34
+    },
+    {
+     "3": 11
+    }
+   ],
+   "w": [
+    [
+     118,
+     119,
+     120,
+     31,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126
+    ],
+    [
+     117,
+     127,
+     30,
+     128,
+     129,
+     30,
+     130,
+     131,
+     132,
+     56,
+     133
+    ],
+    [
+     -135,
+     134,
+     134,
+     52,
+     135
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Die Auszählung",
+ "level": "C1",
+ "blurb": "Ein Name steht nicht mehr auf dem Stimmzettel.",
+ "clue": {
+  "at": [
+   4,
+   1
+  ],
+  "q": "Wie viele der letzten zwölf Stimmen bekam Mehtap?",
+  "o": [
+   "Zehn.",
+   "Zwei.",
+   "Zwölf."
+  ],
+  "x": "Zwei Zettel waren leer, „alle übrigen“ sind also zehn. Bei hundert stand es fünfzig zu fünfzig, am Ende sechzig zu fünfzig."
+ },
+ "words": [
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Wahl, -en",
+   "election"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die Kantinentür, -en",
+   "canteen door"
+  ],
+  [
+   "hiermit",
+   "hereby"
+  ],
+  [
+   "zurückziehen",
+   "to withdraw"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "die Kandidatur, -en",
+   "candidacy"
+  ],
+  [
+   "Carla",
+   "a first name"
+  ],
+  [
+   "Lindner",
+   "a surname"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Begründung, -en",
+   "reasons given, explanation"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "erfinden",
+   "to invent"
+  ],
+  [
+   "jeder",
+   "everybody"
+  ],
+  [
+   "sein",
+   "his, their own"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "auf etwas steigen",
+   "to climb onto something"
+  ],
+  [
+   "Heinrich",
+   "a first name"
+  ],
+  [
+   "noch einmal",
+   "once more"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Bühne, -n",
+   "stage"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "über",
+   "about"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Kredit, -e",
+   "loan"
+  ],
+  [
+   "verseucht",
+   "contaminated"
+  ],
+  [
+   "der Boden, ¨-",
+   "ground, soil"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "ungleich",
+   "unequal"
+  ],
+  [
+   "das Gehalt, ¨-er",
+   "salary"
+  ],
+  [
+   "beschönigen",
+   "to gloss over"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "ablösen",
+   "to take over from somebody"
+  ],
+  [
+   "bevor",
+   "before"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "herauskommen",
+   "to come out"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "heiser",
+   "hoarse, hoarsely"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "klatschen",
+   "to clap"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "pfeifen",
+   "to whistle (in Germany a sign of disapproval)"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "dafür",
+   "for that"
+  ],
+  [
+   "verdienen",
+   "here: to deserve"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Respekt",
+   "respect"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "aus",
+   "from"
+  ],
+  [
+   "die Montage",
+   "assembly (putting parts together)"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "aussprechen",
+   "to say out loud"
+  ],
+  [
+   "jemandem etwas anrechnen",
+   "to give somebody credit for something"
+  ],
+  [
+   "er",
+   "him"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sich bilden",
+   "to form"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "die Wahlurne, -n",
+   "ballot box"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "die Schlange, -n",
+   "queue"
+  ],
+  [
+   "Olbrich",
+   "a surname"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "sich seiner Sache sicher sein",
+   "to be sure of yourself"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "der Sekt",
+   "sparkling wine"
+  ],
+  [
+   "kalt stellen",
+   "to put on ice"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "Gisela",
+   "a first name"
+  ],
+  [
+   "zählen",
+   "to count"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "Emil",
+   "a first name"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "der Strich, -e",
+   "line, here: tally mark"
+  ],
+  [
+   "an",
+   "on, onto"
+  ],
+  [
+   "die Tafel, -n",
+   "board"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "hundert",
+   "hundred"
+  ],
+  [
+   "die Stimme, -n",
+   "vote"
+  ],
+  [
+   "liegen",
+   "to lie, to be"
+  ],
+  [
+   "beide",
+   "both"
+  ],
+  [
+   "gleichauf",
+   "level (the same score)"
+  ],
+  [
+   "von",
+   "from"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "der Zettel, -",
+   "slip of paper"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "alle",
+   "all, everybody"
+  ],
+  [
+   "übrig",
+   "other, remaining"
+  ],
+  [
+   "tragen",
+   "to carry, here: to bear"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "sechzig",
+   "sixty"
+  ],
+  [
+   "zu",
+   "to (in a score)"
+  ],
+  [
+   "fünfzig",
+   "fifty"
+  ],
+  [
+   "abnehmen",
+   "to take off"
+  ],
+  [
+   "die Brille, -n",
+   "glasses"
+  ],
+  [
+   "Aydın",
+   "a surname"
+  ],
+  [
+   "annehmen",
+   "to accept"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "Mehtap",
+   "a first name"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Stuhl, ¨-e",
+   "chair"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die Lehne, -n",
+   "back of a chair"
+  ],
+  [
+   "sich setzen",
+   "to sit down"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "unter einer Bedingung",
+   "on one condition"
+  ],
+  [
+   "sie",
+   "she"
+  ]
+ ],
+ "forms": [
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückziehen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "zurückziehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "fehlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erfinden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "steigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sprechen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beschönigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ablösen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "herauskommen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klatschen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "pfeifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verdienen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aussprechen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "anrechnen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "anrechnen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "bilden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stellen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "tragen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "abnehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abnehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "annehmen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "annehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "setzen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

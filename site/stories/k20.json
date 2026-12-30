@@ -1,0 +1,1401 @@
+{
+ "id": "k20",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "„Ich leite diese Firma nicht für Sie, sondern mit Ihnen“, sagte Mehtap.",
+    "Wer wolle, könne ab sofort Anteile erwerben, und die Gehälter würden Schritt für Schritt angeglichen.",
+    "Im Gegenzug müsse Heinrich Lindner die Sanierung des Bodens aus eigener Tasche bezahlen."
+   ],
+   "enS": [
+    "“I won’t run this company for you, but with you,” said Mehtap.",
+    "Anybody who wanted to could buy shares from now on, and the salaries would be adjusted step by step.",
+    "In return Heinrich Lindner would have to pay for the clean-up of the soil out of his own pocket."
+   ],
+   "en": "“I won’t run this company for you, but with you,” said Mehtap. Anybody who wanted to could buy shares from now on, and the salaries would be adjusted step by step. In return Heinrich Lindner would have to pay for the clean-up of the soil out of his own pocket.",
+   "f": [
+    {
+     "1": 0,
+     "10": 1
+    },
+    {
+     "1": 2,
+     "2": 3,
+     "6": 4,
+     "14": 5
+    },
+    {
+     "2": 6,
+     "12": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     22,
+     22,
+     -24
+    ],
+    [
+     -25,
+     24,
+     25,
+     26,
+     27,
+     28,
+     -30,
+     30,
+     31,
+     -33,
+     32,
+     32,
+     33
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Lindner nickte, noch ehe sie ausgeredet hatte.",
+    "„Die Villa ist ohnehin zu groß für einen, der nie zu Hause war“, sagte er.",
+    "Carla sah ihn an, als hörte sie ihn zum ersten Mal."
+   ],
+   "enS": [
+    "Lindner nodded even before she had finished speaking.",
+    "“The villa is too big anyway for somebody who was never at home,” he said.",
+    "Carla looked at him as if she were hearing him for the first time."
+   ],
+   "en": "Lindner nodded even before she had finished speaking. “The villa is too big anyway for somebody who was never at home,” he said. Carla looked at him as if she were hearing him for the first time.",
+   "f": [
+    {
+     "1": 8,
+     "5": 9,
+     "6": 10
+    },
+    {
+     "2": 11,
+     "12": 12,
+     "13": 1
+    },
+    {
+     "1": 13,
+     "3": 14,
+     "5": 15
+    }
+   ],
+   "w": [
+    [
+     27,
+     34,
+     35,
+     35,
+     36,
+     37,
+     38
+    ],
+    [
+     28,
+     39,
+     40,
+     41,
+     42,
+     43,
+     5,
+     44,
+     45,
+     46,
+     42,
+     47,
+     48,
+     10,
+     49
+    ],
+    [
+     50,
+     51,
+     52,
+     51,
+     53,
+     54,
+     36,
+     52,
+     55,
+     56,
+     57
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Dreißigsten saß Mehtap in der Handelsbank, neben ihr Carla, die sich mit Verhandlungen auskannte.",
+    "Sie legten den Vertrag der Hotelkette vor, dazu dreiundachtzig Unterschriften von Beschäftigten, die Anteile zeichnen wollten.",
+    "Herr Fechner las lange."
+   ],
+   "enS": [
+    "On the thirtieth Mehtap was sitting in the Handelsbank, next to her Carla, who knew about negotiations.",
+    "They presented the hotel chain’s contract, along with eighty-three signatures from employees who wanted to subscribe for shares.",
+    "Mr Fechner read for a long time."
+   ],
+   "en": "On the thirtieth Mehtap was sitting in the Handelsbank, next to her Carla, who knew about negotiations. They presented the hotel chain’s contract, along with eighty-three signatures from employees who wanted to subscribe for shares. Mr Fechner read for a long time.",
+   "f": [
+    {
+     "2": 16,
+     "14": 17
+    },
+    {
+     "1": 18,
+     "6": 19,
+     "14": 20,
+     "15": 21
+    },
+    {
+     "2": 22
+    }
+   ],
+   "w": [
+    [
+     58,
+     59,
+     60,
+     11,
+     61,
+     45,
+     62,
+     63,
+     64,
+     50,
+     19,
+     65,
+     8,
+     66,
+     65
+    ],
+    [
+     6,
+     67,
+     68,
+     69,
+     70,
+     71,
+     67,
+     72,
+     73,
+     74,
+     75,
+     76,
+     19,
+     16,
+     -78,
+     13
+    ],
+    [
+     78,
+     79,
+     80,
+     81
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Zahlen überzeugen mich selten allein“, sagte er schließlich.",
+    "„Aber dass die eigene Belegschaft ihr Erspartes riskiert, habe ich noch nicht erlebt.“",
+    "Er gab ihnen zwölf Monate, vorausgesetzt, er bekomme jedes Quartal einen ehrlichen Bericht."
+   ],
+   "enS": [
+    "“Figures alone rarely convince me,” he said at last.",
+    "“But I have never seen a company’s own workforce risk its savings.”",
+    "He gave them twelve months, provided that he received an honest report every quarter."
+   ],
+   "en": "“Figures alone rarely convince me,” he said at last. “But I have never seen a company’s own workforce risk its savings.” He gave them twelve months, provided that he received an honest report every quarter.",
+   "f": [
+    {
+     "1": 23,
+     "5": 1
+    },
+    {
+     "7": 24,
+     "8": 25,
+     "12": 26
+    },
+    {
+     "1": 27,
+     "7": 28
+    }
+   ],
+   "w": [
+    [
+     82,
+     83,
+     84,
+     85,
+     86,
+     10,
+     49,
+     87
+    ],
+    [
+     88,
+     89,
+     28,
+     90,
+     91,
+     92,
+     -94,
+     94,
+     95,
+     0,
+     96,
+     96,
+     97
+    ],
+    [
+     49,
+     98,
+     99,
+     100,
+     101,
+     -103,
+     49,
+     103,
+     104,
+     -106,
+     44,
+     106,
+     107
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Olbrich blieb in der Firma, wenn auch ohne Sekt.",
+    "„Von Lampen verstehen Sie mehr als ich“, hatte Mehtap zu ihm gesagt, „und Bilanzen lesen bringe ich Ihnen gern bei.“",
+    "Die ganze Kantine hörte es, und Olbrich lachte als Letzter, aber er lachte."
+   ],
+   "enS": [
+    "Olbrich stayed with the company, even if without sparkling wine.",
+    "“You know more about lamps than I do,” Mehtap had said to him, “and I will gladly teach you to read balance sheets.”",
+    "The whole canteen heard it, and Olbrich was the last to laugh, but he did laugh."
+   ],
+   "en": "Olbrich stayed with the company, even if without sparkling wine. “You know more about lamps than I do,” Mehtap had said to him, “and I will gladly teach you to read balance sheets.” The whole canteen heard it, and Olbrich was the last to laugh, but he did laugh.",
+   "f": [
+    {
+     "1": 29
+    },
+    {
+     "2": 30,
+     "7": 10,
+     "11": 31,
+     "14": 32,
+     "15": 33,
+     "19": 34
+    },
+    {
+     "3": 15,
+     "7": 35,
+     "12": 35
+    }
+   ],
+   "w": [
+    [
+     108,
+     109,
+     61,
+     70,
+     3,
+     110,
+     110,
+     111,
+     112
+    ],
+    [
+     113,
+     114,
+     113,
+     6,
+     115,
+     116,
+     0,
+     38,
+     11,
+     42,
+     117,
+     10,
+     18,
+     118,
+     80,
+     119,
+     0,
+     9,
+     120,
+     119
+    ],
+    [
+     28,
+     121,
+     122,
+     54,
+     123,
+     18,
+     108,
+     124,
+     125,
+     125,
+     88,
+     49,
+     124
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der alte Stuhl steht heute im Musterraum, mit einer grünen Lampe daneben.",
+    "Im Chefbüro gibt es stattdessen einen runden Tisch, an dem Emil manchmal seine Hausaufgaben macht.",
+    "Die erste große Bestellung des neuen Jahres kam aus Wuppertal, unterschrieben von einer Frau Haddad.",
+    "Für den Empfang, stand darauf, und bitte genug Licht für einen Kaktus."
+   ],
+   "enS": [
+    "The old chair now stands in the showroom, with a green lamp beside it.",
+    "In the boss’s office there is a round table instead, where Emil sometimes does his homework.",
+    "The first big order of the new year came from Wuppertal, signed by a Ms Haddad.",
+    "For the reception, it said, and please enough light for a cactus."
+   ],
+   "en": "The old chair now stands in the showroom, with a green lamp beside it. In the boss’s office there is a round table instead, where Emil sometimes does his homework. The first big order of the new year came from Wuppertal, signed by a Ms Haddad. For the reception, it said, and please enough light for a cactus.",
+   "f": [
+    {
+     "3": 36
+    },
+    {
+     "2": 37,
+     "14": 38
+    },
+    {
+     "7": 39,
+     "10": 40
+    },
+    {
+     "3": 41
+    }
+   ],
+   "w": [
+    [
+     45,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     8,
+     132,
+     133,
+     114,
+     134
+    ],
+    [
+     130,
+     135,
+     136,
+     123,
+     137,
+     44,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     145,
+     146
+    ],
+    [
+     28,
+     56,
+     43,
+     147,
+     30,
+     148,
+     149,
+     150,
+     151,
+     152,
+     153,
+     75,
+     132,
+     154,
+     155
+    ],
+    [
+     5,
+     68,
+     156,
+     157,
+     158,
+     18,
+     159,
+     160,
+     161,
+     5,
+     44,
+     162
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Ein runder Tisch",
+ "level": "C1",
+ "blurb": "Eine Bedingung, ein Tag Zeit und ein Banker, der Lampen mag.",
+ "clue": {
+  "at": [
+   4,
+   1
+  ],
+  "q": "Woran erinnert Mehtaps Satz über die Bilanzen?",
+  "o": [
+   "An Olbrichs Spott bei der Versammlung.",
+   "An Emils Prüfung in der Berufsschule.",
+   "An den Brief der Bank."
+  ],
+  "x": "In Folge 1 sagte Olbrich vor allen, sie müsse „erst einmal lernen, eine Bilanz zu lesen“. Jetzt gibt sie den Satz freundlich zurück."
+ },
+ "words": [
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "leiten",
+   "to run, to be in charge of"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "Ihnen",
+   "you · dative, polite"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "Mehtap",
+   "a first name"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "können",
+   "can, could · reported speech"
+  ],
+  [
+   "ab sofort",
+   "from now on"
+  ],
+  [
+   "der Anteil, -e",
+   "share"
+  ],
+  [
+   "erwerben",
+   "to acquire"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "das Gehalt, ¨-er",
+   "salary"
+  ],
+  [
+   "werden",
+   "would (reported speech)"
+  ],
+  [
+   "Schritt für Schritt",
+   "step by step"
+  ],
+  [
+   "angleichen",
+   "to bring into line, to adjust"
+  ],
+  [
+   "im Gegenzug",
+   "in return"
+  ],
+  [
+   "müssen",
+   "must, has to · reported speech"
+  ],
+  [
+   "Heinrich",
+   "a first name"
+  ],
+  [
+   "Lindner",
+   "a surname"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Sanierung",
+   "clean-up, restoration"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Boden, ¨-",
+   "ground, soil"
+  ],
+  [
+   "aus eigener Tasche",
+   "out of one’s own pocket"
+  ],
+  [
+   "bezahlen",
+   "to pay"
+  ],
+  [
+   "nicken",
+   "to nod"
+  ],
+  [
+   "noch ehe",
+   "even before"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "ausreden",
+   "to finish speaking"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "die Villa, Villen",
+   "villa, large house"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "ohnehin",
+   "anyway"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "zu Hause",
+   "at home"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "Carla",
+   "a first name"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "als",
+   "as if"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Dreißigste",
+   "the thirtieth"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "Handelsbank",
+   "the name of a bank"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "sich auskennen",
+   "to know a lot about something"
+  ],
+  [
+   "die Verhandlung, -en",
+   "negotiation"
+  ],
+  [
+   "vorlegen",
+   "to present (a document)"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Vertrag, ¨-e",
+   "contract"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Hotelkette, -n",
+   "hotel chain"
+  ],
+  [
+   "dazu",
+   "along with that"
+  ],
+  [
+   "dreiundachtzig",
+   "eighty-three"
+  ],
+  [
+   "die Unterschrift, -en",
+   "signature"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "der/die Beschäftigte, -n",
+   "employee"
+  ],
+  [
+   "zeichnen",
+   "here: to subscribe for (shares)"
+  ],
+  [
+   "Herr (title)",
+   "Mr"
+  ],
+  [
+   "Fechner",
+   "a surname"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "die Zahl, -en",
+   "figure, number"
+  ],
+  [
+   "überzeugen",
+   "to convince"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "schließlich",
+   "at last, finally"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "die Belegschaft, -en",
+   "workforce, staff"
+  ],
+  [
+   "ihr",
+   "its, their"
+  ],
+  [
+   "das Ersparte",
+   "savings"
+  ],
+  [
+   "riskieren",
+   "to risk"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "noch nicht",
+   "not yet, never before"
+  ],
+  [
+   "erleben",
+   "to experience"
+  ],
+  [
+   "geben",
+   "to give"
+  ],
+  [
+   "sie",
+   "them · dative of sie (plural)"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "vorausgesetzt",
+   "provided that"
+  ],
+  [
+   "bekommen",
+   "to get"
+  ],
+  [
+   "jeder",
+   "every, each · neuter"
+  ],
+  [
+   "das Quartal, -e",
+   "quarter (three months)"
+  ],
+  [
+   "ehrlich",
+   "honest"
+  ],
+  [
+   "der Bericht, -e",
+   "report"
+  ],
+  [
+   "Olbrich",
+   "a surname"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "wenn auch",
+   "even if"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der Sekt",
+   "sparkling wine"
+  ],
+  [
+   "viel von etwas verstehen",
+   "to know a lot about something"
+  ],
+  [
+   "die Lampe, -n",
+   "lamp"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "die Bilanz, -en",
+   "balance sheet"
+  ],
+  [
+   "jemandem etwas beibringen",
+   "to teach somebody something"
+  ],
+  [
+   "gern",
+   "gladly"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Kantine, -n",
+   "canteen"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "als Letzter",
+   "last, the last one"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "der Stuhl, ¨-e",
+   "chair"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Musterraum, ¨-e",
+   "showroom"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "grün",
+   "green"
+  ],
+  [
+   "daneben",
+   "next to it"
+  ],
+  [
+   "das Chefbüro, -s",
+   "boss’s office"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "stattdessen",
+   "instead"
+  ],
+  [
+   "rund",
+   "round"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "an",
+   "at"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "Emil",
+   "a first name"
+  ],
+  [
+   "manchmal",
+   "sometimes"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "die Hausaufgabe, -n",
+   "homework"
+  ],
+  [
+   "machen",
+   "to do"
+  ],
+  [
+   "die Bestellung, -en",
+   "order"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "Wuppertal",
+   "a city in western Germany"
+  ],
+  [
+   "unterschreiben",
+   "to sign"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Haddad",
+   "a surname"
+  ],
+  [
+   "der Empfang",
+   "reception desk"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "darauf",
+   "on it · da + auf"
+  ],
+  [
+   "bitte",
+   "please"
+  ],
+  [
+   "genug",
+   "enough"
+  ],
+  [
+   "das Licht, -er",
+   "light"
+  ],
+  [
+   "der Kaktus, Kakteen",
+   "cactus"
+  ]
+ ],
+ "forms": [
+  [
+   "leiten",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "können",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "erwerben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "angleichen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "müssen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "bezahlen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "nicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausreden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "auskennen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "vorlegen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "vorlegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zeichnen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überzeugen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "riskieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "erleben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bekommen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verstehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lesen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "beibringen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "beibringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "unterschreiben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

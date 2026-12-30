@@ -1,0 +1,1255 @@
+{
+ "id": "k12",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Dienstag stand Mehtap vor der Teeküche und hörte ihren eigenen Namen.",
+    "„Die Aydın überschätzt sich“, sagte jemand aus dem Vertrieb.",
+    "„Angeblich hat ihr Lindner die Stelle längst versprochen.“",
+    "Sie hustete kurz, und drinnen wurde es still."
+   ],
+   "enS": [
+    "On Tuesday Mehtap was standing outside the staff kitchen and heard her own name.",
+    "“That Aydın woman overestimates herself,” said somebody from sales.",
+    "“Apparently Lindner promised her the job long ago.”",
+    "She coughed briefly, and it went quiet inside."
+   ],
+   "en": "On Tuesday Mehtap was standing outside the staff kitchen and heard her own name. “That Aydın woman overestimates herself,” said somebody from sales. “Apparently Lindner promised her the job long ago.” She coughed briefly, and it went quiet inside.",
+   "f": [
+    {
+     "2": 0,
+     "8": 1
+    },
+    {
+     "2": 2,
+     "4": 3
+    },
+    {
+     "1": 4,
+     "7": 5
+    },
+    {
+     "1": 6,
+     "5": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     -22,
+     22,
+     23,
+     24,
+     25,
+     26,
+     -28,
+     28
+    ],
+    [
+     29,
+     30,
+     31,
+     7,
+     32,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Tratsch ist kostenlos, eine Bilanz nicht“, meinte Gisela Thoma, die Vorsitzende des Betriebsrats.",
+    "Sie schob Mehtap den Jahresabschluss über den Tisch.",
+    "„Als Kandidatin haben Sie ein Recht auf Einsicht.“"
+   ],
+   "enS": [
+    "“Gossip is free, a balance sheet isn’t,” said Gisela Thoma, the chair of the works council.",
+    "She pushed the annual accounts across the table to Mehtap.",
+    "“As a candidate you have the right to inspect them.”"
+   ],
+   "en": "“Gossip is free, a balance sheet isn’t,” said Gisela Thoma, the chair of the works council. She pushed the annual accounts across the table to Mehtap. “As a candidate you have the right to inspect them.”",
+   "f": [
+    {
+     "1": 8,
+     "6": 9
+    },
+    {
+     "1": 10
+    },
+    {
+     "2": 11
+    }
+   ],
+   "w": [
+    [
+     -37,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     25,
+     -46,
+     46,
+     -48
+    ],
+    [
+     29,
+     48,
+     3,
+     49,
+     -51,
+     51,
+     49,
+     52
+    ],
+    [
+     53,
+     54,
+     55,
+     29,
+     56,
+     56,
+     56,
+     -58
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Abends breitete Mehtap die Seiten auf dem Küchentisch aus.",
+    "Emil war mitgekommen, weil er in der Berufsschule gerade Buchführung lernte.",
+    "„Links steht, was die Firma besitzt“, erklärte er, „und rechts, woher das Geld dafür stammt.“"
+   ],
+   "enS": [
+    "In the evening Mehtap spread out the pages on the kitchen table.",
+    "Emil had come along, because he was just learning bookkeeping at vocational school.",
+    "“On the left is what the company owns,” he explained, “and on the right where the money for it comes from.”"
+   ],
+   "en": "In the evening Mehtap spread out the pages on the kitchen table. Emil had come along, because he was just learning bookkeeping at vocational school. “On the left is what the company owns,” he explained, “and on the right where the money for it comes from.”",
+   "f": [
+    {
+     "1": 12,
+     "8": 13
+    },
+    {
+     "1": 14,
+     "2": 15,
+     "10": 16
+    },
+    {
+     "1": 17,
+     "5": 18,
+     "6": 19,
+     "14": 20
+    }
+   ],
+   "w": [
+    [
+     58,
+     -60,
+     3,
+     60,
+     61,
+     62,
+     19,
+     63,
+     59
+    ],
+    [
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     5,
+     70,
+     71,
+     -73,
+     73
+    ],
+    [
+     74,
+     75,
+     76,
+     25,
+     77,
+     78,
+     79,
+     68,
+     7,
+     80,
+     81,
+     82,
+     83,
+     84,
+     -86
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Umsatz war seit drei Jahren gestiegen, der Gewinn dagegen kaum noch vorhanden.",
+    "„Wir verkaufen also immer mehr und verdienen immer weniger“, stellte Mehtap fest.",
+    "Das hatte in keiner Versammlung jemand erwähnt."
+   ],
+   "enS": [
+    "Turnover had been rising for three years, whereas there was hardly any profit left.",
+    "“So we are selling more and more and earning less and less,” Mehtap observed.",
+    "Nobody had mentioned that at any meeting."
+   ],
+   "en": "Turnover had been rising for three years, whereas there was hardly any profit left. “So we are selling more and more and earning less and less,” Mehtap observed. Nobody had mentioned that at any meeting.",
+   "f": [
+    {
+     "2": 14,
+     "6": 21
+    },
+    {
+     "1": 22,
+     "6": 23,
+     "9": 24,
+     "11": 25
+    },
+    {
+     "1": 26,
+     "6": 27
+    }
+   ],
+   "w": [
+    [
+     86,
+     -88,
+     65,
+     88,
+     89,
+     90,
+     91,
+     86,
+     92,
+     93,
+     94,
+     95,
+     -97
+    ],
+    [
+     97,
+     98,
+     99,
+     100,
+     100,
+     7,
+     101,
+     100,
+     102,
+     103,
+     3,
+     104
+    ],
+    [
+     105,
+     106,
+     69,
+     107,
+     108,
+     17,
+     -110
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann blieb ihr Finger an einer Zeile hängen.",
+    "„Rückstellungen: vierhunderttausend Euro“, las sie vor.",
+    "Emil blätterte in seinem Heft.",
+    "„So etwas bildet man, wenn man mit einer Zahlung rechnet, deren Höhe noch nicht feststeht.“"
+   ],
+   "enS": [
+    "Then her finger stopped at one line.",
+    "“Provisions: four hundred thousand euros,” she read out.",
+    "Emil leafed through his exercise book.",
+    "“You set that aside when you expect a payment whose amount is not certain yet.”"
+   ],
+   "en": "Then her finger stopped at one line. “Provisions: four hundred thousand euros,” she read out. Emil leafed through his exercise book. “You set that aside when you expect a payment whose amount is not certain yet.”",
+   "f": [
+    {
+     "1": 28,
+     "7": 29
+    },
+    {
+     "3": 30,
+     "5": 31
+    },
+    {
+     "1": 32
+    },
+    {
+     "2": 33,
+     "9": 34,
+     "14": 35
+    }
+   ],
+   "w": [
+    [
+     110,
+     111,
+     23,
+     112,
+     111,
+     113,
+     114,
+     111
+    ],
+    [
+     -116,
+     116,
+     117,
+     118,
+     119,
+     118
+    ],
+    [
+     64,
+     120,
+     69,
+     121,
+     122
+    ],
+    [
+     123,
+     123,
+     124,
+     125,
+     126,
+     125,
+     127,
+     113,
+     128,
+     127,
+     129,
+     130,
+     95,
+     41,
+     -132
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Und womit rechnet er?“, fragte Mehtap.",
+    "In den Erläuterungen stand nur ein Wort: „Hausmeisterwohnung“.",
+    "Seit zwanzig Jahren hatte die Fabrik keinen Hausmeister mehr."
+   ],
+   "enS": [
+    "“And what is he expecting?” asked Mehtap.",
+    "In the notes there was only one word: “caretaker’s flat”.",
+    "The factory had not had a caretaker for twenty years."
+   ],
+   "en": "“And what is he expecting?” asked Mehtap. In the notes there was only one word: “caretaker’s flat”. The factory had not had a caretaker for twenty years.",
+   "f": [
+    {
+     "2": 34,
+     "4": 36
+    },
+    {
+     "3": 0
+    },
+    {
+     "3": 26
+    }
+   ],
+   "w": [
+    [
+     7,
+     132,
+     127,
+     68,
+     133,
+     3
+    ],
+    [
+     69,
+     134,
+     -136,
+     75,
+     136,
+     137,
+     138,
+     139
+    ],
+    [
+     140,
+     141,
+     90,
+     106,
+     25,
+     142,
+     143,
+     144,
+     145
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Hinter ihrem Rücken",
+ "level": "B2",
+ "blurb": "In der Teeküche wird geredet, und Mehtap steht hinter der Tür.",
+ "clue": {
+  "at": [
+   4,
+   3
+  ],
+  "q": "Was weiß die Firma über die vierhunderttausend Euro?",
+  "o": [
+   "Dass sie wohl zahlen muss, aber nicht genau, wie viel.",
+   "Dass sie das Geld schon bezahlt hat.",
+   "Dass sie das Geld bald bekommt."
+  ],
+  "x": "„mit einer Zahlung rechnen“ heißt: sie erwarten. „deren Höhe noch nicht feststeht“: Wie viel es wird, ist offen."
+ },
+ "words": [
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Dienstag, -e",
+   "Tuesday"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "Mehtap",
+   "a first name"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Teeküche, -n",
+   "small staff kitchen"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "Aydın",
+   "a surname"
+  ],
+  [
+   "überschätzen",
+   "to overestimate"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Vertrieb",
+   "sales department"
+  ],
+  [
+   "angeblich",
+   "supposedly, allegedly"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "Lindner",
+   "a surname"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Stelle, -n",
+   "job, position"
+  ],
+  [
+   "längst",
+   "long since, long ago"
+  ],
+  [
+   "versprechen",
+   "to promise"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "husten",
+   "to cough"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "drinnen",
+   "inside"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "still",
+   "quiet, silent"
+  ],
+  [
+   "der Tratsch",
+   "gossip"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "kostenlos",
+   "free of charge"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Bilanz, -en",
+   "balance sheet"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "meinen",
+   "to mean, to say, to think"
+  ],
+  [
+   "Gisela",
+   "a first name"
+  ],
+  [
+   "Thoma",
+   "a surname"
+  ],
+  [
+   "die Vorsitzende, -n",
+   "chairwoman"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Betriebsrat, ¨-e",
+   "works council"
+  ],
+  [
+   "schieben",
+   "to push"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Jahresabschluss, ¨-e",
+   "annual accounts"
+  ],
+  [
+   "über",
+   "across"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "die Kandidatin, -nen",
+   "candidate (f.)"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "ein Recht auf etwas haben",
+   "to have a right to something"
+  ],
+  [
+   "die Einsicht",
+   "here: the chance to inspect documents"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "ausbreiten",
+   "to spread out"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der Küchentisch, -e",
+   "kitchen table"
+  ],
+  [
+   "Emil",
+   "a first name"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "mitkommen",
+   "to come along"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Berufsschule, -n",
+   "vocational school"
+  ],
+  [
+   "gerade",
+   "just now, at the moment"
+  ],
+  [
+   "die Buchführung",
+   "bookkeeping"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "links",
+   "on the left"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "besitzen",
+   "to own"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "rechts",
+   "on the right"
+  ],
+  [
+   "woher",
+   "where from"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "dafür",
+   "for it, for that"
+  ],
+  [
+   "stammen (aus)",
+   "to come from, to date from"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Umsatz, ¨-e",
+   "turnover, sales"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "steigen",
+   "to rise"
+  ],
+  [
+   "der Gewinn, -e",
+   "profit"
+  ],
+  [
+   "dagegen",
+   "by contrast"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "vorhanden",
+   "available, there"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "verkaufen",
+   "to sell"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "immer mehr",
+   "more and more"
+  ],
+  [
+   "verdienen",
+   "to earn"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "feststellen",
+   "to observe, to state"
+  ],
+  [
+   "feststellen",
+   "to state, to notice"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "keine",
+   "no, not a"
+  ],
+  [
+   "die Versammlung, -en",
+   "meeting, assembly"
+  ],
+  [
+   "erwähnen",
+   "to mention"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "an etwas hängen bleiben",
+   "to get stuck on something"
+  ],
+  [
+   "der Finger, -",
+   "finger"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Zeile, -n",
+   "line (of text)"
+  ],
+  [
+   "die Rückstellung, -en",
+   "provision (money set aside for a later payment)"
+  ],
+  [
+   "vierhunderttausend",
+   "four hundred thousand"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "vorlesen",
+   "to read out loud"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "blättern",
+   "to leaf through"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "das Heft, -e",
+   "notebook, exercise book"
+  ],
+  [
+   "so etwas",
+   "something like that"
+  ],
+  [
+   "bilden",
+   "to form, here: to set aside"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "mit etwas rechnen",
+   "to expect something, to reckon with something"
+  ],
+  [
+   "die Zahlung, -en",
+   "payment"
+  ],
+  [
+   "deren",
+   "whose"
+  ],
+  [
+   "die Höhe, -n",
+   "here: amount"
+  ],
+  [
+   "feststehen",
+   "to be certain, to be fixed"
+  ],
+  [
+   "womit rechnen",
+   "to expect what"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Erläuterung, -en",
+   "explanation, here: note to the accounts"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "die Hausmeisterwohnung, -en",
+   "caretaker’s flat"
+  ],
+  [
+   "seit",
+   "for (a period up to now)"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "die Fabrik, -en",
+   "factory"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Hausmeister, -",
+   "caretaker, janitor"
+  ],
+  [
+   "mehr",
+   "more"
+  ]
+ ],
+ "forms": [
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überschätzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "versprechen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "husten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schieben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ausbreiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausbreiten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitkommen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lernen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "besitzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stammen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "steigen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "verkaufen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verdienen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "feststellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "feststellen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erwähnen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hängen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "vorlesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "blättern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bilden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rechnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "feststehen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

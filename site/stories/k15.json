@@ -1,0 +1,1238 @@
+{
+ "id": "k15",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Zwei Wochen vor der Wahl präsentierte Olbrich einen Großauftrag.",
+    "Eine Hotelkette bestellte achttausend Nachttischlampen, lieferbar innerhalb von zwanzig Tagen.",
+    "„So sichert man Arbeitsplätze“, rief er und bekam Applaus."
+   ],
+   "enS": [
+    "Two weeks before the election Olbrich presented a major order.",
+    "A hotel chain was ordering eight thousand bedside lamps, to be delivered within twenty days.",
+    "“That is how you secure jobs,” he called, and got applause."
+   ],
+   "en": "Two weeks before the election Olbrich presented a major order. A hotel chain was ordering eight thousand bedside lamps, to be delivered within twenty days. “That is how you secure jobs,” he called, and got applause.",
+   "f": [
+    {
+     "5": 0
+    },
+    {
+     "2": 1
+    },
+    {
+     "1": 2,
+     "4": 3,
+     "7": 4
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     -9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     -15,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Versand blätterte Mehtap bis zur letzten Seite des Vertrags.",
+    "Dort stand das Kleingedruckte, das offenbar niemand gelesen hatte.",
+    "Für jeden Tag Verspätung wurde eine Vertragsstrafe von zwölftausend Euro fällig."
+   ],
+   "enS": [
+    "In dispatch Mehtap leafed through to the last page of the contract.",
+    "There was the small print, which apparently nobody had read.",
+    "For every day of delay a penalty of twelve thousand euros was due."
+   ],
+   "en": "In dispatch Mehtap leafed through to the last page of the contract. There was the small print, which apparently nobody had read. For every day of delay a penalty of twelve thousand euros was due.",
+   "f": [
+    {
+     "2": 5
+    },
+    {
+     "1": 6,
+     "7": 7,
+     "8": 8
+    },
+    {
+     "4": 9
+    }
+   ],
+   "w": [
+    [
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    [
+     38,
+     39,
+     40,
+     -42,
+     40,
+     -43,
+     43,
+     44,
+     45
+    ],
+    [
+     46,
+     47,
+     18,
+     48,
+     49,
+     9,
+     -51,
+     16,
+     51,
+     52,
+     -54
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am nächsten Morgen meldete der Einkauf einen Lieferengpass.",
+    "Die Fassungen lagen in einem Container im Hafen von Triest fest.",
+    "„Dann wird eben am Wochenende gearbeitet“, entschied Olbrich, ohne den Betriebsrat zu fragen."
+   ],
+   "enS": [
+    "The next morning purchasing reported a supply bottleneck.",
+    "The lamp sockets were stuck in a container in the port of Trieste.",
+    "“Then we’ll just work at the weekend,” decided Olbrich, without asking the works council."
+   ],
+   "en": "The next morning purchasing reported a supply bottleneck. The lamp sockets were stuck in a container in the port of Trieste. “Then we’ll just work at the weekend,” decided Olbrich, without asking the works council.",
+   "f": [
+    {
+     "3": 10
+    },
+    {
+     "2": 11,
+     "10": 12
+    },
+    {
+     "1": 13,
+     "5": 14,
+     "6": 15,
+     "12": 16
+    }
+   ],
+   "w": [
+    [
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     7,
+     -61
+    ],
+    [
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     28,
+     67,
+     16,
+     68,
+     63
+    ],
+    [
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     6,
+     76,
+     77,
+     78,
+     79,
+     80
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Überstunden bringen uns keine einzige Fassung“, wandte Mehtap ein.",
+    "Sie rief beim Kunden an und fragte, wann welches Hotel eigentlich eröffnet werde.",
+    "Darauf war in der ganzen Firma noch keiner gekommen."
+   ],
+   "enS": [
+    "“Overtime won’t get us a single socket,” objected Mehtap.",
+    "She called the customer and asked when each hotel was actually going to open.",
+    "Nobody in the whole company had thought of that yet."
+   ],
+   "en": "“Overtime won’t get us a single socket,” objected Mehtap. She called the customer and asked when each hotel was actually going to open. Nobody in the whole company had thought of that yet.",
+   "f": [
+    {
+     "1": 17,
+     "6": 18,
+     "8": 19
+    },
+    {
+     "1": 20,
+     "4": 21,
+     "6": 22,
+     "11": 23,
+     "12": 24
+    },
+    {
+     "1": 25,
+     "8": 26
+    }
+   ],
+   "w": [
+    [
+     81,
+     82,
+     83,
+     84,
+     85,
+     62,
+     -87,
+     31,
+     86
+    ],
+    [
+     87,
+     88,
+     89,
+     90,
+     88,
+     25,
+     80,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96
+    ],
+    [
+     -98,
+     98,
+     64,
+     3,
+     99,
+     100,
+     101,
+     102,
+     97
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nur drei der elf Hotels öffneten im selben Monat.",
+    "Eine Stunde später waren Teillieferungen vereinbart, und die Vertragsstrafe war vom Tisch.",
+    "„Man muss manchmal nur jemanden fragen“, sagte Mehtap."
+   ],
+   "enS": [
+    "Only three of the eleven hotels were opening that same month.",
+    "An hour later partial deliveries had been agreed, and the penalty was off the table.",
+    "“Sometimes you only have to ask somebody,” said Mehtap."
+   ],
+   "en": "Only three of the eleven hotels were opening that same month. An hour later partial deliveries had been agreed, and the penalty was off the table. “Sometimes you only have to ask somebody,” said Mehtap.",
+   "f": [
+    {
+     "5": 27
+    },
+    {
+     "3": 28,
+     "5": 29,
+     "9": 25
+    },
+    {
+     "1": 30,
+     "5": 16,
+     "6": 31
+    }
+   ],
+   "w": [
+    [
+     103,
+     104,
+     105,
+     106,
+     93,
+     107,
+     28,
+     108,
+     109
+    ],
+    [
+     9,
+     110,
+     111,
+     112,
+     -114,
+     114,
+     25,
+     115,
+     50,
+     98,
+     -117,
+     116
+    ],
+    [
+     21,
+     117,
+     118,
+     103,
+     119,
+     80,
+     120,
+     31
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Betriebszeitung war am Freitag Olbrich mit einer Nachttischlampe abgebildet.",
+    "„Unser Produktionsleiter rettet den Großauftrag“, lautete die Überschrift.",
+    "Emil wollte protestieren, aber Mehtap winkte ab, denn das Telefon klingelte: Es war die Bank."
+   ],
+   "enS": [
+    "On Friday the company newsletter showed Olbrich with a bedside lamp.",
+    "“Our production manager saves the major order,” said the headline.",
+    "Emil wanted to protest, but Mehtap waved it aside, because the telephone was ringing: it was the bank."
+   ],
+   "en": "On Friday the company newsletter showed Olbrich with a bedside lamp. “Our production manager saves the major order,” said the headline. Emil wanted to protest, but Mehtap waved it aside, because the telephone was ringing: it was the bank.",
+   "f": [
+    {
+     "3": 25,
+     "10": 32
+    },
+    {
+     "2": 33,
+     "5": 34
+    },
+    {
+     "1": 35,
+     "2": 36,
+     "5": 37,
+     "6": 38,
+     "10": 39,
+     "12": 25
+    }
+   ],
+   "w": [
+    [
+     64,
+     3,
+     121,
+     98,
+     72,
+     122,
+     6,
+     123,
+     124,
+     13,
+     -126
+    ],
+    [
+     126,
+     127,
+     128,
+     77,
+     8,
+     129,
+     115,
+     130
+    ],
+    [
+     131,
+     132,
+     133,
+     134,
+     31,
+     -136,
+     135,
+     136,
+     40,
+     137,
+     138,
+     139,
+     98,
+     115,
+     140
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Achttausend Lampen",
+ "level": "B2",
+ "blurb": "Ein Großauftrag soll die Wahl entscheiden.",
+ "clue": {
+  "at": [
+   3,
+   2
+  ],
+  "q": "Wie hat Mehtap die Lösung gefunden?",
+  "o": [
+   "Sie hat etwas gefragt, woran kein anderer gedacht hatte.",
+   "Sie hat die Fassungen in Triest abgeholt.",
+   "Sie hat die Überstunden besser verteilt."
+  ],
+  "x": "„auf etwas kommen“ heißt: eine Idee haben. „Darauf war noch keiner gekommen“: Niemand hatte an diese Frage gedacht."
+ },
+ "words": [
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Wahl, -en",
+   "election"
+  ],
+  [
+   "präsentieren",
+   "to present"
+  ],
+  [
+   "Olbrich",
+   "a surname"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Großauftrag, ¨-e",
+   "major order"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Hotelkette, -n",
+   "hotel chain"
+  ],
+  [
+   "bestellen",
+   "to order"
+  ],
+  [
+   "achttausend",
+   "eight thousand"
+  ],
+  [
+   "die Nachttischlampe, -n",
+   "bedside lamp"
+  ],
+  [
+   "lieferbar",
+   "available, able to be delivered"
+  ],
+  [
+   "innerhalb (von)",
+   "within"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "sichern",
+   "to secure"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "der Arbeitsplatz, ¨-e",
+   "job, workplace"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "der Applaus",
+   "applause"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Versand",
+   "dispatch department"
+  ],
+  [
+   "blättern",
+   "to leaf through"
+  ],
+  [
+   "Mehtap",
+   "a first name"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Vertrag, ¨-e",
+   "contract"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Kleingedruckte",
+   "small print"
+  ],
+  [
+   "offenbar",
+   "evidently, apparently"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "die Verspätung, -en",
+   "delay"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "die Vertragsstrafe, -n",
+   "penalty for breaking a contract"
+  ],
+  [
+   "zwölftausend",
+   "twelve thousand"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "fällig",
+   "due"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "melden",
+   "to report"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Einkauf",
+   "here: purchasing department"
+  ],
+  [
+   "der Lieferengpass, ¨-e",
+   "supply bottleneck"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Fassung, -en",
+   "here: lamp socket"
+  ],
+  [
+   "festliegen",
+   "to be stuck"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Container, -",
+   "container"
+  ],
+  [
+   "der Hafen, ¨-",
+   "harbour, port"
+  ],
+  [
+   "Triest",
+   "Trieste, a port in Italy"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "eben",
+   "just, then (there is no other way)"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "das Wochenende, -n",
+   "weekend"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "sich entscheiden",
+   "to decide"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Betriebsrat, ¨-e",
+   "works council"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "die Überstunde, -n",
+   "hour of overtime"
+  ],
+  [
+   "bringen",
+   "to bring, to take"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "einzig",
+   "only"
+  ],
+  [
+   "einwenden",
+   "to object"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "anrufen",
+   "to call, to phone"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "der Kunde, -n",
+   "customer"
+  ],
+  [
+   "wann",
+   "when"
+  ],
+  [
+   "welche",
+   "which"
+  ],
+  [
+   "das Hotel, -s",
+   "hotel"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "eröffnen",
+   "to open, to inaugurate"
+  ],
+  [
+   "werden",
+   "was going to be (reported speech)"
+  ],
+  [
+   "auf etwas kommen",
+   "to think of something, to get the idea"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "kein",
+   "none, not any"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "die Teillieferung, -en",
+   "partial delivery"
+  ],
+  [
+   "vereinbaren",
+   "to agree"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "vom Tisch sein",
+   "to be off the table, to be settled"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "manchmal",
+   "sometimes"
+  ],
+  [
+   "jemand",
+   "somebody · accusative"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "die Betriebszeitung, -en",
+   "company newsletter"
+  ],
+  [
+   "der Freitag, -e",
+   "Friday"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "abbilden",
+   "to show in a picture"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "der Produktionsleiter, -",
+   "production manager"
+  ],
+  [
+   "retten",
+   "to save, to rescue"
+  ],
+  [
+   "lauten",
+   "to read, to say (of a text)"
+  ],
+  [
+   "die Überschrift, -en",
+   "headline"
+  ],
+  [
+   "Emil",
+   "a first name"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "protestieren",
+   "to protest"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "abwinken",
+   "to wave aside"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "klingeln",
+   "to ring"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "die Bank, -en",
+   "bank"
+  ]
+ ],
+ "forms": [
+  [
+   "präsentieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bestellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sichern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "blättern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "melden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "festliegen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "festliegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "arbeiten",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bringen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "einwenden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einwenden",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "anrufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "eröffnen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "werden",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "öffnen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "vereinbaren",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abbilden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "retten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lauten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "protestieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "abwinken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abwinken",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "klingeln",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}
