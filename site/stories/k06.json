@@ -1,0 +1,1527 @@
+{
+ "id": "k06",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Im Café am Bahnhof saß eine Frau mit Kapuze vor einem Stück Kuchen, das sie nicht anrührte.",
+    "„Setzen Sie sich so, dass Sie die Tür im Blick haben“, sagte Ines Albrecht statt einer Begrüßung.",
+    "Sie sah müde aus und keineswegs wie jemand, der gerade vom Strand kam."
+   ],
+   "enS": [
+    "In the café at the station a woman with a hood was sitting in front of a piece of cake that she did not touch.",
+    "“Sit so that you can keep an eye on the door,” said Ines Albrecht instead of a greeting.",
+    "She looked tired and not at all like somebody who had just come from the beach."
+   ],
+   "en": "In the café at the station a woman with a hood was sitting in front of a piece of cake that she did not touch. “Sit so that you can keep an eye on the door,” said Ines Albrecht instead of a greeting. She looked tired and not at all like somebody who had just come from the beach.",
+   "f": [
+    {
+     "4": 0,
+     "16": 1
+    },
+    {
+     "0": 2,
+     "10": 3,
+     "11": 4
+    },
+    {
+     "1": 5,
+     "3": 6,
+     "12": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     -9,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     -17
+    ],
+    [
+     17,
+     18,
+     17,
+     19,
+     20,
+     18,
+     21,
+     22,
+     23,
+     23,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    [
+     14,
+     30,
+     31,
+     30,
+     32,
+     -34,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Ich habe nie gekündigt“, begann sie.",
+    "„Mir waren die Rechnungen der Elster GmbH aufgefallen, und ich wollte sie am nächsten Morgen melden.“",
+    "„Noch in derselben Nacht wurde in meinem Namen eine Kündigung verschickt.“",
+    "„Und die Unterschriften auf den Rechnungen sind gefälscht.“"
+   ],
+   "enS": [
+    "“I never resigned,” she began.",
+    "“I had noticed the invoices from Elster GmbH, and I wanted to report them the next morning.”",
+    "“That very night a letter of resignation was sent in my name.”",
+    "“And the signatures on the invoices are forged.”"
+   ],
+   "en": "“I never resigned,” she began. “I had noticed the invoices from Elster GmbH, and I wanted to report them the next morning.” “That very night a letter of resignation was sent in my name.” “And the signatures on the invoices are forged.”",
+   "f": [
+    {
+     "1": 8,
+     "3": 9,
+     "4": 10
+    },
+    {
+     "1": 11,
+     "7": 12,
+     "10": 13,
+     "15": 14
+    },
+    {
+     "4": 15,
+     "10": 16
+    },
+    {
+     "6": 17,
+     "7": 18
+    }
+   ],
+   "w": [
+    [
+     41,
+     42,
+     43,
+     44,
+     45,
+     14
+    ],
+    [
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     32,
+     41,
+     54,
+     14,
+     55,
+     56,
+     57,
+     58
+    ],
+    [
+     59,
+     60,
+     61,
+     62,
+     63,
+     60,
+     64,
+     65,
+     5,
+     -67,
+     67
+    ],
+    [
+     32,
+     48,
+     68,
+     69,
+     70,
+     49,
+     71,
+     -73
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Seitdem sammle ich Beweise, und zwar dort, wo mich keiner sucht: im Archiv.“",
+    "„Tomasz lässt Sie hinein“, sagte Samira. „Deshalb hat er gelogen.“",
+    "Ines lächelte zum ersten Mal. „Er lügt leider miserabel.“"
+   ],
+   "enS": [
+    "“Since then I have been collecting evidence, and in the very place where nobody looks for me: in the archive.”",
+    "“Tomasz lets you in,” said Samira. “That is why he lied.”",
+    "Ines smiled for the first time. “Unfortunately he is a terrible liar.”"
+   ],
+   "en": "“Since then I have been collecting evidence, and in the very place where nobody looks for me: in the archive.” “Tomasz lets you in,” said Samira. “That is why he lied.” Ines smiled for the first time. “Unfortunately he is a terrible liar.”",
+   "f": [
+    {
+     "1": 19,
+     "10": 20
+    },
+    {
+     "1": 21,
+     "3": 22,
+     "4": 4,
+     "7": 23,
+     "9": 24
+    },
+    {
+     "1": 25,
+     "6": 26
+    }
+   ],
+   "w": [
+    [
+     73,
+     74,
+     41,
+     -76,
+     32,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     0,
+     82
+    ],
+    [
+     83,
+     84,
+     18,
+     84,
+     24,
+     85,
+     86,
+     87,
+     88,
+     89
+    ],
+    [
+     25,
+     90,
+     91,
+     92,
+     93,
+     88,
+     -95,
+     95,
+     -97
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Samira holte einen Ausdruck der Kündigung aus der Tasche und las vor.",
+    "„Sehr geehrte Frau Pohl, ich danke Ihnen für die gute Zusammenarbeit und kündige hiermit zum Monatsende.“",
+    "Ines schüttelte den Kopf.",
+    "„Renate und ich duzen uns seit acht Jahren. Nur vor dem Chef sagen wir Sie zueinander.“"
+   ],
+   "enS": [
+    "Samira took a printout of the resignation from her bag and read it out.",
+    "“Dear Ms Pohl, I thank you for the good cooperation and hereby resign as of the end of the month.”",
+    "Ines shook her head.",
+    "“Renate and I have been on first-name terms for eight years. Only in front of the boss do we say ‘Sie’ to each other.”"
+   ],
+   "en": "Samira took a printout of the resignation from her bag and read it out. “Dear Ms Pohl, I thank you for the good cooperation and hereby resign as of the end of the month.” Ines shook her head. “Renate and I have been on first-name terms for eight years. Only in front of the boss do we say ‘Sie’ to each other.”",
+   "f": [
+    {
+     "1": 27,
+     "10": 28,
+     "11": 29
+    },
+    {
+     "5": 30,
+     "12": 31
+    },
+    {
+     "1": 32
+    },
+    {
+     "3": 33,
+     "12": 34
+    }
+   ],
+   "w": [
+    [
+     85,
+     97,
+     98,
+     99,
+     50,
+     66,
+     100,
+     50,
+     101,
+     32,
+     102,
+     102
+    ],
+    [
+     103,
+     103,
+     104,
+     105,
+     41,
+     106,
+     107,
+     108,
+     21,
+     109,
+     110,
+     32,
+     44,
+     -112,
+     112,
+     113
+    ],
+    [
+     25,
+     114,
+     115,
+     116
+    ],
+    [
+     117,
+     32,
+     41,
+     -119,
+     118,
+     119,
+     120,
+     121,
+     122,
+     9,
+     123,
+     124,
+     24,
+     125,
+     18,
+     126
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Außerdem braucht man für so etwas Zugang zu meinem Postfach“, ergänzte Ines.",
+    "„Den haben nur drei Personen: Frau Voss, Herr Kühn und Herr Brandt.“",
+    "Samira schrieb die drei Namen auf eine Serviette.",
+    "Hinter jeden setzte sie ein Fragezeichen."
+   ],
+   "enS": [
+    "“Besides, for something like that you need access to my mailbox,” added Ines.",
+    "“Only three people have it: Ms Voss, Mr Kühn and Mr Brandt.”",
+    "Samira wrote the three names on a napkin.",
+    "Behind each one she put a question mark."
+   ],
+   "en": "“Besides, for something like that you need access to my mailbox,” added Ines. “Only three people have it: Ms Voss, Mr Kühn and Mr Brandt.” Samira wrote the three names on a napkin. Behind each one she put a question mark.",
+   "f": [
+    {
+     "1": 35,
+     "10": 36
+    },
+    {
+     "1": 3
+    },
+    {
+     "1": 37
+    },
+    {
+     "2": 38
+    }
+   ],
+   "w": [
+    [
+     127,
+     128,
+     129,
+     108,
+     130,
+     130,
+     -132,
+     132,
+     64,
+     -134,
+     -135,
+     25
+    ],
+    [
+     135,
+     42,
+     122,
+     136,
+     137,
+     104,
+     138,
+     139,
+     140,
+     32,
+     139,
+     141
+    ],
+    [
+     85,
+     142,
+     48,
+     136,
+     65,
+     69,
+     5,
+     143
+    ],
+    [
+     144,
+     145,
+     146,
+     14,
+     147,
+     148
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In diesem Moment hielt draußen ein roter Sportwagen.",
+    "Am Steuer saß Jasper Kühn.",
+    "Auf dem Beifahrersitz saß Frau Dr. Voss, und die beiden hielten sich an den Händen.",
+    "„Interessant“, murmelte Ines. „In jeder Sitzung tun sie so, als könnten sie sich nicht ausstehen.“"
+   ],
+   "enS": [
+    "At that moment a red sports car stopped outside.",
+    "Jasper Kühn was at the wheel.",
+    "In the passenger seat sat Dr Voss, and the two of them were holding hands.",
+    "“Interesting,” murmured Ines. “In every meeting they pretend that they cannot stand each other.”"
+   ],
+   "en": "At that moment a red sports car stopped outside. Jasper Kühn was at the wheel. In the passenger seat sat Dr Voss, and the two of them were holding hands. “Interesting,” murmured Ines. “In every meeting they pretend that they cannot stand each other.”",
+   "f": [
+    {
+     "3": 39
+    },
+    {
+     "2": 0
+    },
+    {
+     "3": 0,
+     "10": 40
+    },
+    {
+     "1": 41,
+     "6": 42,
+     "10": 43
+    }
+   ],
+   "w": [
+    [
+     60,
+     149,
+     150,
+     151,
+     152,
+     147,
+     153,
+     154
+    ],
+    [
+     2,
+     155,
+     4,
+     156,
+     140
+    ],
+    [
+     69,
+     123,
+     -158,
+     4,
+     104,
+     158,
+     138,
+     32,
+     159,
+     160,
+     161,
+     161,
+     161,
+     115,
+     161
+    ],
+    [
+     162,
+     -164,
+     25,
+     60,
+     164,
+     165,
+     -167,
+     14,
+     166,
+     166,
+     -168,
+     14,
+     168,
+     167,
+     167
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Unter vier Augen",
+ "level": "B2",
+ "blurb": "Ines ist nicht am Strand. Sie sitzt im Café und hat etwas zu erzählen.",
+ "clue": {
+  "at": [
+   3,
+   3
+  ],
+  "q": "Warum kann die Kündigung nicht von Ines sein?",
+  "o": [
+   "Ines würde Renate mit „du“ anschreiben.",
+   "Ines hätte Renate gar nicht gedankt.",
+   "Ines schreibt grundsätzlich keine E-Mails."
+  ],
+  "x": "„Ich danke Ihnen“: Die beiden duzen sich. Geschrieben hat das jemand, der sie nur „Sie“ zueinander sagen hört."
+ },
+ "words": [
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Café, -s",
+   "café"
+  ],
+  [
+   "am",
+   "at the · an + dem"
+  ],
+  [
+   "der Bahnhof, ¨-e",
+   "station"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die Kapuze, -n",
+   "hood"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "das Stück, -e",
+   "piece"
+  ],
+  [
+   "der Kuchen, -",
+   "cake"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "anrühren",
+   "to touch"
+  ],
+  [
+   "sich setzen",
+   "to sit down"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "im Blick haben",
+   "to keep an eye on"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "Ines",
+   "a first name"
+  ],
+  [
+   "Albrecht",
+   "a surname"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Begrüßung, -en",
+   "greeting"
+  ],
+  [
+   "aussehen",
+   "to look (tired, empty …)"
+  ],
+  [
+   "müde",
+   "tired"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "keineswegs",
+   "by no means"
+  ],
+  [
+   "wie",
+   "like"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "gerade",
+   "just (now)"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "der Strand, ¨-e",
+   "beach"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "kündigen",
+   "to resign"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "mir",
+   "(to) me"
+  ],
+  [
+   "sein",
+   "to be, here: had"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Rechnung, -en",
+   "bill, invoice"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Elster, -n",
+   "magpie, here: the name of a company"
+  ],
+  [
+   "die GmbH, -s",
+   "limited company (Gesellschaft mit beschränkter Haftung)"
+  ],
+  [
+   "jemandem auffallen",
+   "to strike somebody, to be noticed by somebody"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "am",
+   "in the (morning) · an + dem"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "melden",
+   "to report"
+  ],
+  [
+   "noch",
+   "still, here: that very (night)"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "werden",
+   "here: was (passive)"
+  ],
+  [
+   "mein",
+   "my · dative"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "die Kündigung, -en",
+   "resignation, notice"
+  ],
+  [
+   "verschicken",
+   "to send (out)"
+  ],
+  [
+   "die Unterschrift, -en",
+   "signature"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "fälschen",
+   "to forge, to fake"
+  ],
+  [
+   "seitdem",
+   "since then"
+  ],
+  [
+   "sammeln",
+   "to collect"
+  ],
+  [
+   "der Beweis, -e",
+   "proof, evidence"
+  ],
+  [
+   "und zwar",
+   "namely, and to be exact"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "keiner",
+   "nobody"
+  ],
+  [
+   "suchen",
+   "to look for"
+  ],
+  [
+   "das Archiv, -e",
+   "archive"
+  ],
+  [
+   "Tomasz",
+   "a first name"
+  ],
+  [
+   "hineinlassen",
+   "to let in"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "lügen",
+   "to lie"
+  ],
+  [
+   "lächeln",
+   "to smile"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "lügen",
+   "to lie, to tell a lie"
+  ],
+  [
+   "leider",
+   "unfortunately"
+  ],
+  [
+   "miserabel",
+   "terribly, very badly"
+  ],
+  [
+   "holen",
+   "to fetch, to get"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Ausdruck, -e",
+   "printout"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die Tasche, -n",
+   "bag"
+  ],
+  [
+   "vorlesen",
+   "to read out"
+  ],
+  [
+   "sehr geehrte Frau …",
+   "Dear Ms … (formal letter)"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Pohl",
+   "a surname"
+  ],
+  [
+   "danken",
+   "to thank · with dative"
+  ],
+  [
+   "Ihnen",
+   "you · dative, polite"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "gut",
+   "good"
+  ],
+  [
+   "die Zusammenarbeit",
+   "cooperation"
+  ],
+  [
+   "hiermit",
+   "hereby"
+  ],
+  [
+   "zum",
+   "as of the, at the · zu + dem"
+  ],
+  [
+   "das Monatsende, -n",
+   "end of the month"
+  ],
+  [
+   "schütteln",
+   "to shake"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Kopf, ¨-e",
+   "head"
+  ],
+  [
+   "Renate",
+   "a first name"
+  ],
+  [
+   "sich duzen",
+   "to say “du” to each other"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "zueinander",
+   "to each other"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "so etwas",
+   "something like that"
+  ],
+  [
+   "der Zugang, ¨-e",
+   "access"
+  ],
+  [
+   "Zugang zu",
+   "access to"
+  ],
+  [
+   "das Postfach, ¨-er",
+   "mailbox"
+  ],
+  [
+   "ergänzen",
+   "to add, to complete"
+  ],
+  [
+   "den",
+   "it (that one) · accusative"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "Voss",
+   "a surname"
+  ],
+  [
+   "Herr (title)",
+   "Mr"
+  ],
+  [
+   "Kühn",
+   "a surname"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "die Serviette, -n",
+   "napkin"
+  ],
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "setzen",
+   "to put"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Fragezeichen, -",
+   "question mark"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Moment, -e",
+   "moment"
+  ],
+  [
+   "halten",
+   "to stop"
+  ],
+  [
+   "draußen",
+   "outside"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "der Sportwagen, -",
+   "sports car"
+  ],
+  [
+   "das Steuer, -",
+   "steering wheel"
+  ],
+  [
+   "Jasper",
+   "a first name"
+  ],
+  [
+   "der Beifahrersitz, -e",
+   "passenger seat"
+  ],
+  [
+   "Dr. (Doktor)",
+   "doctor, Dr"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "sich an den Händen halten",
+   "to hold hands"
+  ],
+  [
+   "interessant",
+   "interesting"
+  ],
+  [
+   "murmeln",
+   "to mutter, to murmur"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting"
+  ],
+  [
+   "so tun, als ob",
+   "to pretend"
+  ],
+  [
+   "jemanden nicht ausstehen können",
+   "to be unable to stand somebody"
+  ],
+  [
+   "sich",
+   "each other"
+  ]
+ ],
+ "forms": [
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrühren",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "setzen",
+   "Imperativ",
+   "polite command, to Sie",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aussehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aussehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe gekündigt",
+    "Perfekt",
+    "perfect",
+    "resigned"
+   ]
+  ],
+  [
+   "kündigen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gekündigt",
+    "Perfekt",
+    "perfect",
+    "resigned"
+   ]
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "waren aufgefallen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been noticed"
+   ]
+  ],
+  [
+   "auffallen",
+   "Partizip II",
+   "past participle",
+   [
+    "waren aufgefallen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been noticed"
+   ]
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte melden",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to report"
+   ]
+  ],
+  [
+   "melden",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte melden",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to report"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde verschickt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was sent"
+   ]
+  ],
+  [
+   "verschicken",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde verschickt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was sent"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind gefälscht",
+    "Zustandspassiv",
+    "passive, a state",
+    "are forged"
+   ]
+  ],
+  [
+   "fälschen",
+   "Partizip II",
+   "past participle",
+   [
+    "sind gefälscht",
+    "Zustandspassiv",
+    "passive, a state",
+    "are forged"
+   ]
+  ],
+  [
+   "sammeln",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "suchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hineinlassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hineinlassen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gelogen",
+    "Perfekt",
+    "perfect",
+    "lied"
+   ]
+  ],
+  [
+   "lügen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gelogen",
+    "Perfekt",
+    "perfect",
+    "lied"
+   ]
+  ],
+  [
+   "lächeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lügen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "holen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "danken",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "kündigen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "schütteln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "duzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ergänzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "setzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "murmeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "tun",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "können",
+   "Konjunktiv II",
+   "as if they could not",
+   0
+  ]
+ ]
+}

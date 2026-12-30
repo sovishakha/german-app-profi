@@ -1,0 +1,41 @@
+b11 1 | Ihr Bus in die Stadt wurde ihr auf Dauer zu teuer. / Sie bekam von ihren Eltern ein altes Auto geschenkt. / Sie wollte im Urlaub mit dem Auto durch Europa fahren.
+b11 3 | Er redete während der Fahrt die ganze Zeit. / Er war in den Prüfungswochen oft krank. / Er verlangte für jede Stunde mehr Geld.
+b11 4 | Sie kam zehn Minuten zu spät zur Fahrschule. / Sie fuhr auf der Landstraße viel zu langsam. / Sie hielt an einer Ampel nicht richtig an.
+b11 5 | Er meldete sie erst viel später zur Prüfung an. / Er fuhr ihr die Strecke jeden Tag selbst vor. / Er redete ihr vor jeder Stunde gut zu.
+b12 1 | Der Mann verkauft genau dieses Modell noch in seinem Schaufenster. / Der Mann konnte mit so einem alten Film nichts mehr anfangen. / Der Mann wollte die Kamera sofort für viel Geld kaufen.
+b12 2 | Man fotografiert viel schneller, weil der Film bald voll ist. / Man braucht für jedes Bild mehr Licht als mit dem Handy. / Man macht mehr Fehler, weil man das Ergebnis nicht sieht.
+b12 3 | Man musste dafür jeden Tag etwas mehr bezahlen. / Man bekam vorher schon einige Bilder per E-Mail. / Man durfte die Kamera so lange nicht benutzen.
+b12 4 | Das Licht war an diesen Tagen günstiger. / Die alte Technik war einfach besser. / Der Mann im Labor hatte sie bearbeitet.
+b12 5 | Nur im Urlaub und bei großen Feiern. / Jeden Tag, das Handy nimmt sie nicht mehr. / Gar nicht mehr, sie steht nur im Regal.
+c11 1 | Dass viele Länder ihre Wirtschaftsleistung bewusst zu hoch angaben. / Dass die Menschen immer seltener an Umfragen teilnehmen wollten. / Dass die Löhne in den siebziger Jahren überall gesunken sind.
+c11 2 | Auf das Wetter und die Uhrzeit des Gesprächs. / Auf die Höhe der Belohnung für die Teilnahme. / Auf das Alter und den Beruf der Interviewer.
+c11 3 | Weil sie jedes Jahr von einer Behörde nachgeprüft werden. / Weil alle Befragten gesetzlich zur Teilnahme verpflichtet sind. / Weil sie sich nur auf objektiv messbare Tatsachen beziehen.
+c11 5 | In der direkten Steuerung der Politik durch Zielwerte. / In einer internationalen Rangliste der glücklichsten Länder. / In der strengeren Kontrolle öffentlicher Ausgaben.
+c12 1 | Ein vollständiges, zeilenweises Lesen von oben nach unten. / Einen Blick, der zuerst immer auf die Bilder springt. / Ein deutlich langsameres Lesen als auf Papier.
+c12 2 | Bei erzählenden Texten ohne Zeitdruck. / Bei allen Textsorten ungefähr gleich stark. / Bei kurzen Nachrichten aus dem Alltag.
+c12 3 | Bildschirme strengen die Augen stärker an als Papier. / Benachrichtigungen unterbrechen das Lesen ständig. / Digitale Texte sind meistens schlechter geschrieben.
+c12 4 | Eine Schrift, die für die Augen angenehmer ist als jedes Display. / Eine Umgebung, in der man von nichts abgelenkt werden kann. / Eine Zusammenfassung des Inhalts auf den letzten Seiten.
+c12 5 | Wichtige Texte grundsätzlich nie am Bildschirm lesen. / Das schnelle Lesen mit einem Programm regelmäßig üben. / Alle Notizen direkt am Gerät und nie von Hand machen.
+d01 1 | Yannick war dort letztes Mal vier Stunden gelaufen. / Der Wetterbericht hatte Regen angekündigt. / Man hätte schon um sechs Uhr aufstehen müssen.
+d01 2 | Es ist ihr zu teuer, und den Film hat sie schon gesehen. / Ihre Cousine mag keine Filme und schläft im Kino immer ein. / Das Kino ist zu weit weg, und Yannick hat kein Auto.
+d01 4 | Marie mit einer langen Liste. / Yannick mit seiner Idee vom Kino. / Niemand, das Treffen fiel aus.
+d01 5 | Sie war nötig, um alle Vorschläge zu prüfen. / Sie war allein Yannicks Schuld. / Sie hat allen dreien viel Zeit gespart.
+d02 1 | Er hatte sie vor Aufregung alle vergessen. / Er wurde nach etwas ganz anderem gefragt. / Er hatte für jede Antwort zu wenig Zeit.
+d02 2 | Mit seinem sehr guten Abschluss und seinen vielen Zeugnissen. / Mit einer hohen Gehaltsforderung, die er mit dem Markt begründete. / Mit der Frage, wie viele Urlaubstage er im ersten Jahr bekommt.
+d02 4 | Wie viele Urlaubstage es im Jahr gebe. / Wie lange die Probezeit dauere. / Mit wem er im Team arbeiten werde.
+d02 5 | Dass er von allen Bewerbern den besten Abschluss und die besten Noten hatte. / Dass er sich gründlicher als alle anderen auf das Gespräch vorbereitet hatte. / Dass seine Vorstellung vom Gehalt am besten zum Projekt passte.
+d03 1 | Sie hat seine Nachricht am Mittwoch gar nicht bekommen. / Sie wollte ihr von einer Krankheit in der Familie erzählen. / Sie hatte vergessen, dass Lea schon geschrieben hatte.
+d03 3 | Mit vielen Ratschlägen für die Suche nach Arbeit. / Mit Vorwürfen, weil sie so lange gewartet hatte. / Er legte sofort auf und rief später wieder an.
+d03 5 | Lea sagte kurz vorher ab, weil sie zu müde war. / Die Eltern kamen zu ihr und brachten Essen mit. / Sie fuhr hin, und alle stritten über die Kündigung.
+d04 2 | Weil er selbst seit drei Wochen allein die Küche geputzt hatte. / Weil er Janas Schrift sofort erkannt hatte. / Weil auf dem Zettel sein Name groß geschrieben stand.
+d04 4 | Alle vier hatten in letzter Zeit gleich viel geputzt. / Der Zettel war nur als Scherz gemeint. / Nur Tim hatte seine Aufgaben nicht gemacht.
+d04 5 | Dass sich alle einmal pro Woche treffen. / Dass jeder für schmutzige Küche Strafe zahlt. / Dass sie zusammen eine Putzfirma bezahlen.
+d05 1 | Dass er an dieser Stelle überhaupt nichts spürte. / Dass der Schmerz dort am stärksten war. / Dass er die richtige Stelle nicht zeigen konnte.
+d05 2 | Eine Operation an der Schulter. / Viel Ruhe und Tabletten. / Ein Gespräch mit einem Therapeuten.
+d05 3 | Nach früheren Verletzungen an Arm und Schulter. / Nach Krankheiten bei Eltern und Großeltern. / Nach Medikamenten, die er regelmäßig nimmt.
+d05 4 | Der Schmerz ist oft nur eingebildet. / Belastung kann keinen Schmerz auslösen. / Gegen beides hilft nur mehr Sport.
+d05 5 | Über die Übungen, die er jeden Abend machen sollte. / Über den späten Termin bei der Physiotherapeutin. / Über die Kosten, die er selbst zahlen musste.
+e01 2 | In den Enzymen, die alles beschleunigen. / In der Membran, die die Zelle umgibt. / In den Hormonen aus dem Blut.
+e01 3 | Sie speichern Energie und geben sie bei Bedarf wieder ab. / Sie bringen Sauerstoff von der Lunge in die Zellen. / Sie bilden die Hülle, die jede Zelle umgibt.
+e01 4 | Sie dringen in den Zellkern ein und verändern die Gene. / Sie liefern der Zelle Energie für ihre Reaktionen. / Sie bauen im Inneren neue Proteine zusammen.
+e01 5 | Sie enthalten überhaupt kein Erbmaterial. / Sie kommen nur in Tieren und nie in Pflanzen vor. / Sie sterben außerhalb des Körpers sofort ab.

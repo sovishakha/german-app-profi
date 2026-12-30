@@ -1,0 +1,61 @@
+# w11 | Das Jahresgespräch | C1 | Beruf & Führung | Beide haben sich vorbereitet, nur leider auf zwei verschiedene Gespräche.
+==
+Einmal im Jahr bekam jeder bei Lindner Medizintechnik eine Stunde ungeteilte {{Aufmerksamkeit}}. = Once a year everybody at Lindner Medizintechnik got one hour of undivided attention.
+So stand es {{jedenfalls}} im Leitfaden der Personalabteilung. = At least that is what it said in the human resources guide.
+Tobias Renner hatte für das Gespräch mit Amara Okafor zwei Seiten {{vorbereitet}}. = Tobias Renner had prepared two pages for the meeting with Amara Okafor.
+Auf der ersten standen ihre Erfolge, auf der zweiten ein einziger {{Kritikpunkt}}. = The first listed her successes, the second a single point of criticism.
+Dass sie ebenfalls zwei Seiten in der Tasche hatte, {{ahnte}} er nicht. = He had no idea that she had two pages in her bag as well.
+==
+„Fangen wir doch mit dem Positiven {{an}}“, sagte er und lobte ihr letztes Projekt. = “Let’s start with the positive,” he said and praised her last project.
+Amara bedankte sich, ohne dabei besonders erfreut zu {{wirken}}. = Amara thanked him without looking particularly pleased.
+Dann räusperte er sich und kam auf die {{Besprechungen}} zu sprechen. = Then he cleared his throat and turned to the subject of meetings.
+Sie sei fachlich hervorragend, sage dort aber fast {{nie}} etwas. = She was excellent at her job, he said, but hardly ever said anything there.
+Von einer künftigen Teamleiterin erwarte man eben mehr {{Präsenz}}. = After all, more presence was expected of a future team leader.
+==
+Amara legte ihre beiden Blätter auf den Tisch und strich sie {{glatt}}. = Amara put her two sheets on the table and smoothed them out.
+„Ich habe mitgezählt“, sagte sie, „in elf Sitzungen bin ich neunzehnmal unterbrochen {{worden}}.“ = “I have been counting,” she said, “in eleven meetings I was interrupted nineteen times.”
+Dreimal habe ein Kollege ihre Idee wiederholt und dafür {{Lob}} bekommen. = Three times a colleague had repeated her idea and been praised for it.
+Einmal davon habe das Lob von ihm {{gestammt}}. = On one of those occasions the praise had come from him.
+Renner öffnete den Mund und schloss ihn {{wieder}}. = Renner opened his mouth and closed it again.
+==
+Im Leitfaden stand, man solle Kritik nicht sofort {{zurückweisen}}. = The guide said that you should not reject criticism immediately.
+Für den Fall, dass sie berechtigt war, stand dort {{nichts}}. = It said nothing about what to do if it was justified.
+„Das ist mir nicht {{aufgefallen}}“, sagte er, und es klang selbst in seinen Ohren dünn. = “I did not notice that,” he said, and it sounded thin even to his own ears.
+„Eben“, sagte sie, „und deshalb wollte ich es Ihnen {{sagen}}.“ = “Exactly,” she said, “and that is why I wanted to tell you.”
+==
+Danach redeten sie anders miteinander, langsamer und ohne {{Zettel}}. = After that they talked to each other differently, more slowly and without notes.
+Er gab zu, das Thema aus Bequemlichkeit übersehen zu {{haben}}. = He admitted having overlooked the issue because it was convenient.
+Sie räumte ein, irgendwann aufgehört zu haben, sich zu {{melden}}. = She conceded that at some point she had stopped putting up her hand.
+Vereinbart wurden schließlich drei Dinge, und nur eines davon betraf {{Amara}}. = In the end three things were agreed, and only one of them concerned Amara.
+Künftig leitet jede Woche jemand anderes die Sitzung und achtet auf die {{Redezeit}}. = From now on somebody different chairs the meeting every week and watches the speaking time.
+==
+Ins Formular schrieb Renner unter „Entwicklungsziele“ zuerst seinen eigenen {{Namen}}. = On the form, under “development goals”, Renner first wrote his own name.
+Die Personalabteilung hielt das für einen {{Irrtum}} und rief zurück. = Human resources thought this was a mistake and called back.
+„Nein, nein“, sagte er, „das hat schon seine {{Richtigkeit}}.“ = “No, no,” he said, “that is quite correct.”
+In der nächsten Besprechung wurde Amara nur einmal {{unterbrochen}}, und zwar von ihm. = In the next meeting Amara was interrupted only once, and that was by him.
+Er merkte es {{selbst}}, brach mitten im Satz ab und wurde rot. = He noticed it himself, broke off in the middle of the sentence and turned red.
+X Beförderung, Gehalt, Protokoll, Team, Ziel, Vertrauen
+G der Leitfaden, ¨-=guide ; die Personalabteilung, -en=human resources department ; die Präsenz=presence ; hervorragend=excellent ; unterbrechen=to interrupt ; einräumen=to concede, to admit ; berechtigt=justified ; die Bequemlichkeit=convenience, laziness ; die Redezeit, -en=speaking time ; der Irrtum, ¨-er=mistake, error
+Q Was weiß Tobias Renner vor dem Gespräch nicht? | Dass Amara kündigen will. ; Dass Amara sich auch vorbereitet hat. ; Dass die Stunde kürzer ist. ; Dass der Leitfaden neu ist. | 2 | Auch sie hat zwei Seiten in der Tasche.
+Q Was kritisiert er an Amara? | Ihre Projekte dauern zu lange. ; Sie kommt zu spät. ; Sie sagt in Besprechungen kaum etwas. ; Sie lobt niemanden. | 3 | Fachlich hält er sie für hervorragend.
+Q Was zeigt Amara mit ihren Zahlen? | Dass sie ständig unterbrochen wird. ; Dass es zu viele Sitzungen gibt. ; Dass sie am meisten arbeitet. ; Dass sie besser rechnet. | 1 | Neunzehnmal in elf Sitzungen.
+Q Was gibt Renner zu? | Dass er den Leitfaden nicht gelesen hat. ; Dass er das Problem bequemerweise übersehen hat. ; Dass er Amara nicht mag. ; Dass er das Projekt nicht kennt. | 2 | Auch sie räumt etwas ein: Sie meldet sich nicht mehr.
+Q Warum ruft die Personalabteilung an? | Sie will gratulieren. ; Das Formular fehlt. ; Sie glaubt, Renner habe sich beim Namen geirrt. ; Amara hat sich beschwert. | 3 | Er hat sich selbst unter „Entwicklungsziele“ eingetragen.
+W Fassen Sie zusammen, wie sich das Gespräch durch Amaras Zahlen verändert. 1–2 Sätze. | Zuerst kritisiert der Chef, dass Amara zu wenig sagt. Als sie belegt, wie oft sie unterbrochen wird, erkennt er seinen eigenen Anteil, und beide vereinbaren neue Regeln. | Zuerst ; Als ; unterbrochen ; vereinbaren
+W Sollten Mitarbeitende auch ihre Vorgesetzten bewerten? Nehmen Sie Stellung: Nennen Sie Argumente dafür und dagegen und sagen Sie am Ende Ihre Meinung. | Ob Mitarbeitende ihre Vorgesetzten bewerten sollten, wird in vielen Betrieben diskutiert. Dafür spricht, dass Führungskräfte sonst selten ehrliche Rückmeldungen bekommen. Außerdem fühlen sich Beschäftigte ernst genommen, wenn ihre Meinung zählt. Dagegen lässt sich einwenden, dass manche aus Angst nur Gutes schreiben oder alte Konflikte austragen. Dieses Problem ließe sich jedoch lösen, indem die Bewertung anonym erfolgt und gemeinsam besprochen wird. Alles in allem überwiegen für mich die Vorteile, vorausgesetzt, dass aus den Ergebnissen auch etwas folgt. | Dafür spricht ; Dagegen ; einwenden ; indem ; überwiegen ; vorausgesetzt | Dafür spricht vor allem, dass … ; Dagegen lässt sich einwenden, dass … ; Zwar …, aber … ; Alles in allem überwiegen für mich … ; Ich bin daher der Ansicht, dass …
+B 1 1 Amara / bedankte sich, / ohne / dabei / besonders erfreut / zu wirken. | inf | ohne … zu | Beide Teile haben dasselbe Subjekt: Amara.
+B 2 1 „Ich / habe mitgezählt“, / sagte sie, / „in elf Sitzungen / bin ich / neunzehnmal / unterbrochen worden.“ | passiv | Perfekt im Passiv | bin … unterbrochen worden: Im Passiv heißt es „worden“, nicht „geworden“.
+B 4 1 Er / gab zu, / das Thema / aus Bequemlichkeit / übersehen / zu haben. | inf | Infinitiv Perfekt | übersehen zu haben: Das Übersehen war früher als das Zugeben.
+B 4 2 Sie räumte ein, / irgendwann / aufgehört zu haben, / sich / zu melden. | inf | Zwei Infinitive | aufgehört zu haben, sich zu melden: Der zweite Infinitiv hängt vom ersten ab.
+B 4 3 Vereinbart / wurden / schließlich / drei Dinge, / und nur eines davon / betraf / Amara. | passiv | Partizip am Satzanfang | „Vereinbart“ steht vorn und bekommt Gewicht. Das Verb bleibt auf Position 2.
+B 5 1 Die Personalabteilung / hielt / das / für einen Irrtum / und rief / zurück. | frei | halten für | Das + Akkusativ, für + Akkusativ: Sie hielt das für einen Irrtum.
+C ungeteilt=undivided=ungeteilte ; ebenfalls=also, likewise=ebenfalls ; ahnen=to suspect, to have an idea=ahnte ; zurückweisen=to reject=zurückweisen ; zugeben=to admit=gab ; übersehen=to overlook=übersehen ; vereinbaren=to agree on=Vereinbart ; betreffen=to concern=betraf
+T mail | Kurzes Protokoll | Jahresgespräch Okafor / Renner, 14. November
+Frau Okafor hat ihre Ziele für dieses Jahr {{erreicht;erhalten;erlitten}}. Besonders {{hervorzuheben;hervorhebend;hervorgehoben zu}} ist das Projekt mit der Klinik in Ulm.
+Beide Seiten stellen {{fest;an;aus}}, dass Frau Okafor in Sitzungen oft {{unterbrochen;abgebrochen;ausgebrochen}} wird.
+Vereinbart {{wurde;würde;war geworden}}: Die Leitung der Sitzung {{wechselt;tauscht um;verwandelt}} jede Woche. Wer leitet, achtet auf die Redezeit.
+Herr Renner {{verpflichtet;verspricht;verpasst}} sich, die Regel selbst einzuhalten. Das nächste Gespräch {{findet;stellt;nimmt}} im Mai statt.
+V Was macht ein gutes Feedback aus? | Eine Situation, in der Sie Feedback bekommen haben ; Was dabei gut oder schlecht war ; Regeln für gutes Feedback ; Unterschiede zu Ihrem Heimatland | Ich möchte heute über … sprechen. ; Ich erinnere mich noch gut daran, wie … ; Wichtig finde ich dabei, dass … ; In meinem Heimatland ist es eher üblich, … | Ich möchte heute über Feedback sprechen. Ich erinnere mich noch gut daran, wie meine erste Chefin zu mir sagte, ich solle „einfach besser schreiben“. Damit konnte ich nichts anfangen. Wichtig finde ich, dass Kritik genau ist, dass sie unter vier Augen stattfindet und dass man am Ende weiß, was man tun kann. In meinem Heimatland ist es eher üblich, Kritik nur anzudeuten. In Deutschland wird sie oft direkt gesagt, das hat mich zuerst erschreckt. Heute schätze ich es, weil ich weiß, woran ich bin.
+N Sollte man Kritik immer mit einem Lob beginnen? | Nicht unbedingt. Wenn das Lob nur eine Einleitung ist, merkt man das sofort. Besser ist es, ehrlich zu sagen, worum es geht, und trotzdem freundlich zu bleiben.
+N Wie reagieren Sie selbst, wenn Kritik ungerecht ist? | Ich frage zuerst nach einem Beispiel. Oft steckt ein Missverständnis dahinter. Wenn nicht, sage ich ruhig, dass ich die Sache anders sehe.
+L In Ihrem Team redet immer derselbe Kollege. Sie überlegen mit einer Kollegin, was man tun könnte. | Am besten sagen wir ihm in der nächsten Sitzung vor allen, dass er zu viel redet. | Das könnte ihn verletzen. ; Wie wäre es, wenn … ? ; Alternativ könnten wir … ; Damit wäre allen geholfen. | Das könnte ihn verletzen, dann sagt er vielleicht gar nichts mehr. Wie wäre es, wenn wir eine Reihenfolge festlegen und jeder zwei Minuten bekommt? Alternativ könnten wir unter vier Augen mit ihm sprechen. Ich glaube, mit klaren Redezeiten wäre allen geholfen, auch ihm.

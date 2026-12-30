@@ -1,0 +1,2418 @@
+{
+ "id": "c11",
+ "title": "Die Vermessung des Glücks",
+ "level": "C1",
+ "theme": "Politik & Statistik",
+ "blurb": "Wenn Zufriedenheit zur Kennzahl wird, verschiebt sich, was als politischer Erfolg gilt.",
+ "paragraphs": [
+  {
+   "de": [
+    "Seit den siebziger Jahren wird versucht, gesellschaftlichen Fortschritt anders als über die Wirtschaftsleistung zu {{erfassen}}.",
+    "Ausgangspunkt war die Beobachtung, dass steigendes Einkommen die Zufriedenheit oberhalb einer bestimmten Schwelle kaum noch {{erhöht}}.",
+    "Dieser Befund gilt heute als differenzierter, aber im Kern {{bestätigt}}.",
+    "Umstritten ist weniger die Beobachtung als die Frage, welche Größe stattdessen gemessen werden {{soll}}."
+   ],
+   "enS": [
+    "Since the seventies attempts have been made to capture social progress by something other than economic output.",
+    "The starting point was the observation that rising income barely increases satisfaction above a certain threshold.",
+    "This finding is today regarded as more nuanced but confirmed in substance.",
+    "What is disputed is less the observation than the question of which quantity should be measured instead."
+   ],
+   "f": [
+    {
+     "4": 0,
+     "5": 1,
+     "14": 2
+    },
+    {
+     "1": 3,
+     "15": 4
+    },
+    {
+     "2": 5,
+     "9": 6
+    },
+    {
+     "1": 7,
+     "11": 8,
+     "12": 9,
+     "13": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     15,
+     16,
+     11,
+     17,
+     18,
+     19,
+     20,
+     11,
+     21,
+     22,
+     23,
+     24,
+     -26,
+     26,
+     27,
+     28
+    ],
+    [
+     29,
+     30,
+     31,
+     32,
+     31,
+     -34,
+     34,
+     35,
+     35,
+     36
+    ],
+    [
+     37,
+     38,
+     39,
+     11,
+     17,
+     39,
+     11,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die bekanntesten Verfahren beruhen auf {{Selbstauskunft}}.",
+    "Befragte ordnen ihr Leben auf einer Skala von null bis zehn {{ein}}.",
+    "Solche Angaben sind erstaunlich stabil, reagieren aber empfindlich auf Reihenfolge und {{Formulierung}}.",
+    "Wer zuvor nach seiner Gesundheit gefragt wurde, bewertet sein Leben messbar {{anders}}.",
+    "Erhoben werden solche Daten meist im Rahmen größerer {{Haushaltsbefragungen}}.",
+    "Die Teilnahme ist freiwillig, was systematische Verzerrungen nicht {{ausschließt}}.",
+    "Wer sehr unzufrieden ist, antwortet erfahrungsgemäß {{seltener}}."
+   ],
+   "enS": [
+    "The best-known procedures rest on self-report.",
+    "Respondents place their lives on a scale from zero to ten.",
+    "Such statements are astonishingly stable, but react sensitively to order and wording.",
+    "Anyone who has previously been asked about their health rates their life measurably differently.",
+    "Such data are usually collected within larger household surveys.",
+    "Participation is voluntary, which does not rule out systematic distortions.",
+    "Experience shows that those who are very dissatisfied reply less often."
+   ],
+   "f": [
+    {
+     "3": 11
+    },
+    {
+     "1": 12,
+     "11": 13
+    },
+    {
+     "2": 14,
+     "5": 15
+    },
+    {
+     "5": 16,
+     "6": 17,
+     "7": 18
+    },
+    {
+     "0": 19,
+     "1": 20
+    },
+    {
+     "2": 7,
+     "8": 21
+    },
+    {
+     "3": 7,
+     "4": 22
+    }
+   ],
+   "w": [
+    [
+     47,
+     48,
+     49,
+     50,
+     50,
+     -52
+    ],
+    [
+     52,
+     53,
+     54,
+     55,
+     56,
+     23,
+     57,
+     58,
+     59,
+     60,
+     61,
+     53
+    ],
+    [
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     34,
+     68,
+     67,
+     69,
+     70,
+     71
+    ],
+    [
+     72,
+     73,
+     74,
+     75,
+     76,
+     74,
+     77,
+     78,
+     79,
+     55,
+     80,
+     8
+    ],
+    [
+     81,
+     82,
+     62,
+     83,
+     84,
+     85,
+     85,
+     86,
+     87
+    ],
+    [
+     11,
+     88,
+     38,
+     89,
+     90,
+     91,
+     -93,
+     93,
+     94
+    ],
+    [
+     72,
+     95,
+     96,
+     38,
+     97,
+     98,
+     99
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Daraus folgt nicht, dass die Zahlen {{wertlos}} wären.",
+    "Über große Stichproben hinweg gleichen sich zufällige Verzerrungen weitgehend {{aus}}.",
+    "Problematisch wird es erst, wenn Einzelwerte politisch {{gedeutet}} werden.",
+    "Ein Land, das um zwei Ränge steigt, hat deshalb noch keinen erkennbaren Kurswechsel {{vollzogen}}."
+   ],
+   "enS": [
+    "It does not follow from this that the figures are worthless.",
+    "Across large samples random distortions largely cancel each other out.",
+    "It only becomes problematic when individual values are interpreted politically.",
+    "A country that rises by two places has not thereby carried out any recognisable change of course."
+   ],
+   "f": [
+    {
+     "1": 23,
+     "7": 24
+    },
+    {
+     "4": 25,
+     "9": 26
+    },
+    {
+     "1": 27,
+     "7": 28,
+     "8": 29
+    },
+    {
+     "6": 30,
+     "7": 31,
+     "13": 32
+    }
+   ],
+   "w": [
+    [
+     100,
+     101,
+     93,
+     18,
+     47,
+     102,
+     103,
+     104
+    ],
+    [
+     105,
+     106,
+     107,
+     105,
+     108,
+     108,
+     109,
+     92,
+     110,
+     108
+    ],
+    [
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     82
+    ],
+    [
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     122,
+     125,
+     126,
+     27,
+     127,
+     128,
+     129,
+     -131
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Aufschlussreicher als der Mittelwert ist regelmäßig die {{Streuung}}.",
+    "Zwei Staaten mit identischem Durchschnitt können völlig unterschiedliche Verteilungen {{aufweisen}}.",
+    "Im einen Fall geht es fast allen mittelmäßig, im anderen einer Hälfte gut und der anderen {{schlecht}}.",
+    "Politisch beschreibt dieselbe Kennzahl damit zwei kaum vergleichbare {{Zustände}}."
+   ],
+   "enS": [
+    "More informative than the mean is regularly the spread.",
+    "Two states with an identical average can display completely different distributions.",
+    "In one case almost everybody is doing moderately well, in the other one half well and the other badly.",
+    "Politically the same indicator thus describes two barely comparable states of affairs."
+   ],
+   "f": [
+    {
+     "4": 7
+    },
+    {
+     "5": 33,
+     "9": 34
+    },
+    {},
+    {
+     "1": 35
+    }
+   ],
+   "w": [
+    [
+     131,
+     9,
+     132,
+     133,
+     38,
+     134,
+     11,
+     -136
+    ],
+    [
+     123,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144
+    ],
+    [
+     145,
+     145,
+     145,
+     146,
+     146,
+     147,
+     148,
+     149,
+     150,
+     151,
+     23,
+     152,
+     146,
+     70,
+     153,
+     151,
+     154
+    ],
+    [
+     155,
+     156,
+     157,
+     158,
+     159,
+     123,
+     26,
+     160,
+     161
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Einige Regierungen haben Wohlbefindensindikatoren dennoch in ihre Haushaltsplanung {{aufgenommen}}.",
+    "Der praktische Nutzen liegt weniger in der Steuerung als in der {{Sichtbarmachung}}.",
+    "Fragen wie Einsamkeit, Lärm oder Pendelzeiten tauchen in klassischen Statistiken schlicht nicht {{auf}}.",
+    "Was nicht gemessen wird, lässt sich in einer Ressortverhandlung auch nicht {{verteidigen}}.",
+    "Neuseeland legte 2019 als erstes Land einen ausdrücklich am Wohlbefinden orientierten Haushalt {{vor}}.",
+    "Die Wirkung blieb hinter den Ankündigungen zurück, veränderte aber die Begründungspflicht der {{Ressorts}}."
+   ],
+   "enS": [
+    "Some governments have nevertheless incorporated well-being indicators into their budget planning.",
+    "The practical benefit lies less in steering than in making things visible.",
+    "Questions such as loneliness, noise or commuting times simply do not appear in classical statistics.",
+    "What is not measured also cannot be defended in a departmental negotiation.",
+    "In 2019 New Zealand became the first country to present a budget explicitly oriented towards well-being.",
+    "The effect fell short of the announcements, but it changed the departments’ duty to justify their spending."
+   ],
+   "f": [
+    {
+     "2": 36,
+     "8": 37
+    },
+    {
+     "3": 38
+    },
+    {
+     "6": 39,
+     "12": 40
+    },
+    {
+     "2": 41,
+     "3": 42,
+     "4": 43,
+     "11": 44
+    },
+    {
+     "1": 45,
+     "12": 46
+    },
+    {
+     "2": 47,
+     "6": 48,
+     "7": 49
+    }
+   ],
+   "w": [
+    [
+     162,
+     163,
+     164,
+     -166,
+     166,
+     167,
+     54,
+     168,
+     169
+    ],
+    [
+     132,
+     170,
+     171,
+     172,
+     39,
+     167,
+     173,
+     174,
+     39,
+     167,
+     153,
+     -176
+    ],
+    [
+     40,
+     176,
+     177,
+     178,
+     179,
+     180,
+     181,
+     167,
+     182,
+     183,
+     184,
+     93,
+     181
+    ],
+    [
+     185,
+     93,
+     44,
+     4,
+     186,
+     186,
+     167,
+     23,
+     -188,
+     188,
+     93,
+     189
+    ],
+    [
+     190,
+     191,
+     192,
+     193,
+     194,
+     120,
+     195,
+     196,
+     197,
+     198,
+     197,
+     199,
+     191
+    ],
+    [
+     11,
+     200,
+     201,
+     201,
+     1,
+     202,
+     201,
+     203,
+     34,
+     11,
+     -205,
+     205,
+     -207
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die grundsätzliche Kritik bleibt gleichwohl {{bestehen}}.",
+    "Jede Kennzahl verengt einen vielschichtigen Begriff auf das, was sich {{abfragen}} lässt.",
+    "Wer Glück zur Zielgröße erklärt, riskiert, dass Politik auf Stimmungspflege {{hinausläuft}}.",
+    "Sinnvoll erscheint der Ansatz daher als Ergänzung, kaum je als {{Ersatz}}."
+   ],
+   "enS": [
+    "The fundamental criticism nevertheless remains.",
+    "Every indicator narrows a many-layered concept down to what can be asked about.",
+    "Anyone who declares happiness a target variable risks politics amounting to mood management.",
+    "The approach therefore seems sensible as a supplement, hardly ever as a replacement."
+   ],
+   "f": [
+    {
+     "3": 50,
+     "5": 51
+    },
+    {
+     "2": 52,
+     "10": 53,
+     "11": 54
+    },
+    {
+     "4": 55,
+     "5": 56,
+     "10": 57
+    },
+    {
+     "1": 58
+    }
+   ],
+   "w": [
+    [
+     11,
+     207,
+     208,
+     209,
+     -211,
+     209
+    ],
+    [
+     211,
+     158,
+     -213,
+     195,
+     -214,
+     214,
+     215,
+     216,
+     216,
+     186,
+     217,
+     186
+    ],
+    [
+     72,
+     218,
+     219,
+     -221,
+     219,
+     221,
+     18,
+     222,
+     -224,
+     -225,
+     223
+    ],
+    [
+     225,
+     226,
+     132,
+     227,
+     228,
+     193,
+     229,
+     26,
+     230,
+     193,
+     231
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Wachstum",
+  "Umfrage",
+  "Einkommen",
+  "Bericht",
+  "Vergleich",
+  "Maßstab",
+  "Wohlstand"
+ ],
+ "glossary": [
+  [
+   "die Wirtschaftsleistung",
+   "economic output"
+  ],
+  [
+   "die Schwelle, -n",
+   "threshold"
+  ],
+  [
+   "die Selbstauskunft",
+   "self-report"
+  ],
+  [
+   "die Stichprobe, -n",
+   "sample"
+  ],
+  [
+   "die Verzerrung, -en",
+   "distortion, bias"
+  ],
+  [
+   "die Streuung",
+   "spread, dispersion"
+  ],
+  [
+   "aufweisen",
+   "to display, exhibit"
+  ],
+  [
+   "die Kennzahl, -en",
+   "indicator, metric"
+  ],
+  [
+   "verengen",
+   "to narrow"
+  ],
+  [
+   "hinauslaufen auf",
+   "to amount to"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was war der Ausgangspunkt der Debatte?",
+   "o": [
+    "Dass Einkommen oberhalb einer Schwelle die Zufriedenheit kaum erhöht.",
+    "Dass viele Länder ihre Wirtschaftsleistung bewusst zu hoch angaben.",
+    "Dass die Menschen immer seltener an Umfragen teilnehmen wollten.",
+    "Dass die Löhne in den siebziger Jahren überall gesunken sind."
+   ],
+   "a": 0,
+   "e": "Der Befund gilt heute als differenzierter, aber im Kern bestätigt."
+  },
+  {
+   "q": "Worauf reagieren Zufriedenheitsangaben empfindlich?",
+   "o": [
+    "Auf das Wetter und die Uhrzeit des Gesprächs.",
+    "Auf die Höhe der Belohnung für die Teilnahme.",
+    "Auf Reihenfolge und Formulierung der Fragen.",
+    "Auf das Alter und den Beruf der Interviewer."
+   ],
+   "a": 2,
+   "e": "Wer vorher nach seiner Gesundheit gefragt wurde, antwortet messbar anders."
+  },
+  {
+   "q": "Warum sind die Zahlen trotzdem nicht wertlos?",
+   "o": [
+    "Weil sie jedes Jahr von einer Behörde nachgeprüft werden.",
+    "Über große Stichproben gleichen sich zufällige Verzerrungen aus.",
+    "Weil alle Befragten gesetzlich zur Teilnahme verpflichtet sind.",
+    "Weil sie sich nur auf objektiv messbare Tatsachen beziehen."
+   ],
+   "a": 1,
+   "e": "Problematisch wird erst die politische Deutung von Einzelwerten."
+  },
+  {
+   "q": "Was ist laut Text aufschlussreicher als der Mittelwert?",
+   "o": [
+    "Die Stichprobengröße.",
+    "Der Median.",
+    "Der Vorjahreswert.",
+    "Die Streuung."
+   ],
+   "a": 3,
+   "e": "Gleiche Durchschnitte können sehr unterschiedliche Verteilungen verbergen."
+  },
+  {
+   "q": "Worin liegt der praktische Nutzen solcher Indikatoren?",
+   "o": [
+    "In der direkten Steuerung der Politik durch Zielwerte.",
+    "In einer internationalen Rangliste der glücklichsten Länder.",
+    "In der strengeren Kontrolle öffentlicher Ausgaben.",
+    "In der Sichtbarmachung von Themen wie Einsamkeit oder Lärm."
+   ],
+   "a": 3,
+   "e": "Was nicht gemessen wird, lässt sich politisch schwer verteidigen."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erläutern Sie in 1–2 Sätzen, warum die Streuung wichtiger sein kann als der Mittelwert.",
+   "model": "Zwei Länder können denselben Durchschnitt aufweisen und trotzdem völlig unterschiedliche Verteilungen haben. Im einen Fall geht es allen mittelmäßig, im anderen einer Hälfte gut und der anderen schlecht.",
+   "kw": [
+    "Durchschnitt",
+    "Verteilungen",
+    "Fall",
+    "mittelmäßig",
+    "Hälfte"
+   ]
+  },
+  {
+   "q": "Sollte Politik Zufriedenheit messen? Begründen Sie in 1–2 Sätzen.",
+   "model": "Als Ergänzung halte ich es für sinnvoll, weil Themen wie Einsamkeit sonst gar nicht auftauchen. Als alleinige Zielgröße wäre es riskant, da Politik dann leicht auf Stimmungspflege hinausläuft.",
+   "kw": [
+    "Ergänzung",
+    "sinnvoll",
+    "Einsamkeit",
+    "Zielgröße",
+    "Stimmungspflege"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Seit den siebziger Jahren“ und nicht das Subjekt. Das Verb „wird“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Seit den siebziger Jahren” stands first, not the subject. The verb “wird” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv ohne Subjekt",
+     "d": "„wird“ und „versucht“: Der Satz sagt nur, was man tut, und hat kein Subjekt. Das Verb steht dann in der 3. Person Singular.",
+     "en": [
+      "Passive without a subject",
+      "“wird” and “versucht”: the sentence only says what is done and has no subject. The verb is then third person singular."
+     ]
+    }
+   ],
+   "chunks": [
+    "Seit den siebziger Jahren",
+    "wird versucht,",
+    "gesellschaftlichen Fortschritt",
+    "anders",
+    "als über die Wirtschaftsleistung",
+    "zu erfassen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „bewertet“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “bewertet”."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wurde“ und „gefragt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wurde” and “gefragt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer zuvor",
+    "nach seiner Gesundheit",
+    "gefragt wurde,",
+    "bewertet",
+    "sein Leben",
+    "messbar anders."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Daraus“ und nicht das Subjekt. Das Verb „folgt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Daraus” stands first, not the subject. The verb “folgt” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Konjunktiv II: „wären“",
+     "d": "Das ist nicht wirklich so, sondern nur vorgestellt oder möglich.",
+     "en": [
+      "Konjunktiv II: “wären”",
+      "This is not real, only imagined or possible."
+     ]
+    }
+   ],
+   "chunks": [
+    "Daraus",
+    "folgt nicht,",
+    "dass",
+    "die Zahlen",
+    "wertlos",
+    "wären."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Politisch“ und nicht das Subjekt. Das Verb „beschreibt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Politisch” stands first, not the subject. The verb “beschreibt” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "„damit“ als Adverb",
+     "d": "„damit“ heißt hier: mit dieser Sache, dadurch. Es ist kein Nebensatz, das Verb bleibt an seinem Platz.",
+     "en": [
+      "“damit” as an adverb",
+      "“damit” means “with this, thereby” here. It does not open a subordinate clause, so the verb keeps its place."
+     ]
+    }
+   ],
+   "chunks": [
+    "Politisch",
+    "beschreibt",
+    "dieselbe Kennzahl damit",
+    "zwei kaum vergleichbare",
+    "Zustände."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „was“",
+     "d": "„Was“ heißt hier: alles, was. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „lässt“.",
+     "en": [
+      "A clause as the subject: “was”",
+      "“Was” here means “whatever”. The whole clause is the subject, and the verb follows at once: “lässt”."
+     ]
+    },
+    {
+     "t": "sich lassen + Infinitiv",
+     "d": "„lässt“ mit „sich“ und „verteidigen“ heißt: Das kann man tun (oder nicht). Es ersetzt ein Passiv mit „können“.",
+     "en": [
+      "sich lassen + infinitive",
+      "“lässt” with “sich” and “verteidigen” means that it can (or cannot) be done. It replaces a passive with “können”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Was nicht gemessen wird,",
+    "lässt sich",
+    "in einer Ressortverhandlung",
+    "auch nicht",
+    "verteidigen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „riskiert“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “riskiert”."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „hinausläuft“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “hinausläuft”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer Glück",
+    "zur Zielgröße erklärt,",
+    "riskiert,",
+    "dass Politik",
+    "auf Stimmungspflege",
+    "hinausläuft."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Regierung, -en",
+   "government",
+   "Regierungen"
+  ],
+  [
+   "der Ansatz, ¨-e",
+   "approach · also: starting point",
+   "Ansatz"
+  ],
+  [
+   "das Einkommen, -",
+   "income",
+   "Einkommen"
+  ],
+  [
+   "tauchen",
+   "to dive · auftauchen: to appear, crop up",
+   "tauchen"
+  ],
+  [
+   "der Fortschritt, -e",
+   "progress, advance",
+   "Fortschritt"
+  ],
+  [
+   "zufällig",
+   "random, accidental · adverbially: by chance",
+   "zufällige"
+  ],
+  [
+   "orientieren",
+   "to orient · orientiert an: geared towards",
+   "orientierten"
+  ],
+  [
+   "der Rang, ¨-e",
+   "rank, place (in a table) · also: status",
+   "Ränge"
+  ],
+  [
+   "systematisch",
+   "systematic",
+   "systematische"
+  ],
+  [
+   "erstaunlich",
+   "astonishing, remarkable",
+   "erstaunlich"
+  ],
+  [
+   "vergleichbar",
+   "comparable",
+   "vergleichbare"
+  ],
+  [
+   "umstritten",
+   "contested, disputed",
+   "Umstritten"
+  ],
+  [
+   "der Mittelwert, -e",
+   "mean, average value",
+   "Mittelwert"
+  ],
+  [
+   "identisch",
+   "identical",
+   "identischem"
+  ],
+  [
+   "schlicht",
+   "simple, plain · adverbially: simply, quite",
+   "schlicht"
+  ],
+  [
+   "erkennbar",
+   "recognisable, discernible",
+   "erkennbaren"
+  ]
+ ],
+ "words": [
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die siebziger Jahre",
+   "the seventies"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "werden",
+   "is · forms the passive"
+  ],
+  [
+   "versuchen",
+   "to try"
+  ],
+  [
+   "gesellschaftlich",
+   "social, of society"
+  ],
+  [
+   "der Fortschritt, -e",
+   "progress"
+  ],
+  [
+   "anders",
+   "differently, different"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "über",
+   "via, by means of"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Wirtschaftsleistung",
+   "economic output"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "erfassen",
+   "to record, to register"
+  ],
+  [
+   "der Ausgangspunkt, -e",
+   "starting point"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die Beobachtung, -en",
+   "observation"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "steigend",
+   "rising"
+  ],
+  [
+   "das Einkommen, -",
+   "income"
+  ],
+  [
+   "die Zufriedenheit",
+   "satisfaction"
+  ],
+  [
+   "oberhalb",
+   "above · with genitive"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "bestimmt",
+   "certain, particular"
+  ],
+  [
+   "die Schwelle, -n",
+   "threshold"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "erhöhen",
+   "to increase, to raise"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Befund, -e",
+   "finding"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "differenziert",
+   "nuanced (comparative: more nuanced)"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "im Kern",
+   "in essence"
+  ],
+  [
+   "bestätigen",
+   "to confirm"
+  ],
+  [
+   "umstritten",
+   "disputed, controversial"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "weniger … als",
+   "less … than, not so much … as"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "die Größe, -n",
+   "quantity, size"
+  ],
+  [
+   "stattdessen",
+   "instead"
+  ],
+  [
+   "messen",
+   "to measure"
+  ],
+  [
+   "werden",
+   "to be · forms the passive"
+  ],
+  [
+   "sollen",
+   "should, is supposed to"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "bekannt",
+   "well known (superlative: best known)"
+  ],
+  [
+   "das Verfahren, -",
+   "procedure"
+  ],
+  [
+   "beruhen auf",
+   "to be based on"
+  ],
+  [
+   "die Selbstauskunft, ¨-e",
+   "information about yourself"
+  ],
+  [
+   "der / die Befragte, -n",
+   "person interviewed"
+  ],
+  [
+   "einordnen",
+   "to place, to classify"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "das Leben",
+   "life"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die Skala, Skalen",
+   "scale"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "null",
+   "zero, nil"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Angabe, -n",
+   "statement, information given"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "erstaunlich",
+   "astonishingly"
+  ],
+  [
+   "stabil",
+   "stable"
+  ],
+  [
+   "reagieren auf",
+   "to react to"
+  ],
+  [
+   "empfindlich",
+   "sensitively, sensitive"
+  ],
+  [
+   "die Reihenfolge, -n",
+   "order, sequence"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "die Formulierung, -en",
+   "wording"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "zuvor",
+   "before"
+  ],
+  [
+   "fragen nach",
+   "to ask about"
+  ],
+  [
+   "sein",
+   "his · dative feminine, genitive"
+  ],
+  [
+   "die Gesundheit",
+   "health"
+  ],
+  [
+   "werden",
+   "was · forms the passive"
+  ],
+  [
+   "bewerten",
+   "to assess"
+  ],
+  [
+   "sein",
+   "his, their"
+  ],
+  [
+   "messbar",
+   "measurably"
+  ],
+  [
+   "erheben",
+   "to collect (data)"
+  ],
+  [
+   "werden",
+   "are · forms the passive"
+  ],
+  [
+   "die Daten (plural)",
+   "data"
+  ],
+  [
+   "meist",
+   "usually, mostly"
+  ],
+  [
+   "im Rahmen",
+   "as part of"
+  ],
+  [
+   "groß",
+   "great (comparative: greater)"
+  ],
+  [
+   "die Haushaltsbefragung, -en",
+   "household survey"
+  ],
+  [
+   "die Teilnahme, -n",
+   "participation"
+  ],
+  [
+   "freiwillig",
+   "voluntarily"
+  ],
+  [
+   "was",
+   "which · refers to the whole clause"
+  ],
+  [
+   "systematisch",
+   "systematic"
+  ],
+  [
+   "die Verzerrung, -en",
+   "distortion, bias"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "ausschließen",
+   "to rule out"
+  ],
+  [
+   "sehr",
+   "very"
+  ],
+  [
+   "unzufrieden",
+   "dissatisfied"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "erfahrungsgemäß",
+   "as experience shows"
+  ],
+  [
+   "selten",
+   "rare, rarely · seltener: less often"
+  ],
+  [
+   "daraus",
+   "from this · da + aus"
+  ],
+  [
+   "folgen",
+   "to follow · with dative"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "wertlos",
+   "worthless"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "über … hinweg",
+   "across"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "die Stichprobe, -n",
+   "sample"
+  ],
+  [
+   "sich ausgleichen",
+   "to cancel out, to balance out"
+  ],
+  [
+   "zufällig",
+   "random"
+  ],
+  [
+   "weitgehend",
+   "largely, to a great extent"
+  ],
+  [
+   "problematisch",
+   "problematic"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "der Einzelwert, -e",
+   "single value"
+  ],
+  [
+   "politisch",
+   "political(ly)"
+  ],
+  [
+   "deuten",
+   "to interpret"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Land, ¨-er",
+   "land, country"
+  ],
+  [
+   "das",
+   "which · neuter"
+  ],
+  [
+   "steigen um",
+   "to rise by"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Rang, ¨-e",
+   "rank, place"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "erkennbar",
+   "recognisable"
+  ],
+  [
+   "der Kurswechsel, -",
+   "change of course"
+  ],
+  [
+   "vollziehen",
+   "to carry out"
+  ],
+  [
+   "aufschlussreich",
+   "revealing (comparative: more revealing)"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Mittelwert, -e",
+   "mean, average value"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "die Streuung, -en",
+   "spread (of values)"
+  ],
+  [
+   "der Staat, -en",
+   "state"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "identisch",
+   "identical"
+  ],
+  [
+   "der Durchschnitt, -e",
+   "average"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "völlig",
+   "completely"
+  ],
+  [
+   "unterschiedlich",
+   "different"
+  ],
+  [
+   "die Verteilung, -en",
+   "distribution"
+  ],
+  [
+   "aufweisen",
+   "to show, to have"
+  ],
+  [
+   "im einen Fall",
+   "in the one case"
+  ],
+  [
+   "es geht jemandem gut",
+   "somebody is doing well"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "alle",
+   "everybody · dative"
+  ],
+  [
+   "mittelmäßig",
+   "mediocre, so-so"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "die Hälfte, -n",
+   "half"
+  ],
+  [
+   "die",
+   "the · feminine, dative"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "politisch",
+   "politically"
+  ],
+  [
+   "beschreiben",
+   "to describe"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Kennzahl, -en",
+   "key figure, indicator"
+  ],
+  [
+   "damit",
+   "thus"
+  ],
+  [
+   "vergleichbar",
+   "comparable"
+  ],
+  [
+   "der Zustand, ¨-e",
+   "state, condition"
+  ],
+  [
+   "einige",
+   "some"
+  ],
+  [
+   "die Regierung, -en",
+   "government"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "der Wohlbefindensindikator, -en",
+   "indicator of well-being"
+  ],
+  [
+   "dennoch",
+   "nevertheless"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Haushaltsplanung, -en",
+   "budget planning"
+  ],
+  [
+   "aufnehmen",
+   "to take in, to include"
+  ],
+  [
+   "praktisch",
+   "practical"
+  ],
+  [
+   "der Nutzen",
+   "benefit"
+  ],
+  [
+   "liegen in",
+   "to lie in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Steuerung",
+   "control, management"
+  ],
+  [
+   "die Sichtbarmachung",
+   "making visible"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "die Einsamkeit",
+   "loneliness"
+  ],
+  [
+   "der Lärm",
+   "noise"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "die Pendelzeit, -en",
+   "commuting time"
+  ],
+  [
+   "auftauchen",
+   "to appear, to crop up"
+  ],
+  [
+   "klassisch",
+   "classic, traditional"
+  ],
+  [
+   "die Statistik, -en",
+   "statistics"
+  ],
+  [
+   "schlicht",
+   "simply"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "sich lassen + Infinitiv",
+   "can be done"
+  ],
+  [
+   "die Ressortverhandlung, -en",
+   "talks between ministries"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "verteidigen",
+   "to defend"
+  ],
+  [
+   "Neuseeland",
+   "New Zealand"
+  ],
+  [
+   "vorlegen",
+   "to present, to submit"
+  ],
+  [
+   "2019",
+   "zweitausendneunzehn"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "ausdrücklich",
+   "explicitly, expressly"
+  ],
+  [
+   "orientiert an",
+   "geared to, oriented towards"
+  ],
+  [
+   "das Wohlbefinden",
+   "well-being"
+  ],
+  [
+   "der Haushalt, -e",
+   "budget"
+  ],
+  [
+   "die Wirkung, -en",
+   "effect"
+  ],
+  [
+   "zurückbleiben hinter",
+   "to fall short of"
+  ],
+  [
+   "die Ankündigung, -en",
+   "announcement"
+  ],
+  [
+   "verändern",
+   "to change"
+  ],
+  [
+   "die Begründungspflicht, -en",
+   "duty to give reasons"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "das Ressort, -s",
+   "ministry, department"
+  ],
+  [
+   "grundsätzlich",
+   "fundamental"
+  ],
+  [
+   "die Kritik, -en",
+   "criticism"
+  ],
+  [
+   "bestehen bleiben",
+   "to remain, to persist"
+  ],
+  [
+   "gleichwohl",
+   "nevertheless"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "verengen",
+   "to narrow"
+  ],
+  [
+   "vielschichtig",
+   "many-layered, complex"
+  ],
+  [
+   "der Begriff, -e",
+   "term"
+  ],
+  [
+   "auf",
+   "to"
+  ],
+  [
+   "das, was",
+   "that which, what"
+  ],
+  [
+   "abfragen",
+   "to ask for, to query"
+  ],
+  [
+   "das Glück",
+   "happiness; luck"
+  ],
+  [
+   "erklären zu",
+   "to declare to be"
+  ],
+  [
+   "die Zielgröße, -n",
+   "target value"
+  ],
+  [
+   "riskieren",
+   "to risk"
+  ],
+  [
+   "die Politik",
+   "politics"
+  ],
+  [
+   "hinauslaufen auf",
+   "to amount to"
+  ],
+  [
+   "die Stimmungspflege",
+   "keeping people in a good mood"
+  ],
+  [
+   "sinnvoll",
+   "sensible, useful"
+  ],
+  [
+   "erscheinen",
+   "to appear"
+  ],
+  [
+   "der Ansatz, ¨-e",
+   "approach"
+  ],
+  [
+   "daher",
+   "therefore, that is why"
+  ],
+  [
+   "die Ergänzung, -en",
+   "addition, supplement"
+  ],
+  [
+   "je",
+   "ever"
+  ],
+  [
+   "der Ersatz",
+   "substitute, replacement"
+  ]
+ ],
+ "forms": [
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird versucht",
+    "Vorgangspassiv",
+    "passive, an action",
+    "attempts are made"
+   ]
+  ],
+  [
+   "versuchen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird versucht",
+    "Vorgangspassiv",
+    "passive, an action",
+    "attempts are made"
+   ]
+  ],
+  [
+   "erfassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erhöhen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bestätigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "messen",
+   "Partizip II",
+   "past participle",
+   [
+    "gemessen werden soll",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "should be measured"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "gemessen werden soll",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "should be measured"
+   ]
+  ],
+  [
+   "sollen",
+   "Präsens",
+   "present",
+   [
+    "gemessen werden soll",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "should be measured"
+   ]
+  ],
+  [
+   "beruhen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "einordnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "einordnen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "reagieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   [
+    "gefragt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was asked"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "gefragt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was asked"
+   ]
+  ],
+  [
+   "bewerten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erheben",
+   "Partizip II",
+   "past participle",
+   [
+    "Erhoben werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are collected"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "Erhoben werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are collected"
+   ]
+  ],
+  [
+   "ausschließen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "antworten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "folgen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "ausgleichen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ausgleichen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "deuten",
+   "Partizip II",
+   "past participle",
+   [
+    "gedeutet werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are interpreted"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "gedeutet werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are interpreted"
+   ]
+  ],
+  [
+   "steigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat vollzogen",
+    "Perfekt",
+    "perfect",
+    "has carried out"
+   ]
+  ],
+  [
+   "vollziehen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat vollzogen",
+    "Perfekt",
+    "perfect",
+    "has carried out"
+   ]
+  ],
+  [
+   "können",
+   "Präsens",
+   "present, plural",
+   [
+    "können aufweisen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can show"
+   ]
+  ],
+  [
+   "aufweisen",
+   "Infinitiv",
+   "base form",
+   [
+    "können aufweisen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can show"
+   ]
+  ],
+  [
+   "beschreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   [
+    "haben aufgenommen",
+    "Perfekt",
+    "perfect",
+    "have included"
+   ]
+  ],
+  [
+   "aufnehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "haben aufgenommen",
+    "Perfekt",
+    "perfect",
+    "have included"
+   ]
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "auftauchen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "auftauchen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "messen",
+   "Partizip II",
+   "past participle",
+   [
+    "gemessen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is measured"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "gemessen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is measured"
+   ]
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   [
+    "lässt verteidigen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be defended"
+   ]
+  ],
+  [
+   "verteidigen",
+   "Infinitiv",
+   "base form",
+   [
+    "lässt verteidigen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be defended"
+   ]
+  ],
+  [
+   "vorlegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zurückbleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückbleiben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verändern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bestehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verengen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abfragen",
+   "Infinitiv",
+   "base form",
+   [
+    "abfragen lässt",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be asked for"
+   ]
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   [
+    "abfragen lässt",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be asked for"
+   ]
+  ],
+  [
+   "erklären",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "riskieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hinauslaufen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "erscheinen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

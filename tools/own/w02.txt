@@ -1,0 +1,61 @@
+# w02 | Der erste Tag | B2 | Arbeit & Regeln | Elf Formulare erklären alles. Nur die blaue Tasse kommt darin nicht vor.
+==
+Um halb acht stand Emre Aydin vor einer Tür, die sich nicht öffnen {{ließ}}. = At half past seven Emre Aydin was standing in front of a door that would not open.
+Seinen Betriebsausweis sollte er erst drinnen {{bekommen}}. = He was only supposed to get his staff pass inside.
+Der Pförtner suchte seinen Namen auf einer Liste, auf der er nicht {{stand}}. = The gatekeeper looked for his name on a list that it was not on.
+So begann sein erster Tag bei einem Hersteller von Hörgeräten mit zwanzig Minuten {{Verspätung}}. = So his first day at a manufacturer of hearing aids began twenty minutes late.
+==
+In der Personalabteilung lag eine Mappe mit elf Formularen {{bereit}}. = In the HR department a folder with eleven forms lay ready.
+Eine Kollegin las ihm die Hausordnung vor, als wäre sie ein {{Gedicht}}. = A colleague read him the house rules as if they were a poem.
+Besucher müssen angemeldet werden, und im Lager gilt ein strenges {{Rauchverbot}}. = Visitors have to be registered, and a strict smoking ban applies in the warehouse.
+Wer krank ist, meldet sich vor neun Uhr bei der {{Teamleitung}}. = Anyone who is ill contacts the team leader before nine o’clock.
+Jede Arbeitsstunde wird an einem Gerät im Flur {{erfasst}}. = Every hour of work is recorded on a device in the corridor.
+Emre unterschrieb, dass er alles gelesen und verstanden {{habe}}. = Emre signed that he had read and understood everything.
+==
+Seine Patin hieß Frau Wessel und arbeitete seit neunzehn Jahren im {{Kundendienst}}. = His mentor was called Ms Wessel and had been working in customer service for nineteen years.
+Sie zeigte ihm den Drucker, den Notausgang und den Kollegen, der alles reparieren {{kann}}. = She showed him the printer, the emergency exit and the colleague who can repair everything.
+„Fragen Sie mich lieber dreimal, als einmal falsch zu {{raten}}“, sagte sie. = “Better to ask me three times than to guess wrong once,” she said.
+Das Du, fügte sie hinzu, werde hier angeboten und nicht {{vorausgesetzt}}. = First names, she added, were offered here and not taken for granted.
+==
+Das eigentliche Problem begann in der {{Kaffeeküche}}. = The real problem began in the office kitchen.
+Emre nahm eine blaue Tasse aus dem Schrank, weil sie ganz vorne {{stand}}. = Emre took a blue mug out of the cupboard because it stood right at the front.
+Das Gespräch am Tisch wurde plötzlich {{leise}}. = The conversation at the table suddenly became quiet.
+Niemand sagte etwas, aber alle sahen auf die {{Tasse}}. = Nobody said anything, but everybody looked at the mug.
+Sie gehörte Herrn Brandt, der im Frühjahr in Rente gegangen {{war}}. = It belonged to Mr Brandt, who had retired in the spring.
+Davon hatte in den elf Formularen kein Wort {{gestanden}}. = There had not been a word about that in the eleven forms.
+==
+Emre hätte die Tasse am liebsten sofort {{zurückgestellt}}. = Emre would have liked best to put the mug back at once.
+Stattdessen fragte er, was für ein Kollege Herr Brandt gewesen {{sei}}. = Instead he asked what kind of colleague Mr Brandt had been.
+Eine halbe Stunde lang erzählten alle {{durcheinander}}. = For half an hour everybody talked at once.
+Herr Brandt habe jeden Kunden am Husten {{erkannt}}, behauptete Frau Wessel. = Mr Brandt had recognised every customer by their cough, Ms Wessel claimed.
+==
+Am Nachmittag nahm Emre seinen ersten Anruf {{entgegen}}. = In the afternoon Emre took his first call.
+Er machte zwei Fehler, von denen der Kunde nur einen {{bemerkte}}. = He made two mistakes, of which the customer only noticed one.
+Kurz vor Feierabend stand eine grüne Tasse auf seinem {{Schreibtisch}}. = Shortly before the end of the working day a green mug stood on his desk.
+Auf dem Zettel daneben stand: „Regel Nummer zwölf: Jeder braucht eine {{eigene}}.“ = The note next to it said: “Rule number twelve: everybody needs one of their own.”
+X Urlaub, Schlüssel, Pause, Vertrag, Kantine, Uniform
+G der Betriebsausweis, -e=staff pass ; die Hausordnung, -en=house rules ; das Formular, -e=form ; die Teamleitung, -en=team leader(s) ; erfassen=to record ; der Kundendienst=customer service ; der Notausgang, ¨-e=emergency exit ; in Rente gehen=to retire ; voraussetzen=to take for granted ; einen Anruf entgegennehmen=to take a call
+Q Warum kam Emre nicht pünktlich an seinen Platz? | Er hatte verschlafen. ; Er stand nicht auf der Liste und hatte keinen Ausweis. ; Er war beim falschen Gebäude. ; Der Bus hatte Verspätung. | 2 | Den Ausweis sollte er erst drinnen bekommen.
+Q Was gilt, wenn man krank ist? | Man meldet sich vor neun Uhr bei der Teamleitung. ; Man schickt eine Nachricht an den Pförtner. ; Man ruft nach drei Tagen an. ; Man füllt ein Formular aus. | 1 | So steht es in der Hausordnung.
+Q Wie ist es in der Firma mit dem Du? | Alle duzen sich sofort. ; Das Du ist verboten. ; Nur die Leitung wird geduzt. ; Es wird angeboten und nicht vorausgesetzt. | 4 | Man wartet also, bis jemand das Du anbietet.
+Q Warum wurde es in der Kaffeeküche leise? | Emre hatte Kaffee verschüttet. ; Er hatte die Tasse eines früheren Kollegen genommen. ; Er hatte alle geduzt. ; Der Chef kam herein. | 2 | Die blaue Tasse gehörte Herrn Brandt.
+Q Wie löste Emre die Situation? | Er entschuldigte sich schriftlich. ; Er kaufte eine neue Tasse. ; Er fragte nach Herrn Brandt. ; Er ging hinaus. | 3 | Danach erzählten alle eine halbe Stunde lang.
+W Nennen Sie in 1–2 Sätzen drei Regeln aus der Hausordnung. | Besucher müssen angemeldet werden, und im Lager darf niemand rauchen. Wer krank ist, meldet sich vor neun Uhr bei der Teamleitung. | müssen angemeldet werden ; Lager ; Wer krank ist ; meldet sich ; Teamleitung
+W Welche ungeschriebene Regel gibt es an Ihrem Arbeitsplatz oder in Ihrem Kurs? 1–2 Sätze. | Bei uns räumt der Letzte die Spülmaschine ein, obwohl das nirgends steht. Neue Kollegen erfahren es meistens erst, wenn sich jemand ärgert. | Bei uns ; obwohl ; nirgends ; Neue Kollegen ; erst
+B 0 2 Der Pförtner / suchte / seinen Namen / auf einer Liste, / auf der / er / nicht / stand. | rel | Relativsatz mit Präposition | Der Name steht auf der Liste: Die Präposition „auf“ kommt vor das Relativpronomen.
+B 1 1 Eine Kollegin / las ihm / die Hausordnung / vor, / als / wäre sie / ein Gedicht. | kii | als + Konjunktiv II | Nach „als“ steht hier sofort das Verb. Gleich viel heißt: als ob sie ein Gedicht wäre.
+B 2 3 Das Du, / fügte sie / hinzu, / werde hier / angeboten / und nicht / vorausgesetzt. | ki | Indirekte Rede im Passiv | „werde angeboten“ ist Konjunktiv I von „wird angeboten“.
+B 3 4 Sie gehörte / Herrn Brandt, / der / im Frühjahr / in Rente / gegangen / war. | perf | Plusquamperfekt | Er war schon weg, bevor Emre kam. Deshalb: war gegangen.
+B 4 1 Stattdessen / fragte er, / was für ein Kollege / Herr Brandt / gewesen / sei. | neben | Indirekte Frage | Fragewort vorn, Verb am Ende: gewesen sei.
+B 5 1 Er machte / zwei Fehler, / von denen / der Kunde / nur einen / bemerkte. | rel | von denen | „von denen“ bezieht sich auf die zwei Fehler: einer von ihnen.
+C das Lager, -=warehouse, store=Lager ; der Hersteller, -=manufacturer=Hersteller ; die Mappe, -n=folder=Mappe ; der Pförtner, -=gatekeeper, porter=Pförtner ; streng=strict=strenges ; raten=to guess, also: to advise=raten ; stattdessen=instead=Stattdessen ; behaupten=to claim=behauptete
+T mail | E-Mail an alle Mitarbeiter | Betreff: Neuer Kollege im Kundendienst
+Liebe Kolleginnen und {{Kollegen;Kollege;Kollegin}},
+seit gestern {{verstärkt;verstärken;verstärkte}} Emre Aydin unser Team im Kundendienst.
+Er wird in den ersten vier Wochen von Frau Wessel {{eingearbeitet;einarbeiten;eingearbeiten}}.
+Bitte {{denken;merken;erinnern}} Sie daran, dass er noch keinen Zugang zu allen Programmen hat.
+Bei technischen Fragen wendet er sich {{an;auf;zu}} Herrn Yilmaz.
+Sein Platz ist im zweiten Stock, {{gegenüber;gegen;entgegen}} dem Besprechungsraum.
+Wir freuen uns {{auf;für;an}} die Zusammenarbeit!
+Viele Grüße
+Sabine Ott, Personalabteilung

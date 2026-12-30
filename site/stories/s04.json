@@ -1,0 +1,2192 @@
+{
+ "id": "s04",
+ "title": "Der Hund von nebenan",
+ "level": "B1",
+ "theme": "Wohnen & Nachbarschaft",
+ "blurb": "Ein bellender Hund bringt ein Haus gegen sich auf – bis jemand endlich fragt, warum er bellt.",
+ "paragraphs": [
+  {
+   "de": [
+    "Seit April wohnt im zweiten Stock ein Hund, der jeden Vormittag laut {{bellt}}.",
+    "Die Bewohner im Haus waren zuerst nur leicht {{genervt}}.",
+    "Nach einem Monat schrieb jemand einen bösen {{Zettel}} an die Tür.",
+    "Zwei Familien sprachen sogar von einer {{Beschwerde}} beim Vermieter.",
+    "Niemand aber klopfte einfach an und {{fragte}} nach."
+   ],
+   "enS": [
+    "Since April a dog has been living on the second floor that barks loudly every morning.",
+    "At first the residents in the building were only slightly annoyed.",
+    "After a month somebody wrote an angry note on the door.",
+    "Two families even talked about a complaint to the landlord.",
+    "But nobody simply knocked and asked."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "12": 1
+    },
+    {
+     "4": 2,
+     "8": 3
+    },
+    {
+     "3": 4
+    },
+    {
+     "2": 5
+    },
+    {
+     "2": 6,
+     "4": 7,
+     "6": 8,
+     "7": 9
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     -13
+    ],
+    [
+     13,
+     -15,
+     3,
+     15,
+     16,
+     17,
+     18,
+     19,
+     -21
+    ],
+    [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     -29,
+     29,
+     30,
+     31
+    ],
+    [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     -39,
+     39,
+     -41
+    ],
+    [
+     41,
+     42,
+     43,
+     44,
+     43,
+     45,
+     46,
+     46
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Besonders gestört fühlte sich eine Familie im ersten {{Stock}}.",
+    "Der Vater arbeitete von zu Hause und hatte oft {{Videokonferenzen}}.",
+    "Auch ein Baby im Haus wurde vom Bellen regelmäßig {{geweckt}}.",
+    "Auf dem Zettel an der Tür stand nur ein Satz: „Bitte etwas {{Rücksicht}}!“",
+    "Eine Unterschrift fehlte, und niemand sprach das Thema offen {{an}}."
+   ],
+   "enS": [
+    "A family on the first floor felt particularly disturbed.",
+    "The father worked from home and often had video conferences.",
+    "A baby in the building, too, was regularly woken by the barking.",
+    "On the note on the door there was only one sentence: \"A little consideration, please!\"",
+    "A signature was missing, and nobody raised the subject openly."
+   ],
+   "f": [
+    {
+     "1": 10,
+     "2": 11
+    },
+    {
+     "2": 12,
+     "7": 13
+    },
+    {
+     "5": 14,
+     "9": 15
+    },
+    {
+     "6": 16
+    },
+    {
+     "2": 17,
+     "5": 18,
+     "9": 19
+    }
+   ],
+   "w": [
+    [
+     47,
+     48,
+     49,
+     49,
+     50,
+     33,
+     3,
+     51,
+     5
+    ],
+    [
+     52,
+     53,
+     54,
+     36,
+     55,
+     55,
+     45,
+     56,
+     57,
+     58
+    ],
+    [
+     59,
+     6,
+     60,
+     3,
+     15,
+     61,
+     62,
+     63,
+     64,
+     65
+    ],
+    [
+     66,
+     67,
+     28,
+     29,
+     68,
+     31,
+     69,
+     18,
+     6,
+     70,
+     71,
+     72,
+     -74
+    ],
+    [
+     50,
+     74,
+     75,
+     45,
+     41,
+     76,
+     77,
+     78,
+     79,
+     76
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Juni klingelte Herr Vogel, ein Rentner aus dem {{Erdgeschoss}}.",
+    "Er brachte einen Kuchen mit und sagte, er wolle die neue Nachbarin {{kennenlernen}}.",
+    "Die Frau hieß Aylin und arbeitete als {{Krankenschwester}} im Nachtdienst.",
+    "Sie erzählte, dass ihr Hund allein sei, wenn sie {{schlafe}}.",
+    "Deshalb belle er fast jeden {{Vormittag}}."
+   ],
+   "enS": [
+    "In June Mr Vogel, a pensioner from the ground floor, rang the bell.",
+    "He brought a cake and said he wanted to get to know the new neighbour.",
+    "The woman was called Aylin and worked as a nurse on night shifts.",
+    "She told him that her dog was alone while she slept.",
+    "That was why he barked almost every morning."
+   ],
+   "f": [
+    {
+     "2": 20
+    },
+    {
+     "1": 21,
+     "4": 22,
+     "6": 23,
+     "8": 24,
+     "12": 25
+    },
+    {
+     "2": 26,
+     "5": 12
+    },
+    {
+     "1": 27,
+     "6": 28,
+     "9": 29
+    },
+    {
+     "1": 30
+    }
+   ],
+   "w": [
+    [
+     3,
+     80,
+     81,
+     82,
+     83,
+     6,
+     -85,
+     85,
+     67,
+     86
+    ],
+    [
+     87,
+     88,
+     26,
+     89,
+     88,
+     45,
+     90,
+     87,
+     91,
+     30,
+     92,
+     93,
+     94
+    ],
+    [
+     30,
+     95,
+     96,
+     97,
+     45,
+     54,
+     98,
+     99,
+     3,
+     -101
+    ],
+    [
+     101,
+     102,
+     103,
+     104,
+     7,
+     105,
+     106,
+     107,
+     101,
+     108
+    ],
+    [
+     109,
+     12,
+     87,
+     110,
+     9,
+     10
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Herr Vogel überlegte kurz und machte dann einen praktischen {{Vorschlag}}.",
+    "Er sei morgens sowieso wach und könne den Hund zweimal die Woche {{ausführen}}.",
+    "Aylin war überrascht und wollte zuerst nichts {{annehmen}}.",
+    "Doch er meinte, ein Spaziergang tue auch seinem eigenen {{Rücken}} gut.",
+    "So begannen die gemeinsamen {{Runden}} durch den Park."
+   ],
+   "enS": [
+    "Mr Vogel thought for a moment and then made a practical suggestion.",
+    "He was awake in the morning anyway and could take the dog out twice a week.",
+    "Aylin was surprised and at first did not want to accept anything.",
+    "But he said a walk would also do his own back good.",
+    "And so the shared rounds through the park began."
+   ],
+   "f": [
+    {
+     "2": 31,
+     "5": 32
+    },
+    {
+     "1": 28,
+     "6": 33,
+     "12": 34
+    },
+    {
+     "1": 35,
+     "2": 36,
+     "4": 37,
+     "7": 38
+    },
+    {
+     "2": 39,
+     "5": 40,
+     "10": 41
+    },
+    {
+     "1": 42
+    }
+   ],
+   "w": [
+    [
+     82,
+     83,
+     111,
+     112,
+     45,
+     113,
+     114,
+     26,
+     115,
+     -117
+    ],
+    [
+     87,
+     106,
+     117,
+     -119,
+     119,
+     45,
+     120,
+     121,
+     7,
+     122,
+     123,
+     124,
+     -126
+    ],
+    [
+     97,
+     126,
+     127,
+     45,
+     128,
+     17,
+     129,
+     130
+    ],
+    [
+     131,
+     87,
+     132,
+     6,
+     133,
+     134,
+     59,
+     135,
+     136,
+     137,
+     134
+    ],
+    [
+     138,
+     139,
+     13,
+     140,
+     141,
+     142,
+     121,
+     143
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die ersten Spaziergänge waren nicht {{einfach}}.",
+    "Der Hund zog stark an der Leine und wollte in jede {{Richtung}}.",
+    "Herr Vogel lernte drei kurze Kommandos und übte sie jeden {{Morgen}}.",
+    "Nach zwei Wochen blieb der Hund an der Kreuzung von selbst {{stehen}}.",
+    "Im Park trafen sie andere Hundebesitzer, die Herr Vogel vorher nie {{gegrüßt}} hatte."
+   ],
+   "enS": [
+    "The first walks were not easy.",
+    "The dog pulled hard on the lead and wanted to go in every direction.",
+    "Mr Vogel learned three short commands and practised them every morning.",
+    "After two weeks the dog stopped by itself at the crossing.",
+    "In the park they met other dog owners whom Mr Vogel had never greeted before."
+   ],
+   "f": [
+    {
+     "3": 2
+    },
+    {
+     "2": 43,
+     "8": 44
+    },
+    {
+     "2": 45,
+     "7": 46
+    },
+    {
+     "3": 47,
+     "11": 48
+    },
+    {
+     "2": 49,
+     "11": 50,
+     "12": 51
+    }
+   ],
+   "w": [
+    [
+     13,
+     51,
+     133,
+     16,
+     144,
+     44
+    ],
+    [
+     52,
+     7,
+     145,
+     146,
+     29,
+     68,
+     -148,
+     45,
+     128,
+     148,
+     149,
+     150
+    ],
+    [
+     82,
+     83,
+     151,
+     152,
+     153,
+     154,
+     45,
+     155,
+     156,
+     9,
+     157
+    ],
+    [
+     21,
+     32,
+     124,
+     158,
+     52,
+     7,
+     29,
+     68,
+     -160,
+     160,
+     160,
+     158
+    ],
+    [
+     3,
+     143,
+     161,
+     162,
+     163,
+     164,
+     165,
+     82,
+     83,
+     166,
+     167,
+     -169,
+     169
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach drei Wochen bellte der Hund deutlich {{seltener}}.",
+    "Die Nachbarn merkten den Unterschied, ohne dass jemand etwas {{sagen}} musste.",
+    "Im Herbst hing im Flur eine Liste für weitere freiwillige {{Helfer}}.",
+    "Vier Leute trugen sich {{ein}}, darunter eine Familie, die vorher Beschwerde führen wollte.",
+    "Manchmal, sagt Herr Vogel, ist die Lösung nur ein Gespräch {{entfernt}}."
+   ],
+   "enS": [
+    "After three weeks the dog barked noticeably less often.",
+    "The neighbours noticed the difference without anyone having to say anything.",
+    "In autumn a list for further volunteer helpers hung in the hallway.",
+    "Four people signed up, among them a family that had previously wanted to make a complaint.",
+    "Sometimes, Mr Vogel says, the solution is only one conversation away."
+   ],
+   "f": [
+    {
+     "3": 52
+    },
+    {
+     "2": 53,
+     "9": 54,
+     "10": 55
+    },
+    {
+     "2": 56
+    },
+    {
+     "2": 57,
+     "4": 58,
+     "11": 59,
+     "12": 60
+    },
+    {
+     "1": 61,
+     "4": 62
+    }
+   ],
+   "w": [
+    [
+     21,
+     152,
+     124,
+     12,
+     52,
+     7,
+     170,
+     171
+    ],
+    [
+     13,
+     172,
+     173,
+     121,
+     174,
+     175,
+     175,
+     25,
+     176,
+     90,
+     177
+    ],
+    [
+     3,
+     178,
+     179,
+     3,
+     -181,
+     50,
+     181,
+     182,
+     183,
+     -185,
+     185
+    ],
+    [
+     186,
+     187,
+     -189,
+     188,
+     188,
+     189,
+     50,
+     33,
+     190,
+     166,
+     191,
+     191,
+     128
+    ],
+    [
+     192,
+     90,
+     82,
+     83,
+     193,
+     30,
+     194,
+     18,
+     6,
+     195,
+     196
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Katze",
+  "Miete",
+  "laut",
+  "Polizei",
+  "Garten",
+  "Brief"
+ ],
+ "glossary": [
+  [
+   "bellen",
+   "to bark"
+  ],
+  [
+   "der Bewohner, -",
+   "resident"
+  ],
+  [
+   "die Beschwerde, -n",
+   "complaint"
+  ],
+  [
+   "der Vermieter, -",
+   "landlord"
+  ],
+  [
+   "der Vorschlag, ¨-e",
+   "suggestion"
+  ],
+  [
+   "den Hund ausführen",
+   "to walk the dog"
+  ],
+  [
+   "annehmen",
+   "to accept"
+  ],
+  [
+   "freiwillig",
+   "voluntary"
+  ],
+  [
+   "genervt sein",
+   "to be annoyed"
+  ],
+  [
+   "selten",
+   "rarely, seldom"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum bellte der Hund jeden Vormittag?",
+   "o": [
+    "Er war allein, weil Aylin nach dem Nachtdienst schlief.",
+    "Er hatte Hunger, weil Aylin ihn morgens nicht fütterte.",
+    "Er hörte im Flur die Kinder der Nachbarn.",
+    "Er war krank und musste oft zum Tierarzt."
+   ],
+   "a": 0,
+   "e": "Aylin arbeitete nachts und schlief vormittags; der Hund war allein."
+  },
+  {
+   "q": "Wie reagierten die Nachbarn zuerst?",
+   "o": [
+    "Sie klopften freundlich an und fragten nach dem Problem.",
+    "Sie riefen sofort die Polizei und den Vermieter an.",
+    "Sie schrieben einen bösen Zettel und dachten an eine Beschwerde.",
+    "Sie brachten einen Kuchen und stellten sich vor."
+   ],
+   "a": 2,
+   "e": "Niemand fragte nach – man schrieb nur einen Zettel."
+  },
+  {
+   "q": "Was schlug Herr Vogel vor?",
+   "o": [
+    "Eine Versammlung mit allen Bewohnern im Haus.",
+    "Zweimal pro Woche mit dem Hund spazieren zu gehen.",
+    "Den Hund zu einer anderen Familie zu geben.",
+    "Den Hund nachts zur Arbeit mitzunehmen."
+   ],
+   "a": 1,
+   "e": "Er war morgens wach und bot Spaziergänge an."
+  },
+  {
+   "q": "Warum wollte er den Hund ausführen?",
+   "o": [
+    "Er brauchte dringend etwas Geld.",
+    "Er wollte selbst einen Hund kaufen.",
+    "Der Vermieter hatte es verlangt.",
+    "Es tat auch seinem Rücken gut."
+   ],
+   "a": 3,
+   "e": "Er sagte, ein Spaziergang tue auch seinem eigenen Rücken gut."
+  },
+  {
+   "q": "Was ist die Hauptaussage des Textes?",
+   "o": [
+    "Eine schriftliche Beschwerde wirkt am schnellsten.",
+    "Hunde gehören nicht in ein Haus mit Babys.",
+    "Rentner haben zu viel Zeit für andere Leute.",
+    "Ein Gespräch löst oft mehr als eine Beschwerde."
+   ],
+   "a": 3,
+   "e": "„Manchmal ist die Lösung nur ein Gespräch entfernt.“"
+  }
+ ],
+ "writing": [
+  {
+   "q": "Beschreiben Sie in 1–2 Sätzen, wie das Problem gelöst wurde.",
+   "model": "Herr Vogel hat mit der Nachbarin gesprochen und angeboten, den Hund zweimal pro Woche auszuführen. Danach bellte der Hund deutlich seltener.",
+   "kw": [
+    "gesprochen",
+    "angeboten",
+    "auszuführen",
+    "danach",
+    "seltener"
+   ]
+  },
+  {
+   "q": "Wie würden Sie reagieren, wenn ein Nachbar zu laut ist? 1–2 Sätze.",
+   "model": "Ich würde zuerst freundlich klingeln und das Problem ruhig ansprechen. Erst wenn sich nichts ändert, würde ich mit dem Vermieter sprechen.",
+   "kw": [
+    "würde",
+    "freundlich",
+    "ansprechen",
+    "erst wenn",
+    "Vermieter"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Seit April“ und nicht das Subjekt. Das Verb „wohnt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Seit April” stands first, not the subject. The verb “wohnt” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „der“",
+     "d": "„der“ gehört zu „ein Hund“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “der”",
+      "“der” refers to “ein Hund”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Seit April",
+    "wohnt",
+    "im zweiten Stock",
+    "ein Hund,",
+    "der jeden Vormittag",
+    "laut bellt."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wurde“ und „geweckt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wurde” and “geweckt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Auch ein Baby",
+    "im Haus",
+    "wurde",
+    "vom Bellen",
+    "regelmäßig",
+    "geweckt."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „sei“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “sei”."
+     ]
+    },
+    {
+     "t": "Indirekte Rede: „sei“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “sei”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie erzählte,",
+    "dass ihr Hund",
+    "allein sei,",
+    "wenn sie",
+    "schlafe."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „sei“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “sei”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „könne“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „könne“ und „ausführen“.",
+     "en": [
+      "Sentence frame with “könne”",
+      "The modal verb is in second position, the infinitive right at the end: “könne” and “ausführen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er sei",
+    "morgens",
+    "sowieso wach",
+    "und könne",
+    "den Hund",
+    "zweimal die Woche",
+    "ausführen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „andere Hundebesitzer“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “andere Hundebesitzer”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „gegrüßt“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “gegrüßt”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Im Park",
+    "trafen sie",
+    "andere Hundebesitzer,",
+    "die Herr Vogel",
+    "vorher nie",
+    "gegrüßt hatte."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb mit „sich“: sich eintragen",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich eintragen",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „eine Familie“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “eine Familie”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Vier Leute",
+    "trugen sich ein,",
+    "darunter",
+    "eine Familie,",
+    "die vorher",
+    "Beschwerde führen",
+    "wollte."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "darunter",
+   "underneath it · here: among them",
+   "darunter"
+  ],
+  [
+   "entfernen",
+   "to remove · entfernt sein: to be away, be distant",
+   "entfernt"
+  ],
+  [
+   "sowieso",
+   "anyway, in any case",
+   "sowieso"
+  ],
+  [
+   "klopfen",
+   "to knock, tap · of the heart: to beat",
+   "klopfte"
+  ]
+ ],
+ "words": [
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "der April",
+   "April"
+  ],
+  [
+   "wohnen",
+   "to live (in a place)"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Stock, Stockwerke",
+   "floor, storey"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Hund, -e",
+   "dog"
+  ],
+  [
+   "der",
+   "which, that · relative pronoun"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Vormittag, -e",
+   "morning (before noon)"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "bellen",
+   "to bark"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Bewohner, -",
+   "resident"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "leicht",
+   "slightly; easy"
+  ],
+  [
+   "genervt",
+   "annoyed"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "böse",
+   "angry, nasty"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Familie, -n",
+   "family"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Beschwerde, -n",
+   "complaint"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "der Vermieter, -",
+   "landlord"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "anklopfen",
+   "to knock · klopfte … an"
+  ],
+  [
+   "einfach",
+   "simple, simply"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "nachfragen",
+   "to ask, to enquire · fragte nach"
+  ],
+  [
+   "besonders",
+   "especially"
+  ],
+  [
+   "gestört",
+   "disturbed · participle of stören"
+  ],
+  [
+   "sich fühlen",
+   "to feel"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Vater, ¨-",
+   "father"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "zu Hause",
+   "at home"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "die Videokonferenz, -en",
+   "video conference"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "das Baby, -s",
+   "baby"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "das Bellen",
+   "barking"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "wecken",
+   "to wake (somebody)"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "stehen",
+   "to be written (on something)"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "bitte",
+   "please"
+  ],
+  [
+   "etwas",
+   "a bit of, some"
+  ],
+  [
+   "die Rücksicht",
+   "consideration"
+  ],
+  [
+   "die Unterschrift, -en",
+   "signature"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "ansprechen",
+   "to bring up (a topic) · sprach … an"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Thema, die Themen",
+   "topic"
+  ],
+  [
+   "offen",
+   "open, openly"
+  ],
+  [
+   "der Juni",
+   "June"
+  ],
+  [
+   "klingeln",
+   "to ring the bell"
+  ],
+  [
+   "der Herr, -en",
+   "Mr; gentleman"
+  ],
+  [
+   "Vogel",
+   "a surname (the word means: bird)"
+  ],
+  [
+   "der Rentner, -",
+   "pensioner, retired man"
+  ],
+  [
+   "aus",
+   "from"
+  ],
+  [
+   "das Erdgeschoss, -e",
+   "ground floor"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "mitbringen",
+   "to bring along · brachte … mit"
+  ],
+  [
+   "der Kuchen, -",
+   "cake"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "wollen",
+   "wanted to · reported speech"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "die Nachbarin, -nen",
+   "neighbour (f.)"
+  ],
+  [
+   "kennenlernen",
+   "to get to know"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "heißen",
+   "to be called"
+  ],
+  [
+   "Aylin",
+   "a first name"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "die Krankenschwester, -n",
+   "nurse"
+  ],
+  [
+   "der Nachtdienst, -e",
+   "night duty"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "schlafen",
+   "to sleep"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "überlegen",
+   "to think about, to consider"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "praktisch",
+   "practical"
+  ],
+  [
+   "der Vorschlag, ¨-e",
+   "suggestion"
+  ],
+  [
+   "morgens",
+   "in the morning"
+  ],
+  [
+   "sowieso",
+   "anyway"
+  ],
+  [
+   "wach",
+   "awake"
+  ],
+  [
+   "können",
+   "could, was able to · reported speech"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "zweimal",
+   "twice"
+  ],
+  [
+   "die Woche",
+   "per week"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "ausführen",
+   "to take (a dog) for a walk"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "überrascht",
+   "surprised"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "annehmen",
+   "to accept"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "meinen",
+   "to mean, to say, to think"
+  ],
+  [
+   "der Spaziergang, ¨-e",
+   "walk"
+  ],
+  [
+   "jemandem guttun",
+   "to do somebody good · tut … gut"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "der Rücken, -",
+   "back"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "gemeinsam",
+   "shared, joint"
+  ],
+  [
+   "die Runde, -n",
+   "round, lap"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "der Park, -s",
+   "park"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "ziehen",
+   "to pull"
+  ],
+  [
+   "stark",
+   "strong, hard"
+  ],
+  [
+   "die Leine, -n",
+   "lead, leash"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Richtung, -en",
+   "direction"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "kurz",
+   "short"
+  ],
+  [
+   "das Kommando, -s",
+   "command"
+  ],
+  [
+   "üben",
+   "to practise"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "stehen bleiben",
+   "to stop · blieb … stehen"
+  ],
+  [
+   "die Kreuzung, -en",
+   "crossroads, junction"
+  ],
+  [
+   "von selbst",
+   "by itself, on its own"
+  ],
+  [
+   "treffen",
+   "to meet"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "der Hundebesitzer, -",
+   "dog owner"
+  ],
+  [
+   "die",
+   "whom, that · relative pronoun"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "grüßen",
+   "to greet, to say hello to"
+  ],
+  [
+   "haben",
+   "had (greeted) · helper verb"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "selten",
+   "rarely · seltener: less often"
+  ],
+  [
+   "der Nachbar, -n",
+   "neighbour"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "der Unterschied, -e",
+   "difference"
+  ],
+  [
+   "ohne dass",
+   "without (somebody doing something)"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "der Herbst, -e",
+   "autumn"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "der Flur, -e",
+   "hallway"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "weitere",
+   "further, more"
+  ],
+  [
+   "freiwillig",
+   "voluntary"
+  ],
+  [
+   "der Helfer, -",
+   "helper"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "sich eintragen",
+   "to sign up, to put one's name down · trugen sich ein"
+  ],
+  [
+   "darunter",
+   "among them"
+  ],
+  [
+   "die",
+   "who, that · relative pronoun"
+  ],
+  [
+   "Beschwerde führen",
+   "to make a complaint"
+  ],
+  [
+   "manchmal",
+   "sometimes"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Lösung, -en",
+   "solution"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "entfernt",
+   "away, at a distance"
+  ]
+ ],
+ "forms": [
+  [
+   "wohnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bellen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "nerven",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sprechen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "anklopfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anklopfen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "nachfragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachfragen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "stören",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "fühlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "geweckt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was woken"
+   ]
+  ],
+  [
+   "wecken",
+   "Partizip II",
+   "past participle",
+   [
+    "geweckt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was woken"
+   ]
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fehlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansprechen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansprechen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "klingeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitbringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitbringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "kennenlernen wolle",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to get to know"
+   ]
+  ],
+  [
+   "kennenlernen",
+   "Infinitiv",
+   "base form",
+   [
+    "kennenlernen wolle",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to get to know"
+   ]
+  ],
+  [
+   "heißen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "schlafen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "bellen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "überlegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "ausführen könne",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could take for a walk"
+   ]
+  ],
+  [
+   "ausführen",
+   "Infinitiv",
+   "base form",
+   [
+    "ausführen könne",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could take for a walk"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überraschen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "annehmen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to accept"
+   ]
+  ],
+  [
+   "annehmen",
+   "Infinitiv",
+   "base form",
+   [
+    "annehmen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to accept"
+   ]
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "guttun",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "guttun",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "ziehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lernen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "üben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "treffen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "grüßen",
+   "Partizip II",
+   "past participle",
+   [
+    "gegrüßt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had greeted"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "gegrüßt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had greeted"
+   ]
+  ],
+  [
+   "bellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "merken",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   [
+    "sagen musste",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to say"
+   ]
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   [
+    "sagen musste",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to say"
+   ]
+  ],
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "eintragen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "eintragen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "führen",
+   "Infinitiv",
+   "base form",
+   [
+    "führen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to make (a complaint)"
+   ]
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "führen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to make (a complaint)"
+   ]
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

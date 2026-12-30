@@ -1,0 +1,2315 @@
+{
+ "id": "w11",
+ "title": "Das Jahresgespräch",
+ "level": "C1",
+ "theme": "Beruf & Führung",
+ "blurb": "Beide haben sich vorbereitet, nur leider auf zwei verschiedene Gespräche.",
+ "paragraphs": [
+  {
+   "de": [
+    "Einmal im Jahr bekam jeder bei Lindner Medizintechnik eine Stunde ungeteilte {{Aufmerksamkeit}}.",
+    "So stand es {{jedenfalls}} im Leitfaden der Personalabteilung.",
+    "Tobias Renner hatte für das Gespräch mit Amara Okafor zwei Seiten {{vorbereitet}}.",
+    "Auf der ersten standen ihre Erfolge, auf der zweiten ein einziger {{Kritikpunkt}}.",
+    "Dass sie ebenfalls zwei Seiten in der Tasche hatte, {{ahnte}} er nicht."
+   ],
+   "enS": [
+    "Once a year everybody at Lindner Medizintechnik got one hour of undivided attention.",
+    "At least that is what it said in the human resources guide.",
+    "Tobias Renner had prepared two pages for the meeting with Amara Okafor.",
+    "The first listed her successes, the second a single point of criticism.",
+    "He had no idea that she had two pages in her bag as well."
+   ],
+   "f": [
+    {
+     "3": 0
+    },
+    {
+     "1": 1
+    },
+    {
+     "2": 2,
+     "11": 3
+    },
+    {
+     "3": 4
+    },
+    {
+     "8": 5,
+     "9": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     -11,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     1,
+     -17,
+     17,
+     18
+    ],
+    [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    [
+     31,
+     32,
+     33,
+     13,
+     34,
+     35,
+     31,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    [
+     41,
+     42,
+     43,
+     28,
+     29,
+     44,
+     17,
+     45,
+     21,
+     -47,
+     47,
+     48
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Fangen wir doch mit dem Positiven {{an}}“, sagte er und lobte ihr letztes Projekt.",
+    "Amara bedankte sich, ohne dabei besonders erfreut zu {{wirken}}.",
+    "Dann räusperte er sich und kam auf die {{Besprechungen}} zu sprechen.",
+    "Sie sei fachlich hervorragend, sage dort aber fast {{nie}} etwas.",
+    "Von einer künftigen Teamleiterin erwarte man eben mehr {{Präsenz}}."
+   ],
+   "enS": [
+    "“Let’s start with the positive,” he said and praised her last project.",
+    "Amara thanked him without looking particularly pleased.",
+    "Then he cleared his throat and turned to the subject of meetings.",
+    "She was excellent at her job, he said, but hardly ever said anything there.",
+    "After all, more presence was expected of a future team leader."
+   ],
+   "f": [
+    {
+     "0": 7,
+     "6": 8,
+     "7": 9,
+     "10": 10
+    },
+    {
+     "1": 11,
+     "8": 12
+    },
+    {
+     "1": 13,
+     "5": 14,
+     "10": 15
+    },
+    {
+     "1": 16,
+     "4": 17
+    },
+    {
+     "4": 18
+    }
+   ],
+   "w": [
+    [
+     49,
+     50,
+     51,
+     25,
+     52,
+     53,
+     49,
+     54,
+     47,
+     55,
+     56,
+     57,
+     58,
+     59
+    ],
+    [
+     26,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67
+    ],
+    [
+     68,
+     -70,
+     47,
+     61,
+     55,
+     -71,
+     70,
+     71,
+     72,
+     66,
+     70
+    ],
+    [
+     42,
+     73,
+     74,
+     75,
+     54,
+     76,
+     77,
+     78,
+     79,
+     80
+    ],
+    [
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     -90
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Amara legte ihre beiden Blätter auf den Tisch und strich sie {{glatt}}.",
+    "„Ich habe mitgezählt“, sagte sie, „in elf Sitzungen bin ich neunzehnmal unterbrochen {{worden}}.“",
+    "Dreimal habe ein Kollege ihre Idee wiederholt und dafür {{Lob}} bekommen.",
+    "Einmal davon habe das Lob von ihm {{gestammt}}.",
+    "Renner öffnete den Mund und schloss ihn {{wieder}}."
+   ],
+   "enS": [
+    "Amara put her two sheets on the table and smoothed them out.",
+    "“I have been counting,” she said, “in eleven meetings I was interrupted nineteen times.”",
+    "Three times a colleague had repeated her idea and been praised for it.",
+    "On one of those occasions the praise had come from him.",
+    "Renner opened his mouth and closed it again."
+   ],
+   "f": [
+    {
+     "1": 19,
+     "9": 20
+    },
+    {
+     "1": 21,
+     "2": 22,
+     "3": 9,
+     "8": 23,
+     "11": 24,
+     "12": 25
+    },
+    {
+     "1": 26,
+     "6": 27,
+     "10": 28
+    },
+    {
+     "2": 29,
+     "7": 30
+    },
+    {
+     "1": 31,
+     "5": 32
+    }
+   ],
+   "w": [
+    [
+     26,
+     90,
+     34,
+     91,
+     92,
+     31,
+     93,
+     94,
+     55,
+     -96,
+     96,
+     95
+    ],
+    [
+     97,
+     98,
+     99,
+     54,
+     42,
+     44,
+     100,
+     101,
+     102,
+     97,
+     103,
+     104,
+     105
+    ],
+    [
+     106,
+     98,
+     38,
+     107,
+     34,
+     108,
+     109,
+     55,
+     110,
+     111,
+     112
+    ],
+    [
+     0,
+     113,
+     98,
+     23,
+     111,
+     -115,
+     115,
+     114
+    ],
+    [
+     20,
+     116,
+     93,
+     117,
+     55,
+     118,
+     119,
+     120
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Leitfaden stand, man solle Kritik nicht sofort {{zurückweisen}}.",
+    "Für den Fall, dass sie berechtigt war, stand dort {{nichts}}.",
+    "„Das ist mir nicht {{aufgefallen}}“, sagte er, und es klang selbst in seinen Ohren dünn.",
+    "„Eben“, sagte sie, „und deshalb wollte ich es Ihnen {{sagen}}.“"
+   ],
+   "enS": [
+    "The guide said that you should not reject criticism immediately.",
+    "It said nothing about what to do if it was justified.",
+    "“I did not notice that,” he said, and it sounded thin even to his own ears.",
+    "“Exactly,” she said, “and that is why I wanted to tell you.”"
+   ],
+   "f": [
+    {
+     "2": 1,
+     "4": 33,
+     "8": 34
+    },
+    {
+     "6": 35,
+     "7": 1
+    },
+    {
+     "1": 36,
+     "4": 37,
+     "5": 9,
+     "9": 38
+    },
+    {
+     "1": 9,
+     "5": 39,
+     "9": 40
+    }
+   ],
+   "w": [
+    [
+     1,
+     16,
+     13,
+     86,
+     121,
+     122,
+     48,
+     123,
+     -125
+    ],
+    [
+     125,
+     93,
+     125,
+     125,
+     42,
+     -127,
+     127,
+     13,
+     76,
+     128
+    ],
+    [
+     23,
+     129,
+     130,
+     48,
+     131,
+     54,
+     47,
+     55,
+     14,
+     132,
+     133,
+     44,
+     134,
+     135,
+     136
+    ],
+    [
+     137,
+     54,
+     42,
+     55,
+     138,
+     139,
+     97,
+     14,
+     140,
+     54
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Danach redeten sie anders miteinander, langsamer und ohne {{Zettel}}.",
+    "Er gab zu, das Thema aus Bequemlichkeit übersehen zu {{haben}}.",
+    "Sie räumte ein, irgendwann aufgehört zu haben, sich zu {{melden}}.",
+    "Vereinbart wurden schließlich drei Dinge, und nur eines davon betraf {{Amara}}.",
+    "Künftig leitet jede Woche jemand anderes die Sitzung und achtet auf die {{Redezeit}}."
+   ],
+   "enS": [
+    "After that they talked to each other differently, more slowly and without notes.",
+    "He admitted having overlooked the issue because it was convenient.",
+    "She conceded that at some point she had stopped putting up her hand.",
+    "In the end three things were agreed, and only one of them concerned Amara.",
+    "From now on somebody different chairs the meeting every week and watches the speaking time."
+   ],
+   "f": [
+    {
+     "1": 41
+    },
+    {
+     "1": 42,
+     "2": 43,
+     "7": 44,
+     "9": 45
+    },
+    {
+     "1": 46,
+     "2": 47,
+     "4": 48,
+     "6": 49,
+     "9": 50
+    },
+    {
+     "0": 51,
+     "1": 52,
+     "9": 53
+    },
+    {
+     "1": 54,
+     "9": 55
+    }
+   ],
+   "w": [
+    [
+     141,
+     142,
+     42,
+     143,
+     144,
+     145,
+     55,
+     62,
+     146
+    ],
+    [
+     47,
+     147,
+     147,
+     23,
+     148,
+     149,
+     -151,
+     151,
+     66,
+     98
+    ],
+    [
+     42,
+     152,
+     152,
+     153,
+     154,
+     66,
+     98,
+     61,
+     66,
+     155
+    ],
+    [
+     156,
+     157,
+     158,
+     159,
+     160,
+     55,
+     161,
+     162,
+     113,
+     163,
+     26
+    ],
+    [
+     164,
+     165,
+     166,
+     167,
+     168,
+     168,
+     169,
+     170,
+     55,
+     171,
+     171,
+     169,
+     172
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ins Formular schrieb Renner unter „Entwicklungsziele“ zuerst seinen eigenen {{Namen}}.",
+    "Die Personalabteilung hielt das für einen {{Irrtum}} und rief zurück.",
+    "„Nein, nein“, sagte er, „das hat schon seine {{Richtigkeit}}.“",
+    "In der nächsten Besprechung wurde Amara nur einmal {{unterbrochen}}, und zwar von ihm.",
+    "Er merkte es {{selbst}}, brach mitten im Satz ab und wurde rot."
+   ],
+   "enS": [
+    "On the form, under “development goals”, Renner first wrote his own name.",
+    "Human resources thought this was a mistake and called back.",
+    "“No, no,” he said, “that is quite correct.”",
+    "In the next meeting Amara was interrupted only once, and that was by him.",
+    "He noticed it himself, broke off in the middle of the sentence and turned red."
+   ],
+   "f": [
+    {
+     "2": 56
+    },
+    {
+     "2": 57,
+     "8": 58,
+     "9": 59
+    },
+    {
+     "2": 9,
+     "5": 60
+    },
+    {
+     "4": 61,
+     "8": 62
+    },
+    {
+     "1": 63,
+     "4": 64,
+     "8": 65,
+     "10": 66
+    }
+   ],
+   "w": [
+    [
+     173,
+     174,
+     175,
+     20,
+     176,
+     177,
+     178,
+     134,
+     179,
+     180
+    ],
+    [
+     169,
+     18,
+     181,
+     23,
+     181,
+     182,
+     183,
+     55,
+     184,
+     184
+    ],
+    [
+     185,
+     185,
+     54,
+     47,
+     23,
+     -187,
+     187,
+     186,
+     186
+    ],
+    [
+     44,
+     17,
+     188,
+     72,
+     189,
+     26,
+     161,
+     0,
+     104,
+     190,
+     190,
+     191,
+     115
+    ],
+    [
+     47,
+     192,
+     14,
+     133,
+     193,
+     194,
+     194,
+     195,
+     193,
+     55,
+     189,
+     196
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Beförderung",
+  "Gehalt",
+  "Protokoll",
+  "Team",
+  "Ziel",
+  "Vertrauen"
+ ],
+ "glossary": [
+  [
+   "der Leitfaden, ¨-",
+   "guide"
+  ],
+  [
+   "die Personalabteilung, -en",
+   "human resources department"
+  ],
+  [
+   "die Präsenz",
+   "presence"
+  ],
+  [
+   "hervorragend",
+   "excellent"
+  ],
+  [
+   "unterbrechen",
+   "to interrupt"
+  ],
+  [
+   "einräumen",
+   "to concede, to admit"
+  ],
+  [
+   "berechtigt",
+   "justified"
+  ],
+  [
+   "die Bequemlichkeit",
+   "convenience, laziness"
+  ],
+  [
+   "die Redezeit, -en",
+   "speaking time"
+  ],
+  [
+   "der Irrtum, ¨-er",
+   "mistake, error"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was weiß Tobias Renner vor dem Gespräch nicht?",
+   "o": [
+    "Dass Amara sich auch vorbereitet hat.",
+    "Dass das Gespräch eine Stunde dauert.",
+    "Dass Amara gern kündigen möchte.",
+    "Dass es einen Leitfaden gibt."
+   ],
+   "a": 0,
+   "e": "Auch sie hat zwei Seiten in der Tasche."
+  },
+  {
+   "q": "Was kritisiert er an Amara?",
+   "o": [
+    "Sie unterbricht oft ihre Kollegen.",
+    "Ihre Projekte dauern viel zu lange.",
+    "Sie sagt in Besprechungen kaum etwas.",
+    "Sie bereitet sich schlecht vor."
+   ],
+   "a": 2,
+   "e": "Fachlich hält er sie für hervorragend."
+  },
+  {
+   "q": "Was zeigt Amara mit ihren Zahlen?",
+   "o": [
+    "Dass es viel zu viele Sitzungen gibt.",
+    "Dass sie ständig unterbrochen wird.",
+    "Dass sie öfter redet als andere.",
+    "Dass Renner nie dabei war."
+   ],
+   "a": 1,
+   "e": "Neunzehnmal in elf Sitzungen."
+  },
+  {
+   "q": "Was gibt Renner zu?",
+   "o": [
+    "Dass er den Leitfaden nie gelesen hat.",
+    "Dass er Amaras Projekt gar nicht kennt.",
+    "Dass er selbst am häufigsten unterbrochen wird.",
+    "Dass er das Problem bequemerweise übersehen hat."
+   ],
+   "a": 3,
+   "e": "Auch sie räumt etwas ein: Sie meldet sich nicht mehr."
+  },
+  {
+   "q": "Warum ruft die Personalabteilung an?",
+   "o": [
+    "Sie will ihm zu dem guten Gespräch gratulieren.",
+    "Sie hat das Formular nicht rechtzeitig bekommen.",
+    "Sie möchte mit Amara über ihre Ziele reden.",
+    "Sie glaubt, Renner habe sich beim Namen geirrt."
+   ],
+   "a": 3,
+   "e": "Er hat sich selbst unter „Entwicklungsziele“ eingetragen."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie zusammen, wie sich das Gespräch durch Amaras Zahlen verändert. 1–2 Sätze.",
+   "model": "Zuerst kritisiert der Chef, dass Amara zu wenig sagt. Als sie belegt, wie oft sie unterbrochen wird, erkennt er seinen eigenen Anteil, und beide vereinbaren neue Regeln.",
+   "kw": [
+    "Zuerst",
+    "Als",
+    "unterbrochen",
+    "vereinbaren"
+   ]
+  },
+  {
+   "q": "Sollten Mitarbeitende auch ihre Vorgesetzten bewerten? Nehmen Sie Stellung: Nennen Sie Argumente dafür und dagegen und sagen Sie am Ende Ihre Meinung.",
+   "model": "Ob Mitarbeitende ihre Vorgesetzten bewerten sollten, wird in vielen Betrieben diskutiert. Dafür spricht, dass Führungskräfte sonst selten ehrliche Rückmeldungen bekommen. Außerdem fühlen sich Beschäftigte ernst genommen, wenn ihre Meinung zählt. Dagegen lässt sich einwenden, dass manche aus Angst nur Gutes schreiben oder alte Konflikte austragen. Dieses Problem ließe sich jedoch lösen, indem die Bewertung anonym erfolgt und gemeinsam besprochen wird. Alles in allem überwiegen für mich die Vorteile, vorausgesetzt, dass aus den Ergebnissen auch etwas folgt.",
+   "kw": [
+    "Dafür spricht",
+    "Dagegen",
+    "einwenden",
+    "indem",
+    "überwiegen",
+    "vorausgesetzt"
+   ],
+   "ph": [
+    "Dafür spricht vor allem, dass …",
+    "Dagegen lässt sich einwenden, dass …",
+    "Zwar …, aber …",
+    "Alles in allem überwiegen für mich …",
+    "Ich bin daher der Ansicht, dass …"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "ohne … zu",
+     "d": "Beide Teile haben dasselbe Subjekt: Amara.",
+     "en": [
+      "ohne … zu (without)",
+      "Both parts have the same subject: Amara."
+     ]
+    }
+   ],
+   "chunks": [
+    "Amara",
+    "bedankte sich,",
+    "ohne",
+    "dabei",
+    "besonders erfreut",
+    "zu wirken."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Perfekt im Passiv",
+     "d": "bin … unterbrochen worden: Im Passiv heißt es „worden“, nicht „geworden“.",
+     "en": [
+      "Perfect tense in the passive",
+      "bin … unterbrochen worden: in the passive it is “worden”, not “geworden”."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Ich",
+    "habe mitgezählt“,",
+    "sagte sie,",
+    "„in elf Sitzungen",
+    "bin ich",
+    "neunzehnmal",
+    "unterbrochen worden.“"
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Infinitiv Perfekt",
+     "d": "übersehen zu haben: Das Übersehen war früher als das Zugeben.",
+     "en": [
+      "Perfect infinitive",
+      "übersehen zu haben: the overlooking came before the admitting."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er",
+    "gab zu,",
+    "das Thema",
+    "aus Bequemlichkeit",
+    "übersehen",
+    "zu haben."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Zwei Infinitive",
+     "d": "aufgehört zu haben, sich zu melden: Der zweite Infinitiv hängt vom ersten ab.",
+     "en": [
+      "Two infinitives",
+      "aufgehört zu haben, sich zu melden: the second infinitive depends on the first."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie räumte ein,",
+    "irgendwann",
+    "aufgehört zu haben,",
+    "sich",
+    "zu melden."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "„Vereinbart“ steht vorn und bekommt Gewicht. Das Verb bleibt auf Position 2.",
+     "en": [
+      "Participle in first position",
+      "“Vereinbart” comes first and gets the weight. The verb stays in position 2."
+     ]
+    }
+   ],
+   "chunks": [
+    "Vereinbart",
+    "wurden",
+    "schließlich",
+    "drei Dinge,",
+    "und nur eines davon",
+    "betraf",
+    "Amara."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "halten für",
+     "d": "Das + Akkusativ, für + Akkusativ: Sie hielt das für einen Irrtum.",
+     "en": [
+      "halten für (to take for)",
+      "Das + accusative, für + accusative: Sie hielt das für einen Irrtum."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Personalabteilung",
+    "hielt",
+    "das",
+    "für einen Irrtum",
+    "und rief",
+    "zurück."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "ungeteilt",
+   "undivided",
+   "ungeteilte"
+  ],
+  [
+   "ebenfalls",
+   "also, likewise",
+   "ebenfalls"
+  ],
+  [
+   "ahnen",
+   "to suspect, to have an idea",
+   "ahnte"
+  ],
+  [
+   "zurückweisen",
+   "to reject",
+   "zurückweisen"
+  ],
+  [
+   "zugeben",
+   "to admit",
+   "gab"
+  ],
+  [
+   "übersehen",
+   "to overlook",
+   "übersehen"
+  ],
+  [
+   "vereinbaren",
+   "to agree on",
+   "Vereinbart"
+  ],
+  [
+   "betreffen",
+   "to concern",
+   "betraf"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "Kurzes Protokoll",
+  "head": "Jahresgespräch Okafor / Renner, 14. November",
+  "text": [
+   "Frau Okafor hat ihre Ziele für dieses Jahr {{erreicht;erhalten;erlitten}}. Besonders {{hervorzuheben;hervorhebend;hervorgehoben zu}} ist das Projekt mit der Klinik in Ulm.",
+   "Beide Seiten stellen {{fest;an;aus}}, dass Frau Okafor in Sitzungen oft {{unterbrochen;abgebrochen;ausgebrochen}} wird.",
+   "Vereinbart {{wurde;würde;war geworden}}: Die Leitung der Sitzung {{wechselt;tauscht um;verwandelt}} jede Woche. Wer leitet, achtet auf die Redezeit.",
+   "Herr Renner {{verpflichtet;verspricht;verpasst}} sich, die Regel selbst einzuhalten. Das nächste Gespräch {{findet;stellt;nimmt}} im Mai statt."
+  ]
+ },
+ "talk": {
+  "ask": [
+   {
+    "q": "Sollte man Kritik immer mit einem Lob beginnen?",
+    "a": "Nicht unbedingt. Wenn das Lob nur eine Einleitung ist, merkt man das sofort. Besser ist es, ehrlich zu sagen, worum es geht, und trotzdem freundlich zu bleiben."
+   },
+   {
+    "q": "Wie reagieren Sie selbst, wenn Kritik ungerecht ist?",
+    "a": "Ich frage zuerst nach einem Beispiel. Oft steckt ein Missverständnis dahinter. Wenn nicht, sage ich ruhig, dass ich die Sache anders sehe."
+   }
+  ],
+  "topic": "Was macht ein gutes Feedback aus?",
+  "points": [
+   "Eine Situation, in der Sie Feedback bekommen haben",
+   "Was dabei gut oder schlecht war",
+   "Regeln für gutes Feedback",
+   "Unterschiede zu Ihrem Heimatland"
+  ],
+  "phrases": [
+   "Ich möchte heute über … sprechen.",
+   "Ich erinnere mich noch gut daran, wie …",
+   "Wichtig finde ich dabei, dass …",
+   "In meinem Heimatland ist es eher üblich, …"
+  ],
+  "model": "Ich möchte heute über Feedback sprechen. Ich erinnere mich noch gut daran, wie meine erste Chefin zu mir sagte, ich solle „einfach besser schreiben“. Damit konnte ich nichts anfangen. Wichtig finde ich, dass Kritik genau ist, dass sie unter vier Augen stattfindet und dass man am Ende weiß, was man tun kann. In meinem Heimatland ist es eher üblich, Kritik nur anzudeuten. In Deutschland wird sie oft direkt gesagt, das hat mich zuerst erschreckt. Heute schätze ich es, weil ich weiß, woran ich bin.",
+  "solve": {
+   "q": "In Ihrem Team redet immer derselbe Kollege. Sie überlegen mit einer Kollegin, was man tun könnte.",
+   "say": "Am besten sagen wir ihm in der nächsten Sitzung vor allen, dass er zu viel redet.",
+   "phrases": [
+    "Das könnte ihn verletzen.",
+    "Wie wäre es, wenn … ?",
+    "Alternativ könnten wir …",
+    "Damit wäre allen geholfen."
+   ],
+   "model": "Das könnte ihn verletzen, dann sagt er vielleicht gar nichts mehr. Wie wäre es, wenn wir eine Reihenfolge festlegen und jeder zwei Minuten bekommt? Alternativ könnten wir unter vier Augen mit ihm sprechen. Ich glaube, mit klaren Redezeiten wäre allen geholfen, auch ihm."
+  }
+ },
+ "words": [
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "jeder",
+   "everybody"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "Lindner",
+   "name of a company"
+  ],
+  [
+   "die Medizintechnik",
+   "medical technology"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "ungeteilt",
+   "undivided"
+  ],
+  [
+   "die Aufmerksamkeit",
+   "attention"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "jedenfalls",
+   "at least, at any rate"
+  ],
+  [
+   "der Leitfaden, ¨-",
+   "guide"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Personalabteilung, -en",
+   "HR department"
+  ],
+  [
+   "Tobias",
+   "a first name"
+  ],
+  [
+   "Renner",
+   "a surname"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "Amara",
+   "a first name"
+  ],
+  [
+   "Okafor",
+   "a surname"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "vorbereiten",
+   "to prepare"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "der Erfolg, -e",
+   "success"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "einzig",
+   "single, only"
+  ],
+  [
+   "der Kritikpunkt, -e",
+   "point of criticism"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "ebenfalls",
+   "also, likewise"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Tasche, -n",
+   "pocket, bag"
+  ],
+  [
+   "ahnen",
+   "to suspect, to have an idea"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "doch",
+   "let’s … then, why don’t we · softens a suggestion"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Positive",
+   "the positive side"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "loben",
+   "to praise"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "das Projekt, -e",
+   "project"
+  ],
+  [
+   "sich bedanken (bei)",
+   "to thank"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "besonders",
+   "especially"
+  ],
+  [
+   "erfreut",
+   "pleased"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "wirken",
+   "to seem, to come across"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sich räuspern",
+   "to clear one’s throat"
+  ],
+  [
+   "zu sprechen kommen auf",
+   "to turn to the subject of"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Besprechung, -en",
+   "meeting"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "fachlich",
+   "professionally, in terms of expertise"
+  ],
+  [
+   "hervorragend",
+   "excellent"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "von",
+   "from"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "künftig",
+   "future"
+  ],
+  [
+   "die Teamleiterin, -nen",
+   "team leader (f.)"
+  ],
+  [
+   "erwarten",
+   "to expect"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "eben",
+   "simply, after all · particle"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "die Präsenz",
+   "presence"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "das Blatt, ¨-er",
+   "sheet (of paper)"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "glatt streichen",
+   "to smooth out"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "mitzählen",
+   "to keep count"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting, session"
+  ],
+  [
+   "sein",
+   "am"
+  ],
+  [
+   "neunzehnmal",
+   "nineteen times"
+  ],
+  [
+   "unterbrechen",
+   "to interrupt"
+  ],
+  [
+   "werden",
+   "been · forms the passive perfect"
+  ],
+  [
+   "dreimal",
+   "three times"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "die Idee, -n",
+   "idea"
+  ],
+  [
+   "wiederholen",
+   "to repeat"
+  ],
+  [
+   "dafür",
+   "for it, for that"
+  ],
+  [
+   "das Lob",
+   "praise"
+  ],
+  [
+   "bekommen",
+   "to get"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "stammen von",
+   "to come from (a person)"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "der Mund, ¨-er",
+   "mouth"
+  ],
+  [
+   "schließen",
+   "to close"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "sollen",
+   "should · reported speech"
+  ],
+  [
+   "die Kritik, -en",
+   "criticism"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "zurückweisen",
+   "to reject"
+  ],
+  [
+   "für den Fall, dass",
+   "in case, in the event that"
+  ],
+  [
+   "berechtigt",
+   "justified"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "auffallen",
+   "to strike, to be noticed · with dative"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "das Ohr, -en",
+   "ear"
+  ],
+  [
+   "dünn",
+   "thin"
+  ],
+  [
+   "eben",
+   "exactly"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "Ihnen",
+   "you · dative, polite"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "anders",
+   "differently, different"
+  ],
+  [
+   "miteinander",
+   "with each other"
+  ],
+  [
+   "langsam",
+   "slow · langsamer: more slowly"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "zugeben",
+   "to admit"
+  ],
+  [
+   "das Thema, Themen",
+   "topic, subject"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die Bequemlichkeit",
+   "convenience, laziness"
+  ],
+  [
+   "übersehen",
+   "to overlook"
+  ],
+  [
+   "einräumen",
+   "to concede, to admit"
+  ],
+  [
+   "irgendwann",
+   "at some point"
+  ],
+  [
+   "aufhören",
+   "to stop"
+  ],
+  [
+   "sich melden",
+   "to put up one’s hand"
+  ],
+  [
+   "vereinbaren",
+   "to agree on"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Ding, -e",
+   "thing"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "betreffen",
+   "to concern, to affect"
+  ],
+  [
+   "künftig",
+   "in future"
+  ],
+  [
+   "leiten",
+   "to lead, to chair"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "jemand anderes",
+   "somebody else"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting"
+  ],
+  [
+   "achten auf",
+   "to watch, to pay attention to"
+  ],
+  [
+   "die Redezeit, -en",
+   "speaking time"
+  ],
+  [
+   "in",
+   "into the · in + das"
+  ],
+  [
+   "das Formular, -e",
+   "form"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "das Entwicklungsziel, -e",
+   "development goal"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "halten für",
+   "to consider to be"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Irrtum, ¨-er",
+   "error, mistake"
+  ],
+  [
+   "zurückrufen",
+   "to call back"
+  ],
+  [
+   "nein",
+   "no"
+  ],
+  [
+   "seine Richtigkeit haben",
+   "to be quite correct"
+  ],
+  [
+   "schon",
+   "indeed · particle"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "und zwar",
+   "and … at that, namely"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "abbrechen",
+   "to break off"
+  ],
+  [
+   "mitten in",
+   "in the middle of"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "rot",
+   "red"
+  ]
+ ],
+ "forms": [
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte vorbereitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had prepared"
+   ]
+  ],
+  [
+   "vorbereiten",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte vorbereitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had prepared"
+   ]
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ahnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anfangen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "anfangen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "loben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bedanken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wirken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "räuspern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sprechen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sagen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "erwarten",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "streichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe mitgezählt",
+    "Perfekt",
+    "perfect",
+    "have kept count"
+   ]
+  ],
+  [
+   "mitzählen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe mitgezählt",
+    "Perfekt",
+    "perfect",
+    "have kept count"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, ich",
+   [
+    "bin unterbrochen worden",
+    "Passiv im Perfekt",
+    "passive, perfect",
+    "have been interrupted"
+   ]
+  ],
+  [
+   "unterbrechen",
+   "Partizip II",
+   "past participle",
+   [
+    "bin unterbrochen worden",
+    "Passiv im Perfekt",
+    "passive, perfect",
+    "have been interrupted"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle in the passive",
+   [
+    "bin unterbrochen worden",
+    "Passiv im Perfekt",
+    "passive, perfect",
+    "have been interrupted"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe wiederholt bekommen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had repeated, had received"
+   ]
+  ],
+  [
+   "wiederholen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe wiederholt bekommen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had repeated, had received"
+   ]
+  ],
+  [
+   "bekommen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe wiederholt bekommen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had repeated, had received"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gestammt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had come from"
+   ]
+  ],
+  [
+   "stammen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gestammt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had come from"
+   ]
+  ],
+  [
+   "öffnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schließen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sollen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "solle zurückweisen",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "should reject"
+   ]
+  ],
+  [
+   "zurückweisen",
+   "Infinitiv",
+   "base form",
+   [
+    "solle zurückweisen",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "should reject"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist aufgefallen",
+    "Perfekt",
+    "perfect",
+    "has struck (me)"
+   ]
+  ],
+  [
+   "auffallen",
+   "Partizip II",
+   "past participle",
+   [
+    "ist aufgefallen",
+    "Perfekt",
+    "perfect",
+    "has struck (me)"
+   ]
+  ],
+  [
+   "klingen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte sagen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to tell"
+   ]
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte sagen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to tell"
+   ]
+  ],
+  [
+   "reden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "zugeben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zugeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "übersehen",
+   "Partizip II",
+   "past participle",
+   [
+    "übersehen haben",
+    "Infinitiv Perfekt",
+    "perfect infinitive",
+    "to have overlooked"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "übersehen haben",
+    "Infinitiv Perfekt",
+    "perfect infinitive",
+    "to have overlooked"
+   ]
+  ],
+  [
+   "einräumen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einräumen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "aufhören",
+   "Partizip II",
+   "past participle",
+   [
+    "aufgehört haben",
+    "Infinitiv Perfekt",
+    "perfect infinitive",
+    "to have stopped"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "aufgehört haben",
+    "Infinitiv Perfekt",
+    "perfect infinitive",
+    "to have stopped"
+   ]
+  ],
+  [
+   "melden",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "vereinbaren",
+   "Partizip II",
+   "past participle",
+   [
+    "Vereinbart wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were agreed"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "Vereinbart wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were agreed"
+   ]
+  ],
+  [
+   "betreffen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "leiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "achten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückrufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde unterbrochen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was interrupted"
+   ]
+  ],
+  [
+   "unterbrechen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde unterbrochen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was interrupted"
+   ]
+  ],
+  [
+   "merken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abbrechen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abbrechen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

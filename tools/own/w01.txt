@@ -1,0 +1,61 @@
+# w01 | Die Bewerbung mit der Lücke | B2 | Beruf & Bewerbung | Drei Jahre fehlen im Lebenslauf. Verstecken oder erklären?
+==
+Mirjana Kolar hatte elf Jahre als Buchhalterin gearbeitet, bevor sie drei Jahre zu Hause {{blieb}}. = Mirjana Kolar had worked as a bookkeeper for eleven years before she stayed at home for three years.
+In ihrem Lebenslauf klaffte seitdem eine Lücke, die sie am liebsten versteckt {{hätte}}. = Since then there had been a gap in her CV that she would have liked best to hide.
+Jemand hatte ihr geraten, die Jahreszahlen einfach {{wegzulassen}}. = Somebody had advised her to simply leave out the dates.
+Eine Personalabteilung, so dachte sie, würde das bestimmt nicht {{bemerken}}. = An HR department, she thought, would certainly not notice.
+==
+Auf die ersten zwölf Bewerbungen bekam sie neun Absagen und dreimal gar keine {{Antwort}}. = To the first twelve applications she received nine rejections and three times no answer at all.
+Die Absagen klangen freundlich, nannten aber nie einen {{Grund}}. = The rejections sounded friendly but never gave a reason.
+„Wir haben uns für eine andere Bewerberin entschieden“, stand fast immer {{darin}}. = “We have decided on another applicant,” they almost always said.
+Beim dreizehnten Mal rief sie an und fragte höflich {{nach}}. = The thirteenth time she called and asked politely.
+Die Frau am Telefon zögerte kurz und wurde dann überraschend {{ehrlich}}. = The woman on the phone hesitated briefly and then became surprisingly honest.
+Nicht die Lücke sei das Problem, sagte sie, sondern dass niemand sie {{erkläre}}. = The problem was not the gap, she said, but that nobody explained it.
+==
+Mirjana setzte sich noch am selben Abend an den {{Küchentisch}}. = That very evening Mirjana sat down at the kitchen table.
+Sie schrieb auf, was sie in den drei Jahren tatsächlich getan {{hatte}}. = She wrote down what she had actually done in the three years.
+Sie hatte ihren Vater gepflegt, Anträge gestellt und mit der Krankenkasse {{verhandelt}}. = She had cared for her father, submitted applications and negotiated with the health insurer.
+Nebenbei hatte sie die Kasse eines Sportvereins geführt, ohne je einen Cent zu {{verlieren}}. = On the side she had kept the accounts of a sports club without ever losing a cent.
+Je länger die Liste wurde, desto weniger passte das Wort Lücke {{dazu}}. = The longer the list became, the less the word gap suited it.
+==
+Im neuen Lebenslauf standen die drei Jahre in einer eigenen {{Zeile}}. = In the new CV the three years stood in a line of their own.
+„Pflege eines Angehörigen, ehrenamtliche Kassenführung“, schrieb sie, mehr {{nicht}}. = “Care of a relative, voluntary bookkeeping,” she wrote, no more.
+Das Anschreiben kürzte sie auf eine halbe {{Seite}}. = She shortened the cover letter to half a page.
+Statt mit „Hiermit bewerbe ich mich“ begann es mit einem konkreten {{Beispiel}}. = Instead of “I hereby apply”, it began with a concrete example.
+==
+Zwei Wochen später saß sie in einer Firma, die Aufzüge {{wartet}}. = Two weeks later she was sitting in a company that services lifts.
+Natürlich fragte der Abteilungsleiter nach den drei {{Jahren}}. = Of course the head of department asked about the three years.
+Mirjana antwortete in vier ruhigen Sätzen, die sie vorher laut geübt {{hatte}}. = Mirjana answered in four calm sentences that she had practised aloud beforehand.
+Er wollte danach nur noch wissen, ob sie sich das neue Buchungsprogramm {{zutraue}}. = After that he only wanted to know whether she felt up to the new accounting software.
+„Nach drei Jahren Krankenkasse macht mir kein Programm mehr {{Angst}}“, sagte sie. = “After three years of the health insurer, no software scares me any more,” she said.
+==
+Am Freitag kam die {{Zusage}}, befristet auf ein Jahr. = On Friday the acceptance came, limited to one year.
+Beim Unterschreiben fragte Mirjana, warum man sich für sie entschieden {{habe}}. = While signing, Mirjana asked why they had decided on her.
+Auf seinem Tisch hätten zwanzig perfekte Lebensläufe gelegen, antwortete der {{Abteilungsleiter}}. = Twenty perfect CVs had been lying on his desk, the head of department replied.
+Nur bei einem habe er gewusst, was für ein Mensch dahinter {{steckt}}. = Only with one had he known what kind of person was behind it.
+X Zeugnis, Stelle, kündigen, Gehalt, Probezeit, Vertrag
+G der Lebenslauf, ¨-e=CV ; die Lücke, -n=gap ; die Absage, -n=rejection ; das Anschreiben, -=cover letter ; die Bewerbung, -en=application ; einen Antrag stellen=to submit an application ; ehrenamtlich=voluntary, unpaid ; befristet=limited in time ; die Zusage, -n=acceptance ; sich etwas zutrauen=to feel up to something
+Q Was wollte Mirjana anfangs mit der Lücke machen? | Sie wollte sie verstecken. ; Sie wollte sie erklären. ; Sie wollte einen Kurs machen. ; Sie wollte nichts daran ändern. | 1 | Sie dachte daran, die Jahreszahlen wegzulassen.
+Q Was erfuhr sie am Telefon? | Dass die Stelle schon besetzt sei. ; Dass ihr eine Ausbildung fehle. ; Dass die Lücke ohne Erklärung das Problem sei. ; Dass ihr Brief zu kurz gewesen sei. | 3 | Nicht die Lücke störte, sondern dass sie niemand erklärte.
+Q Was hatte sie in den drei Jahren getan? | Sie hatte im Ausland gearbeitet. ; Sie hatte ihren Vater gepflegt und eine Vereinskasse geführt. ; Sie hatte studiert. ; Sie hatte eine Firma gegründet. | 2 | Dazu kamen Anträge und Verhandlungen mit der Krankenkasse.
+Q Wie begann das neue Anschreiben? | Mit einer Entschuldigung. ; Mit den Jahreszahlen. ; Mit „Hiermit bewerbe ich mich“. ; Mit einem konkreten Beispiel. | 4 | Außerdem war es nur noch eine halbe Seite lang.
+Q Warum bekam Mirjana die Stelle? | Sie verlangte wenig Geld. ; Sie kannte das neue Programm schon. ; Man wusste, was für ein Mensch hinter dem Lebenslauf steckt. ; Es gab keine anderen Bewerbungen. | 3 | Die zwanzig perfekten Lebensläufe sagten darüber nichts.
+W Fassen Sie in 1–2 Sätzen zusammen, wie sich Mirjanas Lebenslauf verändert hat. | Zuerst wollte Mirjana die Lücke verstecken und die Jahreszahlen weglassen. Im neuen Lebenslauf erklärte sie die drei Jahre in einer eigenen Zeile. | Lücke ; Jahreszahlen ; erklärte ; eigenen Zeile
+W Schreiben Sie den ersten Satz einer Bewerbung. Beginnen Sie mit einem Beispiel aus Ihrer Erfahrung. | In den letzten zwei Jahren habe ich die Kasse eines Vereins mit 300 Mitgliedern geführt. Diese Genauigkeit möchte ich gern in Ihrer Buchhaltung einsetzen. | habe ich ; geführt ; Erfahrung ; möchte ich gern ; einsetzen
+B 0 0 Mirjana Kolar / hatte / elf Jahre als Buchhalterin / gearbeitet, / bevor / sie drei Jahre / zu Hause / blieb. | neben | Nebensatz mit „bevor“ | Was zuerst passiert ist, steht im Plusquamperfekt: hatte gearbeitet. Im Nebensatz mit „bevor“ steht das Verb am Ende.
+B 1 5 Nicht die Lücke / sei / das Problem, / sagte sie, / sondern / dass niemand sie / erkläre. | ki | Indirekte Rede | „sei“ und „erkläre“ sind Konjunktiv I. So gibt der Text wieder, was die Frau am Telefon gesagt hat.
+B 2 4 Je länger / die Liste / wurde, / desto weniger / passte / das Wort Lücke / dazu. | neben | je … desto | Nach „je“ steht das Verb am Ende. Nach „desto“ und dem Komparativ kommt sofort das Verb.
+B 3 3 Statt mit / „Hiermit bewerbe ich mich“ / begann / es / mit einem / konkreten Beispiel. | vorfeld | Verb an Position zwei | Alles bis zum zweiten Anführungszeichen ist ein einziger Satzteil. Danach kommt sofort das Verb.
+B 4 3 Er wollte / danach nur noch / wissen, / ob / sie sich / das neue Buchungsprogramm / zutraue. | neben | Indirekte Frage mit „ob“ | Eine Frage ohne Fragewort wird mit „ob“ eingeleitet. Das Verb steht am Ende.
+B 5 3 Nur bei einem / habe er / gewusst, / was für ein Mensch / dahinter / steckt. | neben | Indirekte Frage mit „was für ein“ | „was für ein“ fragt nach der Art. Auch hier steht das Verb am Ende.
+C der Abteilungsleiter, -=head of department=Abteilungsleiter ; zögern=to hesitate=zögerte ; der Grund, ¨-e=reason=Grund ; konkret=concrete, specific=konkreten ; die Zeile, -n=line (of text)=Zeile ; verhandeln=to negotiate=verhandelt ; kürzen=to shorten=kürzte ; nebenbei=on the side=Nebenbei
+T mail | E-Mail an die Personalabteilung | Betreff: Bewerbung als Buchhalterin
+Sehr geehrte Frau {{Lindner;Lindners;Lindnerin}},
+mit großem {{Interesse;Interessen;Interessant}} habe ich Ihre Anzeige gelesen.
+Ich habe elf Jahre in der Buchhaltung gearbeitet und kenne mich {{mit;für;an}} Rechnungen und Mahnungen gut aus.
+Von 2021 bis 2024 habe ich meinen Vater {{gepflegt;pflegte;gepflogen}}.
+In dieser Zeit war ich außerdem für die Kasse eines Vereins {{verantwortlich;verantwortet;Verantwortung}}.
+Meine Unterlagen finden Sie im {{Anhang;Anfang;Umhang}}.
+Über eine {{Einladung;Ausladung;Entladung}} zu einem Gespräch würde ich mich freuen.
+Mit freundlichen {{Grüßen;Grüße;Gruß}}
+Mirjana Kolar

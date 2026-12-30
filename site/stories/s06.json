@@ -1,0 +1,2074 @@
+{
+ "id": "s06",
+ "title": "Das erste Fahrrad",
+ "level": "B1",
+ "theme": "Kindheit & Erinnerung",
+ "blurb": "Ein rotes Rad, ein Vater, der loslässt, und ein Weg, der plötzlich sehr breit wird.",
+ "paragraphs": [
+  {
+   "de": [
+    "Zu meinem siebten Geburtstag stand ein rotes {{Fahrrad}} im Flur.",
+    "Es hatte keinen Karton und keine Schleife, nur einen kleinen {{Zettel}}.",
+    "Darauf stand in der Schrift meines Vaters: „Ab heute {{übst}} du.“",
+    "Ich war stolz und hatte gleichzeitig ein bisschen {{Angst}}.",
+    "Bis dahin war ich nur auf einem Rad mit vier {{Rädern}} gefahren."
+   ],
+   "enS": [
+    "For my seventh birthday a red bicycle stood in the hallway.",
+    "It had no box and no ribbon, just a small note.",
+    "On it, in my father’s handwriting, it said: \"From today you practise.\"",
+    "I was proud and at the same time a little afraid.",
+    "Until then I had only ridden a bike with four wheels."
+   ],
+   "f": [
+    {
+     "4": 0
+    },
+    {
+     "1": 1
+    },
+    {
+     "1": 0,
+     "9": 2
+    },
+    {
+     "1": 3,
+     "4": 1
+    },
+    {
+     "2": 4,
+     "11": 5
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     -10
+    ],
+    [
+     10,
+     11,
+     12,
+     -14,
+     14,
+     15,
+     -17,
+     17,
+     18,
+     19,
+     -21
+    ],
+    [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    [
+     32,
+     33,
+     34,
+     14,
+     11,
+     35,
+     36,
+     36,
+     37
+    ],
+    [
+     38,
+     38,
+     39,
+     32,
+     17,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Abend stand ich lange in der Tür und schaute das Rad nur {{an}}.",
+    "Es hatte eine silberne Klingel und einen schwarzen {{Gepäckträger}}.",
+    "Mein Vater zeigte mir, wie die Bremsen {{funktionierten}}.",
+    "Er erklärte auch, dass man den Reifen jede Woche prüfen {{muss}}.",
+    "Ich verstand die Hälfte und nickte {{trotzdem}}."
+   ],
+   "enS": [
+    "In the evening I stood in the doorway for a long time and just looked at the bike.",
+    "It had a silver bell and a black luggage rack.",
+    "My father showed me how the brakes worked.",
+    "He also explained that you have to check the tyre every week.",
+    "I understood half of it and nodded all the same."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "9": 6,
+     "13": 7
+    },
+    {
+     "1": 1
+    },
+    {
+     "2": 8,
+     "7": 9
+    },
+    {
+     "1": 10,
+     "9": 11,
+     "10": 12
+    },
+    {
+     "1": 13,
+     "5": 14
+    }
+   ],
+   "w": [
+    [
+     47,
+     48,
+     4,
+     32,
+     49,
+     23,
+     24,
+     50,
+     14,
+     51,
+     52,
+     42,
+     17,
+     51
+    ],
+    [
+     10,
+     11,
+     53,
+     54,
+     -56,
+     14,
+     18,
+     56,
+     -58
+    ],
+    [
+     26,
+     58,
+     59,
+     60,
+     61,
+     62,
+     -64,
+     64
+    ],
+    [
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     -72,
+     72,
+     73,
+     74,
+     75
+    ],
+    [
+     32,
+     76,
+     77,
+     78,
+     14,
+     -80,
+     80
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am nächsten Nachmittag gingen wir zusammen auf einen leeren {{Parkplatz}}.",
+    "Mein Vater hielt den Sattel fest und lief neben mir {{her}}.",
+    "„Nicht auf den Boden schauen“, rief er, „schau nach {{vorn}}!“",
+    "Ich fuhr zehn Meter, dann fiel ich auf die linke {{Seite}}.",
+    "Das Knie tat weh, aber ich wollte sofort wieder {{aufsteigen}}."
+   ],
+   "enS": [
+    "The next afternoon we went together to an empty car park.",
+    "My father held the saddle tight and ran along beside me.",
+    "\"Don’t look at the ground,\" he shouted, \"look ahead!\"",
+    "I rode ten metres, then I fell to the left side.",
+    "My knee hurt, but I wanted to get back on straight away."
+   ],
+   "f": [
+    {
+     "3": 15
+    },
+    {
+     "2": 16,
+     "5": 17,
+     "7": 18,
+     "10": 19
+    },
+    {
+     "4": 20,
+     "5": 21,
+     "7": 22
+    },
+    {
+     "1": 23,
+     "5": 24
+    },
+    {
+     "2": 25,
+     "3": 26,
+     "6": 27,
+     "9": 28
+    }
+   ],
+   "w": [
+    [
+     47,
+     81,
+     82,
+     83,
+     84,
+     85,
+     40,
+     18,
+     86,
+     87
+    ],
+    [
+     26,
+     58,
+     -89,
+     70,
+     -90,
+     88,
+     14,
+     90,
+     90,
+     60,
+     90
+    ],
+    [
+     91,
+     40,
+     70,
+     92,
+     93,
+     94,
+     65,
+     95,
+     96,
+     96
+    ],
+    [
+     32,
+     46,
+     97,
+     98,
+     99,
+     100,
+     32,
+     40,
+     77,
+     101,
+     102
+    ],
+    [
+     52,
+     103,
+     104,
+     104,
+     105,
+     32,
+     106,
+     107,
+     108,
+     -110
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Beim fünften Versuch merkte ich nicht, dass er längst {{losgelassen}} hatte.",
+    "Ich fuhr allein, ohne Hilfe, quer über den ganzen {{Platz}}.",
+    "Als ich mich umdrehte, stand er weit hinten und {{winkte}}.",
+    "In diesem Moment verstand ich zum ersten Mal, was {{Freiheit}} bedeutet.",
+    "Das Bremsen musste ich allerdings noch {{lernen}}."
+   ],
+   "enS": [
+    "On the fifth attempt I did not notice that he had long since let go.",
+    "I was riding on my own, without help, right across the whole square.",
+    "When I turned round he was standing far behind and waving.",
+    "In that moment I understood for the first time what freedom means.",
+    "Braking, however, was something I still had to learn."
+   ],
+   "f": [
+    {
+     "3": 29,
+     "9": 30,
+     "10": 31
+    },
+    {
+     "1": 23
+    },
+    {
+     "3": 32,
+     "4": 0,
+     "9": 33
+    },
+    {
+     "3": 13,
+     "10": 34
+    },
+    {
+     "2": 35,
+     "6": 36
+    }
+   ],
+   "w": [
+    [
+     110,
+     111,
+     112,
+     113,
+     32,
+     91,
+     68,
+     65,
+     -115,
+     -116,
+     116
+    ],
+    [
+     32,
+     46,
+     117,
+     118,
+     119,
+     120,
+     120,
+     70,
+     121,
+     122
+    ],
+    [
+     123,
+     32,
+     124,
+     -125,
+     4,
+     65,
+     125,
+     126,
+     14,
+     -128
+    ],
+    [
+     23,
+     128,
+     129,
+     76,
+     32,
+     130,
+     130,
+     130,
+     131,
+     132,
+     133
+    ],
+    [
+     52,
+     134,
+     135,
+     32,
+     136,
+     137,
+     138
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das Bremsen lernte ich zwei Tage {{später}}, und zwar unfreiwillig.",
+    "Ich fuhr auf eine {{Hecke}} zu und drückte den Hebel viel zu spät.",
+    "Zum Glück war die Hecke weich und mein Knie schon {{verbunden}}.",
+    "Mein Vater lachte und sagte: „Jetzt weißt du, wie lang der Weg zum {{Stehen}} ist.“",
+    "Danach übte ich das Bremsen eine ganze Woche auf demselben {{Platz}}."
+   ],
+   "enS": [
+    "I learned to brake two days later, and involuntarily at that.",
+    "I rode towards a hedge and pressed the lever much too late.",
+    "Luckily the hedge was soft and my knee was already bandaged.",
+    "My father laughed and said: \"Now you know how long the way to standing still is.\"",
+    "After that I practised braking for a whole week on the same square."
+   ],
+   "f": [
+    {
+     "2": 37
+    },
+    {
+     "1": 38,
+     "5": 39,
+     "7": 40
+    },
+    {
+     "2": 3,
+     "10": 41
+    },
+    {
+     "2": 42,
+     "4": 43,
+     "6": 44,
+     "14": 45
+    },
+    {
+     "1": 46
+    }
+   ],
+   "w": [
+    [
+     52,
+     134,
+     138,
+     32,
+     139,
+     140,
+     141,
+     14,
+     142,
+     -144
+    ],
+    [
+     32,
+     144,
+     144,
+     53,
+     -146,
+     144,
+     14,
+     146,
+     70,
+     -148,
+     148,
+     148,
+     149
+    ],
+    [
+     150,
+     150,
+     33,
+     77,
+     145,
+     151,
+     14,
+     26,
+     103,
+     152,
+     -154
+    ],
+    [
+     26,
+     58,
+     154,
+     14,
+     155,
+     156,
+     157,
+     31,
+     61,
+     158,
+     159,
+     160,
+     161,
+     162,
+     163
+    ],
+    [
+     164,
+     30,
+     32,
+     52,
+     134,
+     53,
+     121,
+     73,
+     40,
+     165,
+     122
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In den folgenden Wochen wurde mein Aktionsradius immer {{größer}}.",
+    "Der Weg zur Schule dauerte plötzlich nur noch acht {{Minuten}}.",
+    "Ich fuhr zum Kiosk, zum Fluss und zu einem Freund im nächsten {{Dorf}}.",
+    "Das Rad steht heute noch im Keller meiner {{Eltern}}.",
+    "Es ist zu klein, aber wegwerfen möchte ich es {{nicht}}."
+   ],
+   "enS": [
+    "In the following weeks my radius of action kept getting bigger.",
+    "The way to school suddenly took only eight minutes.",
+    "I rode to the kiosk, to the river and to a friend in the next village.",
+    "The bike is still in my parents’ cellar today.",
+    "It is too small, but I do not want to throw it away."
+   ],
+   "f": [
+    {
+     "4": 47
+    },
+    {
+     "4": 48
+    },
+    {
+     "1": 23
+    },
+    {
+     "2": 49
+    },
+    {
+     "1": 45,
+     "5": 50
+    }
+   ],
+   "w": [
+    [
+     23,
+     166,
+     167,
+     73,
+     168,
+     26,
+     -170,
+     170,
+     171
+    ],
+    [
+     159,
+     160,
+     172,
+     173,
+     174,
+     175,
+     176,
+     176,
+     177,
+     178
+    ],
+    [
+     32,
+     46,
+     161,
+     179,
+     161,
+     180,
+     14,
+     181,
+     41,
+     182,
+     8,
+     81,
+     183
+    ],
+    [
+     52,
+     42,
+     4,
+     184,
+     184,
+     8,
+     185,
+     26,
+     186
+    ],
+    [
+     10,
+     163,
+     187,
+     19,
+     105,
+     188,
+     189,
+     32,
+     10,
+     91
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Auto",
+  "Schule",
+  "langsam",
+  "Geschenk",
+  "Straße",
+  "Bruder"
+ ],
+ "glossary": [
+  [
+   "das Fahrrad, ¨-er",
+   "bicycle"
+  ],
+  [
+   "der Sattel, ¨-",
+   "saddle"
+  ],
+  [
+   "üben",
+   "to practise"
+  ],
+  [
+   "loslassen",
+   "to let go"
+  ],
+  [
+   "aufsteigen",
+   "to get on (a bike)"
+  ],
+  [
+   "bremsen",
+   "to brake"
+  ],
+  [
+   "die Freiheit",
+   "freedom"
+  ],
+  [
+   "stolz sein auf",
+   "to be proud of"
+  ],
+  [
+   "wegwerfen",
+   "to throw away"
+  ],
+  [
+   "der Versuch, -e",
+   "attempt"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wie bekam das Kind das Fahrrad?",
+   "o": [
+    "Sein Vater hatte es selbst gebaut.",
+    "Ein Freund hatte es ihm geliehen.",
+    "Als Geschenk zum siebten Geburtstag.",
+    "Es hatte lange dafür gespart."
+   ],
+   "a": 2,
+   "e": "Es stand am Geburtstag mit einem Zettel im Flur."
+  },
+  {
+   "q": "Was rief der Vater beim Üben?",
+   "o": [
+    "„Schau nach vorn!“",
+    "„Schau auf den Boden!“",
+    "„Fahr nicht so schnell!“",
+    "„Halt dich gut fest!“"
+   ],
+   "a": 0,
+   "e": "Er rief: „Nicht auf den Boden schauen, schau nach vorn!“"
+  },
+  {
+   "q": "Was passierte beim fünften Versuch?",
+   "o": [
+    "Das Kind fiel wieder auf die Seite.",
+    "Am Rad ging die Bremse kaputt.",
+    "Der Vater hielt es noch fest.",
+    "Der Vater hatte längst losgelassen."
+   ],
+   "a": 3,
+   "e": "Das Kind fuhr allein, ohne es zu merken."
+  },
+  {
+   "q": "Was änderte sich in den Wochen danach?",
+   "o": [
+    "Das Kind ging wieder öfter zu Fuß.",
+    "Der Aktionsradius wurde größer.",
+    "Der Weg zur Schule dauerte länger.",
+    "Das Rad blieb meistens im Keller."
+   ],
+   "a": 1,
+   "e": "Schule, Kiosk, Fluss und das Nachbardorf waren plötzlich erreichbar."
+  },
+  {
+   "q": "Warum wirft die Erzählerin das Rad nicht weg?",
+   "o": [
+    "Sie möchte es bald teuer verkaufen.",
+    "Es erinnert sie an ein wichtiges Erlebnis.",
+    "Sie fährt damit noch heute zur Arbeit.",
+    "Ihr Vater hat es ihr streng verboten."
+   ],
+   "a": 1,
+   "e": "Das Rad steht für den Moment, in dem sie Freiheit verstanden hat."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erzählen Sie in 1–2 Sätzen, wie das Kind Fahrrad fahren gelernt hat.",
+   "model": "Der Vater hielt zuerst den Sattel fest und lief neben dem Kind her. Beim fünften Versuch ließ er los, und das Kind fuhr allein weiter.",
+   "kw": [
+    "hielt",
+    "Sattel",
+    "lief",
+    "ließ los",
+    "allein"
+   ]
+  },
+  {
+   "q": "Erinnern Sie sich an etwas, das Sie als Kind gelernt haben? 1–2 Sätze.",
+   "model": "Als Kind habe ich schwimmen gelernt, weil meine Mutter jeden Samstag mit mir ins Schwimmbad gegangen ist. Am Anfang hatte ich Angst vor dem tiefen Wasser.",
+   "kw": [
+    "als Kind",
+    "gelernt",
+    "weil",
+    "Anfang",
+    "Angst"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Bis dahin“ und nicht das Subjekt. Das Verb „war“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Bis dahin” stands first, not the subject. The verb “war” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„war“ und „gefahren“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“war” and “gefahren”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bis dahin",
+    "war ich",
+    "nur",
+    "auf einem Rad",
+    "mit vier Rädern",
+    "gefahren."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „muss“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “muss”."
+     ]
+    },
+    {
+     "t": "Modalverb im Nebensatz",
+     "d": "Im Nebensatz steht das Modalverb ganz am Ende, nach dem Infinitiv: „prüfen muss“.",
+     "en": [
+      "Modal verb in a subordinate clause",
+      "In a subordinate clause the modal verb comes last, after the infinitive: “prüfen muss”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er erklärte",
+    "auch,",
+    "dass man",
+    "den Reifen",
+    "jede Woche",
+    "prüfen muss."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Satzklammer mit „wollte“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „wollte“ und „aufsteigen“.",
+     "en": [
+      "Sentence frame with “wollte”",
+      "The modal verb is in second position, the infinitive right at the end: “wollte” and “aufsteigen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Das Knie",
+    "tat weh,",
+    "aber ich wollte",
+    "sofort wieder",
+    "aufsteigen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Beim fünften Versuch“ und nicht das Subjekt. Das Verb „merkte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Beim fünften Versuch” stands first, not the subject. The verb “merkte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „losgelassen“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “losgelassen”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Beim fünften Versuch",
+    "merkte ich",
+    "nicht,",
+    "dass er",
+    "längst",
+    "losgelassen hatte."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Zum Glück“ und nicht das Subjekt. Das Verb „war“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Zum Glück” stands first, not the subject. The verb “war” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Zum Glück",
+    "war",
+    "die Hecke weich",
+    "und mein Knie",
+    "schon verbunden."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „In den folgenden Wochen“ und nicht das Subjekt. Das Verb „wurde“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“In den folgenden Wochen” stands first, not the subject. The verb “wurde” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "werden als Vollverb",
+     "d": "„wurde … größer“: Hier heißt „werden“, dass sich etwas verändert. Es ist kein Passiv, denn es gibt kein Partizip.",
+     "en": [
+      "werden as a full verb",
+      "“wurde … größer”: here “werden” means that something changes (to become). It is not a passive, because there is no participle."
+     ]
+    }
+   ],
+   "chunks": [
+    "In den folgenden Wochen",
+    "wurde",
+    "mein Aktionsradius",
+    "immer größer."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "darauf",
+   "on it, onto it · of a text: on it, in it",
+   "Darauf"
+  ],
+  [
+   "der Meter, -",
+   "metre",
+   "Meter"
+  ],
+  [
+   "dahin",
+   "(to) there · of time: until then, up to that point",
+   "dahin"
+  ],
+  [
+   "das Knie, -",
+   "knee",
+   "Knie"
+  ],
+  [
+   "umdrehen",
+   "to turn over, turn around · sich umdrehen: to turn round",
+   "umdrehte"
+  ],
+  [
+   "winken",
+   "to wave",
+   "winkte"
+  ],
+  [
+   "quer",
+   "crosswise, at an angle · quer über: right across",
+   "quer"
+  ]
+ ],
+ "words": [
+  [
+   "zu",
+   "for, on (an occasion)"
+  ],
+  [
+   "mein",
+   "my · dative"
+  ],
+  [
+   "siebte",
+   "seventh"
+  ],
+  [
+   "der Geburtstag, -e",
+   "birthday"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "das Fahrrad, ¨-er",
+   "bicycle"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Flur, -e",
+   "hallway"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Karton, -s",
+   "cardboard box"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Schleife, -n",
+   "bow, ribbon"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "darauf",
+   "on it"
+  ],
+  [
+   "stehen",
+   "to be written (on something)"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Schrift, -en",
+   "handwriting, writing"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "der Vater, ¨-",
+   "father · genitive"
+  ],
+  [
+   "ab",
+   "from (a time) on"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "üben",
+   "to practise"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "stolz",
+   "proud"
+  ],
+  [
+   "gleichzeitig",
+   "at the same time"
+  ],
+  [
+   "ein bisschen",
+   "a little bit"
+  ],
+  [
+   "die Angst, ¨-e",
+   "fear"
+  ],
+  [
+   "bis dahin",
+   "until then"
+  ],
+  [
+   "sein",
+   "had (ridden) · helper verb"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "das Rad, ¨-er",
+   "bike; wheel"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "das Rad, ¨-er",
+   "wheel; bike"
+  ],
+  [
+   "fahren",
+   "to go (by vehicle), to drive, to ride"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "anschauen",
+   "to look at · schaute … an"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "silbern",
+   "silver"
+  ],
+  [
+   "die Klingel, -n",
+   "bell"
+  ],
+  [
+   "schwarz",
+   "black"
+  ],
+  [
+   "der Gepäckträger, -",
+   "luggage rack"
+  ],
+  [
+   "der Vater, ¨-",
+   "father"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Bremse, -n",
+   "brake"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Reifen, -",
+   "tyre"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "verstehen",
+   "to understand"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Hälfte, -n",
+   "half"
+  ],
+  [
+   "nicken",
+   "to nod"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Nachmittag, -e",
+   "afternoon"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "zusammen",
+   "together"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "der Parkplatz, ¨-e",
+   "car park; parking space"
+  ],
+  [
+   "festhalten",
+   "to hold tight · hielt … fest"
+  ],
+  [
+   "der Sattel, ¨-",
+   "saddle"
+  ],
+  [
+   "neben jemandem herlaufen",
+   "to run along beside somebody · lief … her"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "der Boden, ¨-",
+   "ground, floor"
+  ],
+  [
+   "schauen",
+   "to look"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "schauen",
+   "to look · schau!: look!"
+  ],
+  [
+   "nach vorn",
+   "ahead, to the front"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "der Meter, -",
+   "metre"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "fallen",
+   "to fall"
+  ],
+  [
+   "linke",
+   "left"
+  ],
+  [
+   "die Seite, -n",
+   "side"
+  ],
+  [
+   "das Knie, -",
+   "knee"
+  ],
+  [
+   "wehtun",
+   "to hurt · tat weh"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "aufsteigen",
+   "to get on (a bike)"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "fünfte",
+   "fifth"
+  ],
+  [
+   "der Versuch, -e",
+   "attempt, try"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "längst",
+   "long since, long ago"
+  ],
+  [
+   "loslassen",
+   "to let go"
+  ],
+  [
+   "haben",
+   "had (let go) · helper verb"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "die Hilfe",
+   "help"
+  ],
+  [
+   "quer über",
+   "right across"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "der Platz, ¨-e",
+   "square, open space; place"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "sich umdrehen",
+   "to turn round"
+  ],
+  [
+   "weit",
+   "far"
+  ],
+  [
+   "hinten",
+   "behind, at the back"
+  ],
+  [
+   "winken",
+   "to wave"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Moment, -e",
+   "moment"
+  ],
+  [
+   "zum ersten Mal",
+   "for the first time"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "die Freiheit",
+   "freedom"
+  ],
+  [
+   "bedeuten",
+   "to mean"
+  ],
+  [
+   "das Bremsen",
+   "braking"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "und zwar",
+   "to be precise, namely"
+  ],
+  [
+   "unfreiwillig",
+   "involuntarily"
+  ],
+  [
+   "auf etwas zufahren",
+   "to ride towards something · fuhr auf … zu"
+  ],
+  [
+   "die Hecke, -n",
+   "hedge"
+  ],
+  [
+   "drücken",
+   "to press"
+  ],
+  [
+   "der Hebel, -",
+   "lever"
+  ],
+  [
+   "viel zu",
+   "much too"
+  ],
+  [
+   "spät",
+   "late"
+  ],
+  [
+   "zum Glück",
+   "luckily, fortunately"
+  ],
+  [
+   "weich",
+   "soft"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "verbunden",
+   "bandaged · participle of verbinden"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Weg, -e",
+   "way, path"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "das Stehen",
+   "standing, coming to a stop"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "derselbe",
+   "the same · dative"
+  ],
+  [
+   "der",
+   "the · dative plural"
+  ],
+  [
+   "folgend",
+   "following"
+  ],
+  [
+   "werden",
+   "to become"
+  ],
+  [
+   "der Aktionsradius",
+   "range (how far you can go)"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "groß",
+   "big · größer: bigger"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "nur noch",
+   "only (now)"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "der Kiosk, -e",
+   "kiosk, small shop"
+  ],
+  [
+   "der Fluss, ¨-e",
+   "river"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "der Freund, -e",
+   "friend (m.)"
+  ],
+  [
+   "das Dorf, ¨-er",
+   "village"
+  ],
+  [
+   "heute noch",
+   "still today"
+  ],
+  [
+   "der Keller, -",
+   "cellar, basement"
+  ],
+  [
+   "die Eltern",
+   "parents · plural"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "wegwerfen",
+   "to throw away"
+  ],
+  [
+   "möchten",
+   "would like (to)"
+  ]
+ ],
+ "forms": [
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "üben",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "gefahren war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had ridden"
+   ]
+  ],
+  [
+   "fahren",
+   "Partizip II",
+   "past participle",
+   [
+    "gefahren war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had ridden"
+   ]
+  ],
+  [
+   "anschauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anschauen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "funktionieren",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "prüfen",
+   "Infinitiv",
+   "base form",
+   [
+    "prüfen muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to check"
+   ]
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "prüfen muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to check"
+   ]
+  ],
+  [
+   "verstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "festhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "festhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "herlaufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "herlaufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "schauen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schauen",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "fahren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wehtun",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wehtun",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "aufsteigen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to get on"
+   ]
+  ],
+  [
+   "aufsteigen",
+   "Infinitiv",
+   "base form",
+   [
+    "aufsteigen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to get on"
+   ]
+  ],
+  [
+   "merken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "loslassen",
+   "Partizip II",
+   "past participle",
+   [
+    "losgelassen hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had let go"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "losgelassen hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had let go"
+   ]
+  ],
+  [
+   "umdrehen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "winken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bedeuten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   [
+    "lernen musste",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to learn"
+   ]
+  ],
+  [
+   "lernen",
+   "Infinitiv",
+   "base form",
+   [
+    "lernen musste",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to learn"
+   ]
+  ],
+  [
+   "lernen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zufahren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zufahren",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "drücken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verbinden",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "üben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dauern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wegwerfen",
+   "Infinitiv",
+   "base form",
+   0
+  ]
+ ]
+}

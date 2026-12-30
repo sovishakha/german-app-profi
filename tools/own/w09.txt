@@ -1,0 +1,63 @@
+# w09 | Drei Prozent | C1 | Beruf & Verhandeln | Zwei Menschen streiten um drei Prozent und merken spät, dass es um etwas anderes geht.
+==
+Das Angebot war fair, davon war Leyla Demir {{überzeugt}}. = The offer was fair, Leyla Demir was convinced of that.
+Seit elf Jahren belieferte ihre Firma die Möbelwerke Harder mit {{Scharnieren}}. = For eleven years her company had been supplying the Harder furniture works with hinges.
+Nun saß ihr ein neuer Einkäufer gegenüber, der sich noch nicht einmal gesetzt {{hatte}}. = Now a new buyer was facing her who had not even sat down yet.
+„Drei Prozent weniger, oder wir holen uns ein zweites {{Angebot}}“, sagte Herr Voss zur Begrüßung. = “Three per cent less, or we get a second offer,” Mr Voss said by way of greeting.
+Leyla goss ihm erst einmal {{Kaffee}} ein. = Leyla poured him some coffee first.
+==
+Früher hätte sie sofort gerechnet, nachgegeben und sich im Auto {{geärgert}}. = In the past she would have calculated at once, given in and been annoyed in the car.
+Inzwischen wusste sie, dass eine Forderung selten der eigentliche {{Grund}} ist. = By now she knew that a demand is rarely the real reason.
+Wer nur über den Preis redet, erfährt nicht, was der andere wirklich {{braucht}}. = Anyone who only talks about the price does not find out what the other side really needs.
+„Angenommen, wir kämen Ihnen entgegen“, sagte sie, „was wäre damit für Sie {{gelöst}}?“ = “Supposing we met you halfway,” she said, “what would that solve for you?”
+Voss schwieg, und Leyla hielt das Schweigen {{aus}}. = Voss was silent, and Leyla endured the silence.
+==
+Dann erzählte er, dass das Lager aus allen Nähten {{platze}}. = Then he told her that the warehouse was bursting at the seams.
+Man müsse zu große Mengen abnehmen, und das Geld liege monatelang im {{Regal}}. = They had to take quantities that were too large, he said, and the money lay on the shelf for months.
+Sein Vorgänger habe das nie angesprochen, weil er in {{Rente}} ging. = His predecessor had never raised it because he was retiring.
+Die drei Prozent hatte ihm sein Chef mitgegeben, eine Begründung {{dagegen}} nicht. = His boss had given him the three per cent, but no reason for it.
+Leyla schrieb eine Zahl auf ihren Block und strich sie wieder {{durch}}. = Leyla wrote a number on her pad and crossed it out again.
+==
+Selbst wenn sie den Rabatt gewährte, wäre das Lager nächste Woche noch genauso {{voll}}. = Even if she granted the discount, the warehouse would be just as full next week.
+Also schlug sie vor, künftig jede Woche zu liefern statt einmal im {{Quartal}}. = So she suggested delivering every week in future instead of once a quarter.
+Der Stückpreis bliebe gleich, vorausgesetzt, Harder binde sich für zwei {{Jahre}}. = The unit price would stay the same, provided that Harder committed itself for two years.
+Voss rechnete lange, und zum ersten Mal lehnte er sich {{zurück}}. = Voss calculated for a long time, and for the first time he leaned back.
+==
+Ganz ohne Zugeständnis wollte er allerdings nicht nach Hause {{kommen}}. = However, he did not want to come home without any concession at all.
+So sehr sie ihn auch verstand, unter ihre Grenze ging Leyla {{nicht}}. = Much as she understood him, Leyla did not go below her limit.
+Die Grenze hatte sie sich am Abend vorher {{aufgeschrieben}}, damit sie sie nicht vergaß. = She had written the limit down the evening before so that she would not forget it.
+Stattdessen bot sie an, die ersten vier Lieferungen kostenlos {{umzupacken}}. = Instead she offered to repack the first four deliveries free of charge.
+Das kostete sie wenig und ersparte ihm eine halbe {{Stelle}}. = That cost her little and saved him half a position.
+==
+Am Ende stand eine Lösung auf dem Papier, die keiner von beiden {{mitgebracht}} hatte. = In the end there was a solution on paper that neither of them had brought along.
+„Und was sage ich meinem {{Chef}}?“, fragte Voss an der Tür. = “And what do I tell my boss?” asked Voss at the door.
+„Dass Sie mehr herausgeholt haben als drei {{Prozent}}“, antwortete Leyla. = “That you got more out of it than three per cent,” answered Leyla.
+Erst im Auto fiel ihr auf, dass er seinen Kaffee ausgetrunken {{hatte}}. = Only in the car did she notice that he had finished his coffee.
+X Rechnung, Vertrag, Rabatt, Kunde, Risiko, Termin
+G der Rabatt, -e=discount ; das Zugeständnis, -se=concession ; der Einkäufer, -=buyer, purchaser ; der Vorgänger, -=predecessor ; der Stückpreis, -e=unit price ; entgegenkommen=to meet halfway, to accommodate ; nachgeben=to give in ; gewähren=to grant ; die Forderung, -en=demand ; abnehmen=here: to buy, to take (goods)
+Q Womit eröffnet Herr Voss das Gespräch? | Mit einem Kompliment. ; Mit einer Forderung. ; Mit einer Frage. ; Mit einer Entschuldigung. | 2 | Er verlangt drei Prozent, noch bevor er sitzt.
+Q Was will Leyla mit ihrer Frage herausfinden? | Wie viel Geld Harder hat. ; Wer das zweite Angebot macht. ; Welches Problem hinter der Forderung steckt. ; Ob Voss neu ist. | 3 | Sie fragt, was mit dem Rabatt gelöst wäre.
+Q Was ist das eigentliche Problem bei Harder? | Das Lager ist zu voll. ; Die Qualität ist schlecht. ; Der Chef ist krank. ; Die Lieferungen kommen zu spät. | 1 | Harder muss zu große Mengen abnehmen.
+Q Unter welcher Bedingung liefert Leyla jede Woche? | Harder zahlt im Voraus. ; Harder kauft doppelt so viel. ; Voss entschuldigt sich. ; Harder bindet sich für zwei Jahre. | 4 | Der Stückpreis bleibt dafür gleich.
+Q Warum hat Leyla ihre Grenze aufgeschrieben? | Weil ihr Chef es verlangt. ; Damit sie im Gespräch dabei bleibt. ; Um sie Voss zu zeigen. ; Weil sie schlecht rechnet. | 2 | Wer seine Grenze kennt, gibt nicht aus Müdigkeit nach.
+W Erklären Sie in 1–2 Sätzen, warum ein Rabatt das Problem nicht gelöst hätte. | Ein Rabatt hätte die Ware zwar billiger gemacht, das Lager wäre aber genauso voll geblieben. Harder brauchte kleinere Mengen, nicht niedrigere Preise. | zwar ; aber ; Lager ; geblieben ; Mengen
+W Ihr Kunde verlangt per E-Mail fünf Prozent Rabatt. Antworten Sie: Zeigen Sie Verständnis, lehnen Sie ab, begründen Sie das und machen Sie einen anderen Vorschlag. | Sehr geehrter Herr Brandt, vielen Dank für Ihre offene Nachricht. Ich kann gut nachvollziehen, dass Sie Ihre Kosten senken müssen. Einen Rabatt von fünf Prozent können wir Ihnen allerdings nicht einräumen, da die Rohstoffpreise seit Januar deutlich gestiegen sind. Selbst wenn wir knapper kalkulierten, läge der Preis unter unseren Kosten. Ich möchte Ihnen deshalb etwas anderes vorschlagen: Bei einer Laufzeit von zwei Jahren übernehmen wir den gesamten Versand. Sollten Sie größere Mengen planen, können wir auch über eine Staffelung sprechen. Passt Ihnen ein Telefonat am Donnerstag? Mit freundlichen Grüßen | nachvollziehen ; allerdings ; Selbst wenn ; vorschlagen ; Sollten Sie | Ich kann gut nachvollziehen, dass … ; Leider ist es uns nicht möglich, … ; Hintergrund ist, dass … ; Stattdessen möchte ich Ihnen vorschlagen, … ; Vorausgesetzt, dass …, könnten wir …
+B 1 0 Früher / hätte sie / sofort gerechnet, / nachgegeben / und sich / im Auto / geärgert. | kii | Konjunktiv II der Vergangenheit | hätte + drei Partizipien: gerechnet, nachgegeben, geärgert. So war es früher möglich, heute nicht mehr.
+B 1 3 „Angenommen, / wir kämen / Ihnen entgegen“, / sagte sie, / „was wäre / damit für Sie / gelöst?“ | kii | angenommen + Konjunktiv II | Nach „angenommen“ steht hier ein Hauptsatz. Der Konjunktiv II hält alles offen.
+B 3 0 Selbst wenn / sie den Rabatt / gewährte, / wäre / das Lager / nächste Woche / noch genauso voll. | neben | selbst wenn … | Der Nebensatz steht vorn, danach kommt sofort das Verb: wäre.
+B 4 1 So sehr / sie ihn auch / verstand, / unter ihre Grenze / ging / Leyla / nicht. | neben | so sehr … auch | Verb am Ende des ersten Teils, danach ein normaler Hauptsatz.
+B 4 3 Stattdessen / bot sie an, / die ersten / vier Lieferungen / kostenlos / umzupacken. | inf | anbieten + zu | „umpacken“ ist trennbar. „zu“ steht in der Mitte.
+B 5 0 Am Ende / stand eine Lösung / auf dem Papier, / die / keiner von beiden / mitgebracht / hatte. | rel | Relativsatz im Plusquamperfekt | hatte mitgebracht: Das war vor dem Gespräch.
+C überzeugt sein von=to be convinced of=überzeugt ; aushalten=to endure, to bear=hielt ; ansprechen=to raise, to mention=angesprochen ; die Begründung, -en=reason, justification=Begründung ; künftig=in future=künftig ; sich binden=to commit oneself=binde ; herausholen=to get out of, to achieve=herausgeholt ; ersparen=to spare, to save=ersparte
+T mail | E-Mail an Herrn Voss | Betreff: Unsere Vereinbarung vom 12. Mai
+Sehr geehrter Herr Voss,
+vielen Dank für das {{konstruktive;konsequente;kontrollierte}} Gespräch am Dienstag. Hiermit {{bestätige;bestehe;bestelle}} ich Ihnen unsere Vereinbarung.
+Ab Juni liefern wir {{wöchentlich;vierteljährlich;gelegentlich}} statt einmal im Quartal. Der Stückpreis bleibt {{unverändert;unversehrt;ungefähr}}.
+Voraussetzung ist eine {{Laufzeit;Lieferzeit;Freizeit}} von zwei Jahren. Die ersten vier Lieferungen packen wir {{kostenlos;kostspielig;kostbar}} für Sie um.
+{{Sollten;Würden;Hätten}} Sie noch Fragen haben, rufen Sie mich gern an.
+Mit freundlichen Grüßen
+Leyla Demir
+V Wie verhandelt man fair und trotzdem erfolgreich? | Ein Beispiel aus Beruf oder Alltag ; Was vor dem Gespräch wichtig ist ; Was im Gespräch hilft ; Ihre persönliche Regel | In meinem Vortrag geht es um … ; Ich möchte mit einem Beispiel beginnen. ; Entscheidend ist meiner Erfahrung nach, dass … ; Lassen Sie mich zum Schluss … | Guten Tag, in meinem Vortrag geht es um faires Verhandeln. Ich möchte mit einem Beispiel beginnen: Als ich meine Wohnung gesucht habe, wollte der Vermieter mehr Miete. Ich habe gefragt, was ihm wichtig ist, und erfahren, dass er vor allem lange Ruhe haben will. Entscheidend ist meiner Erfahrung nach, dass man sich vorher eine Grenze setzt und sie aufschreibt. Im Gespräch hilft es, Fragen zu stellen und Pausen auszuhalten. Meine Regel lautet: Erst verstehen, dann rechnen. Vielen Dank für Ihre Aufmerksamkeit.
+N Sie sagen, man soll Fragen stellen. Wirkt das nicht unsicher? | Das kann im ersten Moment so wirken. Wer aber gezielt fragt, führt das Gespräch und bekommt Informationen, die der andere sonst für sich behalten würde.
+N Was machen Sie, wenn die andere Seite einfach nicht nachgibt? | Dann schlage ich eine Pause vor und prüfe, ob es noch einen anderen Punkt gibt, über den wir reden können. Wenn meine Grenze erreicht ist, sage ich höflich Nein.
+L Ihre Abteilung bekommt weniger Geld. Sie und eine Kollegin müssen entscheiden, worauf Sie verzichten: Fortbildung, neue Stühle oder das Sommerfest. | Ich finde, wir sollten auf die Fortbildungen verzichten. Die Leute lernen doch sowieso bei der Arbeit. | Ich verstehe deinen Punkt, aber … ; Wäre es nicht sinnvoller, … ? ; Was hältst du davon, wenn … ? ; Dann könnten wir uns darauf einigen, dass … | Ich verstehe deinen Punkt, aber bei der Software haben wir ohne Schulung viel Zeit verloren. Wäre es nicht sinnvoller, die Stühle um ein Jahr zu verschieben? Das Sommerfest könnten wir kleiner feiern, jeder bringt etwas mit. Dann könnten wir uns darauf einigen, dass wenigstens eine Fortbildung bleibt.

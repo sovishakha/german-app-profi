@@ -1,0 +1,2162 @@
+{
+ "id": "s10",
+ "title": "Ein Garten im Hinterhof",
+ "level": "B1",
+ "theme": "Natur & Jahreszeiten",
+ "blurb": "Aus einer grauen Fläche zwischen Mülltonnen wird über ein Jahr ein grüner Ort.",
+ "paragraphs": [
+  {
+   "de": [
+    "Hinter dem Haus in der Kantstraße lag jahrelang eine graue {{Fläche}}.",
+    "Dort standen nur Mülltonnen und ein kaputtes {{Fahrrad}}.",
+    "Im März fragte eine Studentin, ob sie dort etwas {{pflanzen}} dürfe.",
+    "Der Hausmeister zuckte mit den Schultern und sagte: „Versuchen Sie es {{ruhig}}.“",
+    "Am ersten Wochenende half nur eine einzige {{Nachbarin}}."
+   ],
+   "enS": [
+    "Behind the house on Kantstraße there was a grey area for years.",
+    "Only rubbish bins and a broken bicycle stood there.",
+    "In March a student asked whether she could plant something there.",
+    "The caretaker shrugged and said: \"Go ahead and try.\"",
+    "On the first weekend only a single neighbour helped."
+   ],
+   "f": [
+    {
+     "6": 0
+    },
+    {
+     "1": 1
+    },
+    {
+     "2": 2,
+     "9": 3,
+     "10": 4
+    },
+    {
+     "2": 5,
+     "7": 6,
+     "8": 7
+    },
+    {
+     "3": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     -11
+    ],
+    [
+     11,
+     12,
+     13,
+     -15,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     19,
+     20,
+     21,
+     8,
+     22,
+     23,
+     24,
+     11,
+     25,
+     26,
+     27
+    ],
+    [
+     28,
+     -30,
+     -31,
+     30,
+     30,
+     30,
+     15,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    [
+     36,
+     37,
+     38,
+     39,
+     13,
+     8,
+     40,
+     41
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am ersten Samstag standen nur zwei Personen mit Handschuhen im {{Hof}}.",
+    "Werkzeug hatten sie sich von einem Nachbarn {{geliehen}}.",
+    "Der Hausmeister schaute kurz zu und sagte, das halte höchstens einen {{Sommer}}.",
+    "Trotzdem brachte er am Nachmittag eine alte {{Schaufel}} vorbei.",
+    "Nach vier Stunden war eine Ecke des Hofes tatsächlich {{frei}}."
+   ],
+   "enS": [
+    "On the first Saturday only two people with gloves stood in the courtyard.",
+    "They had borrowed tools from a neighbour.",
+    "The caretaker watched briefly and said it would last at most one summer.",
+    "All the same, in the afternoon he brought an old spade round.",
+    "After four hours one corner of the courtyard was actually clear."
+   ],
+   "f": [
+    {
+     "3": 1
+    },
+    {
+     "1": 9,
+     "7": 10
+    },
+    {
+     "2": 11,
+     "4": 12,
+     "6": 6,
+     "8": 13
+    },
+    {
+     "1": 14,
+     "8": 15
+    },
+    {
+     "3": 16
+    }
+   ],
+   "w": [
+    [
+     36,
+     37,
+     42,
+     12,
+     13,
+     43,
+     44,
+     45,
+     46,
+     19,
+     47
+    ],
+    [
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     51
+    ],
+    [
+     28,
+     29,
+     55,
+     56,
+     55,
+     15,
+     31,
+     57,
+     58,
+     -60,
+     60,
+     61
+    ],
+    [
+     62,
+     63,
+     64,
+     65,
+     66,
+     8,
+     67,
+     -69,
+     63
+    ],
+    [
+     69,
+     70,
+     71,
+     72,
+     8,
+     73,
+     74,
+     47,
+     -76,
+     76
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie trugen alte Steine weg und lockerten die harte {{Erde}}.",
+    "Dann bauten sie vier Kisten aus Holz und füllten sie mit {{Kompost}}.",
+    "Hinein kamen Salat, Bohnen, Kräuter und zwei {{Tomatenpflanzen}}.",
+    "Nach drei Wochen war das erste {{Grün}} zu sehen.",
+    "Plötzlich schauten auch Leute aus den oberen {{Stockwerken}} herunter."
+   ],
+   "enS": [
+    "They carried away old stones and loosened the hard soil.",
+    "Then they built four boxes out of wood and filled them with compost.",
+    "Into them went lettuce, beans, herbs and two tomato plants.",
+    "After three weeks the first green could be seen.",
+    "Suddenly people from the upper floors were looking down too."
+   ],
+   "f": [
+    {
+     "1": 17,
+     "4": 18,
+     "6": 19
+    },
+    {
+     "1": 20,
+     "8": 21
+    },
+    {
+     "0": 22,
+     "1": 23
+    },
+    {
+     "3": 16,
+     "8": 24
+    },
+    {
+     "1": 25,
+     "8": 26
+    }
+   ],
+   "w": [
+    [
+     50,
+     77,
+     67,
+     78,
+     77,
+     15,
+     -80,
+     80,
+     81,
+     82
+    ],
+    [
+     83,
+     84,
+     50,
+     70,
+     85,
+     86,
+     87,
+     15,
+     88,
+     89,
+     45,
+     -91
+    ],
+    [
+     91,
+     91,
+     92,
+     93,
+     -95,
+     15,
+     43,
+     95
+    ],
+    [
+     69,
+     96,
+     97,
+     98,
+     99,
+     37,
+     100,
+     98,
+     98
+    ],
+    [
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     102
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Juni wurde es {{heiß}}, und die Pflanzen brauchten jeden Tag Wasser.",
+    "Ein Rentner aus dem dritten Stock übernahm das {{Gießen}} am Morgen.",
+    "Zwei Kinder bekamen ihre eigene kleine {{Kiste}} mit Erdbeeren.",
+    "Die Ernte war klein, aber alle probierten {{davon}}.",
+    "Wichtiger als das Gemüse war, dass sich die Leute endlich {{kannten}}."
+   ],
+   "enS": [
+    "In June it got hot and the plants needed water every day.",
+    "A pensioner from the third floor took over the watering in the morning.",
+    "Two children got their own little box with strawberries.",
+    "The harvest was small, but everybody tried some of it.",
+    "More important than the vegetables was that people finally knew each other."
+   ],
+   "f": [
+    {
+     "2": 27,
+     "8": 28
+    },
+    {
+     "6": 29
+    },
+    {
+     "2": 30
+    },
+    {
+     "2": 16,
+     "6": 31
+    },
+    {
+     "4": 16,
+     "10": 32
+    }
+   ],
+   "w": [
+    [
+     19,
+     109,
+     110,
+     34,
+     111,
+     15,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117
+    ],
+    [
+     16,
+     -119,
+     86,
+     119,
+     120,
+     121,
+     -123,
+     99,
+     123,
+     65,
+     124
+    ],
+    [
+     43,
+     125,
+     126,
+     127,
+     128,
+     129,
+     85,
+     45,
+     130
+    ],
+    [
+     80,
+     -132,
+     72,
+     129,
+     132,
+     133,
+     134,
+     135
+    ],
+    [
+     136,
+     137,
+     99,
+     138,
+     72,
+     139,
+     140,
+     112,
+     104,
+     141,
+     140
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Juli gab es zum ersten Mal einen kleinen {{Streit}}.",
+    "Jemand hatte Salat geschnitten, der einer anderen Familie {{gehörte}}.",
+    "Danach schrieben sie kleine Schilder mit Namen an jede {{Kiste}}.",
+    "Außerdem hing bald ein Zettel mit einem {{Gießplan}} im Flur.",
+    "Solche Regeln klingen streng, aber sie verhinderten viele {{Diskussionen}}."
+   ],
+   "enS": [
+    "In July there was a small argument for the first time.",
+    "Somebody had cut lettuce that belonged to another family.",
+    "After that they wrote small signs with names on every box.",
+    "Moreover a note with a watering plan soon hung in the hallway.",
+    "Such rules sound strict, but they prevented a lot of discussions."
+   ],
+   "f": [
+    {
+     "2": 33
+    },
+    {
+     "1": 34,
+     "3": 35,
+     "8": 36
+    },
+    {
+     "1": 37
+    },
+    {
+     "1": 38
+    },
+    {
+     "2": 39,
+     "6": 40
+    }
+   ],
+   "w": [
+    [
+     19,
+     142,
+     143,
+     34,
+     144,
+     144,
+     144,
+     60,
+     129,
+     145
+    ],
+    [
+     146,
+     147,
+     92,
+     148,
+     149,
+     150,
+     151,
+     152,
+     153
+    ],
+    [
+     154,
+     155,
+     50,
+     129,
+     156,
+     45,
+     157,
+     158,
+     159,
+     85
+    ],
+    [
+     160,
+     161,
+     162,
+     16,
+     -164,
+     45,
+     53,
+     -165,
+     19,
+     -166
+    ],
+    [
+     166,
+     167,
+     168,
+     169,
+     132,
+     50,
+     -171,
+     171,
+     172
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Oktober räumten sie den Hof gemeinsam {{auf}}.",
+    "Die Kisten wurden mit Blättern {{bedeckt}}, damit die Erde im Winter geschützt ist.",
+    "Für das nächste Jahr planen sie einen kleinen {{Apfelbaum}}.",
+    "Der Hausmeister hat inzwischen selbst eine eigene {{Gießkanne}}.",
+    "Aus einer leeren Fläche ist ein Ort mit einer {{Geschichte}} geworden.",
+    "Für das Frühjahr hat sich außerdem eine Schulklasse aus der Nachbarschaft {{angemeldet}}."
+   ],
+   "enS": [
+    "In October they tidied up the courtyard together.",
+    "The boxes were covered with leaves so that the soil is protected in winter.",
+    "For next year they are planning a small apple tree.",
+    "The caretaker meanwhile has a watering can of his own.",
+    "An empty area has become a place with a story.",
+    "For the spring a school class from the neighbourhood has also signed up."
+   ],
+   "f": [
+    {
+     "2": 41,
+     "7": 42
+    },
+    {
+     "2": 43,
+     "5": 44,
+     "11": 45,
+     "12": 46
+    },
+    {
+     "4": 47
+    },
+    {
+     "2": 48
+    },
+    {
+     "4": 49,
+     "10": 50
+    },
+    {
+     "3": 51,
+     "11": 52
+    }
+   ],
+   "w": [
+    [
+     19,
+     173,
+     174,
+     50,
+     175,
+     47,
+     176,
+     174
+    ],
+    [
+     112,
+     85,
+     177,
+     45,
+     178,
+     179,
+     180,
+     80,
+     82,
+     19,
+     181,
+     182,
+     183
+    ],
+    [
+     184,
+     99,
+     185,
+     186,
+     187,
+     50,
+     60,
+     129,
+     188
+    ],
+    [
+     28,
+     29,
+     189,
+     190,
+     191,
+     8,
+     128,
+     -193
+    ],
+    [
+     193,
+     150,
+     194,
+     10,
+     195,
+     16,
+     196,
+     45,
+     150,
+     197,
+     193
+    ],
+    [
+     184,
+     99,
+     198,
+     199,
+     200,
+     160,
+     8,
+     201,
+     105,
+     4,
+     202,
+     200
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Balkon",
+  "Blume",
+  "trocken",
+  "Verein",
+  "Zaun",
+  "Beet"
+ ],
+ "glossary": [
+  [
+   "die Fläche, -n",
+   "area, surface"
+  ],
+  [
+   "pflanzen",
+   "to plant"
+  ],
+  [
+   "die Erde",
+   "soil, earth"
+  ],
+  [
+   "der Kompost",
+   "compost"
+  ],
+  [
+   "gießen",
+   "to water (plants)"
+  ],
+  [
+   "die Ernte, -n",
+   "harvest"
+  ],
+  [
+   "der Hausmeister, -",
+   "caretaker"
+  ],
+  [
+   "bedecken",
+   "to cover"
+  ],
+  [
+   "aufräumen",
+   "to tidy up"
+  ],
+  [
+   "der Hinterhof, ¨-e",
+   "back courtyard"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wie sah der Hinterhof am Anfang aus?",
+   "o": [
+    "Dort war ein Parkplatz für alle Bewohner im Haus.",
+    "Dort gab es schon einen kleinen Garten mit Bäumen.",
+    "Dort spielten jeden Tag viele Kinder aus dem Haus.",
+    "Dort standen nur Mülltonnen und ein kaputtes Fahrrad."
+   ],
+   "a": 3,
+   "e": "Eine graue Fläche mit Mülltonnen und einem kaputten Fahrrad."
+  },
+  {
+   "q": "Wie reagierte der Hausmeister auf die Idee?",
+   "o": [
+    "Er war begeistert und half sofort mit.",
+    "Er zuckte mit den Schultern und ließ es zu.",
+    "Er verbot es und rief den Vermieter an.",
+    "Er verlangte Geld für die Fläche."
+   ],
+   "a": 1,
+   "e": "„Versuchen Sie es ruhig“ – erst später half er selbst mit."
+  },
+  {
+   "q": "Wer übernahm im Sommer das Gießen?",
+   "o": [
+    "Ein Rentner aus dem dritten Stock.",
+    "Zwei Kinder mit eigener Kiste.",
+    "Die Studentin aus dem Haus.",
+    "Der Hausmeister mit seiner Kanne."
+   ],
+   "a": 0,
+   "e": "Er goss jeden Morgen."
+  },
+  {
+   "q": "Was war laut Text wichtiger als die Ernte?",
+   "o": [
+    "Dass man im Supermarkt weniger bezahlen musste.",
+    "Dass der Hof von oben viel schöner aussah.",
+    "Dass sich die Leute im Haus kennenlernten.",
+    "Dass die Kinder täglich an der frischen Luft waren."
+   ],
+   "a": 2,
+   "e": "„Wichtiger als das Gemüse war, dass sich die Leute endlich kannten.“"
+  },
+  {
+   "q": "Warum werden die Kisten im Oktober mit Blättern bedeckt?",
+   "o": [
+    "Damit niemand mehr Salat stehlen kann.",
+    "Damit die Kisten schöner aussehen.",
+    "Damit die Erde im Winter geschützt ist.",
+    "Damit der Apfelbaum schneller wächst."
+   ],
+   "a": 2,
+   "e": "Die Blätter schützen die Erde über den Winter."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Beschreiben Sie in 1–2 Sätzen, wie aus der grauen Fläche ein Garten wurde.",
+   "model": "Eine Studentin und eine Nachbarin haben die Erde gelockert und Kisten mit Kompost gebaut. Nach und nach haben immer mehr Bewohner mitgeholfen und gegossen.",
+   "kw": [
+    "Erde",
+    "gelockert",
+    "Kisten",
+    "Bewohner",
+    "gegossen"
+   ]
+  },
+  {
+   "q": "Was würden Sie in einem Gemeinschaftsgarten pflanzen und warum? 1–2 Sätze.",
+   "model": "Ich würde Kräuter wie Minze und Basilikum pflanzen, weil sie wenig Platz brauchen. Außerdem kann man sie fast das ganze Jahr über ernten.",
+   "kw": [
+    "würde",
+    "pflanzen",
+    "weil",
+    "Platz",
+    "ernten"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Im März“ und nicht das Subjekt. Das Verb „fragte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Im März” stands first, not the subject. The verb “fragte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Indirekte Rede: „dürfe“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “dürfe”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Im März",
+    "fragte",
+    "eine Studentin,",
+    "ob sie dort",
+    "etwas pflanzen",
+    "dürfe."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Nach vier Stunden“ und nicht das Subjekt. Das Verb „war“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Nach vier Stunden” stands first, not the subject. The verb “war” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Hofes“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Hofes”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach vier Stunden",
+    "war",
+    "eine Ecke",
+    "des Hofes",
+    "tatsächlich",
+    "frei."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Nach drei Wochen“ und nicht das Subjekt. Das Verb „war“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Nach drei Wochen” stands first, not the subject. The verb “war” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "sein + zu + Infinitiv",
+     "d": "„war … zu sehen“ heißt: Das kann man tun, oder das muss man tun.",
+     "en": [
+      "sein + zu + infinitive",
+      "“war … zu sehen” means that this can be done, or must be done."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach drei Wochen",
+    "war",
+    "das erste Grün",
+    "zu sehen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Wichtiger als das Gemüse“ und nicht das Subjekt. Das Verb „war“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Wichtiger als das Gemüse” stands first, not the subject. The verb “war” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „kannten“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “kannten”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wichtiger",
+    "als das Gemüse",
+    "war,",
+    "dass sich die Leute",
+    "endlich",
+    "kannten."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „geschnitten“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “geschnitten”: this had already happened before the other events."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „der“",
+     "d": "„der“ gehört zu „Salat“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “der”",
+      "“der” refers to “Salat”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Jemand",
+    "hatte",
+    "Salat geschnitten,",
+    "der einer anderen Familie",
+    "gehörte."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wurden“ und „bedeckt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wurden” and “bedeckt”. What happens matters, not who does it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „damit“",
+     "d": "Nach „damit“ wandert das konjugierte Verb ans Ende: „ist“.",
+     "en": [
+      "Subordinate clause with “damit”",
+      "After “damit” the conjugated verb moves to the end: “ist”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Kisten",
+    "wurden",
+    "mit Blättern bedeckt,",
+    "damit die Erde",
+    "im Winter",
+    "geschützt ist."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "davon",
+   "of it, from it · probieren davon: to try some of it",
+   "davon"
+  ],
+  [
+   "die Schulter, -n",
+   "shoulder · mit den Schultern zucken: to shrug",
+   "Schultern"
+  ],
+  [
+   "der Stein, -e",
+   "stone, rock",
+   "Steine"
+  ],
+  [
+   "höchstens",
+   "at most, at best",
+   "höchstens"
+  ],
+  [
+   "jahrelang",
+   "for years, lasting years",
+   "jahrelang"
+  ]
+ ],
+ "words": [
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "das",
+   "the · dative"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Kantstraße",
+   "a street name"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "jahrelang",
+   "for years"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "grau",
+   "grey"
+  ],
+  [
+   "die Fläche, -n",
+   "area, surface"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "die Mülltonne, -n",
+   "rubbish bin"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "kaputt",
+   "broken"
+  ],
+  [
+   "das Fahrrad, ¨-er",
+   "bicycle"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "die Studentin, -nen",
+   "student (f.)"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "pflanzen",
+   "to plant"
+  ],
+  [
+   "dürfen",
+   "was allowed to, might · reported speech"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Hausmeister, -",
+   "caretaker, janitor"
+  ],
+  [
+   "mit den Schultern zucken",
+   "to shrug one's shoulders"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "versuchen",
+   "to try · Versuchen Sie es!: try it!"
+  ],
+  [
+   "Sie",
+   "you · formal"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "ruhig",
+   "go ahead, feel free to"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Wochenende, -n",
+   "weekend"
+  ],
+  [
+   "helfen",
+   "to help · with dative"
+  ],
+  [
+   "einzig",
+   "single, only"
+  ],
+  [
+   "die Nachbarin, -nen",
+   "neighbour (f.)"
+  ],
+  [
+   "der Samstag, -e",
+   "Saturday"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Handschuh, -e",
+   "glove"
+  ],
+  [
+   "der Hof, ¨-e",
+   "courtyard; farm"
+  ],
+  [
+   "das Werkzeug, -e",
+   "tool, tools"
+  ],
+  [
+   "haben",
+   "had (borrowed) · helper verb"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "sich etwas leihen",
+   "to borrow something"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Nachbar, -n",
+   "neighbour"
+  ],
+  [
+   "zuschauen",
+   "to watch · schaute … zu"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "das",
+   "that, it"
+  ],
+  [
+   "halten",
+   "to last · reported speech"
+  ],
+  [
+   "höchstens",
+   "at most"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Sommer, -",
+   "summer"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "vorbeibringen",
+   "to bring round · brachte … vorbei"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Nachmittag, -e",
+   "afternoon"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "die Schaufel, -n",
+   "shovel"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die Ecke, -n",
+   "corner"
+  ],
+  [
+   "der",
+   "of the · genitive"
+  ],
+  [
+   "tatsächlich",
+   "actually, indeed"
+  ],
+  [
+   "frei",
+   "free, clear"
+  ],
+  [
+   "wegtragen",
+   "to carry away · trugen … weg"
+  ],
+  [
+   "der Stein, -e",
+   "stone"
+  ],
+  [
+   "lockern",
+   "to loosen"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "hart",
+   "hard"
+  ],
+  [
+   "die Erde",
+   "soil, earth"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "bauen",
+   "to build"
+  ],
+  [
+   "die Kiste, -n",
+   "box, crate"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "das Holz",
+   "wood"
+  ],
+  [
+   "füllen",
+   "to fill"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "der Kompost",
+   "compost"
+  ],
+  [
+   "hineinkommen",
+   "to go in · hinein kamen"
+  ],
+  [
+   "der Salat, -e",
+   "lettuce, salad"
+  ],
+  [
+   "die Bohne, -n",
+   "bean"
+  ],
+  [
+   "das Kraut, ¨-er",
+   "herb"
+  ],
+  [
+   "die Tomatenpflanze, -n",
+   "tomato plant"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "zu sehen sein",
+   "to be visible, can be seen"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Grün",
+   "green (leaves)"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "herunterschauen",
+   "to look down · schauten … herunter"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "aus",
+   "from"
+  ],
+  [
+   "der",
+   "the · dative plural"
+  ],
+  [
+   "obere",
+   "upper"
+  ],
+  [
+   "das Stockwerk, -e",
+   "floor, storey"
+  ],
+  [
+   "der Juni",
+   "June"
+  ],
+  [
+   "werden",
+   "to become, to get"
+  ],
+  [
+   "heiß",
+   "hot"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Pflanze, -n",
+   "plant"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "das Wasser",
+   "water"
+  ],
+  [
+   "der Rentner, -",
+   "pensioner, retired man"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "der Stock, Stockwerke",
+   "floor, storey"
+  ],
+  [
+   "übernehmen",
+   "to take over, to take on"
+  ],
+  [
+   "das Gießen",
+   "watering"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "die Erdbeere, -n",
+   "strawberry"
+  ],
+  [
+   "die Ernte, -n",
+   "harvest"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "probieren",
+   "to try, to taste"
+  ],
+  [
+   "davon",
+   "of it, some of it"
+  ],
+  [
+   "wichtig",
+   "important · wichtiger: more important"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "das Gemüse",
+   "vegetables"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sich kennen",
+   "to know each other"
+  ],
+  [
+   "endlich",
+   "finally, at last"
+  ],
+  [
+   "der Juli",
+   "July"
+  ],
+  [
+   "es gibt",
+   "there was, there were"
+  ],
+  [
+   "zum ersten Mal",
+   "for the first time"
+  ],
+  [
+   "der Streit",
+   "argument, quarrel"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "haben",
+   "had (cut) · helper verb"
+  ],
+  [
+   "schneiden",
+   "to cut"
+  ],
+  [
+   "der",
+   "which, that · relative pronoun"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "die Familie, -n",
+   "family"
+  ],
+  [
+   "gehören",
+   "to belong to · with dative"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "das Schild, -er",
+   "sign, label"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "bald",
+   "soon"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "der Gießplan, ¨-e",
+   "watering rota"
+  ],
+  [
+   "der Flur, -e",
+   "hallway"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "streng",
+   "strict"
+  ],
+  [
+   "verhindern",
+   "to prevent"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "die Diskussion, -en",
+   "discussion, argument"
+  ],
+  [
+   "der Oktober",
+   "October"
+  ],
+  [
+   "aufräumen",
+   "to tidy up · räumten … auf"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "gemeinsam",
+   "together"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "das Blatt, ¨-er",
+   "leaf"
+  ],
+  [
+   "bedecken",
+   "to cover"
+  ],
+  [
+   "damit",
+   "so that"
+  ],
+  [
+   "der Winter, -",
+   "winter"
+  ],
+  [
+   "schützen",
+   "to protect"
+  ],
+  [
+   "sein",
+   "is (protected) · passive, a state"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "der Apfelbaum, ¨-e",
+   "apple tree"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "inzwischen",
+   "in the meantime, by now"
+  ],
+  [
+   "selbst",
+   "himself"
+  ],
+  [
+   "die Gießkanne, -n",
+   "watering can"
+  ],
+  [
+   "aus etwas wird etwas",
+   "something turns into something"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "sein",
+   "has (become) · helper verb"
+  ],
+  [
+   "der Ort, -e",
+   "place"
+  ],
+  [
+   "die Geschichte, -n",
+   "story"
+  ],
+  [
+   "das Frühjahr, -e",
+   "spring"
+  ],
+  [
+   "haben",
+   "has (signed up) · helper verb"
+  ],
+  [
+   "sich anmelden",
+   "to sign up, to register"
+  ],
+  [
+   "die Schulklasse, -n",
+   "school class"
+  ],
+  [
+   "die Nachbarschaft, -en",
+   "neighbourhood"
+  ]
+ ],
+ "forms": [
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "pflanzen",
+   "Infinitiv",
+   "base form",
+   [
+    "pflanzen dürfe",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to plant"
+   ]
+  ],
+  [
+   "dürfen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "pflanzen dürfe",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to plant"
+   ]
+  ],
+  [
+   "zucken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "versuchen",
+   "Imperativ",
+   "polite command, to Sie",
+   0
+  ],
+  [
+   "helfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "geliehen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had borrowed"
+   ]
+  ],
+  [
+   "leihen",
+   "Partizip II",
+   "past participle",
+   [
+    "geliehen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had borrowed"
+   ]
+  ],
+  [
+   "zuschauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zuschauen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "halten",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "vorbeibringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorbeibringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wegtragen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "wegtragen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lockern",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "bauen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "füllen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "hineinkommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hineinkommen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "herunterschauen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "herunterschauen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "brauchen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "übernehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "probieren",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "geschnitten hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had cut"
+   ]
+  ],
+  [
+   "schneiden",
+   "Partizip II",
+   "past participle",
+   [
+    "geschnitten hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had cut"
+   ]
+  ],
+  [
+   "gehören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klingen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verhindern",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "aufräumen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "aufräumen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "bedeckt wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were covered"
+   ]
+  ],
+  [
+   "bedecken",
+   "Partizip II",
+   "past participle",
+   [
+    "bedeckt wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were covered"
+   ]
+  ],
+  [
+   "schützen",
+   "Partizip II",
+   "past participle",
+   [
+    "geschützt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is protected"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "geschützt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is protected"
+   ]
+  ],
+  [
+   "planen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "geworden ist",
+    "Perfekt",
+    "present perfect",
+    "has become"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle",
+   [
+    "geworden ist",
+    "Perfekt",
+    "present perfect",
+    "has become"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "angemeldet hat",
+    "Perfekt",
+    "present perfect",
+    "has signed up"
+   ]
+  ],
+  [
+   "anmelden",
+   "Partizip II",
+   "past participle",
+   [
+    "angemeldet hat",
+    "Perfekt",
+    "present perfect",
+    "has signed up"
+   ]
+  ]
+ ]
+}

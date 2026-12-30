@@ -1,0 +1,2229 @@
+{
+ "id": "s39",
+ "title": "Der Chor im Krankenhaus",
+ "level": "B2",
+ "theme": "Gesundheit & Gemeinschaft",
+ "blurb": "Eine Physiotherapeutin gründet einen Chor für Lungenkranke. Die Wirkung überrascht die Ärzte.",
+ "paragraphs": [
+  {
+   "de": [
+    "Als Ellen Bruck den Chor gründete, hielten ihre Kollegen die Idee für {{sympathisch}}, aber nutzlos.",
+    "Eingeladen waren Patienten mit chronischen {{Lungenerkrankungen}}, die schon beim Sprechen außer Atem kamen.",
+    "Zur ersten Probe kamen fünf Personen, von denen zwei nach zwanzig Minuten wieder {{gingen}}.",
+    "Bruck hatte weder Noten verteilt noch ein Programm {{vorbereitet}}."
+   ],
+   "enS": [
+    "When Ellen Bruck founded the choir, her colleagues considered the idea likeable but useless.",
+    "Invited were patients with chronic lung diseases who were out of breath even when speaking.",
+    "Five people came to the first rehearsal, two of whom left again after twenty minutes.",
+    "Bruck had neither handed out sheet music nor prepared a programme."
+   ],
+   "f": [
+    {
+     "5": 0,
+     "6": 1
+    },
+    {
+     "0": 2,
+     "1": 3,
+     "12": 4
+    },
+    {
+     "3": 4,
+     "13": 5
+    },
+    {
+     "1": 6,
+     "4": 7,
+     "8": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     6,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     24,
+     25
+    ],
+    [
+     26,
+     27,
+     -29,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    [
+     2,
+     40,
+     41,
+     42,
+     43,
+     41,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Bruck war selbst überrascht, wie schwer die {{Anmeldung}} fiel.",
+    "Viele Betroffene vermeiden Situationen, in denen ihre Atemnot für andere hörbar {{wird}}.",
+    "Ein Chor bedeutet für sie zunächst nicht Musik, sondern ein Risiko der {{Blamage}}.",
+    "Deshalb verzichtete Bruck bewusst auf jede Form von {{Vorsingen}}.",
+    "Eingeladen wurde deshalb nicht über Aushänge, sondern über persönliche {{Ansprache}}.",
+    "Zwei Physiotherapeutinnen fragten ihre Patienten einzeln und ohne {{Druck}}.",
+    "Erst dieses Vorgehen brachte nach vier Wochen zwölf {{Anmeldungen}}."
+   ],
+   "enS": [
+    "Bruck was herself surprised at how difficult signing up was.",
+    "Many of those affected avoid situations in which their breathlessness becomes audible to others.",
+    "For them a choir initially means not music but a risk of embarrassment.",
+    "That is why Bruck deliberately dispensed with any form of audition.",
+    "Invitations were therefore issued not via notices but through personal approach.",
+    "Two physiotherapists asked their patients individually and without pressure.",
+    "Only this approach brought twelve registrations after four weeks."
+   ],
+   "f": [
+    {
+     "1": 9,
+     "3": 10,
+     "5": 11,
+     "8": 12
+    },
+    {
+     "2": 13,
+     "11": 14
+    },
+    {
+     "2": 15
+    },
+    {
+     "1": 16
+    },
+    {
+     "0": 17,
+     "1": 18
+    },
+    {
+     "2": 19
+    },
+    {
+     "3": 20
+    }
+   ],
+   "w": [
+    [
+     2,
+     47,
+     48,
+     49,
+     50,
+     -52,
+     9,
+     52,
+     51
+    ],
+    [
+     53,
+     -55,
+     -56,
+     56,
+     57,
+     33,
+     58,
+     -60,
+     60,
+     61,
+     62,
+     63
+    ],
+    [
+     44,
+     4,
+     64,
+     60,
+     65,
+     66,
+     67,
+     68,
+     69,
+     44,
+     70,
+     71,
+     72
+    ],
+    [
+     73,
+     74,
+     2,
+     -76,
+     74,
+     76,
+     77,
+     32,
+     78
+    ],
+    [
+     14,
+     79,
+     73,
+     67,
+     80,
+     -82,
+     69,
+     80,
+     82,
+     83
+    ],
+    [
+     34,
+     84,
+     85,
+     7,
+     16,
+     86,
+     87,
+     88,
+     89
+    ],
+    [
+     90,
+     91,
+     92,
+     93,
+     35,
+     94,
+     95,
+     96,
+     52
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Stattdessen übte sie mit den Anwesenden eine halbe Stunde nur das {{Ausatmen}}.",
+    "Singen verlangt eine kontrollierte, lange Ausatmung, genau das, was den Betroffenen {{fehlt}}.",
+    "Wer singt, trainiert also Atemmuskulatur, ohne es als Training zu {{empfinden}}.",
+    "Hinzu kommt, dass niemand allein singt und die Anstrengung dadurch weniger {{bedrohlich}} wirkt."
+   ],
+   "enS": [
+    "Instead she practised only breathing out with those present for half an hour.",
+    "Singing demands a controlled, long exhalation – precisely what those affected lack.",
+    "So anyone who sings trains their respiratory muscles without experiencing it as training.",
+    "In addition, nobody sings alone, and the effort therefore seems less threatening."
+   ],
+   "f": [
+    {
+     "1": 21
+    },
+    {
+     "1": 22,
+     "3": 23,
+     "11": 24
+    },
+    {
+     "1": 25,
+     "2": 26,
+     "10": 27
+    },
+    {
+     "0": 28,
+     "1": 29,
+     "5": 25,
+     "12": 30
+    }
+   ],
+   "w": [
+    [
+     97,
+     98,
+     65,
+     17,
+     99,
+     -101,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106
+    ],
+    [
+     107,
+     108,
+     101,
+     109,
+     110,
+     111,
+     112,
+     105,
+     113,
+     99,
+     -115,
+     115
+    ],
+    [
+     116,
+     117,
+     118,
+     119,
+     120,
+     88,
+     121,
+     122,
+     123,
+     124,
+     125
+    ],
+    [
+     -127,
+     126,
+     127,
+     128,
+     129,
+     117,
+     87,
+     9,
+     -131,
+     131,
+     132,
+     133,
+     134
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach einem Jahr umfasste der Chor vierundzwanzig {{Mitglieder}}.",
+    "Eine begleitende Auswertung zeigte keine messbare Verbesserung der {{Lungenfunktion}}.",
+    "Deutlich verändert hatten sich jedoch Angstwerte, Belastbarkeit im Alltag und die Zahl der {{Krankenhaustage}}.",
+    "Wer weniger Angst vor Atemnot hat, vermeidet Bewegung {{seltener}} – und bleibt dadurch mobiler."
+   ],
+   "enS": [
+    "After one year the choir comprised twenty-four members.",
+    "An accompanying evaluation showed no measurable improvement in lung function.",
+    "What had changed markedly, however, were anxiety scores, everyday resilience and the number of days in hospital.",
+    "Anyone who is less afraid of breathlessness avoids movement less often – and thereby stays more mobile."
+   ],
+   "f": [
+    {
+     "3": 31
+    },
+    {
+     "3": 32
+    },
+    {
+     "1": 33,
+     "2": 34
+    },
+    {
+     "5": 35,
+     "6": 36,
+     "10": 37
+    }
+   ],
+   "w": [
+    [
+     35,
+     135,
+     136,
+     -138,
+     138,
+     4,
+     139,
+     140
+    ],
+    [
+     101,
+     141,
+     -143,
+     143,
+     144,
+     145,
+     146,
+     71,
+     147
+    ],
+    [
+     148,
+     149,
+     40,
+     149,
+     150,
+     151,
+     -153,
+     153,
+     154,
+     87,
+     9,
+     155,
+     156,
+     157
+    ],
+    [
+     116,
+     132,
+     158,
+     158,
+     59,
+     159,
+     55,
+     160,
+     161,
+     87,
+     162,
+     131,
+     163
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach etwa acht Monaten übernahmen die Mitglieder Aufgaben {{selbst}}.",
+    "Zwei organisierten die Termine, einer kümmerte sich um Noten und {{Getränke}}.",
+    "Bruck hält das für den eigentlichen {{Wendepunkt}} des Projekts.",
+    "Eine Gruppe, die sich selbst verwaltet, hängt nicht mehr an einer einzelnen {{Person}}."
+   ],
+   "enS": [
+    "After about eight months the members took over tasks themselves.",
+    "Two organised the dates, one looked after sheet music and drinks.",
+    "Bruck considers this the actual turning point of the project.",
+    "A group that manages itself no longer depends on a single person."
+   ],
+   "f": [
+    {
+     "4": 38
+    },
+    {
+     "1": 39,
+     "5": 40
+    },
+    {
+     "1": 41
+    },
+    {
+     "5": 42,
+     "6": 43
+    }
+   ],
+   "w": [
+    [
+     35,
+     164,
+     165,
+     166,
+     167,
+     20,
+     140,
+     168,
+     48
+    ],
+    [
+     34,
+     169,
+     20,
+     170,
+     171,
+     172,
+     172,
+     172,
+     42,
+     87,
+     173
+    ],
+    [
+     2,
+     6,
+     105,
+     6,
+     3,
+     174,
+     -176,
+     176,
+     177
+    ],
+    [
+     101,
+     178,
+     179,
+     180,
+     48,
+     -182,
+     182,
+     67,
+     183,
+     182,
+     184,
+     185,
+     31
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Bruck betont, der Chor sei keine {{Therapie}} und ersetze keine Behandlung.",
+    "Er wirke dort, wo Medizin traditionell wenig {{ansetzt}}: bei der Frage, was man sich selbst noch zutraut.",
+    "Inzwischen existieren in Deutschland über sechzig vergleichbare {{Gruppen}}.",
+    "Finanziert werden sie meist über Vereine, weil Krankenkassen für so etwas keine klare {{Kategorie}} haben."
+   ],
+   "enS": [
+    "Bruck emphasises that the choir is not a therapy and does not replace treatment.",
+    "It works where medicine traditionally has little purchase: on the question of what one still believes oneself capable of.",
+    "By now there are more than sixty comparable groups in Germany.",
+    "They are mostly financed via associations, because health insurers have no clear category for something like this."
+   ],
+   "f": [
+    {
+     "1": 44,
+     "4": 45,
+     "8": 46
+    },
+    {
+     "1": 47,
+     "7": 48,
+     "16": 49
+    },
+    {
+     "1": 50
+    },
+    {
+     "0": 51,
+     "1": 52,
+     "14": 53
+    }
+   ],
+   "w": [
+    [
+     2,
+     186,
+     138,
+     4,
+     187,
+     144,
+     188,
+     87,
+     189,
+     144,
+     190
+    ],
+    [
+     191,
+     192,
+     193,
+     194,
+     195,
+     196,
+     197,
+     198,
+     199,
+     71,
+     200,
+     113,
+     201,
+     -203,
+     48,
+     203,
+     202
+    ],
+    [
+     204,
+     205,
+     57,
+     206,
+     207,
+     208,
+     -210,
+     178
+    ],
+    [
+     210,
+     211,
+     65,
+     212,
+     213,
+     214,
+     215,
+     216,
+     60,
+     217,
+     217,
+     144,
+     218,
+     219,
+     220
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Medikament",
+  "Übung",
+  "Diagnose",
+  "Klinik",
+  "Konzert",
+  "Pflege"
+ ],
+ "glossary": [
+  [
+   "die Lungenerkrankung, -en",
+   "lung disease"
+  ],
+  [
+   "außer Atem",
+   "out of breath"
+  ],
+  [
+   "die Ausatmung",
+   "exhalation"
+  ],
+  [
+   "die Atemmuskulatur",
+   "respiratory muscles"
+  ],
+  [
+   "empfinden als",
+   "to experience as"
+  ],
+  [
+   "die Belastbarkeit",
+   "resilience, stamina"
+  ],
+  [
+   "die Atemnot",
+   "shortness of breath"
+  ],
+  [
+   "sich etwas zutrauen",
+   "to believe oneself capable of"
+  ],
+  [
+   "ansetzen bei",
+   "to start with, address"
+  ],
+  [
+   "begleitend",
+   "accompanying"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was übte Bruck in der ersten Probe?",
+   "o": [
+    "Ein einfaches Lied.",
+    "Das Lesen von Noten.",
+    "Nur das Ausatmen.",
+    "Eine gute Haltung."
+   ],
+   "a": 2,
+   "e": "Singen verlangt eine kontrollierte, lange Ausatmung."
+  },
+  {
+   "q": "Warum ist Singen für die Betroffenen nützlich?",
+   "o": [
+    "Es trainiert Atemmuskulatur, ohne wie Training zu wirken.",
+    "Es verbessert messbar die Lungenfunktion der Mitglieder.",
+    "Es ersetzt nach einem Jahr die meisten Medikamente.",
+    "Es zeigt den Ärzten, wer noch genug Luft bekommt."
+   ],
+   "a": 0,
+   "e": "Zudem singt niemand allein, was die Anstrengung weniger bedrohlich macht."
+  },
+  {
+   "q": "Was zeigte die Auswertung nach einem Jahr?",
+   "o": [
+    "Eine deutlich bessere Lungenfunktion, aber mehr Angst vor dem Singen im Alltag.",
+    "Keine Veränderung bei Angst, Belastbarkeit oder der Zahl der Krankenhaustage.",
+    "Mehr Krankenhaustage, weil das Singen für viele zu anstrengend war.",
+    "Keine messbare Verbesserung der Lungenfunktion, aber weniger Angst und Krankenhaustage."
+   ],
+   "a": 3,
+   "e": "Die Wirkung lag nicht in den Lungenwerten."
+  },
+  {
+   "q": "Wie erklärt der Text die Wirkung?",
+   "o": [
+    "Schöne Musik lenkt die Patienten von ihren Schmerzen im Alltag ab.",
+    "Weniger Angst führt zu mehr Bewegung und damit zu mehr Mobilität.",
+    "Ärzte betreuen die Mitglieder während der Proben besonders intensiv.",
+    "Laute Musik zwingt die Lunge, dauerhaft mehr Luft aufzunehmen."
+   ],
+   "a": 1,
+   "e": "Wer Atemnot weniger fürchtet, vermeidet Bewegung seltener."
+  },
+  {
+   "q": "Wie werden solche Gruppen meist finanziert?",
+   "o": [
+    "Über die Krankenkassen.",
+    "Über Vereine.",
+    "Durch den Verkauf von Karten.",
+    "Vom Staat allein."
+   ],
+   "a": 1,
+   "e": "Krankenkassen haben für so etwas keine klare Kategorie."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum der Chor wirkte, obwohl die Lungenwerte gleich blieben.",
+   "model": "Die Mitglieder hatten weniger Angst vor Atemnot und trauten sich im Alltag mehr zu. Dadurch bewegten sie sich häufiger und mussten seltener ins Krankenhaus.",
+   "kw": [
+    "Angst",
+    "Atemnot",
+    "trauten sich zu",
+    "bewegten",
+    "seltener"
+   ]
+  },
+  {
+   "q": "Kennen Sie eine Aktivität, die nebenbei gesund ist? 1–2 Sätze.",
+   "model": "Ich gehe zum Tanzen, ohne es als Sport zu empfinden, obwohl ich dabei ziemlich außer Atem komme. Gerade weil es keine Übung ist, mache ich es regelmäßig.",
+   "kw": [
+    "ohne",
+    "empfinden",
+    "obwohl",
+    "gerade weil",
+    "regelmäßig"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "weder … noch",
+     "d": "Beides stimmt nicht: das eine nicht und das andere auch nicht.",
+     "en": [
+      "weder … noch (neither … nor)",
+      "Both are not the case. No extra “nicht” is needed."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „verteilt … vorbereitet“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “verteilt … vorbereitet”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bruck",
+    "hatte",
+    "weder Noten verteilt",
+    "noch",
+    "ein Programm",
+    "vorbereitet."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Eingeladen“ steht vorn, weil es betont ist. „wurde“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Eingeladen” stands first because it is stressed. “wurde” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eingeladen",
+    "wurde deshalb",
+    "nicht über Aushänge,",
+    "sondern",
+    "über persönliche Ansprache."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „trainiert“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “trainiert”."
+     ]
+    },
+    {
+     "t": "ohne … zu",
+     "d": "„ohne … zu empfinden“: Es passiert nicht, was man erwarten könnte. Der Infinitiv steht am Ende.",
+     "en": [
+      "ohne … zu (without)",
+      "“ohne … zu empfinden”: something you might expect does not happen. The infinitive goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer singt,",
+    "trainiert also",
+    "Atemmuskulatur,",
+    "ohne es",
+    "als Training",
+    "zu empfinden."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „vermeidet“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “vermeidet”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer",
+    "weniger Angst vor Atemnot",
+    "hat,",
+    "vermeidet",
+    "Bewegung seltener",
+    "– und bleibt",
+    "dadurch mobiler."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „eine Gruppe“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “eine Gruppe”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Verb an Position zwei",
+     "d": "Gezählt werden Satzteile, nicht Wörter. Alles vor „hängt“ ist ein einziger Satzteil.",
+     "en": [
+      "Verb in position two",
+      "Count the parts of the sentence, not the words. Everything before “hängt” is one single part."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eine Gruppe,",
+    "die sich",
+    "selbst verwaltet,",
+    "hängt",
+    "nicht mehr",
+    "an einer einzelnen Person."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Finanziert“ steht vorn, weil es betont ist. „werden“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Finanziert” stands first because it is stressed. “werden” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „weil“",
+     "d": "Nach „weil“ wandert das konjugierte Verb ans Ende: „haben“.",
+     "en": [
+      "Subordinate clause with “weil”",
+      "After “weil” the conjugated verb moves to the end: “haben”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Finanziert",
+    "werden sie",
+    "meist über Vereine,",
+    "weil Krankenkassen",
+    "für so etwas",
+    "keine klare Kategorie",
+    "haben."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "betonen",
+   "to emphasise, stress",
+   "betont"
+  ],
+  [
+   "umfassen",
+   "to comprise, cover · umfassend: comprehensive",
+   "umfasste"
+  ],
+  [
+   "traditionell",
+   "traditional · adverbially: traditionally",
+   "traditionell"
+  ],
+  [
+   "die Kategorie, -n",
+   "category",
+   "Kategorie"
+  ],
+  [
+   "vermeiden",
+   "to avoid",
+   "vermeiden"
+  ],
+  [
+   "stattdessen",
+   "instead (of that)",
+   "Stattdessen"
+  ],
+  [
+   "die Behandlung, -en",
+   "treatment",
+   "Behandlung"
+  ],
+  [
+   "die Probe, -n",
+   "rehearsal · also: sample, test",
+   "Probe"
+  ],
+  [
+   "finanzieren",
+   "to finance, fund",
+   "Finanziert"
+  ],
+  [
+   "die Auswertung, -en",
+   "evaluation, analysis (of data)",
+   "Auswertung"
+  ]
+ ],
+ "words": [
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "Ellen",
+   "a first name"
+  ],
+  [
+   "Bruck",
+   "a surname"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Chor, ¨-e",
+   "choir"
+  ],
+  [
+   "gründen",
+   "to found, to set up"
+  ],
+  [
+   "halten für",
+   "to consider to be"
+  ],
+  [
+   "ihr",
+   "her, their"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Idee, -n",
+   "idea"
+  ],
+  [
+   "sympathisch",
+   "nice, likeable"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "nutzlos",
+   "useless"
+  ],
+  [
+   "einladen",
+   "to invite"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "der Patient, -en",
+   "patient"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "chronisch",
+   "chronic"
+  ],
+  [
+   "die Lungenerkrankung, -en",
+   "lung disease"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "beim",
+   "when, while · bei + dem"
+  ],
+  [
+   "das Sprechen",
+   "speaking"
+  ],
+  [
+   "außer Atem",
+   "out of breath"
+  ],
+  [
+   "außer Atem kommen",
+   "to get out of breath"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "die Probe, -n",
+   "rehearsal"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die",
+   "which, whom · dative plural, relative pronoun"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "weder … noch",
+   "neither … nor"
+  ],
+  [
+   "die Noten",
+   "sheet music · plural"
+  ],
+  [
+   "verteilen",
+   "to hand out"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Programm, -e",
+   "programme"
+  ],
+  [
+   "vorbereiten",
+   "to prepare"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "überraschen",
+   "to surprise"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "schwerfallen",
+   "to be hard for somebody"
+  ],
+  [
+   "die Anmeldung, -en",
+   "registration, sign-up"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "der / die Betroffene, -n",
+   "person affected"
+  ],
+  [
+   "vermeiden",
+   "to avoid"
+  ],
+  [
+   "die Situation, -en",
+   "situation"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "die Atemnot",
+   "shortness of breath"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "hörbar",
+   "audible"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "bedeuten",
+   "to mean"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "die Musik",
+   "music"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "das Risiko, die Risiken",
+   "risk"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Blamage, -n",
+   "embarrassment"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "verzichten auf",
+   "to do without"
+  ],
+  [
+   "bewusst",
+   "deliberately, consciously"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Form, -en",
+   "form"
+  ],
+  [
+   "das Vorsingen",
+   "singing in front of others"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "über",
+   "through, by means of"
+  ],
+  [
+   "der Aushang, ¨-e",
+   "notice (on a board)"
+  ],
+  [
+   "persönlich",
+   "personal"
+  ],
+  [
+   "die Ansprache, -n",
+   "approach, speaking to someone"
+  ],
+  [
+   "die Physiotherapeutin, -nen",
+   "physiotherapist (f.)"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "einzeln",
+   "individually, one by one"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der Druck",
+   "pressure"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "das Vorgehen",
+   "approach, way of doing things"
+  ],
+  [
+   "bringen",
+   "to bring, to take"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "stattdessen",
+   "instead"
+  ],
+  [
+   "üben",
+   "to practise"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der / die Anwesende, -n",
+   "person present"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Ausatmen",
+   "breathing out"
+  ],
+  [
+   "das Singen",
+   "singing"
+  ],
+  [
+   "verlangen",
+   "to demand, to require"
+  ],
+  [
+   "kontrollieren",
+   "to control"
+  ],
+  [
+   "lang",
+   "long"
+  ],
+  [
+   "die Ausatmung",
+   "exhalation"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "der Betroffene, -n",
+   "person affected"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "singen",
+   "to sing"
+  ],
+  [
+   "trainieren",
+   "to train"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "die Atemmuskulatur",
+   "breathing muscles"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "das Training",
+   "training"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "empfinden als",
+   "to feel something to be"
+  ],
+  [
+   "hinzukommen",
+   "to be added · hinzu kommt: on top of this"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "die Anstrengung, -en",
+   "effort"
+  ],
+  [
+   "dadurch",
+   "as a result, through that"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "bedrohlich",
+   "threatening"
+  ],
+  [
+   "wirken",
+   "to seem, to come across as"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "umfassen",
+   "to comprise, to include"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "vierundzwanzig",
+   "twenty-four"
+  ],
+  [
+   "das Mitglied, -er",
+   "member"
+  ],
+  [
+   "begleiten",
+   "to accompany"
+  ],
+  [
+   "die Auswertung, -en",
+   "evaluation"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "messbar",
+   "measurable"
+  ],
+  [
+   "die Verbesserung, -en",
+   "improvement"
+  ],
+  [
+   "die Lungenfunktion",
+   "lung function"
+  ],
+  [
+   "deutlich",
+   "clearly, considerably"
+  ],
+  [
+   "sich verändern",
+   "to change"
+  ],
+  [
+   "jedoch",
+   "however"
+  ],
+  [
+   "die Angstwerte",
+   "anxiety scores · plural"
+  ],
+  [
+   "die Belastbarkeit",
+   "resilience, how much one can cope with"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Alltag",
+   "everyday life"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "der Krankenhaustag, -e",
+   "day in hospital"
+  ],
+  [
+   "Angst haben vor",
+   "to be afraid of"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "die Bewegung, -en",
+   "movement, exercise"
+  ],
+  [
+   "selten",
+   "rare, rarely · seltener: less often"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "mobil",
+   "mobile"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "übernehmen",
+   "to take over, to adopt"
+  ],
+  [
+   "die Aufgabe, -n",
+   "task, exercise"
+  ],
+  [
+   "organisieren",
+   "to organise"
+  ],
+  [
+   "der Termin, -e",
+   "appointment, date"
+  ],
+  [
+   "einer",
+   "one (of them)"
+  ],
+  [
+   "sich kümmern um",
+   "to look after"
+  ],
+  [
+   "das Getränk, -e",
+   "drink"
+  ],
+  [
+   "eigentlich",
+   "actual, real"
+  ],
+  [
+   "der Wendepunkt, -e",
+   "turning point"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "das Projekt, -e",
+   "project"
+  ],
+  [
+   "die Gruppe, -n",
+   "group"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "verwalten",
+   "to manage"
+  ],
+  [
+   "hängen an",
+   "to depend on, to hang on"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "einzeln",
+   "single, individual"
+  ],
+  [
+   "betonen",
+   "to emphasise"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "die Therapie, -n",
+   "therapy"
+  ],
+  [
+   "ersetzen",
+   "to replace"
+  ],
+  [
+   "die Behandlung, -en",
+   "treatment"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "wirken",
+   "to have an effect, to work"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "die Medizin",
+   "medicine"
+  ],
+  [
+   "traditionell",
+   "traditional(ly)"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "ansetzen",
+   "to start, to come in"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sich zutrauen",
+   "to believe one can do"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "existieren",
+   "to exist"
+  ],
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "sechzig",
+   "sixty"
+  ],
+  [
+   "vergleichbar",
+   "comparable"
+  ],
+  [
+   "finanzieren",
+   "to finance"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "meist",
+   "usually, mostly"
+  ],
+  [
+   "über",
+   "through, via"
+  ],
+  [
+   "der Verein, -e",
+   "club, association"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "die Krankenkasse, -n",
+   "health insurance company"
+  ],
+  [
+   "so etwas",
+   "something like this"
+  ],
+  [
+   "klar",
+   "clear"
+  ],
+  [
+   "die Kategorie, -n",
+   "category"
+  ],
+  [
+   "haben",
+   "to have"
+  ]
+ ],
+ "forms": [
+  [
+   "gründen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "einladen",
+   "Partizip II",
+   "past participle",
+   [
+    "Eingeladen waren",
+    "Zustandspassiv",
+    "passive, a state",
+    "were invited"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "Eingeladen waren",
+    "Zustandspassiv",
+    "passive, a state",
+    "were invited"
+   ]
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte verteilt vorbereitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had handed out, had prepared"
+   ]
+  ],
+  [
+   "verteilen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte verteilt vorbereitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had handed out, had prepared"
+   ]
+  ],
+  [
+   "vorbereiten",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte verteilt vorbereitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had handed out, had prepared"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war überrascht",
+    "Zustandspassiv",
+    "passive, a state",
+    "was surprised"
+   ]
+  ],
+  [
+   "überraschen",
+   "Partizip II",
+   "past participle",
+   [
+    "war überrascht",
+    "Zustandspassiv",
+    "passive, a state",
+    "was surprised"
+   ]
+  ],
+  [
+   "schwerfallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "schwerfallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vermeiden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bedeuten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verzichten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einladen",
+   "Partizip II",
+   "past participle",
+   [
+    "Eingeladen wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people were invited"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "Eingeladen wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people were invited"
+   ]
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "bringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "üben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verlangen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kontrollieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "singen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "trainieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "empfinden",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "hinzukommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hinzukommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wirken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umfassen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verändern",
+   "Partizip II",
+   "past participle",
+   [
+    "verändert hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had changed"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "verändert hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had changed"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "vermeiden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "übernehmen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "organisieren",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kümmern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verwalten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "betonen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "ersetzen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "wirken",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "ansetzen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "zutrauen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "existieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "finanzieren",
+   "Partizip II",
+   "past participle",
+   [
+    "Finanziert werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are financed"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "Finanziert werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are financed"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ]
+ ]
+}

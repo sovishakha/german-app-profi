@@ -1,0 +1,2133 @@
+{
+ "id": "d05",
+ "title": "Beim Arzt, dritter Versuch",
+ "level": "B1+",
+ "theme": "Gesundheit & Körper",
+ "blurb": "Ein Schmerz, der nicht weggeht, und ein Arzt, der die richtige Frage stellt.",
+ "paragraphs": [
+  {
+   "de": [
+    "„Und wo genau tut es {{weh}}?“, fragte Doktor Wieland.",
+    "Bastian zeigte auf die rechte Schulter und dann etwas tiefer, Richtung {{Brust}}.",
+    "„Seit wann {{denn}}?“",
+    "„Seit dem Frühjahr. Vielleicht auch schon {{länger}}.“",
+    "„Und ist es {{ständig}} da oder kommt es in Wellen?“",
+    "Bastian überlegte länger, als die Frage vermuten {{ließ}}.",
+    "„In Wellen“, sagte er schließlich. „Aber die Wellen werden {{länger}}.“"
+   ],
+   "en": "\"And where exactly does it hurt?\" asked Doctor Wieland. Bastian pointed to his right shoulder and then a bit lower, towards his chest. \"Since when, then?\" \"Since the spring. Maybe even longer.\" \"And is it there constantly or does it come in waves?\" Bastian thought for longer than the question suggested. \"In waves,\" he said finally. \"But the waves are getting longer.\"",
+   "enS": [
+    "\"And where exactly does it hurt?\" asked Doctor Wieland.",
+    "Bastian pointed to his right shoulder and then a bit lower, towards his chest.",
+    "\"Since when, then?\"",
+    "\"Since the spring. Maybe even longer.\"",
+    "\"And is it there constantly or does it come in waves?\"",
+    "Bastian thought for longer than the question suggested.",
+    "\"In waves,\" he said finally. \"But the waves are getting longer.\""
+   ],
+   "f": [
+    {
+     "3": 0,
+     "5": 1,
+     "6": 2
+    },
+    {
+     "1": 3
+    },
+    {},
+    {},
+    {
+     "1": 4,
+     "6": 5
+    },
+    {
+     "1": 6,
+     "6": 7,
+     "7": 8
+    },
+    {
+     "2": 9,
+     "8": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     3,
+     5,
+     6,
+     7
+    ],
+    [
+     8,
+     9,
+     9,
+     10,
+     11,
+     12,
+     0,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     18,
+     19,
+     20
+    ],
+    [
+     18,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    [
+     0,
+     27,
+     4,
+     28,
+     29,
+     30,
+     31,
+     4,
+     32,
+     33
+    ],
+    [
+     8,
+     34,
+     26,
+     35,
+     10,
+     36,
+     37,
+     38
+    ],
+    [
+     32,
+     33,
+     39,
+     40,
+     41,
+     42,
+     43,
+     33,
+     44,
+     26
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Arzt ließ ihn den Arm heben und wieder {{senken}}.",
+    "„Spüren Sie das hier?“ Er drückte vorsichtig gegen den {{Muskel}}.",
+    "„Ja. Aber das ist nicht der Schmerz, den ich {{meine}}.“",
+    "„Gut“, sagte Wieland. „Das ist eine wichtige {{Auskunft}}.“"
+   ],
+   "en": "The doctor had him raise his arm and lower it again. \"Do you feel that here?\" He pressed carefully against the muscle. \"Yes. But that is not the pain I mean.\" \"Good,\" said Wieland. \"That is an important piece of information.\"",
+   "enS": [
+    "The doctor had him raise his arm and lower it again.",
+    "\"Do you feel that here?\" He pressed carefully against the muscle.",
+    "\"Yes. But that is not the pain I mean.\"",
+    "\"Good,\" said Wieland. \"That is an important piece of information.\""
+   ],
+   "f": [
+    {
+     "2": 11,
+     "6": 12,
+     "9": 13
+    },
+    {
+     "0": 14,
+     "5": 15
+    },
+    {
+     "3": 4,
+     "9": 16
+    },
+    {
+     "1": 9,
+     "4": 4
+    }
+   ],
+   "w": [
+    [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     0,
+     52,
+     -54
+    ],
+    [
+     54,
+     55,
+     56,
+     57,
+     40,
+     58,
+     59,
+     60,
+     49,
+     61
+    ],
+    [
+     62,
+     42,
+     56,
+     27,
+     63,
+     45,
+     64,
+     65,
+     66,
+     67
+    ],
+    [
+     68,
+     39,
+     7,
+     69,
+     27,
+     70,
+     71,
+     72
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zwei Ärzte hatten Bastian vorher gesagt, er solle sich mehr {{bewegen}}.",
+    "Ein dritter hatte ihm eine Salbe verschrieben, die nichts {{brachte}}.",
+    "Wieland fragte stattdessen, wie er {{schlafe}} und wann der Schmerz am stärksten sei.",
+    "„Morgens“, sagte Bastian. „Und immer, wenn ich lange am Schreibtisch {{sitze}}.“"
+   ],
+   "en": "Two doctors had previously told Bastian that he should move more. A third had prescribed him an ointment that did nothing. Wieland instead asked how he was sleeping and when the pain was worst. \"In the morning,\" said Bastian. \"And always when I sit at my desk for a long time.\"",
+   "enS": [
+    "Two doctors had previously told Bastian that he should move more.",
+    "A third had prescribed him an ointment that did nothing.",
+    "Wieland instead asked how he was sleeping and when the pain was worst.",
+    "\"In the morning,\" said Bastian. \"And always when I sit at my desk for a long time.\""
+   ],
+   "f": [
+    {
+     "2": 17,
+     "5": 18,
+     "7": 19,
+     "10": 20
+    },
+    {
+     "2": 21,
+     "6": 22,
+     "9": 23
+    },
+    {
+     "1": 2,
+     "5": 24,
+     "12": 25
+    },
+    {
+     "1": 9,
+     "10": 26
+    }
+   ],
+   "w": [
+    [
+     73,
+     74,
+     75,
+     8,
+     76,
+     39,
+     40,
+     77,
+     78,
+     79,
+     80
+    ],
+    [
+     81,
+     82,
+     75,
+     83,
+     70,
+     -85,
+     -86,
+     86,
+     87,
+     88
+    ],
+    [
+     7,
+     5,
+     89,
+     90,
+     40,
+     91,
+     0,
+     19,
+     45,
+     64,
+     92,
+     92,
+     93
+    ],
+    [
+     94,
+     39,
+     8,
+     0,
+     95,
+     96,
+     66,
+     97,
+     98,
+     99,
+     100
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Es folgten Fragen, die zunächst nichts mit der Schulter zu tun {{hatten}}.",
+    "Wie viele Stunden er arbeite, ob er Sport treibe, ob sich zu Hause etwas {{verändert}} habe.",
+    "Bei der letzten Frage zögerte Bastian länger, als er {{wollte}}.",
+    "„Meine Mutter ist im März gestorben“, sagte er {{schließlich}}.",
+    "Zwischendurch fragte Wieland, ob Bastian in letzter Zeit viel allein {{sei}}.",
+    "Die Frage kam so beiläufig, dass sie kaum wie eine Frage {{klang}}."
+   ],
+   "enS": [
+    "There followed questions that at first had nothing to do with the shoulder.",
+    "How many hours he worked, whether he did sport, whether anything had changed at home.",
+    "At the last question Bastian hesitated longer than he wanted to.",
+    "\"My mother died in March,\" he said finally.",
+    "In between, Wieland asked whether Bastian had been on his own a lot lately.",
+    "The question came so casually that it hardly sounded like a question."
+   ],
+   "f": [
+    {
+     "1": 27,
+     "10": 28,
+     "11": 29
+    },
+    {
+     "4": 30,
+     "8": 31,
+     "14": 32,
+     "15": 33
+    },
+    {
+     "4": 34,
+     "9": 35
+    },
+    {
+     "2": 36,
+     "5": 37,
+     "6": 9
+    },
+    {
+     "1": 2,
+     "10": 25
+    },
+    {
+     "2": 38,
+     "11": 39
+    }
+   ],
+   "w": [
+    [
+     4,
+     101,
+     36,
+     86,
+     102,
+     87,
+     103,
+     104,
+     12,
+     105,
+     105,
+     75
+    ],
+    [
+     106,
+     106,
+     107,
+     40,
+     108,
+     109,
+     40,
+     110,
+     110,
+     109,
+     78,
+     111,
+     112,
+     14,
+     113,
+     114
+    ],
+    [
+     115,
+     104,
+     116,
+     36,
+     -118,
+     8,
+     26,
+     35,
+     40,
+     118
+    ],
+    [
+     119,
+     120,
+     27,
+     121,
+     122,
+     123,
+     39,
+     40,
+     41
+    ],
+    [
+     -125,
+     5,
+     7,
+     109,
+     8,
+     125,
+     125,
+     125,
+     126,
+     127,
+     93
+    ],
+    [
+     10,
+     36,
+     31,
+     128,
+     -130,
+     130,
+     131,
+     132,
+     133,
+     70,
+     36,
+     134
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wieland schrieb nichts auf und nickte nur {{kurz}}.",
+    "Er erklärte, dass Schmerz und Belastung sich nicht sauber trennen {{lassen}}.",
+    "Das heiße nicht, dass der Schmerz eingebildet {{sei}} – im Gegenteil.",
+    "„Ihr Körper hält etwas fest, was Sie sonst nirgends {{ablegen}}.“"
+   ],
+   "enS": [
+    "Wieland wrote nothing down and only nodded briefly.",
+    "He explained that pain and strain cannot be cleanly separated.",
+    "That does not mean that the pain is imagined – quite the opposite.",
+    "\"Your body is holding on to something that you have nowhere else to put down.\""
+   ],
+   "f": [
+    {
+     "1": 40,
+     "3": 41,
+     "5": 42
+    },
+    {
+     "1": 43,
+     "9": 44,
+     "10": 45
+    },
+    {
+     "1": 46,
+     "7": 25
+    },
+    {
+     "2": 47,
+     "4": 48,
+     "9": 49
+    }
+   ],
+   "w": [
+    [
+     7,
+     135,
+     87,
+     135,
+     0,
+     136,
+     137,
+     138
+    ],
+    [
+     40,
+     139,
+     130,
+     64,
+     0,
+     -141,
+     78,
+     63,
+     141,
+     142,
+     143
+    ],
+    [
+     144,
+     144,
+     63,
+     130,
+     45,
+     64,
+     -146,
+     93,
+     146,
+     146
+    ],
+    [
+     147,
+     148,
+     149,
+     14,
+     149,
+     150,
+     55,
+     151,
+     152,
+     153
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Bastian bekam Übungen, einen Termin bei einer Physiotherapeutin und eine {{Empfehlung}}.",
+    "Die Empfehlung war ein Gespräch, und darüber ärgerte er sich zwei Wochen {{lang}}.",
+    "Dann ging er {{doch}} hin.",
+    "Die Schulter wurde langsam besser, aber das, sagt er, sei nicht einmal das {{Wichtigste}}.",
+    "Nach drei Monaten konnte er den Arm wieder ohne Angst {{heben}}.",
+    "Die Übungen macht er bis heute, meistens {{abends}}."
+   ],
+   "enS": [
+    "Bastian was given exercises, an appointment with a physiotherapist and one recommendation.",
+    "The recommendation was to talk to someone, and he was annoyed about that for two weeks.",
+    "Then he went after all.",
+    "His shoulder slowly got better, but that, he says, was not even the most important thing.",
+    "After three months he could raise his arm again without fear.",
+    "He still does the exercises today, usually in the evening."
+   ],
+   "f": [
+    {
+     "1": 50
+    },
+    {
+     "2": 51,
+     "7": 52
+    },
+    {
+     "1": 53,
+     "4": 54
+    },
+    {
+     "2": 55,
+     "7": 56,
+     "9": 25
+    },
+    {
+     "3": 57,
+     "10": 58
+    },
+    {
+     "2": 59
+    }
+   ],
+   "w": [
+    [
+     8,
+     154,
+     155,
+     156,
+     -158,
+     158,
+     159,
+     160,
+     0,
+     70,
+     161
+    ],
+    [
+     10,
+     161,
+     162,
+     81,
+     163,
+     0,
+     164,
+     164,
+     40,
+     78,
+     73,
+     165,
+     166
+    ],
+    [
+     13,
+     167,
+     40,
+     168,
+     167
+    ],
+    [
+     10,
+     12,
+     169,
+     170,
+     171,
+     42,
+     56,
+     39,
+     40,
+     93,
+     172,
+     172,
+     56,
+     173
+    ],
+    [
+     174,
+     175,
+     176,
+     177,
+     40,
+     49,
+     50,
+     52,
+     178,
+     179,
+     51
+    ],
+    [
+     43,
+     155,
+     180,
+     40,
+     181,
+     182,
+     183,
+     184
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Fieber",
+  "Medikament",
+  "Rezept",
+  "Krankenhaus",
+  "Nase",
+  "Woche"
+ ],
+ "glossary": [
+  [
+   "wehtun",
+   "to hurt"
+  ],
+  [
+   "die Brust",
+   "chest, breast"
+  ],
+  [
+   "spüren",
+   "to feel, sense"
+  ],
+  [
+   "die Auskunft, ¨-e",
+   "piece of information"
+  ],
+  [
+   "verschreiben",
+   "to prescribe"
+  ],
+  [
+   "die Salbe, -n",
+   "ointment, cream"
+  ],
+  [
+   "die Belastung, -en",
+   "strain, burden"
+  ],
+  [
+   "eingebildet",
+   "imagined, in the mind"
+  ],
+  [
+   "ablegen",
+   "to put down, set aside"
+  ],
+  [
+   "die Empfehlung, -en",
+   "recommendation"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was war an Bastians Antwort auf den Druck wichtig?",
+   "o": [
+    "Dass er an dieser Stelle überhaupt nichts spürte.",
+    "Dass der Schmerz dort am stärksten war.",
+    "Dass es nicht der Schmerz war, den er meinte.",
+    "Dass er die richtige Stelle nicht zeigen konnte."
+   ],
+   "a": 2,
+   "e": "Wieland nannte das eine wichtige Auskunft."
+  },
+  {
+   "q": "Was hatten die früheren Ärzte empfohlen?",
+   "o": [
+    "Mehr Bewegung und eine Salbe.",
+    "Eine Operation an der Schulter.",
+    "Viel Ruhe und Tabletten.",
+    "Ein Gespräch mit einem Therapeuten."
+   ],
+   "a": 0,
+   "e": "Beides half nicht."
+  },
+  {
+   "q": "Wonach fragte Wieland anders als die anderen?",
+   "o": [
+    "Nach früheren Verletzungen an Arm und Schulter.",
+    "Nach Krankheiten bei Eltern und Großeltern.",
+    "Nach Medikamenten, die er regelmäßig nimmt.",
+    "Nach Schlaf, Arbeitszeit und Veränderungen zu Hause."
+   ],
+   "a": 3,
+   "e": "Diese Fragen führten zum entscheidenden Punkt."
+  },
+  {
+   "q": "Was erklärt Wieland über Schmerz und Belastung?",
+   "o": [
+    "Der Schmerz ist oft nur eingebildet.",
+    "Sie lassen sich nicht sauber trennen.",
+    "Belastung kann keinen Schmerz auslösen.",
+    "Gegen beides hilft nur mehr Sport."
+   ],
+   "a": 1,
+   "e": "Ausdrücklich nicht: eingebildet."
+  },
+  {
+   "q": "Worüber ärgerte sich Bastian zwei Wochen?",
+   "o": [
+    "Über die Übungen, die er jeden Abend machen sollte.",
+    "Über die Empfehlung, ein Gespräch zu führen.",
+    "Über den späten Termin bei der Physiotherapeutin.",
+    "Über die Kosten, die er selbst zahlen musste."
+   ],
+   "a": 1,
+   "e": "Dann ging er doch hin."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum Wielands Vorgehen anders war.",
+   "model": "Er fragte nicht nur nach der Schulter, sondern auch nach Schlaf, Arbeitszeit und Veränderungen zu Hause. Dadurch kam heraus, dass Bastians Mutter im März gestorben war.",
+   "kw": [
+    "fragte",
+    "Schlaf",
+    "Veränderungen",
+    "dadurch",
+    "gestorben"
+   ]
+  },
+  {
+   "q": "Haben Sie schon einmal gemerkt, dass Stress körperlich wirkt? 1–2 Sätze.",
+   "model": "Bei viel Stress bekomme ich regelmäßig Rückenschmerzen, obwohl körperlich nichts fehlt. Sobald ich wieder besser schlafe, wird es meistens von selbst besser.",
+   "kw": [
+    "Stress",
+    "Rückenschmerzen",
+    "obwohl",
+    "sobald",
+    "besser"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 5,
+   "notes": [
+    {
+     "t": "Nebensatz mit „als“",
+     "d": "Nach „als“ wandert das konjugierte Verb ans Ende: „ließ“.",
+     "en": [
+      "Subordinate clause with “als”",
+      "After “als” the conjugated verb moves to the end: “ließ”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bastian",
+    "überlegte",
+    "länger,",
+    "als die Frage",
+    "vermuten ließ."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 0,
+   "notes": [
+    {
+     "t": "lassen + Infinitiv",
+     "d": "„ließ“ … „heben … senken“: Jemand sorgt dafür, dass ein anderer etwas tut. Der Infinitiv steht ohne „zu“.",
+     "en": [
+      "lassen + infinitive",
+      "“ließ” … “heben … senken”: somebody makes another person do something. The infinitive has no “zu”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Der Arzt",
+    "ließ ihn",
+    "den Arm",
+    "heben",
+    "und wieder",
+    "senken."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „verschrieben“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “verschrieben”: this had already happened before the other events."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „eine Salbe“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “eine Salbe”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein dritter",
+    "hatte ihm",
+    "eine Salbe",
+    "verschrieben,",
+    "die nichts",
+    "brachte."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („wie viele, ob“) leitet den Nebensatz ein, das Verb steht am Ende: „arbeite, treibe, habe“.",
+     "en": [
+      "Indirect question",
+      "The question word (“wie viele, ob”) opens the clause and the verb goes to the end: “arbeite, treibe, habe”."
+     ]
+    },
+    {
+     "t": "Indirekte Rede: „arbeite“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “arbeite”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wie viele Stunden",
+    "er arbeite,",
+    "ob er Sport treibe,",
+    "ob sich zu Hause",
+    "etwas",
+    "verändert habe."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „heiße“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “heiße”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „sei“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “sei”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Das heiße nicht,",
+    "dass der Schmerz",
+    "eingebildet sei",
+    "– im Gegenteil."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Nach drei Monaten“ und nicht das Subjekt. Das Verb „konnte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Nach drei Monaten” stands first, not the subject. The verb “konnte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „konnte“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „konnte“ und „heben“.",
+     "en": [
+      "Sentence frame with “konnte”",
+      "The modal verb is in second position, the infinitive right at the end: “konnte” and “heben”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach drei Monaten",
+    "konnte er",
+    "den Arm wieder",
+    "ohne Angst",
+    "heben."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "treiben",
+   "to drive, push · Sport treiben: to do sport",
+   "treibe"
+  ],
+  [
+   "der Schreibtisch, -e",
+   "desk",
+   "Schreibtisch"
+  ]
+ ],
+ "words": [
+  [
+   "und",
+   "and"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "wehtun",
+   "to hurt"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "der Doktor, -en",
+   "doctor"
+  ],
+  [
+   "Wieland",
+   "a surname"
+  ],
+  [
+   "Bastian",
+   "a first name"
+  ],
+  [
+   "zeigen auf",
+   "to point to"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "rechte",
+   "right"
+  ],
+  [
+   "die Schulter, -n",
+   "shoulder"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "tief",
+   "low, deep · tiefer: lower"
+  ],
+  [
+   "die Richtung, -en",
+   "direction; towards"
+  ],
+  [
+   "die Brust",
+   "chest"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "wann",
+   "when"
+  ],
+  [
+   "denn",
+   "then · makes a question friendlier"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Frühjahr",
+   "spring"
+  ],
+  [
+   "vielleicht",
+   "maybe, perhaps"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "lang",
+   "long · länger: longer"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "ständig",
+   "constantly"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Welle, -n",
+   "wave"
+  ],
+  [
+   "überlegen",
+   "to think about, to consider"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "vermuten lassen",
+   "to suspect · vermuten lassen: to suggest"
+  ],
+  [
+   "vermuten lassen",
+   "to let, to suggest"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "werden",
+   "to become, to get"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Arzt, ¨-e",
+   "doctor (m.)"
+  ],
+  [
+   "lassen",
+   "to have somebody do something"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Arm, -e",
+   "arm"
+  ],
+  [
+   "heben",
+   "to lift, to raise"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "senken",
+   "to lower"
+  ],
+  [
+   "spüren",
+   "to feel"
+  ],
+  [
+   "Sie",
+   "you · formal"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "drücken",
+   "to press"
+  ],
+  [
+   "vorsichtig",
+   "careful, carefully"
+  ],
+  [
+   "gegen",
+   "against"
+  ],
+  [
+   "der Muskel, -n",
+   "muscle"
+  ],
+  [
+   "ja",
+   "yes"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "der Schmerz, -en",
+   "pain"
+  ],
+  [
+   "der",
+   "which · relative pronoun, accusative"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "meinen",
+   "to mean"
+  ],
+  [
+   "gut",
+   "good"
+  ],
+  [
+   "das",
+   "that"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "wichtig",
+   "important"
+  ],
+  [
+   "die Auskunft, ¨-e",
+   "information"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Arzt, ¨-e",
+   "doctor"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "sollen",
+   "should · reported speech"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "sich bewegen",
+   "to move, to exercise"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "die Salbe, -n",
+   "ointment"
+  ],
+  [
+   "verschreiben",
+   "to prescribe"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "nichts bringen",
+   "to be of (no) use"
+  ],
+  [
+   "stattdessen",
+   "instead"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "schlafen",
+   "to sleep"
+  ],
+  [
+   "am stärksten",
+   "strongest, worst"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "morgens",
+   "in the morning"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "wenn",
+   "whenever"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "an",
+   "at the · an + dem"
+  ],
+  [
+   "der Schreibtisch, -e",
+   "desk"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "folgen",
+   "to follow"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "zu tun haben mit",
+   "to have to do with"
+  ],
+  [
+   "wie viele",
+   "how many"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "Sport treiben",
+   "to do sport"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "zu Hause",
+   "at home"
+  ],
+  [
+   "sich verändern",
+   "to change"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "bei",
+   "at"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "zögern",
+   "to hesitate"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "die Mutter, ¨-",
+   "mother"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "sterben",
+   "to die"
+  ],
+  [
+   "zwischendurch",
+   "in between"
+  ],
+  [
+   "in letzter Zeit",
+   "lately, recently"
+  ],
+  [
+   "viel",
+   "a lot"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "beiläufig",
+   "casually, in passing"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sie",
+   "it · die Frage"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "wie",
+   "like"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "aufschreiben",
+   "to write down"
+  ],
+  [
+   "nicken",
+   "to nod"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "die Belastung, -en",
+   "strain, burden"
+  ],
+  [
+   "sauber",
+   "clean, cleanly"
+  ],
+  [
+   "trennen",
+   "to separate"
+  ],
+  [
+   "lassen",
+   "to let; with sich: can be"
+  ],
+  [
+   "das heißt",
+   "that means"
+  ],
+  [
+   "eingebildet",
+   "imagined, not real"
+  ],
+  [
+   "im Gegenteil",
+   "on the contrary"
+  ],
+  [
+   "Ihr",
+   "your · formal"
+  ],
+  [
+   "der Körper, -",
+   "body"
+  ],
+  [
+   "festhalten",
+   "to hold on to"
+  ],
+  [
+   "was",
+   "that, which"
+  ],
+  [
+   "sonst",
+   "otherwise, else"
+  ],
+  [
+   "nirgends",
+   "nowhere"
+  ],
+  [
+   "ablegen",
+   "to put down, to take off"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "die Übung, -en",
+   "exercise, practice"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Termin, -e",
+   "appointment"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Physiotherapeutin, -nen",
+   "physiotherapist (f.)"
+  ],
+  [
+   "die Empfehlung, -en",
+   "recommendation"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "sich ärgern über",
+   "to be annoyed about"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "hingehen",
+   "to go there"
+  ],
+  [
+   "doch",
+   "after all, in the end"
+  ],
+  [
+   "werden",
+   "became, got"
+  ],
+  [
+   "langsam",
+   "slowly"
+  ],
+  [
+   "gut",
+   "good · besser: better"
+  ],
+  [
+   "nicht einmal",
+   "not even"
+  ],
+  [
+   "das Wichtigste",
+   "the most important thing"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "die Angst, ¨-e",
+   "fear"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "meistens",
+   "mostly, usually"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ]
+ ],
+ "forms": [
+  [
+   "wehtun",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wehtun",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "überlegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vermuten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   [
+    "ließ heben senken",
+    "lassen + Infinitiv",
+    "have somebody do something",
+    "had (him) raise and lower"
+   ]
+  ],
+  [
+   "heben",
+   "Infinitiv",
+   "base form",
+   [
+    "ließ heben senken",
+    "lassen + Infinitiv",
+    "have somebody do something",
+    "had (him) raise and lower"
+   ]
+  ],
+  [
+   "senken",
+   "Infinitiv",
+   "base form",
+   [
+    "ließ heben senken",
+    "lassen + Infinitiv",
+    "have somebody do something",
+    "had (him) raise and lower"
+   ]
+  ],
+  [
+   "spüren",
+   "Präsens",
+   "present, Sie",
+   0
+  ],
+  [
+   "drücken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "meinen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "hatten gesagt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said"
+   ]
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatten gesagt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said"
+   ]
+  ],
+  [
+   "sollen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "solle bewegen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "should move"
+   ]
+  ],
+  [
+   "bewegen",
+   "Infinitiv",
+   "base form",
+   [
+    "solle bewegen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "should move"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte verschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had prescribed"
+   ]
+  ],
+  [
+   "verschreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte verschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had prescribed"
+   ]
+  ],
+  [
+   "bringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schlafen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sitzen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "folgen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "tun",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "arbeiten",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "treiben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "verändern",
+   "Partizip II",
+   "past participle",
+   [
+    "verändert habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had changed"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "verändert habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had changed"
+   ]
+  ],
+  [
+   "zögern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist gestorben",
+    "Perfekt",
+    "present perfect",
+    "died"
+   ]
+  ],
+  [
+   "sterben",
+   "Partizip II",
+   "past participle",
+   [
+    "ist gestorben",
+    "Perfekt",
+    "present perfect",
+    "died"
+   ]
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klingen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "nicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "trennen",
+   "Infinitiv",
+   "base form",
+   [
+    "trennen lassen",
+    "lassen + Infinitiv",
+    "can be done",
+    "can be separated"
+   ]
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present, plural",
+   [
+    "trennen lassen",
+    "lassen + Infinitiv",
+    "can be done",
+    "can be separated"
+   ]
+  ],
+  [
+   "heißen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "festhalten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "festhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "ablegen",
+   "Präsens",
+   "present, Sie",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ärgern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hingehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hingehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "konnte heben",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could lift"
+   ]
+  ],
+  [
+   "heben",
+   "Infinitiv",
+   "base form",
+   [
+    "konnte heben",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could lift"
+   ]
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

@@ -1,0 +1,90 @@
+s46 0.0 Langeweile / gilt als Zustand, / den / zu vermeiden / kaum jemand / begründen muss. | R den=Zustand=A ; KE begründen muss
+s46 1.2 Im 19. Jahrhundert / wurde daraus / eine bürgerliche Klage / über die Leere / des Daseins. | V Im 19. Jahrhundert=wurde ; G des Daseins
+s46 2.3 Wo nichts / die Aufmerksamkeit bindet, / schweift sie ab / – und trifft dabei / auf Verbindungen, / die zielgerichtetes Denken / übergeht. | E Wo=schweift ; R die=Verbindungen=A
+s46 3.3 Nicht die Fähigkeit / ist damit verloren, / sondern / der Anlass, / sie zu gebrauchen. | B nicht … sondern ; Z sie zu gebrauchen
+s46 4.1 Situative Langeweile / endet, / sobald sich / eine passende Beschäftigung / findet. | N sobald=findet
+s46 5.4 Ausgehalten / werden muss / dabei vor allem / der Anfang, / der unangenehm / bleibt. | PF Ausgehalten=muss ; R der=der Anfang=N
+s44 0.3 Übersetzen / bedeutet daher / nicht Ersetzen, / sondern / die Entscheidung darüber, / welcher Verlust / hinnehmbar ist. | B nicht … sondern ; W welcher=ist
+s44 1.3 Übersetzen / bedeutet hier, / eine Information / zu ergänzen, / die im Original / nicht enthalten ist. | Z eine Information zu ergänzen ; R die=eine Information=N
+s44 2.2 Übersetzerinnen / sprechen deshalb von Kompensation: / An anderer Stelle / wird ein Effekt / hergestellt, / der die eingebüßte Wirkung / ersetzt. | P wird=hergestellt ; A die eingebüßte Wirkung
+s44 3.3 Gerade weil / das Ergebnis / flüssig klingt, / entfällt der Anlass, / die getroffene Entscheidung / zu prüfen. | E Gerade weil=entfällt ; A die getroffene Entscheidung
+s44 4.1 Honorare / für Standardtexte / sind gefallen, / während / anspruchsvolle Fachübersetzungen / stabil blieben. | H sind=gefallen ; N während=blieben
+s44 5.4 Verlangt / wird damit / weniger Sprachgefühl / im engeren Sinn / als Rechenschaft. | PV Verlangt=wird ; B weniger … als
+s42 0.3 Was künftig / erforschbar sein wird, / hängt somit / von Kriterien ab, / die heute / formuliert werden. | F Was=hängt ; R die=Kriterien=N
+s42 1.0 Die Menge / der entstehenden Unterlagen / hat sich / in wenigen Jahrzehnten / vervielfacht. | A der entstehenden Unterlagen ; H hat=vervielfacht
+s42 2.2 Der resultierende Bestand / ist deshalb / kein Abbild / der Vergangenheit, / sondern / ein Abbild ihrer Hierarchien. | A der resultierende Bestand ; B kein … sondern
+s42 3.2 Ein Datenträger, / dessen Format niemand mehr / interpretieren kann, / ist praktisch vernichtet, / obwohl er / physisch existiert. | RG dessen Format=ein Datenträger ; N obwohl=existiert
+s42 4.3 Wer / über Fristen entscheidet, / gestaltet / damit indirekt / den Zeitpunkt / möglicher Kritik. | F Wer=gestaltet ; DA damit
+s42 5.1 Verlangt / wird vielmehr, / Auswahlentscheidungen / zu dokumentieren, / statt sie / als technische Notwendigkeit / auszugeben. | PV Verlangt=wird ; Y statt … auszugeben
+s43 0.3 Entscheidend / war selten / der Zufall selbst, / sondern die Fähigkeit, / eine Abweichung / nicht als Störung / zu deuten. | V Entscheidend=war ; Z eine Abweichung nicht als Störung zu deuten
+s43 1.1 Er wurde / einem persischen Märchen entlehnt, / dessen Helden / unterwegs Dinge entdeckten, / die sie / nicht suchten. | P wurde=entlehnt ; RG dessen Helden=einem persischen Märchen
+s43 2.1 Weniger bekannt ist, / dass ähnliche Beobachtungen / zuvor / mehrfach dokumentiert / und als Kontaminationsfehler / verworfen wurden. | N dass=wurden ; P wurden=dokumentiert … verworfen
+s43 3.2 Wer bereits weiß, / was er finden wird, / formuliert / überzeugende Anträge / und erweitert das Wissen / selten grundlegend. | F Wer=formuliert ; W was=wird
+s43 4.1 Publikationen / erzählen / Forschung rückwärts, / als sei / das Ergebnis / von Anfang an / beabsichtigt gewesen. | AO als sei
+s43 5.1 Ohne kontrollierte Bedingungen / wäre eine Abweichung / überhaupt nicht / als solche / erkennbar. | V Ohne kontrollierte Bedingungen=wäre ; C wäre
+s45 0.0 Vergleichende Untersuchungen / haben gezeigt, / dass / zahlreiche städtische Größen / mit der Einwohnerzahl / nicht proportional / wachsen. | A vergleichende Untersuchungen ; N dass=wachsen
+s45 1.2 Kritisch angemerkt / wird, / dass Stadtgrenzen / administrativ / und nicht funktional / gezogen sind. | PV angemerkt=wird ; ZP sind=gezogen
+s45 2.1 Weniger häufig erwähnt / wird, / dass dieselbe Skalierung / auch / für Kriminalität und Infektionsgeschehen / gilt. | PV erwähnt=wird ; N dass=gilt
+s45 3.2 Wo Planungen / dies übersehen, / entstehen / technisch schlüssige Entwürfe, / die politisch / nicht umsetzbar / sind. | E Wo=entstehen ; R die=Entwürfe=N
+s45 4.3 Genau diese Frage / entscheidet jedoch, / ob Verdichtung / als Gewinn / oder als Belastung / erlebt wird. | N ob=wird ; P wird=erlebt
+s45 5.1 Wer weiß, / dass Infrastruktur / unterproportional wächst, / kann Verdichtung / gezielt dort zulassen, / wo Netze / bereits vorhanden sind. | F Wer=kann ; K kann=zulassen
+s41 0.3 Was nichts kostet, / wird / nicht verschenkt, / sondern / gegen Zeit und Konzentration / eingetauscht. | F Was=wird ; B nicht … sondern
+s41 1.1 Auch Buchdruck und Rundfunk / hätten / Sorgen ausgelöst, / die sich / später / als übertrieben erwiesen. | J hätten ; S sich erweisen
+s41 2.3 Eine Redaktion, / die auswählt, / ist kritisierbar / – ein Ranking, / das gewichtet, / entzieht sich / der Debatte weitgehend, / weil ihm / die Autorschaft fehlt. | R das=ein Ranking=N ; S sich entziehen
+s41 3.1 Tatsächlich / lässt sich / empirisch belegen, / dass Nutzer / Strategien der Selbstbegrenzung / entwickeln. | V Tatsächlich=lässt ; SL lässt=belegen
+s41 4.0 Ökonomisch / handelt es sich / um / eine klassische Externalität. | V Ökonomisch=handelt ; S sich handeln um
+s41 5.3 Die entscheidende Frage / lautet nicht, / ob wir / zu viel Zeit verbringen, / sondern / wem die Voreinstellung / gehört. | B nicht … sondern ; W wem=gehört
+c12 0.1 Typisch / ist ein Muster, / das / in der Forschung / als F-förmig / beschrieben wird. | V Typisch=ist ; R das=ein Muster=N
+c12 1.1 Bei erzählenden Texten / unterscheiden sich / Papier und Bildschirm / kaum messbar. | V Bei erzählenden Texten=unterscheiden ; A erzählenden Texten
+c12 2.1 Am Bildschirm / überschätzen Lesende systematisch, / wie viel / sie behalten haben, / und lesen / deshalb schneller. | V Am Bildschirm=überschätzen ; W wie viel=haben
+c12 3.2 Diese beiläufige Landkarte / stützt das Erinnern / an Textstellen / mehr, / als man / vermuten würde. | N als=würde ; C vermuten würde
+c12 4.3 Wer / nur noch scannt, / merkt gerade nicht, / dass ihm / etwas / entgeht. | F Wer=merkt ; N dass=entgeht
+c12 5.2 Wirksam / ist außerdem, / nach jedem Abschnitt / kurz zu formulieren, / was man / verstanden zu haben / glaubt. | Z kurz zu formulieren ; W was=glaubt
+e01 0.2 Im Inneren / schwimmen Moleküle, / die / aus den immer gleichen chemischen Elementen / aufgebaut / sind. | V Im Inneren=schwimmen ; ZP sind=aufgebaut
+e01 1.1 Sie entstehen, / indem / einzelne Aminosäuren / in einer bestimmten Reihenfolge / verknüpft / werden. | N indem=werden ; P werden=verknüpft
+e01 2.2 Ohne sie / liefen viele Vorgänge / im Körper / so langsam ab, / dass sie praktisch / nicht stattfänden. | C liefen … ab, stattfänden ; SO so … dass
+e01 2.5 Schon eine kleine Verschiebung / des Wertes / kann Enzyme / dauerhaft / unbrauchbar machen. | K kann=machen ; G des Wertes
+e01 3.3 Man kann sich / das Prinzip / wie einen Schlüssel / vorstellen, / der nur / in ein einziges Schloss / passt. | SD sich etwas vorstellen ; R der=einen Schlüssel=N
+e01 5.1 Sie müssen / deshalb / über die Nahrung aufgenommen / und im Gewebe / verteilt werden. | PM müssen=aufgenommen … verteilt
+e12 0.2 Wer / aus der Kirche austritt, / tut das / meist wegen der Steuer, / nicht / wegen des Glaubens. | F Wer=tut ; GP wegen=der Steuer
+e12 1.2 Ein Feiertag / verliert / seinen religiösen Gehalt / nicht dadurch, / dass niemand mehr / an ihn denkt. | DB dadurch, dass ; N dass=denkt
+e12 2.0 Rechtlich / ist der deutsche Staat / zwar neutral, / arbeitet aber / eng mit den Kirchen / zusammen. | B zwar … aber ; X arbeitet … zusammen=zusammenarbeiten
+e12 3.2 Es fehlt / eine vergleichbare Organisation, / mit der / ein Staat / überhaupt / verhandeln könnte. | R mit der=eine Organisation=D ; C verhandeln könnte
+e12 4.2 Wo sie zurückgeht, / entstehen / neue Formen, / die denselben Zweck / weniger sichtbar / erfüllen. | E Wo=entstehen ; R die=neue Formen=N
+e12 5.0 Wer / über Glauben spricht, / unterschätzt leicht, / wie persönlich / das Thema / bleibt. | F Wer=unterschätzt ; W wie persönlich=bleibt
+c11 0.0 Seit den siebziger Jahren / wird versucht, / gesellschaftlichen Fortschritt / anders / als über die Wirtschaftsleistung / zu erfassen. | V Seit den siebziger Jahren=wird ; PU wird=versucht
+c11 1.3 Wer zuvor / nach seiner Gesundheit / gefragt wurde, / bewertet / sein Leben / messbar anders. | F Wer=bewertet ; P wurde=gefragt
+c11 2.0 Daraus / folgt nicht, / dass / die Zahlen / wertlos / wären. | V Daraus=folgt ; C wären
+c11 3.3 Politisch / beschreibt / dieselbe Kennzahl damit / zwei kaum vergleichbare / Zustände. | V Politisch=beschreibt ; DA damit
+c11 4.3 Was nicht gemessen wird, / lässt sich / in einer Ressortverhandlung / auch nicht / verteidigen. | F Was=lässt ; SL lässt=verteidigen
+c11 5.2 Wer Glück / zur Zielgröße erklärt, / riskiert, / dass Politik / auf Stimmungspflege / hinausläuft. | F Wer=riskiert ; N dass=hinausläuft
+e02 0.2 Wer zwei davon kennt, / kann / die dritte berechnen, / ohne sie je / gemessen zu haben. | F Wer=kann ; Y ohne … gemessen zu haben
+e02 0.5 Wer sie kennt, / kann prüfen, / ob ein Modell / mit der Wirklichkeit / noch / übereinstimmt. | F Wer=kann ; N ob=übereinstimmt
+e02 1.5 Der Impuls / eines Körpers etwa / bleibt erhalten, / solange / keine äußere Kraft / angreift. | G eines Körpers ; N solange=angreift
+e02 2.1 In einem Metall / wandern dabei / Elektronen, / in einer Flüssigkeit / dagegen / ganze Ionen. | V In einem Metall=wandern
+e02 3.2 Bei Wellen / kommt / die Wellenlänge hinzu, / also der Abstand / zwischen zwei Bergen. | V Bei Wellen=kommt ; X kommt … hinzu=hinzukommen
+e02 4.3 Die Strahlung, / die dabei / abgegeben wird, / verschiebt sich / mit steigender Wärme / in Richtung kürzerer Wellenlängen. | R die=die Strahlung=N ; S sich verschieben
+s47 0.0 Bauwerke / werden eröffnet, / Instandhaltung / wird verwaltet / – und darin liegt / ein politisches Problem. | P werden, wird=eröffnet, verwaltet
+s47 1.7 Gefordert / wird seit Jahren / ein einheitliches Verfahren, / das bislang / an Zuständigkeiten / scheitert. | PV Gefordert=wird ; R das=ein einheitliches Verfahren=N
+s47 2.3 Was / wie Sparen aussieht, / ist demnach häufig / eine besonders teure Form / der Finanzierung. | F Was=ist ; G der Finanzierung
+s47 3.0 Verschärft / wird die Lage dadurch, / dass Erhaltungsbedarf / statistisch schlecht / erfasst ist. | PV Verschärft=wird ; DB dadurch, dass
+s47 4.1 Prüfingenieure / werden seit Jahren / zu wenig ausgebildet, / während viele Stellen / altersbedingt / frei werden. | P werden=ausgebildet ; L frei werden
+s47 5.4 Sichtbar / wird Instandhaltung / erst dann, / wenn sie / ausgeblieben / ist. | L wird … sichtbar ; N wenn=ist
+s48 0.2 Ein System, / das / aus vergangenen Entscheidungen lernt, / reproduziert / deren Muster / mit erhöhter Konsistenz. | R das=ein System=N ; T reproduziert
+s48 1.2 Die Betreiber / wiesen darauf hin, / dass / ein anderes Fairnesskriterium / sehr wohl / erfüllt sei. | DB darauf hinweisen, dass ; I sei
+s48 2.0 Erschwerend / kommt hinzu, / dass sich / mehrere plausible Fairnessbegriffe / formal / ausschließen. | X kommt … hinzu=hinzukommen ; N dass=ausschließen
+s48 3.0 In der Praxis / wird / diese Entscheidung / selten ausdrücklich / getroffen. | V In der Praxis=wird ; P wird=getroffen
+s48 4.1 Wer / von einer Entscheidung betroffen ist, / muss / erfahren können, / welche Merkmale / den Ausschlag gaben. | F Wer=muss ; W welche=gaben
+s48 5.3 Wer Automatisierung ablehnt, / sollte daher / benennen, / welchen Zustand / er / zu verteidigen beansprucht. | F Wer=sollte ; W welchen=beansprucht
+s49 0.2 In frühneuzeitlichen Haushalten / arbeiteten Kinder, / sobald ihre Kräfte es zuließen, / und wurden rechtlich / wie kleine Erwachsene / behandelt. | V In frühneuzeitlichen Haushalten=arbeiteten ; P wurden=behandelt
+s49 1.6 Eigene Schnitte / entstanden erst, / als Bewegung / als kindliches Bedürfnis / anerkannt wurde. | N als=wurde ; P wurde=anerkannt
+s49 2.2 Die allgemeine Schulpflicht / schuf anschließend / einen Raum, / der Kinder / aus der Erwerbsarbeit / herauslöste. | R der=einen Raum=N
+s49 3.1 Einerseits / verlängert sich / die Ausbildungszeit, / sodass / wirtschaftliche Selbstständigkeit / später eintritt. | V Einerseits=verlängert ; N sodass=eintritt
+s49 4.3 Damit / wurde Kindheit / nicht nur geschützt, / sondern erstmals / als eigener Standpunkt / anerkannt. | B nicht nur … sondern ; P wurde=geschützt … anerkannt
+s49 5.1 Was / als natürliche Eigenschaft eines Lebensalters / erscheint, / erweist sich häufig / als Folge / institutioneller Arrangements. | F Was=erweist ; S sich erweisen
+s50 0.3 Gemeint / ist damit / nicht Recherchefähigkeit, / sondern die Fähigkeit, / Qualität / ohne Vorkenntnis des Ergebnisses / zu beurteilen. | B nicht … sondern ; Z Qualität … zu beurteilen
+s50 1.3 Bemerkenswert / ist, / dass eine Metapher / über Wissensverfall / selbst / kaum überprüft wurde. | N dass=wurde ; P wurde=überprüft
+s50 2.1 Wer nie / ein Gebiet / gründlich durchgearbeitet hat, / verfügt / über kein Muster, / an dem sich / Fragwürdiges abzeichnet. | F Wer=verfügt ; R an dem=kein Muster=D
+s50 3.0 Hinzu / kommt ein Effekt, / der / in Weiterbildungsdebatten / meist / unterschätzt wird. | R der=ein Effekt=N ; P wird=unterschätzt
+s50 4.3 Erklärt / wird das damit, / dass Erfahrung / nicht nur Muster liefert, / sondern auch / deren Vorrang. | DB damit, dass ; B nicht nur … sondern auch
+s50 5.3 Was / von einer Ausbildung bleibt, / ist selten der Stoff / – sondern das Maß, / das man / an Behauptungen anlegt. | F Was=ist ; R das=das Maß=A

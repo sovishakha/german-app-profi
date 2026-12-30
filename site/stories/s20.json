@@ -1,0 +1,2333 @@
+{
+ "id": "s20",
+ "title": "Vom Tauschen zum Bezahlen",
+ "level": "B2",
+ "theme": "Geschichte & Wirtschaft",
+ "blurb": "Geld ist keine Erfindung, sondern ein Kompromiss – und Vertrauen ist sein eigentlicher Rohstoff.",
+ "paragraphs": [
+  {
+   "de": [
+    "In Schulbüchern steht oft, vor dem Geld habe man Waren direkt {{getauscht}}.",
+    "Historiker halten diese Darstellung inzwischen für stark {{vereinfacht}}.",
+    "In frühen Gesellschaften rechnete man eher mit Schulden, die man über Monate {{aufschrieb}}.",
+    "Man merkte sich, wer wem etwas {{schuldete}}, und glich das später aus."
+   ],
+   "enS": [
+    "School books often say that before money, goods were exchanged directly.",
+    "Historians by now consider this account greatly simplified.",
+    "In early societies people reckoned rather with debts that were written down over months.",
+    "People remembered who owed what to whom, and settled it later."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "7": 1,
+     "11": 2
+    },
+    {
+     "1": 3,
+     "7": 4
+    },
+    {
+     "3": 5,
+     "12": 6
+    },
+    {
+     "1": 7,
+     "6": 8,
+     "8": 9,
+     "11": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     -10,
+     10,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     -16,
+     16,
+     13,
+     17,
+     -19
+    ],
+    [
+     0,
+     19,
+     20,
+     21,
+     8,
+     22,
+     21,
+     23,
+     24,
+     8,
+     25,
+     26,
+     27
+    ],
+    [
+     8,
+     28,
+     28,
+     29,
+     30,
+     31,
+     -33,
+     33,
+     -35,
+     35,
+     36,
+     34
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Belegt ist diese Deutung durch {{Tontafeln}} aus Mesopotamien.",
+    "Sie verzeichnen keine Preise, sondern offene Verpflichtungen zwischen bekannten {{Personen}}.",
+    "Ein Bauer schuldete Gerste, ein Handwerker eine Reparatur, ein Tempel eine {{Zuwendung}}.",
+    "Erst wenn solche Ketten zu lang wurden, entstand Bedarf an einer allgemeinen {{Recheneinheit}}.",
+    "Vergleichbare Aufzeichnungen sind aus vielen frühen Kulturen {{bekannt}}.",
+    "Sie belegen, dass Rechnen älter ist als das {{Münzgeld}}.",
+    "Geschrieben wurde zunächst nicht für Literatur, sondern für {{Buchhaltung}}."
+   ],
+   "enS": [
+    "This reading is documented by clay tablets from Mesopotamia.",
+    "They record not prices but open obligations between known persons.",
+    "A farmer owed barley, a craftsman a repair, a temple a donation.",
+    "Only when such chains became too long did a need arise for a general unit of account.",
+    "Comparable records are known from many early cultures.",
+    "They prove that calculation is older than coined money.",
+    "Writing was initially used not for literature but for bookkeeping."
+   ],
+   "f": [
+    {
+     "0": 11,
+     "1": 12
+    },
+    {
+     "1": 13
+    },
+    {
+     "2": 8
+    },
+    {
+     "6": 14,
+     "7": 15
+    },
+    {
+     "2": 16
+    },
+    {
+     "1": 17,
+     "5": 18
+    },
+    {
+     "0": 19,
+     "1": 20
+    }
+   ],
+   "w": [
+    [
+     -38,
+     38,
+     14,
+     -40,
+     40,
+     41,
+     42,
+     43
+    ],
+    [
+     44,
+     -46,
+     46,
+     47,
+     48,
+     49,
+     -51,
+     51,
+     52,
+     53
+    ],
+    [
+     54,
+     55,
+     32,
+     56,
+     54,
+     57,
+     58,
+     59,
+     54,
+     60,
+     58,
+     -62
+    ],
+    [
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     -71,
+     -72,
+     72,
+     73,
+     74
+    ],
+    [
+     -76,
+     -77,
+     77,
+     42,
+     78,
+     19,
+     79,
+     80
+    ],
+    [
+     81,
+     37,
+     82,
+     83,
+     84,
+     38,
+     85,
+     35,
+     86
+    ],
+    [
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     48,
+     91,
+     -94
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Münzen entstanden erst, als Gemeinschaften zu groß wurden, um einander persönlich zu {{kennen}}.",
+    "Ein Stück Metall mit dem Bild eines Herrschers ersetzte das {{Vertrauen}}, das man Fremden nicht schenken konnte.",
+    "Entscheidend war nicht der Materialwert, sondern die {{Garantie}}, dass jeder die Münze annehmen würde.",
+    "Geld ist insofern weniger ein Gegenstand als eine gesellschaftliche {{Übereinkunft}}."
+   ],
+   "enS": [
+    "Coins only arose when communities became too large for people to know each other personally.",
+    "A piece of metal with the image of a ruler replaced the trust one could not extend to strangers.",
+    "What was decisive was not the material value but the guarantee that everyone would accept the coin.",
+    "In that sense money is less an object than a social agreement."
+   ],
+   "f": [
+    {
+     "1": 21,
+     "7": 14,
+     "12": 22
+    },
+    {
+     "8": 23,
+     "15": 24,
+     "16": 25
+    },
+    {
+     "0": 26,
+     "1": 27,
+     "12": 28
+    },
+    {
+     "1": 18
+    }
+   ],
+   "w": [
+    [
+     94,
+     69,
+     62,
+     95,
+     96,
+     66,
+     97,
+     68,
+     98,
+     99,
+     100,
+     98,
+     101
+    ],
+    [
+     54,
+     102,
+     103,
+     104,
+     5,
+     105,
+     106,
+     -108,
+     108,
+     35,
+     109,
+     110,
+     8,
+     111,
+     90,
+     112,
+     113
+    ],
+    [
+     114,
+     115,
+     90,
+     116,
+     117,
+     48,
+     118,
+     119,
+     82,
+     120,
+     118,
+     94,
+     121,
+     122
+    ],
+    [
+     6,
+     38,
+     -124,
+     124,
+     54,
+     125,
+     85,
+     58,
+     -127,
+     -128
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Papiergeld wurde in Europa lange {{misstrauisch}} betrachtet.",
+    "Es setzte sich erst durch, als Staaten glaubwürdig zusagen konnten, es jederzeit {{einzulösen}}.",
+    "Wo dieses Versprechen brach, verlor die Währung innerhalb von Wochen ihren {{Wert}}.",
+    "Die Hyperinflation der zwanziger Jahre gilt bis heute als das bekannteste {{Beispiel}}."
+   ],
+   "enS": [
+    "Paper money was long viewed with suspicion in Europe.",
+    "It only became established when states could credibly promise to redeem it at any time.",
+    "Where this promise broke, the currency lost its value within weeks.",
+    "The hyperinflation of the twenties still counts today as the best-known example."
+   ],
+   "f": [
+    {
+     "1": 29,
+     "6": 30
+    },
+    {
+     "1": 31,
+     "4": 32,
+     "8": 33,
+     "9": 34,
+     "12": 35
+    },
+    {
+     "3": 36,
+     "4": 37
+    },
+    {
+     "5": 38
+    }
+   ],
+   "w": [
+    [
+     128,
+     88,
+     0,
+     129,
+     130,
+     -132,
+     -133
+    ],
+    [
+     133,
+     -135,
+     134,
+     62,
+     134,
+     95,
+     135,
+     -137,
+     -138,
+     138,
+     133,
+     139,
+     -141
+    ],
+    [
+     141,
+     142,
+     143,
+     144,
+     145,
+     118,
+     -147,
+     147,
+     148,
+     149,
+     150,
+     151
+    ],
+    [
+     118,
+     152,
+     153,
+     154,
+     155,
+     156,
+     157,
+     158,
+     156,
+     35,
+     159,
+     160
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wie fragil dieses Vertrauen ist, zeigen {{Bankenkrisen}}.",
+    "Ein Institut kann rechnerisch gesund sein und dennoch scheitern, wenn genügend Kunden gleichzeitig Geld {{abheben}}.",
+    "Aus diesem Grund existieren Einlagensicherungen, deren wichtigste Wirkung {{psychologisch}} ist.",
+    "Sie sollen nicht auszahlen, sondern verhindern, dass überhaupt jemand {{abhebt}}."
+   ],
+   "enS": [
+    "How fragile this trust is, is shown by banking crises.",
+    "An institution can be sound on paper and yet fail if enough customers withdraw money at the same time.",
+    "For this reason deposit guarantees exist, whose most important effect is psychological.",
+    "They are not meant to pay out but to prevent anyone from withdrawing at all."
+   ],
+   "f": [
+    {
+     "4": 18,
+     "5": 39
+    },
+    {
+     "2": 40,
+     "5": 41,
+     "8": 42,
+     "14": 43
+    },
+    {
+     "3": 44,
+     "9": 18
+    },
+    {
+     "1": 45,
+     "3": 46,
+     "5": 47,
+     "9": 48
+    }
+   ],
+   "w": [
+    [
+     161,
+     -163,
+     142,
+     109,
+     38,
+     163,
+     164
+    ],
+    [
+     54,
+     165,
+     166,
+     167,
+     168,
+     169,
+     33,
+     -171,
+     171,
+     63,
+     172,
+     173,
+     174,
+     6,
+     175
+    ],
+    [
+     42,
+     142,
+     176,
+     177,
+     -179,
+     179,
+     180,
+     181,
+     182,
+     38
+    ],
+    [
+     183,
+     184,
+     90,
+     -186,
+     48,
+     -187,
+     82,
+     187,
+     188,
+     175
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Digitale Zahlungen setzen dieselbe Logik unter anderen Bedingungen {{fort}}.",
+    "Ob ein Betrag als Zahl auf einem Server oder als Schein in der Hand existiert, ändert am Prinzip {{wenig}}.",
+    "Verändert hat sich vor allem, wer die Aufzeichnungen {{führt}} und wer sie einsehen darf.",
+    "Die alte Frage bleibt dieselbe: Wem glaubt man, wenn er sagt, die Schuld sei {{beglichen}}?"
+   ],
+   "enS": [
+    "Digital payments continue the same logic under different conditions.",
+    "Whether an amount exists as a number on a server or as a note in the hand changes little about the principle.",
+    "What has changed above all is who keeps the records and who is allowed to see them.",
+    "The old question remains the same: whom do you believe when they say the debt has been settled?"
+   ],
+   "f": [
+    {
+     "2": 49,
+     "8": 50
+    },
+    {
+     "14": 51,
+     "15": 52
+    },
+    {
+     "0": 53,
+     "1": 54,
+     "8": 55,
+     "12": 56,
+     "13": 57
+    },
+    {
+     "3": 58,
+     "6": 59,
+     "10": 60,
+     "13": 61,
+     "14": 62
+    }
+   ],
+   "w": [
+    [
+     189,
+     190,
+     191,
+     192,
+     193,
+     194,
+     195,
+     196,
+     191
+    ],
+    [
+     197,
+     54,
+     198,
+     199,
+     200,
+     201,
+     202,
+     203,
+     204,
+     199,
+     205,
+     0,
+     206,
+     207,
+     177,
+     208,
+     208,
+     209,
+     210
+    ],
+    [
+     211,
+     212,
+     211,
+     213,
+     213,
+     29,
+     214,
+     76,
+     215,
+     33,
+     29,
+     216,
+     -218,
+     218
+    ],
+    [
+     118,
+     219,
+     220,
+     221,
+     192,
+     30,
+     222,
+     8,
+     63,
+     223,
+     224,
+     118,
+     225,
+     226,
+     -228
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Bank",
+  "Handel",
+  "sparen",
+  "Preis",
+  "Kredit",
+  "Steuer"
+ ],
+ "glossary": [
+  [
+   "tauschen",
+   "to exchange, barter"
+  ],
+  [
+   "die Schuld, -en",
+   "debt"
+  ],
+  [
+   "schulden",
+   "to owe"
+  ],
+  [
+   "die Übereinkunft, ¨-e",
+   "agreement, convention"
+  ],
+  [
+   "misstrauisch",
+   "suspicious"
+  ],
+  [
+   "einlösen",
+   "to redeem"
+  ],
+  [
+   "die Währung, -en",
+   "currency"
+  ],
+  [
+   "begleichen",
+   "to settle (a debt)"
+  ],
+  [
+   "die Aufzeichnung, -en",
+   "record"
+  ],
+  [
+   "vereinfacht",
+   "simplified"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wie bewerten Historiker die Erzählung vom reinen Tauschhandel?",
+   "o": [
+    "Als vollständig richtig.",
+    "Als nur für Europa gültig.",
+    "Als stark vereinfacht.",
+    "Als reine Erfindung."
+   ],
+   "a": 2,
+   "e": "Frühe Gesellschaften rechneten eher mit Schulden."
+  },
+  {
+   "q": "Warum entstanden Münzen?",
+   "o": [
+    "Weil Gemeinschaften zu groß für persönliches Vertrauen wurden.",
+    "Weil Metall in dieser Zeit besonders billig geworden war.",
+    "Weil man auf Tontafeln nicht mehr genug Platz hatte.",
+    "Weil Handwerker nicht mehr mit Gerste bezahlt werden wollten."
+   ],
+   "a": 0,
+   "e": "Die Münze ersetzte das Vertrauen unter Fremden."
+  },
+  {
+   "q": "Was war bei Münzen entscheidend?",
+   "o": [
+    "Das Bild des Herrschers darauf.",
+    "Der hohe Wert des Metalls.",
+    "Dass sie schwer zu fälschen ist.",
+    "Die Garantie, dass jeder sie annimmt."
+   ],
+   "a": 3,
+   "e": "Geld ist eine gesellschaftliche Übereinkunft."
+  },
+  {
+   "q": "Wann setzte sich Papiergeld durch?",
+   "o": [
+    "Als Münzen aus Metall zu schwer und zu knapp wurden.",
+    "Als Staaten glaubwürdig zusagen konnten, es einzulösen.",
+    "Sofort nach seiner Erfindung in ganz Europa.",
+    "Als die Hyperinflation der zwanziger Jahre vorbei war."
+   ],
+   "a": 1,
+   "e": "Ohne glaubwürdiges Versprechen verlor die Währung ihren Wert."
+  },
+  {
+   "q": "Was hat sich durch digitale Zahlungen vor allem geändert?",
+   "o": [
+    "Wie viel eine Währung im Ausland wert ist.",
+    "Wer die Aufzeichnungen führt und einsehen darf.",
+    "Dass es keine Schulden mehr geben kann.",
+    "Dass Vertrauen keine Rolle mehr spielt."
+   ],
+   "a": 1,
+   "e": "Das Prinzip bleibt; die Kontrolle über die Aufzeichnungen verschiebt sich."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum Geld auf Vertrauen beruht.",
+   "model": "Geld funktioniert nur, solange alle darauf vertrauen, dass andere es ebenfalls annehmen. Bricht dieses Versprechen, verliert eine Währung innerhalb kurzer Zeit ihren Wert.",
+   "kw": [
+    "funktioniert",
+    "vertrauen",
+    "annehmen",
+    "Versprechen",
+    "Wert"
+   ]
+  },
+  {
+   "q": "Zahlen Sie lieber bar oder digital? Begründen Sie in 1–2 Sätzen.",
+   "model": "Ich zahle meistens digital, weil es schneller geht und ich meine Ausgaben besser nachvollziehen kann. Bar zahle ich nur dort, wo ich nicht möchte, dass jede Buchung aufgezeichnet wird.",
+   "kw": [
+    "zahle",
+    "weil",
+    "schneller",
+    "nachvollziehen",
+    "aufgezeichnet"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „In Schulbüchern“ und nicht das Subjekt. Das Verb „steht“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“In Schulbüchern” stands first, not the subject. The verb “steht” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Indirekte Rede: „habe … getauscht“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “habe … getauscht”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ],
+   "chunks": [
+    "In Schulbüchern",
+    "steht oft,",
+    "vor dem Geld",
+    "habe man",
+    "Waren direkt",
+    "getauscht."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Erst wenn“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „entstand“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Erst wenn” fills position one. So the verb of the main clause follows at once: “entstand”."
+     ]
+    },
+    {
+     "t": "werden als Vollverb",
+     "d": "„zu lang wurden“: Hier heißt „werden“, dass sich etwas verändert. Es ist kein Passiv, denn es gibt kein Partizip.",
+     "en": [
+      "werden as a full verb",
+      "“zu lang wurden”: here “werden” means that something changes (to become). It is not a passive, because there is no participle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Erst wenn",
+    "solche Ketten",
+    "zu lang wurden,",
+    "entstand Bedarf",
+    "an einer allgemeinen Recheneinheit."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Zukunft aus damaliger Sicht",
+     "d": "„annehmen würde“: Von damals aus gesehen lag das noch in der Zukunft. Dann nimmt man „würde“ + Infinitiv.",
+     "en": [
+      "The future seen from the past",
+      "“annehmen würde”: seen from that moment, this was still in the future. German then uses “würde” + infinitive."
+     ]
+    }
+   ],
+   "chunks": [
+    "Entscheidend",
+    "war",
+    "nicht der Materialwert,",
+    "sondern die Garantie,",
+    "dass jeder",
+    "die Münze",
+    "annehmen würde."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb mit „sich“: sich durchsetzen",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich durchsetzen",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    },
+    {
+     "t": "Infinitiv mit „zu“",
+     "d": "„es jederzeit einzulösen“ hängt von einem Wort im anderen Satzteil ab. „zu“ steht direkt vor dem Infinitiv, bei trennbaren Verben in der Mitte.",
+     "en": [
+      "Infinitive with “zu”",
+      "“es jederzeit einzulösen” depends on a word in the other part of the sentence. “zu” comes right before the infinitive; with separable verbs it goes in the middle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Es setzte sich",
+    "erst durch,",
+    "als Staaten",
+    "glaubwürdig",
+    "zusagen konnten,",
+    "es jederzeit",
+    "einzulösen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Satzklammer mit „kann“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „kann“ und „sein … scheitern“.",
+     "en": [
+      "Sentence frame with “kann”",
+      "The modal verb is in second position, the infinitive right at the end: “kann” and “sein … scheitern”."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "Nach „wenn“ wandert das konjugierte Verb ans Ende: „abheben“.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "After “wenn” the conjugated verb moves to the end: “abheben”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein Institut",
+    "kann",
+    "rechnerisch gesund sein",
+    "und dennoch scheitern,",
+    "wenn genügend Kunden",
+    "gleichzeitig",
+    "Geld abheben."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „sei“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “sei”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die alte Frage",
+    "bleibt dieselbe:",
+    "Wem glaubt man,",
+    "wenn er sagt,",
+    "die Schuld",
+    "sei beglichen?"
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Staat, -en",
+   "state, nation",
+   "Staaten"
+  ],
+  [
+   "die Gesellschaft, -en",
+   "society · also: company (the firm)",
+   "Gesellschaften"
+  ],
+  [
+   "persönlich",
+   "personal · adverbially: in person",
+   "persönlich"
+  ],
+  [
+   "gleichzeitig",
+   "simultaneous · adverbially: at the same time",
+   "gleichzeitig"
+  ],
+  [
+   "die Bedingung, -en",
+   "condition, stipulation · unter der Bedingung: on condition that",
+   "Bedingungen"
+  ],
+  [
+   "dennoch",
+   "nevertheless, and yet",
+   "dennoch"
+  ],
+  [
+   "die Wirkung, -en",
+   "effect, impact",
+   "Wirkung"
+  ],
+  [
+   "das Prinzip, -ien",
+   "principle · im Prinzip: in principle",
+   "Prinzip"
+  ],
+  [
+   "das Institut, -e",
+   "institute · here: a financial institution",
+   "Institut"
+  ],
+  [
+   "insofern",
+   "to that extent, in that respect",
+   "insofern"
+  ],
+  [
+   "einander",
+   "one another, each other",
+   "einander"
+  ],
+  [
+   "die Gemeinschaft, -en",
+   "community, collective",
+   "Gemeinschaften"
+  ]
+ ],
+ "words": [
+  [
+   "in",
+   "in"
+  ],
+  [
+   "das Schulbuch, ¨-er",
+   "school book"
+  ],
+  [
+   "stehen",
+   "to be written, to stand"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "die Ware, -n",
+   "goods, product"
+  ],
+  [
+   "direkt",
+   "directly, right"
+  ],
+  [
+   "tauschen",
+   "to exchange, to swap"
+  ],
+  [
+   "der Historiker, -",
+   "historian"
+  ],
+  [
+   "halten für",
+   "to consider, to regard as"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Darstellung, -en",
+   "account, portrayal"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "stark",
+   "heavily, greatly"
+  ],
+  [
+   "vereinfachen",
+   "to simplify"
+  ],
+  [
+   "früh",
+   "early"
+  ],
+  [
+   "die Gesellschaft, -en",
+   "society"
+  ],
+  [
+   "rechnen mit",
+   "to work with, to reckon in"
+  ],
+  [
+   "eher",
+   "rather"
+  ],
+  [
+   "die Schulden",
+   "debts"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "über",
+   "over"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "aufschreiben",
+   "to write down"
+  ],
+  [
+   "sich merken",
+   "to remember"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "wem",
+   "(to) whom"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "schulden",
+   "to owe"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ausgleichen",
+   "to settle, to balance out"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "belegen",
+   "to prove, to document"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Deutung, -en",
+   "interpretation"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "die Tontafel, -n",
+   "clay tablet"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "Mesopotamien",
+   "Mesopotamia, an ancient region in today's Iraq"
+  ],
+  [
+   "sie",
+   "they: the tablets"
+  ],
+  [
+   "verzeichnen",
+   "to record, to list"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "der Preis, -e",
+   "price"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "offen",
+   "open"
+  ],
+  [
+   "die Verpflichtung, -en",
+   "obligation"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "bekannt",
+   "known, familiar"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Bauer, -n",
+   "farmer"
+  ],
+  [
+   "die Gerste",
+   "barley"
+  ],
+  [
+   "der Handwerker, -",
+   "tradesman, craftsman"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Reparatur, -en",
+   "repair"
+  ],
+  [
+   "der Tempel, -",
+   "temple"
+  ],
+  [
+   "die Zuwendung, -en",
+   "donation"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Kette, -n",
+   "chain"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "der Bedarf",
+   "need, demand"
+  ],
+  [
+   "Bedarf an",
+   "need for"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "allgemein",
+   "general"
+  ],
+  [
+   "die Recheneinheit, -en",
+   "unit of account"
+  ],
+  [
+   "vergleichbar",
+   "comparable"
+  ],
+  [
+   "die Aufzeichnung, -en",
+   "record"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "die Kultur, -en",
+   "culture"
+  ],
+  [
+   "bekannt",
+   "known"
+  ],
+  [
+   "sie",
+   "they: the records"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "das Rechnen",
+   "doing the sums, arithmetic"
+  ],
+  [
+   "alt",
+   "old (comparative: older)"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "das Münzgeld",
+   "coins"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Literatur, -en",
+   "literature"
+  ],
+  [
+   "die Buchhaltung",
+   "accounting, bookkeeping"
+  ],
+  [
+   "die Münze, -n",
+   "coin"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "die Gemeinschaft, -en",
+   "community"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "um … zu",
+   "to, in order to"
+  ],
+  [
+   "einander",
+   "each other"
+  ],
+  [
+   "persönlich",
+   "personally, in person"
+  ],
+  [
+   "kennen",
+   "to know"
+  ],
+  [
+   "das Stück, -e",
+   "piece"
+  ],
+  [
+   "das Metall, -e",
+   "metal"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "das Bild, -er",
+   "picture, image"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "der Herrscher, -",
+   "ruler"
+  ],
+  [
+   "ersetzen",
+   "to replace"
+  ],
+  [
+   "das Vertrauen",
+   "trust"
+  ],
+  [
+   "das",
+   "which · relative pronoun"
+  ],
+  [
+   "der Fremde, -n",
+   "stranger"
+  ],
+  [
+   "Vertrauen schenken",
+   "to trust, to give one's trust"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "entscheidend",
+   "decisive"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Materialwert, -e",
+   "value of the material"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Garantie, -n",
+   "guarantee"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "annehmen",
+   "to accept"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "insofern",
+   "in that sense"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "der Gegenstand, ¨-e",
+   "object"
+  ],
+  [
+   "gesellschaftlich",
+   "social"
+  ],
+  [
+   "die Übereinkunft, ¨-e",
+   "agreement"
+  ],
+  [
+   "das Papiergeld",
+   "paper money"
+  ],
+  [
+   "Europa",
+   "Europe"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "misstrauisch",
+   "suspicious, with suspicion"
+  ],
+  [
+   "betrachten",
+   "to view, to regard"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "sich durchsetzen",
+   "to become established"
+  ],
+  [
+   "der Staat, -en",
+   "state"
+  ],
+  [
+   "glaubwürdig",
+   "credible, credibly"
+  ],
+  [
+   "zusagen",
+   "to promise"
+  ],
+  [
+   "können",
+   "could, were able to"
+  ],
+  [
+   "jederzeit",
+   "at any time"
+  ],
+  [
+   "einlösen",
+   "to redeem"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "das Versprechen, -",
+   "promise"
+  ],
+  [
+   "brechen",
+   "to break"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "die Währung, -en",
+   "currency"
+  ],
+  [
+   "innerhalb (von)",
+   "within"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "ihr",
+   "its"
+  ],
+  [
+   "der Wert, -e",
+   "value"
+  ],
+  [
+   "die Hyperinflation, -en",
+   "hyperinflation"
+  ],
+  [
+   "der",
+   "of the · genitive plural"
+  ],
+  [
+   "die zwanziger Jahre",
+   "the twenties"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "bekannt",
+   "well known (superlative: best known)"
+  ],
+  [
+   "das Beispiel, -e",
+   "example"
+  ],
+  [
+   "wie",
+   "how"
+  ],
+  [
+   "fragil",
+   "fragile"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "die Bankenkrise, -n",
+   "banking crisis"
+  ],
+  [
+   "das Institut, -e",
+   "institution (here: a bank)"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "rechnerisch",
+   "on paper, arithmetically"
+  ],
+  [
+   "gesund",
+   "healthy"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "dennoch",
+   "nevertheless"
+  ],
+  [
+   "scheitern",
+   "to fail"
+  ],
+  [
+   "genügend",
+   "enough"
+  ],
+  [
+   "der Kunde, -n",
+   "customer"
+  ],
+  [
+   "gleichzeitig",
+   "at the same time"
+  ],
+  [
+   "abheben",
+   "to withdraw (money)"
+  ],
+  [
+   "der Grund, ¨-e",
+   "reason"
+  ],
+  [
+   "existieren",
+   "to exist"
+  ],
+  [
+   "die Einlagensicherung, -en",
+   "deposit guarantee"
+  ],
+  [
+   "deren",
+   "whose"
+  ],
+  [
+   "wichtig",
+   "important · wichtigste: most important"
+  ],
+  [
+   "die Wirkung, -en",
+   "effect"
+  ],
+  [
+   "psychologisch",
+   "psychological"
+  ],
+  [
+   "sie",
+   "they: the guarantees"
+  ],
+  [
+   "sollen",
+   "should, to be supposed to"
+  ],
+  [
+   "auszahlen",
+   "to pay out"
+  ],
+  [
+   "verhindern",
+   "to prevent"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "digital",
+   "digital"
+  ],
+  [
+   "die Zahlung, -en",
+   "payment"
+  ],
+  [
+   "fortsetzen",
+   "to continue"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Logik",
+   "logic"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "die Bedingung, -en",
+   "condition"
+  ],
+  [
+   "ob",
+   "whether"
+  ],
+  [
+   "der Betrag, ¨-e",
+   "amount (of money)"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Server, -",
+   "server"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "der Schein, -e",
+   "banknote"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "ändern an",
+   "to change about"
+  ],
+  [
+   "das Prinzip, -ien",
+   "principle"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "sich verändern",
+   "to change"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "vor allem",
+   "above all"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "führen",
+   "to keep (records)"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "einsehen",
+   "to inspect, to look at (records)"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "glauben",
+   "to believe"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "die Schuld, -en",
+   "debt"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "begleichen",
+   "to settle, to pay"
+  ]
+ ],
+ "forms": [
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe getauscht",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "(people) had exchanged"
+   ]
+  ],
+  [
+   "tauschen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe getauscht",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "(people) had exchanged"
+   ]
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "vereinfachen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rechnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "merken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schulden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausgleichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausgleichen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "belegen",
+   "Partizip II",
+   "past participle",
+   [
+    "Belegt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is documented"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "Belegt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is documented"
+   ]
+  ],
+  [
+   "verzeichnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "entstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "belegen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "Geschrieben wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people wrote; literally: was written"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "Geschrieben wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people wrote; literally: was written"
+   ]
+  ],
+  [
+   "entstehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kennen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "ersetzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schenken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entscheiden",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "annehmen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde betrachtet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was viewed"
+   ]
+  ],
+  [
+   "betrachten",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde betrachtet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was viewed"
+   ]
+  ],
+  [
+   "durchsetzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchsetzen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zusagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "einlösen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "brechen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verlieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zeigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "scheitern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "abheben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "existieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sollen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "auszahlen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verhindern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "abheben",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "fortsetzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "fortsetzen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "existieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ändern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verändern",
+   "Partizip II",
+   "past participle",
+   [
+    "Verändert hat",
+    "Perfekt",
+    "perfect",
+    "has changed"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "Verändert hat",
+    "Perfekt",
+    "perfect",
+    "has changed"
+   ]
+  ],
+  [
+   "führen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einsehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "glauben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei beglichen",
+    "Zustandspassiv im Konjunktiv I",
+    "passive state, reported speech",
+    "had been settled"
+   ]
+  ],
+  [
+   "begleichen",
+   "Partizip II",
+   "past participle",
+   [
+    "sei beglichen",
+    "Zustandspassiv im Konjunktiv I",
+    "passive state, reported speech",
+    "had been settled"
+   ]
+  ]
+ ]
+}

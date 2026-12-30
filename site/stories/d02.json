@@ -1,0 +1,2234 @@
+{
+ "id": "d02",
+ "title": "Das Vorstellungsgespräch",
+ "level": "B2",
+ "theme": "Beruf & Bewerbung",
+ "blurb": "Vierzig Minuten, drei Fragen und eine Antwort, die ehrlicher ausfällt als geplant.",
+ "paragraphs": [
+  {
+   "de": [
+    "„Erzählen Sie doch kurz, warum Sie sich bei uns {{beworben}} haben.“",
+    "Frau Landmann sagte es freundlich, aber sie schaute dabei auf ihre {{Notizen}}.",
+    "Neben ihr saß ein Kollege aus der Fachabteilung, der bisher noch nichts gesagt {{hatte}}.",
+    "Nadim hatte diese Frage dreimal geübt und merkte, dass keine seiner Antworten mehr {{passte}}."
+   ],
+   "enS": [
+    "\"Do just tell us briefly why you applied to us.\"",
+    "Mrs Landmann said it in a friendly way, but she was looking at her notes as she did.",
+    "Beside her sat a colleague from the technical department who had not yet said anything.",
+    "Nadim had practised this question three times and noticed that none of his answers fitted any more."
+   ],
+   "f": [
+    {
+     "0": 0,
+     "9": 1,
+     "10": 2
+    },
+    {
+     "2": 3,
+     "7": 4
+    },
+    {
+     "2": 5,
+     "12": 6,
+     "13": 7
+    },
+    {
+     "1": 8,
+     "5": 9,
+     "7": 10,
+     "13": 11
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1,
+     5,
+     6,
+     7,
+     5,
+     8
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     -29,
+     29,
+     30,
+     31,
+     32,
+     11,
+     33
+    ],
+    [
+     34,
+     33,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Ehrlich gesagt war die Stellenanzeige nicht besonders {{klar}}“, begann er.",
+    "„Deshalb habe ich mir zuerst Ihre letzten drei Projekte {{angesehen}}.“",
+    "Der Kollege hob den Kopf und schaute ihn zum ersten Mal direkt {{an}}.",
+    "„Und was ist Ihnen dabei {{aufgefallen}}?“, fragte er."
+   ],
+   "enS": [
+    "\"Honestly, the job advert was not particularly clear,\" he began.",
+    "\"So I first looked at your last three projects.\"",
+    "The colleague raised his head and looked at him directly for the first time.",
+    "\"And what struck you about them?\" he asked."
+   ],
+   "f": [
+    {
+     "2": 12,
+     "8": 13
+    },
+    {
+     "1": 14,
+     "9": 15
+    },
+    {
+     "2": 16,
+     "6": 17,
+     "12": 18
+    },
+    {
+     "2": 19,
+     "5": 20,
+     "6": 21
+    }
+   ],
+   "w": [
+    [
+     47,
+     47,
+     48,
+     49,
+     -51,
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    [
+     56,
+     8,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64
+    ],
+    [
+     65,
+     25,
+     66,
+     67,
+     68,
+     39,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     69
+    ],
+    [
+     39,
+     75,
+     76,
+     77,
+     17,
+     -79,
+     79,
+     55
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nadim nannte zwei Punkte, die ihm gefallen hatten, und {{einen}}, der ihn irritierte.",
+    "Frau Landmann schrieb mit, ohne den Gesichtsausdruck zu {{verändern}}.",
+    "„Sie kritisieren also unsere Kommunikation nach {{außen}}“, sagte sie schließlich.",
+    "„Ich beschreibe nur, was ich als Außenstehender gesehen {{habe}}.“",
+    "Er nannte als dritten Punkt, dass ihre Website die Projekte kaum {{erwähne}}.",
+    "„Das ist uns bekannt“, sagte Frau Landmann {{trocken}}."
+   ],
+   "enS": [
+    "Nadim named two points he had liked and one that puzzled him.",
+    "Mrs Landmann took notes without changing her expression.",
+    "\"So you are criticising our external communication,\" she said finally.",
+    "\"I am only describing what I saw as an outsider.\"",
+    "As a third point he mentioned that their website hardly mentions the projects.",
+    "\"We are aware of that,\" said Mrs Landmann drily."
+   ],
+   "f": [
+    {
+     "1": 22,
+     "6": 23,
+     "7": 24,
+     "12": 25
+    },
+    {
+     "2": 26,
+     "3": 27,
+     "8": 28
+    },
+    {
+     "1": 29,
+     "7": 3
+    },
+    {
+     "1": 30,
+     "7": 31,
+     "8": 32
+    },
+    {
+     "1": 22,
+     "11": 33
+    },
+    {
+     "1": 34,
+     "4": 3
+    }
+   ],
+   "w": [
+    [
+     34,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     33,
+     39,
+     86,
+     87,
+     70,
+     -89
+    ],
+    [
+     9,
+     10,
+     89,
+     89,
+     90,
+     67,
+     -92,
+     92,
+     93
+    ],
+    [
+     1,
+     94,
+     95,
+     96,
+     97,
+     -99,
+     98,
+     11,
+     15,
+     99
+    ],
+    [
+     57,
+     100,
+     101,
+     75,
+     57,
+     102,
+     -104,
+     104,
+     8
+    ],
+    [
+     55,
+     80,
+     102,
+     105,
+     82,
+     41,
+     19,
+     106,
+     107,
+     63,
+     108,
+     109
+    ],
+    [
+     110,
+     76,
+     7,
+     111,
+     11,
+     9,
+     10,
+     112
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Es folgten die üblichen Fragen zu Erfahrung, Abschluss und {{Gehalt}}.",
+    "Bei der Gehaltsfrage nannte Nadim eine Zahl und begründete sie mit dem {{Markt}}.",
+    "Frau Landmann sagte nichts dazu, was ihn kurz {{beunruhigte}}.",
+    "Später erfuhr er, dass Schweigen an dieser Stelle zur Methode {{gehört}}."
+   ],
+   "enS": [
+    "There followed the usual questions about experience, qualifications and salary.",
+    "On the salary question Nadim named a figure and justified it with reference to the market.",
+    "Mrs Landmann said nothing to that, which briefly unsettled him.",
+    "Later he learned that silence at this point is part of the method."
+   ],
+   "f": [
+    {
+     "1": 35
+    },
+    {
+     "3": 22,
+     "8": 36
+    },
+    {
+     "2": 3,
+     "8": 37
+    },
+    {
+     "1": 38,
+     "10": 39
+    }
+   ],
+   "w": [
+    [
+     12,
+     113,
+     107,
+     114,
+     36,
+     115,
+     116,
+     117,
+     39,
+     118
+    ],
+    [
+     119,
+     27,
+     120,
+     80,
+     34,
+     121,
+     122,
+     39,
+     -124,
+     15,
+     124,
+     125,
+     126
+    ],
+    [
+     9,
+     10,
+     11,
+     32,
+     127,
+     128,
+     70,
+     129,
+     -131
+    ],
+    [
+     131,
+     132,
+     55,
+     41,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zum Schluss durfte er selbst {{fragen}}.",
+    "Er erkundigte sich nicht nach Urlaub, sondern danach, woran das letzte Projekt {{gescheitert}} sei.",
+    "Der Kollege lachte kurz und antwortete ausführlicher, als er {{musste}}.",
+    "Genau an dieser Stelle, sagt Nadim heute, sei das Gespräch {{gekippt}}.",
+    "Der Kollege beschrieb einen Zeitplan, der von Anfang an zu eng gewesen {{sei}}.",
+    "Niemand habe sich getraut, das früh genug {{anzusprechen}}."
+   ],
+   "enS": [
+    "At the end he was allowed to ask questions himself.",
+    "He enquired not about holidays but about what the last project had failed on.",
+    "The colleague laughed briefly and answered at greater length than he had to.",
+    "It was at exactly that point, Nadim says today, that the conversation turned.",
+    "The colleague described a schedule that had been too tight from the start.",
+    "Nobody had dared to raise it early enough."
+   ],
+   "f": [
+    {
+     "2": 40,
+     "5": 41
+    },
+    {
+     "1": 42,
+     "12": 43,
+     "13": 44
+    },
+    {
+     "2": 45,
+     "5": 46,
+     "9": 47
+    },
+    {
+     "4": 48,
+     "7": 49,
+     "10": 50
+    },
+    {
+     "2": 51,
+     "11": 52,
+     "12": 53
+    },
+    {
+     "1": 54,
+     "3": 55,
+     "7": 56
+    }
+   ],
+   "w": [
+    [
+     71,
+     140,
+     141,
+     55,
+     142,
+     79
+    ],
+    [
+     55,
+     -144,
+     143,
+     51,
+     144,
+     145,
+     146,
+     147,
+     148,
+     110,
+     61,
+     63,
+     -150,
+     150
+    ],
+    [
+     65,
+     25,
+     151,
+     3,
+     39,
+     152,
+     -154,
+     154,
+     55,
+     155
+    ],
+    [
+     156,
+     134,
+     135,
+     136,
+     11,
+     34,
+     157,
+     150,
+     110,
+     158,
+     -160
+    ],
+    [
+     65,
+     25,
+     100,
+     160,
+     161,
+     87,
+     162,
+     163,
+     134,
+     164,
+     165,
+     166,
+     150
+    ],
+    [
+     167,
+     8,
+     168,
+     168,
+     110,
+     169,
+     170,
+     -172
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Zusage kam neun Tage {{später}}.",
+    "In der Begründung stand ein Satz, den er sich {{aufhob}}.",
+    "„Sie haben als Einziger eine Frage gestellt, die wir uns selbst {{stellen}}.“",
+    "Vorbereitung, meint Nadim, helfe vor allem gegen die {{Angst}} – nicht gegen die Fragen."
+   ],
+   "enS": [
+    "The offer came nine days later.",
+    "In the reasoning there was one sentence that he kept.",
+    "\"You were the only one who asked a question that we ask ourselves.\"",
+    "Preparation, Nadim thinks, helps above all against the fear – not against the questions."
+   ],
+   "f": [
+    {
+     "2": 57
+    },
+    {
+     "3": 58,
+     "9": 59
+    },
+    {
+     "1": 60,
+     "6": 61,
+     "11": 62
+    },
+    {
+     "1": 63,
+     "3": 64
+    }
+   ],
+   "w": [
+    [
+     49,
+     -173,
+     173,
+     174,
+     175,
+     131
+    ],
+    [
+     176,
+     27,
+     -178,
+     178,
+     24,
+     179,
+     180,
+     55,
+     181,
+     -182
+    ],
+    [
+     1,
+     8,
+     182,
+     183,
+     121,
+     36,
+     184,
+     83,
+     185,
+     186,
+     187,
+     184
+    ],
+    [
+     188,
+     189,
+     34,
+     190,
+     191,
+     191,
+     192,
+     49,
+     193,
+     51,
+     192,
+     107,
+     36
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Lebenslauf",
+  "Bewerber",
+  "Vertrag",
+  "Termin",
+  "Personal",
+  "Abteilung"
+ ],
+ "glossary": [
+  [
+   "sich bewerben bei",
+   "to apply to (an employer)"
+  ],
+  [
+   "die Stellenanzeige, -n",
+   "job advertisement"
+  ],
+  [
+   "die Fachabteilung, -en",
+   "specialist department"
+  ],
+  [
+   "auffallen",
+   "to strike, stand out"
+  ],
+  [
+   "der Gesichtsausdruck",
+   "facial expression"
+  ],
+  [
+   "der Außenstehende, -n",
+   "outsider"
+  ],
+  [
+   "begründen",
+   "to justify, give reasons for"
+  ],
+  [
+   "sich erkundigen nach",
+   "to enquire about"
+  ],
+  [
+   "die Zusage, -n",
+   "acceptance, offer"
+  ],
+  [
+   "kippen",
+   "to tip over · of a mood: to turn"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum passten Nadims geübte Antworten nicht mehr?",
+   "o": [
+    "Er hatte sie vor Aufregung alle vergessen.",
+    "Er wurde nach etwas ganz anderem gefragt.",
+    "Er hatte für jede Antwort zu wenig Zeit.",
+    "Er merkte, dass keine davon noch passte."
+   ],
+   "a": 3,
+   "e": "Er hatte dreimal geübt und merkte es im Moment selbst."
+  },
+  {
+   "q": "Womit gewann er die Aufmerksamkeit des Kollegen?",
+   "o": [
+    "Mit seinem sehr guten Abschluss und seinen vielen Zeugnissen.",
+    "Mit der ehrlichen Bemerkung über die unklare Anzeige und den Projekten.",
+    "Mit einer hohen Gehaltsforderung, die er mit dem Markt begründete.",
+    "Mit der Frage, wie viele Urlaubstage er im ersten Jahr bekommt."
+   ],
+   "a": 1,
+   "e": "Der Kollege schaute ihn danach zum ersten Mal direkt an."
+  },
+  {
+   "q": "Wie reagierte Frau Landmann auf die Gehaltszahl?",
+   "o": [
+    "Sie sagte nichts.",
+    "Sie lehnte ab.",
+    "Sie nannte eine höhere Zahl.",
+    "Sie stimmte sofort zu."
+   ],
+   "a": 0,
+   "e": "Schweigen an dieser Stelle gehört zur Methode."
+  },
+  {
+   "q": "Was fragte Nadim am Schluss?",
+   "o": [
+    "Wie viele Urlaubstage es im Jahr gebe.",
+    "Wie lange die Probezeit dauere.",
+    "Woran das letzte Projekt gescheitert sei.",
+    "Mit wem er im Team arbeiten werde."
+   ],
+   "a": 2,
+   "e": "Genau dort kippte das Gespräch zu seinen Gunsten."
+  },
+  {
+   "q": "Was stand in der Begründung der Zusage?",
+   "o": [
+    "Dass er von allen Bewerbern den besten Abschluss und die besten Noten hatte.",
+    "Dass er sich gründlicher als alle anderen auf das Gespräch vorbereitet hatte.",
+    "Dass er als Einziger eine Frage stellte, die sich die Firma selbst stellt.",
+    "Dass seine Vorstellung vom Gehalt am besten zum Projekt passte."
+   ],
+   "a": 2,
+   "e": "Diesen Satz hob er sich auf."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum Nadims Schlussfrage so gut ankam.",
+   "model": "Er fragte nicht nach Urlaub oder Gehalt, sondern danach, woran das letzte Projekt gescheitert war. Damit stellte er eine Frage, die sich die Firma selbst stellte, und zeigte echtes Interesse.",
+   "kw": [
+    "fragte",
+    "gescheitert",
+    "damit",
+    "selbst",
+    "Interesse"
+   ]
+  },
+  {
+   "q": "Welche Frage würden Sie am Ende eines Vorstellungsgesprächs stellen? 1–2 Sätze.",
+   "model": "Ich würde fragen, woran neue Mitarbeiter in den ersten Monaten am häufigsten scheitern. Die Antwort verrät mehr über den Alltag als jede Stellenanzeige.",
+   "kw": [
+    "würde fragen",
+    "scheitern",
+    "Antwort",
+    "verrät",
+    "Alltag"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Neben ihr“ und nicht das Subjekt. Das Verb „saß“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Neben ihr” stands first, not the subject. The verb “saß” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „der“",
+     "d": "„der“ gehört zu „ein Kollege“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “der”",
+      "“der” refers to “ein Kollege”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Neben ihr",
+    "saß ein Kollege",
+    "aus der Fachabteilung,",
+    "der bisher",
+    "noch nichts",
+    "gesagt hatte."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Deshalb“ und nicht das Subjekt. Das Verb „habe“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Deshalb” stands first, not the subject. The verb “habe” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "sich etwas ansehen",
+     "d": "Hier steht „sich“ im Dativ, weil es noch ein Objekt im Akkusativ gibt: Ich … mir etwas.",
+     "en": [
+      "sich etwas ansehen",
+      "“sich” is in the dative here, because there is also an object in the accusative: Ich … mir etwas."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Deshalb",
+    "habe ich mir",
+    "zuerst",
+    "Ihre letzten drei Projekte",
+    "angesehen.“"
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „zwei Punkte“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “zwei Punkte”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „der“",
+     "d": "„der“ gehört zu „einen“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “der”",
+      "“der” refers to “einen”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nadim",
+    "nannte zwei Punkte,",
+    "die ihm",
+    "gefallen hatten,",
+    "und einen,",
+    "der ihn",
+    "irritierte."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Später“ und nicht das Subjekt. Das Verb „erfuhr“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Später” stands first, not the subject. The verb “erfuhr” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „gehört“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “gehört”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Später",
+    "erfuhr er,",
+    "dass Schweigen",
+    "an dieser Stelle",
+    "zur Methode",
+    "gehört."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („woran“) leitet den Nebensatz ein, das Verb steht am Ende: „sei“.",
+     "en": [
+      "Indirect question",
+      "The question word (“woran”) opens the clause and the verb goes to the end: “sei”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er erkundigte sich",
+    "nicht nach Urlaub,",
+    "sondern danach,",
+    "woran das letzte Projekt",
+    "gescheitert sei."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Perfekt",
+     "d": "„haben“ und „gestellt“: Das ist vorbei, aber das Ergebnis zählt noch.",
+     "en": [
+      "Perfect tense (Perfekt)",
+      "“haben” and “gestellt”: this is over, but the result still matters."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „eine Frage“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “eine Frage”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Sie haben",
+    "als Einziger",
+    "eine Frage gestellt,",
+    "die wir uns",
+    "selbst stellen.“"
+   ]
+  }
+ ],
+ "core": [
+  [
+   "kritisieren",
+   "to criticise",
+   "kritisieren"
+  ],
+  [
+   "die Kommunikation",
+   "communication",
+   "Kommunikation"
+  ],
+  [
+   "ehrlich",
+   "honest · ehrlich gesagt: to be honest",
+   "Ehrlich"
+  ]
+ ],
+ "words": [
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "Sie",
+   "you (polite)"
+  ],
+  [
+   "doch",
+   "just · makes the request friendlier"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "sich bewerben",
+   "to apply"
+  ],
+  [
+   "bei",
+   "to (a company)"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "Landmann",
+   "a surname"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "freundlich",
+   "friendly, in a friendly way"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "schauen",
+   "to look"
+  ],
+  [
+   "dabei",
+   "while doing so"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Notiz, -en",
+   "note"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "aus",
+   "from"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Fachabteilung, -en",
+   "specialist department"
+  ],
+  [
+   "der",
+   "who · relative pronoun"
+  ],
+  [
+   "bisher",
+   "so far, until now"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "Nadim",
+   "a first name"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "dreimal",
+   "three times"
+  ],
+  [
+   "üben",
+   "to practise"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "sein",
+   "his · dative feminine, genitive"
+  ],
+  [
+   "die Antwort, -en",
+   "answer"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "passen",
+   "to fit, to match"
+  ],
+  [
+   "ehrlich gesagt",
+   "to be honest"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Stellenanzeige, -n",
+   "job advert"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "besonders",
+   "especially"
+  ],
+  [
+   "klar",
+   "clear"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "Ihr",
+   "your (polite)"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Projekt, -e",
+   "project"
+  ],
+  [
+   "sich ansehen",
+   "to look at"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "heben",
+   "to lift, to raise"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Kopf, ¨-e",
+   "head"
+  ],
+  [
+   "anschauen",
+   "to look at"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "direkt",
+   "directly, right"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "Ihnen",
+   "you · dative, polite"
+  ],
+  [
+   "auffallen",
+   "to strike, to be noticed · with dative"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "nennen",
+   "to name, to mention, to give"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Punkt, -e",
+   "point"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "gefallen",
+   "to please · it pleases me: I like it"
+  ],
+  [
+   "einer",
+   "one · accusative masculine"
+  ],
+  [
+   "der",
+   "which · relative pronoun"
+  ],
+  [
+   "irritieren",
+   "to puzzle, to confuse"
+  ],
+  [
+   "mitschreiben",
+   "to take notes"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der Gesichtsausdruck, ¨-e",
+   "expression (on one’s face)"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "verändern",
+   "to change"
+  ],
+  [
+   "kritisieren",
+   "to criticise"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "die Kommunikation",
+   "communication"
+  ],
+  [
+   "nach außen",
+   "to the outside world"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "beschreiben",
+   "to describe"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "der Außenstehende, -n",
+   "outsider"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "die Website, -s",
+   "website"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "erwähnen",
+   "to mention"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "bekannt",
+   "known"
+  ],
+  [
+   "trocken",
+   "dry, drily"
+  ],
+  [
+   "folgen",
+   "to follow"
+  ],
+  [
+   "üblich",
+   "usual"
+  ],
+  [
+   "zu",
+   "about"
+  ],
+  [
+   "die Erfahrung, -en",
+   "experience"
+  ],
+  [
+   "der Abschluss, ¨-e",
+   "degree, qualification"
+  ],
+  [
+   "das Gehalt, ¨-er",
+   "salary"
+  ],
+  [
+   "bei",
+   "at, with"
+  ],
+  [
+   "die Gehaltsfrage, -n",
+   "question about salary"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "begründen",
+   "to justify, to give reasons for"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Markt, ¨-e",
+   "market"
+  ],
+  [
+   "dazu",
+   "to it, for it · da + zu"
+  ],
+  [
+   "was",
+   "which · refers to the whole clause"
+  ],
+  [
+   "kurz",
+   "briefly"
+  ],
+  [
+   "beunruhigen",
+   "to worry, to unsettle"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "erfahren",
+   "to find out, to learn"
+  ],
+  [
+   "das Schweigen",
+   "silence"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "die Stelle, -n",
+   "place, point"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Methode, -n",
+   "method"
+  ],
+  [
+   "gehören zu",
+   "to be part of"
+  ],
+  [
+   "der Schluss",
+   "end"
+  ],
+  [
+   "dürfen",
+   "was allowed to"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "sich erkundigen",
+   "to enquire"
+  ],
+  [
+   "sich erkundigen nach",
+   "to enquire about"
+  ],
+  [
+   "der Urlaub, -e",
+   "holiday"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "danach",
+   "about it: about the thing that follows"
+  ],
+  [
+   "scheitern an",
+   "what … failed because of"
+  ],
+  [
+   "scheitern",
+   "to fail"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "ausführlich",
+   "detailed, at length"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "kippen",
+   "to tip, to turn"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Zeitplan, ¨-e",
+   "schedule"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "der Anfang, ¨-e",
+   "beginning"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "eng",
+   "tight, narrow"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "sich trauen",
+   "to dare"
+  ],
+  [
+   "früh",
+   "early"
+  ],
+  [
+   "genug",
+   "enough"
+  ],
+  [
+   "ansprechen",
+   "to raise, to bring up"
+  ],
+  [
+   "die Zusage, -n",
+   "acceptance, offer (of a job or flat)"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Begründung, -en",
+   "reasons given, explanation"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "der",
+   "which · accusative, relative pronoun"
+  ],
+  [
+   "sich aufheben",
+   "to keep, to save"
+  ],
+  [
+   "als Einziger",
+   "as the only one"
+  ],
+  [
+   "einzig",
+   "only · als Einziger: the only one"
+  ],
+  [
+   "stellen",
+   "to put, to ask (a question)"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "uns",
+   "ourselves · dative"
+  ],
+  [
+   "selbst",
+   "ourselves"
+  ],
+  [
+   "die Vorbereitung, -en",
+   "preparation"
+  ],
+  [
+   "meinen",
+   "to think, to say"
+  ],
+  [
+   "helfen",
+   "to help"
+  ],
+  [
+   "vor allem",
+   "above all"
+  ],
+  [
+   "gegen",
+   "against"
+  ],
+  [
+   "die Angst, ¨-e",
+   "fear"
+  ]
+ ],
+ "forms": [
+  [
+   "erzählen",
+   "Imperativ",
+   "command, to Sie",
+   0
+  ],
+  [
+   "bewerben",
+   "Partizip II",
+   "past participle",
+   [
+    "beworben haben",
+    "Perfekt",
+    "perfect",
+    "applied"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, Sie",
+   [
+    "beworben haben",
+    "Perfekt",
+    "perfect",
+    "applied"
+   ]
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "gesagt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "gesagt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte geübt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had practised"
+   ]
+  ],
+  [
+   "üben",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte geübt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had practised"
+   ]
+  ],
+  [
+   "merken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "passen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe angesehen",
+    "Perfekt",
+    "perfect",
+    "looked at"
+   ]
+  ],
+  [
+   "ansehen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe angesehen",
+    "Perfekt",
+    "perfect",
+    "looked at"
+   ]
+  ],
+  [
+   "heben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anschauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anschauen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist aufgefallen",
+    "Perfekt",
+    "perfect",
+    "struck (you)"
+   ]
+  ],
+  [
+   "auffallen",
+   "Partizip II",
+   "past participle",
+   [
+    "ist aufgefallen",
+    "Perfekt",
+    "perfect",
+    "struck (you)"
+   ]
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gefallen",
+   "Partizip II",
+   "past participle",
+   [
+    "gefallen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had pleased"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "gefallen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had pleased"
+   ]
+  ],
+  [
+   "irritieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitschreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitschreiben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verändern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "kritisieren",
+   "Präsens",
+   "present, Sie",
+   0
+  ],
+  [
+   "beschreiben",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   [
+    "gesehen habe",
+    "Perfekt",
+    "perfect",
+    "saw"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "gesehen habe",
+    "Perfekt",
+    "perfect",
+    "saw"
+   ]
+  ],
+  [
+   "erwähnen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "folgen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "begründen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beunruhigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erfahren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dürfen",
+   "Präteritum",
+   "simple past",
+   [
+    "durfte fragen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to ask"
+   ]
+  ],
+  [
+   "fragen",
+   "Infinitiv",
+   "base form",
+   [
+    "durfte fragen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to ask"
+   ]
+  ],
+  [
+   "erkundigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "scheitern",
+   "Partizip II",
+   "past participle",
+   [
+    "gescheitert sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had failed"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "gescheitert sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had failed"
+   ]
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei gekippt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "turned"
+   ]
+  ],
+  [
+   "kippen",
+   "Partizip II",
+   "past participle",
+   [
+    "sei gekippt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "turned"
+   ]
+  ],
+  [
+   "beschreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "gewesen sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "gewesen sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe getraut",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had dared"
+   ]
+  ],
+  [
+   "trauen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe getraut",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had dared"
+   ]
+  ],
+  [
+   "ansprechen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufheben",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, Sie",
+   [
+    "haben gestellt",
+    "Perfekt",
+    "perfect",
+    "asked"
+   ]
+  ],
+  [
+   "stellen",
+   "Partizip II",
+   "past participle",
+   [
+    "haben gestellt",
+    "Perfekt",
+    "perfect",
+    "asked"
+   ]
+  ],
+  [
+   "stellen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "meinen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "helfen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ]
+ ]
+}

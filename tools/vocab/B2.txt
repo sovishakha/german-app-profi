@@ -1,0 +1,567 @@
+sich auskennen mit | to know a lot about | Kennst du dich mit Steuererklärungen aus? | Do you know anything about tax returns?
+jemanden abhalten von | to keep somebody from | Der Regen hielt uns nicht vom Wandern ab. | The rain didn't keep us from hiking.
+ablenken | to distract | Das Handy lenkt mich ständig von der Arbeit ab. | My phone constantly distracts me from work.
+abhängig von | dependent on | Der Preis ist abhängig von der Saison. | The price depends on the season.
+ausgrenzen | to exclude, to marginalise | Niemand sollte wegen seiner Sprache ausgegrenzt werden. | Nobody should be excluded because of their language.
+ausnutzen | to exploit, to take advantage of | Er merkte erst spät, dass sie seine Hilfe ausnutzte. | He realised only late that she was taking advantage of his help.
+die Auswirkung, -en | effect, impact | Der Umbau hat Auswirkungen auf die ganze Straße. | The conversion has an impact on the whole street.
+bedauern | to regret | Wir bedauern, Ihnen absagen zu müssen. | We regret to have to turn you down.
+beeindrucken | to impress | Ihre Ruhe in der Diskussion hat mich beeindruckt. | Her calm in the discussion impressed me.
+beherrschen | to master, to have command of | Nach zwei Jahren beherrschte sie die Sprache fließend. | After two years she had a fluent command of the language.
+beibringen | to teach | Mein Opa hat mir das Schwimmen beigebracht. | My grandpa taught me to swim.
+sich bewähren | to prove its worth | Die neue Regelung hat sich im Alltag bewährt. | The new rule has proved its worth in everyday life.
+bewältigen | to cope with, to manage | Allein lässt sich diese Menge Arbeit nicht bewältigen. | This amount of work can't be managed alone.
+einschränken | to restrict, to limit | Der Unfall schränkt seine Bewegung noch immer ein. | The accident still restricts his movement.
+erteilen | to give, to grant | Die Behörde hat uns die Erlaubnis erteilt. | The authority granted us permission.
+faszinieren | to fascinate | Alte Landkarten haben mich schon immer fasziniert. | Old maps have always fascinated me.
+die Geborgenheit | sense of security | Bei ihrer Großmutter fand sie Geborgenheit. | With her grandmother she found a sense of security.
+harmlos | harmless | Der Hund sieht gefährlich aus, ist aber völlig harmlos. | The dog looks dangerous but is completely harmless.
+hervorragend | outstanding, excellent | Das Essen war einfach, aber hervorragend. | The food was simple but excellent.
+infolge | as a result of | Infolge des Sturms fiel in vielen Orten der Strom aus. | As a result of the storm, the power went out in many places.
+konfrontieren mit | to confront with | Im Beruf wird man oft mit Kritik konfrontiert. | At work you are often confronted with criticism.
+kostspielig | costly, expensive | Die Reparatur wäre zu kostspielig gewesen. | The repair would have been too costly.
+loswerden | to get rid of | Den Geruch im Kühlschrank werde ich einfach nicht los. | I just can't get rid of the smell in the fridge.
+die Neugier | curiosity | Aus reiner Neugier öffnete sie den Brief. | Out of pure curiosity she opened the letter.
+die Recherche, -n | research | Für den Artikel war eine lange Recherche nötig. | The article needed a lot of research.
+die Sehnsucht, ¨-e | longing, yearning | Im Winter wächst die Sehnsucht nach Licht. | In winter the longing for light grows.
+sicherstellen | to ensure | Bitte stellen Sie sicher, dass alle Fenster geschlossen sind. | Please make sure that all the windows are closed.
+die Stellungnahme, -n | statement, comment | Die Firma war zu keiner Stellungnahme bereit. | The company was not willing to comment.
+der Überfluss | abundance, excess | Wir leben im Überfluss und merken es kaum. | We live in abundance and hardly notice it.
+überfordern | to overwhelm, to ask too much of | Zu viele Regeln auf einmal überfordern jeden Anfänger. | Too many rules at once overwhelm any beginner.
+unterbringen | to accommodate, to house | Die Gäste wurden in einem kleinen Hotel untergebracht. | The guests were put up in a small hotel.
+vernachlässigen | to neglect | Über der Arbeit hat er seine Freunde vernachlässigt. | Because of work he neglected his friends.
+verschwenden | to waste | Wir sollten kein Wasser verschwenden. | We shouldn't waste water.
+zufriedenstellen | to satisfy | Man kann nicht alle Kunden zufriedenstellen. | You can't satisfy every customer.
+absolvieren | to complete (a course, training) | Sie hat ein Praktikum im Krankenhaus absolviert. | She completed an internship at the hospital.
+die Angelegenheit, -en | matter, affair | In dieser Angelegenheit kann Ihnen nur die Leiterin helfen. | Only the manager can help you in this matter.
+ausüben | to practise (a profession), to exercise | Er übt seinen Beruf seit dreißig Jahren aus. | He has been practising his profession for thirty years.
+das Bedürfnis, -se | need | Nach der Feier hatte ich das Bedürfnis nach Ruhe. | After the party I felt the need for quiet.
+erhältlich | available (to buy) | Das Buch ist in jeder Buchhandlung erhältlich. | The book is available in every bookshop.
+die Nebenwirkung, -en | side effect | Das Medikament hat kaum Nebenwirkungen. | The medicine has hardly any side effects.
+unersetzlich | irreplaceable | Die alten Fotos sind für mich unersetzlich. | The old photos are irreplaceable to me.
+die Vernunft | reason, good sense | Am Ende siegte die Vernunft. | In the end good sense prevailed.
+die Verschwendung, -en | waste | So viel Verpackung ist reine Verschwendung. | So much packaging is a pure waste.
+die Verzweiflung | despair | Aus Verzweiflung rief sie mitten in der Nacht an. | In despair she called in the middle of the night.
+die Vielfalt | variety, diversity | Der Markt ist für seine Vielfalt an Gewürzen bekannt. | The market is known for its variety of spices.
+der Vorrat, ¨-e | supply, stock | Im Keller liegt ein Vorrat an Kartoffeln. | There is a supply of potatoes in the cellar.
+die Probezeit, -en | probation period | In der Probezeit kann man schneller kündigen. | During the probation period, you can give notice more quickly.
+die Kündigungsfrist, -en | notice period | Meine Kündigungsfrist beträgt drei Monate. | My notice period is three months.
+der Arbeitgeber, - | employer | Der Arbeitgeber zahlt die Hälfte der Versicherung. | The employer pays half of the insurance.
+der Arbeitnehmer, - | employee | Jeder Arbeitnehmer hat Anspruch auf Urlaub. | Every employee is entitled to holiday.
+der Betriebsrat, ¨-e | works council | Der Betriebsrat hat dem Plan zugestimmt. | The works council agreed to the plan.
+die Gewerkschaft, -en | trade union | Die Gewerkschaft fordert mehr Lohn. | The trade union is demanding higher wages.
+der Tarifvertrag, ¨-e | collective agreement | Der Tarifvertrag gilt für die ganze Branche. | The collective agreement applies to the whole industry.
+die Branche, -n | industry, sector | In dieser Branche fehlen Fachkräfte. | This sector lacks skilled workers.
+die Fachkraft, ¨-e | skilled worker | Wir suchen seit Monaten eine Fachkraft für das Lager. | We have been looking for a skilled worker for the warehouse for months.
+die Weiterbildung, -en | further training | Die Firma bezahlt mir eine Weiterbildung. | The company is paying for further training for me.
+die Einarbeitung | training for a new job, induction | Die Einarbeitung dauert zwei Wochen. | The induction takes two weeks.
+der Dienstplan, ¨-e | staff schedule | Der neue Dienstplan hängt in der Küche. | The new staff schedule is up in the kitchen.
+die Dienstreise, -n | business trip | Auf der Dienstreise war sie in drei Städten. | She was in three cities on the business trip.
+die Spesen | expenses (paid back by the company) | Die Spesen bekomme ich mit dem Gehalt zurück. | I get my expenses back with my salary.
+der Vorgesetzte, -n | superior, line manager | Sprechen Sie zuerst mit Ihrem Vorgesetzten. | Talk to your line manager first.
+die Abteilung, -en | department | Unsere Abteilung zieht in den dritten Stock. | Our department is moving to the third floor.
+die Niederlassung, -en | branch office | Die Niederlassung in Leipzig wird geschlossen. | The branch office in Leipzig is being closed.
+der Umsatz, ¨-e | turnover, sales | Der Umsatz ist im Sommer gestiegen. | Sales rose in the summer.
+der Gewinn, -e | profit | Trotz hoher Preise blieb kaum Gewinn. | Despite high prices, there was hardly any profit.
+der Verlust, -e | loss | Das Geschäft macht seit einem Jahr Verlust. | The shop has been making a loss for a year.
+der Wettbewerb | competition | Der Wettbewerb um gute Leute ist hart. | Competition for good people is tough.
+der Kostenvoranschlag, ¨-e | cost estimate | Vor der Reparatur bekam ich einen Kostenvoranschlag. | I received a cost estimate before the repair.
+die Mahnung, -en | payment reminder | Nach der zweiten Mahnung hat er bezahlt. | He paid after the second reminder.
+der Rabatt, -e | discount | Ab zehn Stück geben wir fünf Prozent Rabatt. | From ten items on, we give a five per cent discount.
+die Reklamation, -en | complaint about goods | Ihre Reklamation wird heute noch bearbeitet. | Your complaint will be dealt with today.
+die Ware, -n | goods | Ein Teil der Ware war beschädigt. | Some of the goods were damaged.
+der Engpass, ¨-e | bottleneck, shortage | Wegen des Engpasses warten viele Kunden. | Many customers are waiting because of the shortage.
+der Arbeitsablauf, ¨-e | workflow | Eine Liste macht den Arbeitsablauf klarer. | A list makes the workflow clearer.
+die Besprechung, -en | meeting | Die Besprechung wurde auf Montag verschoben. | The meeting was moved to Monday.
+die Tagesordnung, -en | agenda | Welche Punkte stehen auf der Tagesordnung? | Which items are on the agenda?
+die Rückmeldung, -en | feedback, reply | Bis Mittwoch brauche ich eine Rückmeldung. | I need a reply by Wednesday.
+der Zuständige, -n | person responsible | Der Zuständige ist heute nicht im Haus. | The person responsible is not in today.
+die Sicherheitsvorschrift, -en | safety regulation | Die Sicherheitsvorschriften gelten auch für Besucher. | The safety regulations apply to visitors too.
+der Arbeitsunfall, ¨-e | accident at work | Jeder Arbeitsunfall muss gemeldet werden. | Every accident at work must be reported.
+die Schutzkleidung | protective clothing | In der Halle ist Schutzkleidung Pflicht. | Protective clothing is compulsory in the hall.
+die Teilzeit | part-time work | Seit der Geburt arbeitet er in Teilzeit. | He has worked part-time since the birth.
+das Homeoffice | working from home | Zwei Tage im Homeoffice sind erlaubt. | Two days of working from home are allowed.
+die Gleitzeit | flexible working hours | Dank Gleitzeit bringt sie morgens die Kinder zur Schule. | Thanks to flexible hours, she takes the children to school in the morning.
+die Qualifikation, -en | qualification | Ihre Qualifikation passt genau zur Stelle. | Your qualifications fit the job exactly.
+die Stellenanzeige, -n | job advertisement | Die Stellenanzeige war nur eine Woche online. | The job advertisement was only online for a week.
+der Berufseinsteiger, - | person starting their career | Für Berufseinsteiger gibt es ein eigenes Programm. | There is a separate programme for people starting their careers.
+belastbar | able to cope with pressure | In der Notaufnahme muss man belastbar sein. | In A&E you have to be able to cope with pressure.
+befristet | fixed-term, temporary | Mein Vertrag ist auf ein Jahr befristet. | My contract is limited to one year.
+gewissenhaft | conscientious | Sie prüft jede Rechnung gewissenhaft. | She checks every invoice conscientiously.
+fristgerecht | on time, within the deadline | Der Antrag wurde fristgerecht abgegeben. | The application was handed in on time.
+telefonisch | by phone | Sie erreichen uns telefonisch bis achtzehn Uhr. | You can reach us by phone until 6 p.m.
+umgehend | immediately, without delay | Bitte informieren Sie uns umgehend über Änderungen. | Please inform us of any changes immediately.
+einarbeiten | to train somebody for a job | Eine Kollegin arbeitet mich gerade ein. | A colleague is currently training me.
+vereinbaren | to arrange, to agree on | Wir haben einen Termin für Dienstag vereinbart. | We arranged an appointment for Tuesday.
+beauftragen | to hire, to instruct | Wir haben eine andere Firma beauftragt. | We hired a different company.
+kalkulieren | to calculate (costs) | Der Handwerker hat zu knapp kalkuliert. | The tradesman calculated too tightly.
+einreichen | to submit, to hand in | Bitte reichen Sie die Belege bis Monatsende ein. | Please hand in the receipts by the end of the month.
+delegieren | to delegate | Ein guter Chef kann Aufgaben delegieren. | A good boss can delegate tasks.
+einstellen | to employ, to take on | Im Frühjahr stellen wir zwei Leute ein. | We are taking on two people in the spring.
+aushandeln | to negotiate | Sie hat ein besseres Gehalt ausgehandelt. | She negotiated a better salary.
+der Aspekt, -e | aspect | Diesen Aspekt haben wir noch nicht besprochen. | We haven't discussed this aspect yet.
+der Umstand, ¨-e | circumstance | Unter diesen Umständen sagen wir das Fest ab. | Under these circumstances we are cancelling the party.
+der Gegensatz, ¨-e | contrast, opposite | Im Gegensatz zu mir kocht er gern. | In contrast to me, he likes cooking.
+die Forderung, -en | demand | Die Forderung nach mehr Personal ist nicht neu. | The demand for more staff is not new.
+das Kriterium, Kriterien | criterion | Nach welchen Kriterien wählen Sie die Bewerber aus? | By what criteria do you choose the applicants?
+die Realität, -en | reality | Der Plan ist schön, die Realität sieht anders aus. | The plan is nice, the reality looks different.
+das Potenzial, -e | potential | In dieser Idee steckt viel Potenzial. | There is a lot of potential in this idea.
+die Botschaft, -en | message; embassy | Die Botschaft des Films ist klar. | The message of the film is clear.
+der Verband, ¨-e | association; bandage | Der Verband vertritt fünfhundert Bäckereien. | The association represents five hundred bakeries.
+die Umsetzung, -en | putting into practice | Die Idee ist gut, die Umsetzung wird schwierig. | The idea is good, putting it into practice will be difficult.
+die Ansicht, -en | view, opinion | Meiner Ansicht nach ist der Preis zu hoch. | In my view, the price is too high.
+das Engagement, -s | commitment | Ohne ihr Engagement gäbe es den Verein nicht mehr. | Without her commitment, the club would no longer exist.
+das Schicksal, -e | fate | Ein Brief veränderte ihr Schicksal. | A letter changed her fate.
+die Abhängigkeit, -en | dependence | Die Abhängigkeit vom Auto ist auf dem Land groß. | Dependence on the car is high in the countryside.
+der Anstieg, -e | rise, increase | Fachleute erklären den Anstieg der Mieten. | Experts explain the rise in rents.
+der Auftritt, -e | performance, appearance | Vor dem ersten Auftritt zitterten ihr die Hände. | Her hands were shaking before her first performance.
+die Arbeitslosigkeit | unemployment | Die Arbeitslosigkeit ist in der Region gesunken. | Unemployment has fallen in the region.
+die Überlegung, -en | consideration, thought | Nach langer Überlegung hat sie zugesagt. | After long consideration she accepted.
+der Standort, -e | location, site | Die Firma sucht einen neuen Standort. | The company is looking for a new location.
+der Mangel, ¨- | lack, shortage | Der Mangel an Wohnungen wird größer. | The shortage of flats is growing.
+die Förderung, -en | support, funding | Für die Heizung gibt es eine staatliche Förderung. | There is state funding for the heating system.
+der Verbraucher, - | consumer | Verbraucher achten stärker auf den Preis. | Consumers are paying more attention to the price.
+die Dienstleistung, -en | service | Die Beratung ist eine kostenlose Dienstleistung. | The advice is a free service.
+die Mischung, -en | mixture | Die Stadt ist eine Mischung aus Alt und Neu. | The city is a mixture of old and new.
+die Entfernung, -en | distance | Aus dieser Entfernung kann ich das Schild nicht lesen. | I can't read the sign from this distance.
+das Vorbild, -er | role model | Ihre Trainerin war für sie ein Vorbild. | Her coach was a role model for her.
+der Schwerpunkt, -e | focus, main emphasis | Der Schwerpunkt des Kurses liegt auf dem Sprechen. | The focus of the course is on speaking.
+die Äußerung, -en | remark, statement | Seine Äußerung hat viele geärgert. | His remark annoyed many people.
+die Aussicht, -en | view; prospect | Die Aussicht auf eine feste Stelle ist gut. | The prospect of a permanent job is good.
+der Wandel | change, transformation | Der Wandel der Arbeitswelt betrifft alle. | The transformation of working life affects everyone.
+die Kompetenz, -en | skill, area of responsibility | Das liegt nicht in meiner Kompetenz. | That is not within my responsibility.
+die Versorgung | supply, provision | Die Versorgung mit Wasser ist gesichert. | The water supply is secured.
+das Ausmaß, -e | extent | Das Ausmaß des Schadens ist noch unklar. | The extent of the damage is still unclear.
+die Tendenz, -en | tendency, trend | Die Tendenz geht zu kleineren Wohnungen. | The trend is towards smaller flats.
+der Konkurrent, -en | competitor | Unser größter Konkurrent senkt die Preise. | Our biggest competitor is cutting its prices.
+die Vereinbarung, -en | agreement | Laut Vereinbarung zahlt jeder die Hälfte. | According to the agreement, each pays half.
+die Besonderheit, -en | special feature | Eine Besonderheit des Hauses ist der alte Ofen. | One special feature of the house is the old stove.
+die Einschätzung, -en | assessment, opinion | Nach meiner Einschätzung reicht das Geld nicht. | In my assessment, the money is not enough.
+finanziell | financial | Finanziell geht es der Familie wieder besser. | Financially, the family is doing better again.
+sicherlich | certainly | Das war sicherlich keine Absicht. | That was certainly not intentional.
+endgültig | final, definite | Die endgültige Entscheidung fällt im Mai. | The final decision will be made in May.
+künstlich | artificial | Künstliches Licht stört den Schlaf. | Artificial light disturbs sleep.
+enorm | enormous | Der Druck vor der Prüfung war enorm. | The pressure before the exam was enormous.
+beruflich | professional, for work | Beruflich ist sie viel unterwegs. | She travels a lot for work.
+äußerst | extremely | Das war ein äußerst freundlicher Empfang. | That was an extremely friendly welcome.
+nachhaltig | sustainable, lasting | Das Hotel wirbt mit nachhaltigem Urlaub. | The hotel advertises sustainable holidays.
+eventuell | possibly | Eventuell komme ich eine Stunde später. | I may possibly come an hour later.
+angemessen | appropriate, reasonable | Zwei Wochen sind eine angemessene Frist. | Two weeks is a reasonable deadline.
+allmählich | gradually | Allmählich gewöhnt er sich an die Nachtschicht. | He is gradually getting used to the night shift.
+flexibel | flexible | Unsere Arbeitszeiten sind flexibel. | Our working hours are flexible.
+umfangreich | extensive | Das Paket enthält umfangreiche Unterlagen. | The package contains extensive documents.
+derartig | such, of this kind | Einen derartigen Lärm hatte sie noch nie gehört. | She had never heard such noise.
+aufgrund | because of, due to | Aufgrund des Sturms bleibt der Park geschlossen. | The park remains closed because of the storm.
+gemäß | according to, in line with | Gemäß Vertrag endet die Miete im Juni. | According to the contract, the rental ends in June.
+bezüglich | regarding | Bezüglich Ihrer Anfrage melden wir uns morgen. | We will get back to you tomorrow regarding your enquiry.
+durchführen | to carry out | Die Techniker führen heute einen Test durch. | The technicians are carrying out a test today.
+erläutern | to explain | Können Sie diesen Punkt kurz erläutern? | Can you briefly explain this point?
+anwenden | to apply, to use | Im Alltag wendet man die Regel selten an. | In everyday life the rule is rarely applied.
+zusammenfassen | to summarise | Am Ende fasse ich die Ergebnisse zusammen. | At the end I will summarise the results.
+steigern | to increase | Mit einer App steigert der Laden den Umsatz. | The shop increases its sales with an app.
+garantieren | to guarantee | Einen Sitzplatz können wir nicht garantieren. | We cannot guarantee a seat.
+überwinden | to overcome | Auf der Bühne überwand sie ihre Angst. | On stage she overcame her fear.
+voraussetzen | to require, to presuppose | Die Stelle setzt gute Deutschkenntnisse voraus. | The job requires good knowledge of German.
+bestreiten | to deny, to dispute | Der Fahrer bestreitet, zu schnell gewesen zu sein. | The driver denies having been too fast.
+erarbeiten | to work out, to develop | Gemeinsam erarbeiten wir einen Plan. | We are working out a plan together.
+der Lebenslauf, ¨-e | CV, résumé | Ihr Lebenslauf passt auf zwei Seiten. | Her CV fits on two pages.
+das Anschreiben, - | cover letter | Im Anschreiben erklärt er, warum er wechseln möchte. | In the cover letter he explains why he wants to change jobs.
+das Arbeitszeugnis, -se | reference from an employer | Beim Abschied bekam sie ein gutes Arbeitszeugnis. | When she left she got a good reference.
+der Berufsabschluss, ¨-e | vocational qualification | Sein Berufsabschluss wurde in drei Monaten anerkannt. | His vocational qualification was recognised in three months.
+das Bruttogehalt, ¨-er | gross salary | Vom Bruttogehalt gehen Steuern und Versicherungen ab. | Taxes and insurance come off the gross salary.
+die Gehaltsabrechnung, -en | payslip | Die Gehaltsabrechnung kommt am Monatsende per Mail. | The payslip arrives by email at the end of the month.
+der Urlaubsantrag, ¨-e | holiday request | Geben Sie den Urlaubsantrag bitte bis März ab. | Please hand in the holiday request by March.
+der Resturlaub | remaining holiday | Der Resturlaub muss bis Ende März genommen werden. | Remaining holiday must be taken by the end of March.
+die Elternzeit | parental leave | Nach der Elternzeit arbeitet er wieder in Teilzeit. | After parental leave he is working part-time again.
+die Unterlage, -n | document (mostly plural) | Bitte bringen Sie alle Unterlagen zum Termin mit. | Please bring all documents to the appointment.
+die Bescheinigung, -en | certificate, written proof | Für die Krankenkasse brauche ich eine Bescheinigung. | I need a certificate for the health insurance.
+der Auftraggeber, - | client, customer who orders work | Der Auftraggeber möchte jede Woche einen Bericht. | The client wants a report every week.
+der Dienstleister, - | service provider | Die Reinigung macht ein externer Dienstleister. | An external service provider does the cleaning.
+der Zulieferer, - | supplier (of parts) | Unser Zulieferer kann erst im Mai liefern. | Our supplier can't deliver until May.
+der Lagerbestand, ¨-e | stock | Der Lagerbestand reicht noch für zwei Wochen. | The stock will last another two weeks.
+die Zahlungsfrist, -en | payment deadline | Die Zahlungsfrist beträgt vierzehn Tage. | The payment deadline is fourteen days.
+die Gebrauchsanweisung, -en | instructions for use | In der Gebrauchsanweisung steht nichts über Akkus. | The instructions say nothing about batteries.
+der Fehlerbericht, -e | error report | Schreiben Sie in den Fehlerbericht, was genau passiert ist. | Write exactly what happened in the error report.
+der Notausgang, ¨-e | emergency exit | Vor dem Notausgang darf nichts stehen. | Nothing may stand in front of the emergency exit.
+der Feuerlöscher, - | fire extinguisher | Der Feuerlöscher wird alle zwei Jahre geprüft. | The fire extinguisher is checked every two years.
+die Erste Hilfe | first aid | In jeder Schicht kann jemand Erste Hilfe leisten. | In every shift somebody can give first aid.
+teamfähig | able to work in a team | Teamfähig zu sein heißt auch, Hilfe anzunehmen. | Being a team player also means accepting help.
+unbefristet | permanent, open-ended | Nach zwei Jahren bekam sie einen unbefristeten Vertrag. | After two years she got a permanent contract.
+vertraulich | confidential | Diese Zahlen sind vertraulich. | These figures are confidential.
+rückwirkend | retroactively, backdated | Die Erhöhung gilt rückwirkend ab Januar. | The increase is backdated to January.
+vorübergehend | temporary, for the time being | Der Aufzug ist vorübergehend außer Betrieb. | The lift is temporarily out of order.
+ausscheiden | to leave (a company, a competition) | Ende Juni scheidet er aus der Firma aus. | He is leaving the company at the end of June.
+übergeben | to hand over | Vor dem Urlaub übergebe ich meine Aufgaben an Lena. | Before my holiday I hand over my tasks to Lena.
+sich qualifizieren für | to qualify for | Mit dem Kurs qualifiziert sie sich für die Leitung. | With the course she qualifies for a management role.
+einbeziehen | to include, to involve | Wir sollten das ganze Team in die Planung einbeziehen. | We should involve the whole team in the planning.
+verdeutlichen | to make clear, to illustrate | Ein Beispiel verdeutlicht das Problem. | An example makes the problem clear.
+motivieren | to motivate | Lob motiviert mehr als Druck. | Praise motivates more than pressure.
+übertreiben | to exaggerate | Der Kollege übertreibt gern ein bisschen. | My colleague likes to exaggerate a little.
+kommentieren | to comment on | Die Chefin wollte die Zahlen nicht kommentieren. | The boss did not want to comment on the figures.
+demonstrieren | to demonstrate, to protest | Tausende demonstrieren für bessere Löhne. | Thousands are demonstrating for better wages.
+staunen | to be amazed | Die Besucher staunten über die riesige Halle. | The visitors were amazed at the huge hall.
+ausweichen | to dodge, to avoid | Er weicht jeder Frage nach dem Geld aus. | He dodges every question about the money.
+eingreifen | to intervene | Wenn es laut wird, muss die Leitung eingreifen. | When things get loud, management has to step in.
+bevorstehen | to be coming up, to lie ahead | Uns steht eine anstrengende Woche bevor. | We have a hard week ahead of us.
+kommunizieren | to communicate | Wir kommunizieren Änderungen früh und offen. | We communicate changes early and openly.
+blockieren | to block | Ein Lkw blockiert die Einfahrt. | A lorry is blocking the entrance.
+mitbekommen | to notice, to hear about | Hast du mitbekommen, dass Frau Roth kündigt? | Have you heard that Ms Roth is leaving?
+die Begeisterung | enthusiasm | Ihre Begeisterung steckt das ganze Team an. | Her enthusiasm is catching for the whole team.
+die Gerechtigkeit | justice, fairness | Beim Lohn geht es auch um Gerechtigkeit. | Pay is also about fairness.
+die Übersicht, -en | overview | Die Tabelle gibt eine gute Übersicht über die Kosten. | The table gives a good overview of the costs.
+die Zielgruppe, -n | target group | Unsere Zielgruppe sind Familien mit kleinen Kindern. | Our target group is families with young children.
+der Beschluss, ¨-e | decision, resolution | Der Beschluss gilt ab sofort. | The decision takes effect immediately.
+das Gelände, - | site, grounds | Auf dem Gelände gilt Tempo zehn. | The speed limit on the site is ten.
+das Grundstück, -e | plot of land | Neben dem Lager wird ein Grundstück frei. | A plot of land next to the warehouse is becoming available.
+der Großteil | the majority, most of | Den Großteil der Arbeit haben wir geschafft. | We have done most of the work.
+die Behinderung, -en | disability; obstruction | Der Eingang ist auch für Menschen mit Behinderung gut erreichbar. | The entrance is also easy to reach for people with a disability.
+der Vorgänger, - | predecessor | Mein Vorgänger hat mir eine lange Liste hinterlassen. | My predecessor left me a long list.
+der Empfang, ¨-e | reception | Bitte melden Sie sich am Empfang. | Please report to reception.
+der Vorsprung, ¨-e | lead, head start | Unser Vorsprung vor der Konkurrenz wird kleiner. | Our lead over the competition is shrinking.
+der Rohstoff, -e | raw material | Der Preis für Rohstoffe ist stark gestiegen. | The price of raw materials has risen sharply.
+der Unsinn | nonsense | Das ist Unsinn, niemand arbeitet zwanzig Stunden am Tag. | That is nonsense, nobody works twenty hours a day.
+realistisch | realistic | Zwei Wochen sind ein realistischer Zeitraum. | Two weeks is a realistic period.
+objektiv | objective | Niemand beurteilt die eigene Arbeit ganz objektiv. | Nobody judges their own work entirely objectively.
+gespannt | curious, excited | Ich bin gespannt, was der Kunde dazu sagt. | I am curious to see what the customer says about it.
+eigenständig | independent(ly) | Nach einem Monat arbeitet sie ganz eigenständig. | After a month she works entirely independently.
+langjährig | of many years, long-standing | Langjährige Kunden bekommen einen besseren Preis. | Long-standing customers get a better price.
+heutzutage | nowadays | Heutzutage bewirbt man sich fast immer online. | Nowadays people almost always apply online.
+demnächst | soon, before long | Demnächst ziehen wir in ein neues Büro. | We are moving to a new office soon.
+einigermaßen | reasonably, fairly | Die Technik läuft wieder einigermaßen stabil. | The technology is running reasonably steadily again.
+anscheinend | apparently | Anscheinend hat niemand die Mail gelesen. | Apparently nobody read the email.
+untereinander | among themselves, with each other | Die Kollegen tauschen ihre Schichten untereinander. | The colleagues swap shifts among themselves.
+die Bewerbungsfrist, -en | application deadline | Die Bewerbungsfrist endet am 31. März. | The application deadline is 31 March.
+die Berufserfahrung | work experience | Drei Jahre Berufserfahrung sind erwünscht. | Three years of work experience are desired.
+die Festanstellung, -en | permanent position | Sie sucht nach vielen Aushilfsjobs eine Festanstellung. | After many temporary jobs she is looking for a permanent position.
+der Minijob, -s | small part-time job with little tax | Neben dem Studium hat er einen Minijob im Café. | Alongside his studies he has a small job in a café.
+die Arbeitsagentur, -en | employment office | Bei der Arbeitsagentur bekommt man auch Beratung. | You can also get advice at the employment office.
+die Umschulung, -en | retraining for a new job | Mit vierzig begann er eine Umschulung zum Erzieher. | At forty he started retraining as a childcare worker.
+der Quereinsteiger, - | career changer | Quereinsteiger bringen oft neue Ideen mit. | Career changers often bring new ideas.
+der Schichtplan, ¨-e | shift schedule | Der Schichtplan hängt neben der Tür. | The shift schedule hangs next to the door.
+die Frühschicht, -en | early shift | Die Frühschicht beginnt um sechs. | The early shift starts at six.
+der Betriebsausflug, ¨-e | company outing | Der Betriebsausflug geht dieses Jahr an den See. | This year the company outing goes to the lake.
+die Hierarchie, -n | hierarchy | In kleinen Firmen ist die Hierarchie flach. | In small companies the hierarchy is flat.
+der Azubi, -s | trainee, apprentice (short form) | Unser neuer Azubi stellt gute Fragen. | Our new trainee asks good questions.
+das Betriebsklima | working atmosphere | Ein gutes Betriebsklima hält die Leute in der Firma. | A good working atmosphere keeps people in the company.
+die Hotline, -s | hotline | In der Hotline wartete ich zwanzig Minuten. | I waited twenty minutes on the hotline.
+die Durchwahl, -en | direct line, extension | Meine Durchwahl ist die 24. | My extension is 24.
+der Anrufbeantworter, - | answering machine | Bitte sprechen Sie auf den Anrufbeantworter. | Please leave a message on the answering machine.
+die Rücksendung, -en | return (of goods) | Die Rücksendung ist für Sie kostenlos. | Returning the goods is free for you.
+der Lieferverzug | delay in delivery | Wegen Lieferverzug steht die Baustelle still. | The building site is at a standstill because of a delivery delay.
+die Stückzahl, -en | quantity, number of units | Bei großer Stückzahl sinkt der Preis. | With large quantities the price goes down.
+der Mindestbestellwert, -e | minimum order value | Der Mindestbestellwert liegt bei fünfzig Euro. | The minimum order value is fifty euros.
+die Anzahlung, -en | down payment | Bei der Bestellung ist eine Anzahlung fällig. | A down payment is due when you order.
+fällig | due | Die Rechnung war gestern fällig. | The bill was due yesterday.
+die Überweisung, -en | bank transfer; doctor’s referral | Die Überweisung dauert einen Tag. | The bank transfer takes one day.
+die Wartung, -en | maintenance | Wegen Wartung ist die Maschine heute aus. | The machine is off today for maintenance.
+das Ersatzgerät, -e | replacement device | Während der Reparatur bekommen Sie ein Ersatzgerät. | You get a replacement device during the repair.
+die Schutzbrille, -n | safety glasses | Ohne Schutzbrille darf niemand an die Säge. | Nobody is allowed to use the saw without safety glasses.
+die Gefahrenquelle, -n | hazard, source of danger | Ein loses Kabel ist eine Gefahrenquelle. | A loose cable is a hazard.
+die Brandschutzübung, -en | fire drill | Die Brandschutzübung dauert zehn Minuten. | The fire drill takes ten minutes.
+der Zutritt | access, entry | Zutritt nur für Personal. | Staff only.
+rutschig | slippery | Vorsicht, der Boden ist rutschig. | Careful, the floor is slippery.
+abwechslungsreich | varied | Die Arbeit in der Küche ist abwechslungsreich. | The work in the kitchen is varied.
+eintönig | monotonous | Am Band wird es schnell eintönig. | On the assembly line it quickly gets monotonous.
+mutig | brave | Es war mutig, den Fehler zuzugeben. | It was brave to admit the mistake.
+großzügig | generous, spacious | Die Chefin war mit den freien Tagen großzügig. | The boss was generous with the days off.
+umsonst | for free; in vain | Ich bin umsonst gekommen, das Amt war zu. | I came for nothing, the office was closed.
+ehrenamtlich | voluntary, unpaid | Samstags hilft er ehrenamtlich bei der Tafel. | On Saturdays he volunteers at the food bank.
+außergewöhnlich | exceptional | Das war ein außergewöhnlich ruhiger Montag. | That was an exceptionally quiet Monday.
+gemütlich | cosy, relaxed | Nach der Arbeit sitzen wir gemütlich zusammen. | After work we sit together in a relaxed way.
+ländlich | rural | In ländlichen Gebieten fehlt oft schnelles Internet. | Rural areas often lack fast internet.
+satt | full (after eating) | Nach der Suppe war ich schon satt. | I was already full after the soup.
+die Schlagzeile, -n | headline | Die Schlagzeile war größer als die Nachricht. | The headline was bigger than the news.
+die Vermutung, -en | guess, assumption | Das ist nur eine Vermutung, kein Beweis. | That is only a guess, not proof.
+der Rücktritt, -e | resignation | Nach dem Skandal folgte der Rücktritt. | The resignation followed the scandal.
+der Skandal, -e | scandal | Die Zeitung deckte den Skandal auf. | The newspaper uncovered the scandal.
+die Pressekonferenz, -en | press conference | Auf der Pressekonferenz blieben viele Fragen offen. | Many questions stayed open at the press conference.
+die Demonstration, -en | demonstration | Wegen der Demonstration fahren keine Busse. | There are no buses because of the demonstration.
+die Fortsetzung, -en | continuation, sequel | Die Fortsetzung der Sitzung ist um zwei. | The meeting continues at two.
+der Ingenieur, -e | engineer | Die Ingenieurin prüft die Brücke jedes Jahr. | The engineer checks the bridge every year.
+der Haufen, - | heap, pile | Auf dem Tisch liegt ein Haufen Papier. | There is a pile of paper on the table.
+der Quatsch | nonsense (informal) | So ein Quatsch, das hat niemand gesagt! | What nonsense, nobody said that!
+tippen | to type; to tap | Sie tippt schneller, als ich spreche. | She types faster than I speak.
+protestieren | to protest | Die Fahrer protestieren gegen den neuen Plan. | The drivers are protesting against the new schedule.
+kombinieren | to combine | Beruf und Familie lassen sich schwer kombinieren. | Work and family are hard to combine.
+hervorheben | to emphasise, to highlight | Im Bericht hebt sie die guten Zahlen hervor. | In the report she highlights the good figures.
+gestehen | to confess | Ich muss gestehen, ich habe es vergessen. | I must confess I forgot.
+weiterentwickeln | to develop further | Wir möchten das Produkt gemeinsam weiterentwickeln. | We would like to develop the product further together.
+aufschieben | to postpone, to put off | Unangenehme Anrufe schiebt er gern auf. | He likes to put off unpleasant calls.
+die Zugangsdaten | login details · only plural | Die Zugangsdaten schicken wir Ihnen in zwei getrennten Mails. | We will send you the login details in two separate emails.
+die Störung, -en | fault, disruption | Der Techniker konnte die Störung in einer Stunde beheben. | The technician was able to fix the fault in an hour.
+beheben | to fix, to remedy | Wir beheben den Fehler noch heute. | We will fix the error today.
+die Benutzeroberfläche, -n | user interface | Die neue Benutzeroberfläche ist viel einfacher. | The new user interface is much simpler.
+speichern unter | to save as | Speichern Sie die Datei unter einem neuen Namen. | Save the file under a new name.
+die Datensicherung, -en | data backup | Eine tägliche Datensicherung schützt vor Verlusten. | A daily data backup protects against losses.
+die Spedition, -en | haulage company | Die Spedition holt die Möbel um acht Uhr ab. | The haulage company is collecting the furniture at eight o’clock.
+die Fracht, -en | freight, cargo | Die Fracht ist beim Zoll hängen geblieben. | The freight got stuck at customs.
+der Zoll, ¨-e | customs, duty | Der Zoll prüft jede dritte Kiste. | Customs check every third crate.
+der Wareneingang, ¨-e | goods in | Im Wareneingang arbeiten heute nur zwei Leute. | Only two people are working in goods in today.
+verladen | to load | Die Kisten wurden schon gestern verladen. | The crates were loaded yesterday.
+die Schichtübergabe, -n | shift handover | Bei der Schichtübergabe sprechen wir über jeden Patienten. | At the shift handover we talk about every patient.
+der Pflegebedarf | need for care | Der Pflegebedarf der Bewohnerin ist gestiegen. | The resident’s need for care has increased.
+die Diagnose, -n | diagnosis | Die Diagnose war zum Glück harmlos. | Fortunately the diagnosis was harmless.
+die Vertretungsregelung, -en | cover arrangement | Für den Urlaub brauchen wir eine klare Vertretungsregelung. | We need a clear cover arrangement for the holidays.
+der Handwerksbetrieb, -e | tradesman’s business | Der Handwerksbetrieb hat zwölf Angestellte. | The trades business has twelve employees.
+das Gerüst, -e | scaffolding | Das Gerüst darf nur mit Helm betreten werden. | You may only go on the scaffolding with a helmet.
+die Montage, -n | installation, assembly | Die Montage der Küche dauert zwei Tage. | Installing the kitchen takes two days.
+montieren | to install, to mount | Zwei Leute montieren die Regale an der Wand. | Two people are mounting the shelves on the wall.
+der Sanitärbereich, -e | bathroom and toilet area | Der Sanitärbereich wird zweimal am Tag gereinigt. | The toilet area is cleaned twice a day.
+die Bauleitung | site management | Die Bauleitung hat den Zeitplan geändert. | The site management has changed the schedule.
+der Baumangel, ¨- | building defect | Jeder Baumangel wird mit Foto notiert. | Every building defect is recorded with a photo.
+die Abnahme, -n | final inspection, acceptance | Bei der Abnahme waren alle Fliesen in Ordnung. | At the final inspection all the tiles were fine.
+das Aufmaß, -e | site measurement | Für das Aufmaß kommt morgen jemand vorbei. | Somebody will come by tomorrow to take the measurements.
+der Stammkunde, -n | regular customer | Ein Stammkunde beschwert sich selten laut. | A regular customer rarely complains loudly.
+der Umtausch | exchange (of goods) | Ein Umtausch ist nur mit Kassenbon möglich. | An exchange is only possible with a receipt.
+die Kulanz | goodwill | Aus Kulanz haben wir das Gerät kostenlos repariert. | As a gesture of goodwill we repaired the device free of charge.
+entgegenkommen | to meet halfway, to accommodate | Wir kommen Ihnen beim Preis gern entgegen. | We are happy to meet you halfway on the price.
+die Entschädigung, -en | compensation | Für die Verspätung gab es eine kleine Entschädigung. | There was a small amount of compensation for the delay.
+nachhaken | to follow up, to probe | Wenn keine Antwort kommt, haken Sie bitte freundlich nach. | If there is no answer, please follow up politely.
+durchstellen | to put through | Einen Moment, ich stelle Sie zur Buchhaltung durch. | One moment, I will put you through to accounts.
+die Reisekostenabrechnung, -en | travel expenses claim | Die Reisekostenabrechnung muss bis Freitag fertig sein. | The travel expenses claim must be finished by Friday.
+die Fortbildung, -en | further training | Die Firma bezahlt eine Fortbildung pro Jahr. | The company pays for one training course per year.
+die Aufstiegschance, -n | promotion prospect | Gute Aufstiegschancen sind ihm wichtiger als das Gehalt. | Good promotion prospects are more important to him than the salary.
+die Zwischenprüfung, -en | intermediate exam | Nach einem Jahr machen die Azubis eine Zwischenprüfung. | After a year the apprentices take an intermediate exam.
+überwachen | to monitor | Sensoren überwachen die Temperatur im Kühlraum. | Sensors monitor the temperature in the cold store.
+desinfizieren | to disinfect | Bitte desinfizieren Sie vor dem Zimmer die Hände. | Please disinfect your hands before entering the room.
+die Entsorgung | disposal | Die Entsorgung von Batterien ist streng geregelt. | The disposal of batteries is strictly regulated.
+anregen | to suggest, to stimulate | Sie regte an, das Treffen kürzer zu machen. | She suggested making the meeting shorter.
+ausbauen | to expand | Die Stadt will das Netz der Radwege ausbauen. | The city wants to expand the network of cycle paths.
+überlassen | to leave (to someone) | Die Entscheidung überlasse ich Ihnen. | I leave the decision to you.
+registrieren | to register, to notice | Jeder Besucher wird am Eingang registriert. | Every visitor is registered at the entrance.
+werben für | to advertise, to promote | Das Plakat wirbt für mehr Sicherheit am Arbeitsplatz. | The poster promotes more safety at work.
+errichten | to build, to erect | Hier wird ein neues Lager errichtet. | A new warehouse is being built here.
+die Ernährung | diet, nutrition | Eine gute Ernährung hilft auch bei Stress. | A good diet helps with stress too.
+der Geschäftsführer, - | managing director | Der Geschäftsführer begrüßt jeden Neuen persönlich. | The managing director welcomes every newcomer personally.
+decken | to cover | Die Einnahmen decken nicht einmal die Miete. | The income does not even cover the rent.
+momentan | at the moment | Momentan sind alle Leitungen besetzt. | At the moment all lines are busy.
+aufrufen | to call, to open (a page) | Ihre Nummer wird gleich aufgerufen. | Your number will be called in a moment.
+das Erlebnis, -se | experience | Die Reise mit dem Nachtzug war ein Erlebnis. | The journey on the night train was an experience.
+vorerst | for the time being | Der Aufzug bleibt vorerst außer Betrieb. | The lift will remain out of order for the time being.
+die Übertragung, -en | transfer, broadcast | Die Übertragung der Daten dauert zwei Minuten. | The data transfer takes two minutes.
+vergrößern | to enlarge | Bitte vergrößern Sie die Schrift auf der Folie. | Please enlarge the font on the slide.
+die Grafik, -en | graphic, chart | Die Grafik zeigt die Verkäufe der letzten drei Jahre. | The chart shows sales over the last three years.
+sich versammeln | to gather | Alle versammeln sich um neun Uhr im Foyer. | Everybody gathers in the foyer at nine o’clock.
+mithilfe | with the help of · with genitive | Mithilfe einer App findet er jedes Ersatzteil. | With the help of an app he finds every spare part.
+umwandeln | to convert | Wir wandeln die Datei in ein PDF um. | We convert the file into a PDF.
+sensibel | sensitive | Mit sensiblen Daten gehen wir vorsichtig um. | We handle sensitive data carefully.
+der Entwurf, ¨-e | draft | Der Entwurf der Broschüre ist fertig. | The draft of the brochure is finished.
+senden | to send | Senden Sie uns bitte ein Foto vom Schaden. | Please send us a photo of the damage.
+die Unterscheidung, -en | distinction | Die Unterscheidung zwischen Fehler und Betrug ist wichtig. | The distinction between a mistake and fraud is important.
+einschalten | to switch on, to call in | Schalten Sie die Maschine erst nach der Prüfung ein. | Only switch the machine on after the check.
+besorgt | worried | Die Eltern sind besorgt, weil die Kita schließt. | The parents are worried because the nursery is closing.
+erkranken | to fall ill | Im Winter erkranken mehr Mitarbeiter als im Sommer. | More employees fall ill in winter than in summer.
+inklusive | including · with genitive | Der Preis gilt inklusive Lieferung. | The price includes delivery.
+die Durchführung | carrying out | Für die Durchführung der Messung brauchen wir Ruhe. | We need quiet to carry out the measurement.
+der Humor | sense of humour | Mit Humor geht auch ein langer Tag vorbei. | With a sense of humour even a long day passes.
+treu | loyal, faithful | Viele Gäste sind dem Café seit Jahren treu. | Many guests have been loyal to the café for years.
+die Mitteilung, -en | notice, message | Eine kurze Mitteilung an das Team genügt. | A short message to the team is enough.
+einzigartig | unique | Der Blick vom Turm ist einzigartig. | The view from the tower is unique.
+die Kälte | cold | Bei großer Kälte dürfen die Kollegen früher aufhören. | When it is very cold, colleagues may finish earlier.
+die Eröffnung, -en | opening | Zur Eröffnung kamen mehr als hundert Gäste. | More than a hundred guests came to the opening.
+industriell | industrial | Brot wird heute oft industriell hergestellt. | Bread is often made industrially today.
+feststehen | to be fixed, to be certain | Der Termin steht noch nicht fest. | The date is not fixed yet.
+andeuten | to hint | Der Chef deutete an, dass sich etwas ändert. | The boss hinted that something is changing.
+die Aufregung | excitement, nerves | Vor Aufregung vergaß er seinen Text. | He was so nervous that he forgot his lines.
+die Steigerung, -en | increase | Eine Steigerung von zwei Prozent ist realistisch. | An increase of two per cent is realistic.
+restlich | remaining | Die restlichen Kartons holen wir morgen. | We will collect the remaining boxes tomorrow.
+unsichtbar | invisible | Der Riss war von außen unsichtbar. | The crack was invisible from the outside.
+einmalig | one-off, unique | Die Gebühr ist einmalig, danach zahlen Sie nichts mehr. | The fee is a one-off, after that you pay nothing.
+das Abenteuer, - | adventure | Die erste Woche im neuen Land war ein Abenteuer. | The first week in the new country was an adventure.
+wischen | to wipe, to mop | Bitte wischen Sie den Boden sofort trocken. | Please mop the floor dry at once.
+schuldig | guilty | Er fühlte sich schuldig, obwohl er nichts dafür konnte. | He felt guilty although it was not his fault.
+einbauen | to install, to fit | Der Techniker baut das Ersatzteil gleich ein. | The technician is fitting the spare part right away.
+stabilisieren | to stabilise | Ein Medikament stabilisiert den Blutdruck. | A drug stabilises the blood pressure.
+der Blutdruck | blood pressure | Die Pflegerin misst zweimal am Tag den Blutdruck. | The nurse measures the blood pressure twice a day.
+bescheiden | modest | Sie ist bescheiden und spricht selten über ihren Erfolg. | She is modest and rarely talks about her success.
+die Wunde, -n | wound | Die Wunde muss jeden Tag neu verbunden werden. | The wound has to be bandaged afresh every day.
+unerwartet | unexpected | Unerwartet fiel die Hälfte des Teams aus. | Half of the team was unexpectedly off.
+die Gliederung, -en | outline, structure | Eine klare Gliederung hilft beim Vortrag. | A clear structure helps with a talk.
+die Zerstörung | destruction | Nach dem Sturm war die Zerstörung groß. | After the storm the destruction was great.
+der Durchmesser, - | diameter | Das Rohr hat einen Durchmesser von zehn Zentimetern. | The pipe has a diameter of ten centimetres.
+die Anwesenheit | presence, attendance | Ihre Anwesenheit bei der Schulung ist Pflicht. | Your attendance at the training course is compulsory.
+anbringen | to attach, to put up | Er bringt das Schild über der Tür an. | He puts up the sign above the door.
+die Infektion, -en | infection | Saubere Hände schützen vor einer Infektion. | Clean hands protect against infection.
+stationär | in-patient, in hospital | Nach der Operation bleibt sie drei Tage stationär. | After the operation she stays in hospital for three days.
+ambulant | out-patient | Der Eingriff kann ambulant gemacht werden. | The procedure can be done as an out-patient.
+die Verordnung, -en | prescription, regulation | Für die Therapie brauchen Sie eine Verordnung. | You need a prescription for the therapy.
+die Reinigungskraft, ¨-e | cleaner | Die Reinigungskraft kommt vor den ersten Mitarbeitern. | The cleaner comes before the first employees.
+die Aushilfe, -n | temporary helper | Im Dezember suchen viele Läden eine Aushilfe. | In December many shops look for a temporary helper.
+das Protokoll führen | to take the minutes | Wer führt heute das Protokoll? | Who is taking the minutes today?
+die Verspätung melden | to report being late | Bitte melden Sie jede Verspätung vor Schichtbeginn. | Please report any lateness before the shift starts.
+der Vorschuss, ¨-e | advance | Er bat um einen Vorschuss auf sein Gehalt. | He asked for an advance on his salary.
+das Trinkgeld, -er | tip | Das Trinkgeld wird unter allen geteilt. | The tips are shared among everyone.
+die Speisekarte, -n | menu | Die Speisekarte wechselt jede Woche. | The menu changes every week.
+die Bestellung aufnehmen | to take the order | Der Kellner nimmt gerade die Bestellung auf. | The waiter is just taking the order.
+die Haltbarkeit | shelf life | Prüfen Sie immer die Haltbarkeit der Milchprodukte. | Always check the shelf life of the dairy products.
+jemanden verbinden mit | to put somebody through to | Können Sie mich mit Frau Ott verbinden? | Can you put me through to Ms Ott?
+in der Leitung bleiben | to hold the line | Bleiben Sie bitte in der Leitung. | Please hold the line.
+ausrichten | to pass on (a message) | Soll ich ihr etwas ausrichten? | Shall I pass on a message to her?
+sich verwählen | to dial the wrong number | Entschuldigung, ich habe mich verwählt. | Sorry, I have dialled the wrong number.
+erreichbar | reachable, available | Ab Montag bin ich wieder erreichbar. | I will be available again from Monday.
+der Tagesordnungspunkt, -e | agenda item | Den letzten Tagesordnungspunkt verschieben wir. | We are postponing the last agenda item.
+vertagen | to adjourn, to put off | Die Entscheidung wird auf nächste Woche vertagt. | The decision is put off until next week.
+das Wort haben | to have the floor | Frau Kaya, Sie haben das Wort. | Ms Kaya, you have the floor.
+einstimmig | unanimous(ly) | Der Plan wurde einstimmig angenommen. | The plan was accepted unanimously.
+zuständig sein | to be responsible | Für die Räume ist Herr Yilmaz zuständig. | Mr Yilmaz is responsible for the rooms.
+die Vollzeit | full-time work | Ab Mai arbeitet sie wieder in Vollzeit. | From May she will work full time again.
+die Gehaltsvorstellung, -en | salary expectation | Nennen Sie bitte Ihre Gehaltsvorstellung. | Please state your salary expectation.
+netto | net, after tax | Netto bleiben ihr etwa 2.100 Euro. | She has about 2,100 euros left after tax.
+die Lohnsteuer | wage tax | Die Lohnsteuer zahlt die Firma direkt ans Finanzamt. | The company pays the wage tax straight to the tax office.
+der Werdegang, ¨-e | career history | Erzählen Sie kurz von Ihrem Werdegang. | Tell us briefly about your career history.
+die Stärke, -n | strength | Ihre größte Stärke ist die Geduld. | Her greatest strength is patience.
+selbstständig | independent(ly), self-employed | Nach zwei Wochen arbeitet sie selbstständig. | After two weeks she works independently.
+der Spind, -e | locker | Jeder Mitarbeiter bekommt einen eigenen Spind. | Every employee gets a locker of their own.
+das Passwort, ¨-er | password | Bitte ändern Sie das Passwort alle drei Monate. | Please change the password every three months.
+der Betreff, -e | subject (of an email) | Ohne Betreff landet die Mail oft im Spam. | Without a subject the mail often ends up in spam.
+die Anrede, -n | form of address, salutation | Nach der Anrede steht ein Komma. | There is a comma after the salutation.
+der Absender, - | sender | Den Absender kenne ich nicht. | I don’t know the sender.
+in Kopie setzen | to copy in | Bitte setzen Sie mich in Kopie. | Please copy me in.
+die Abwesenheitsnotiz, -en | out-of-office reply | Ihre Abwesenheitsnotiz nennt eine Vertretung. | Her out-of-office reply names a stand-in.
+die Beanstandung, -en | complaint, objection | Für die Beanstandung genügt eine kurze E-Mail. | A short email is enough for the complaint.
+beanstanden | to complain about, to object to | Der Kunde hat die Verpackung beanstandet. | The customer complained about the packaging.
+mangelhaft | faulty, poor | Die Qualität der letzten Lieferung war mangelhaft. | The quality of the last delivery was poor.
+erstatten | to refund | Der Händler erstattet Ihnen den vollen Preis. | The dealer refunds you the full price.
+der Kulanzfall, ¨-e | goodwill case | Wir behandeln die Reparatur als Kulanzfall. | We are treating the repair as a goodwill case.
+die Arbeitssicherheit | safety at work | Für die Arbeitssicherheit ist in jeder Abteilung jemand zuständig. | Someone in every department is responsible for safety at work.
+der Verbandskasten, ¨- | first-aid box | Der Verbandskasten hängt neben der Küche. | The first-aid box hangs next to the kitchen.
+der Ersthelfer, - | first aider | Zwei Kollegen sind als Ersthelfer ausgebildet. | Two colleagues are trained as first aiders.
+bedienen | to operate, to serve | Nur geschulte Mitarbeiter bedienen den Kran. | Only trained staff operate the crane.
+die Betriebsanleitung, -en | operating instructions | Die Betriebsanleitung liegt in drei Sprachen vor. | The operating instructions are available in three languages.
+in Betrieb nehmen | to put into operation | Nächste Woche nehmen wir die neue Anlage in Betrieb. | Next week we are putting the new plant into operation.
+außer Betrieb | out of order | Der Aufzug ist seit gestern außer Betrieb. | The lift has been out of order since yesterday.
+die Störung beheben | to fix the fault | Der Techniker hat die Störung in einer Stunde behoben. | The technician fixed the fault in an hour.
+die Kernarbeitszeit, -en | core working hours | In der Kernarbeitszeit sind alle erreichbar. | During core working hours everybody can be reached.
+die Präsenzpflicht | compulsory attendance | Dienstags gilt im Team Präsenzpflicht. | On Tuesdays attendance is compulsory in the team.
+mobil arbeiten | to work remotely | Die meisten möchten zwei Tage pro Woche mobil arbeiten. | Most people want to work remotely two days a week.
+die Vereinbarkeit | compatibility | Es geht um die Vereinbarkeit von Beruf und Familie. | It is about combining work and family.
+bewilligen | to approve, to grant | Der Antrag wurde nach drei Wochen bewilligt. | The application was approved after three weeks.
+sich umorientieren | to change direction | Mit vierzig hat sie sich beruflich umorientiert. | At forty she changed direction professionally.
+die Schichtarbeit | shift work | Schichtarbeit ist für den Schlaf nicht leicht. | Shift work is not easy on sleep.
+die Anwendung, -en | application, use | Die neue Anwendung läuft auf jedem Gerät. | The new application runs on every device.
+der Konzern, -e | corporation, group | Der Konzern hat Werke in zwölf Ländern. | The corporation has plants in twelve countries.
+die Komponente, -n | component | Eine Komponente wird in Polen gefertigt. | One component is made in Poland.
+die Aktie, -n | share (in a company) | Sie hat ihre Aktien rechtzeitig verkauft. | She sold her shares in time.
+der Zins, -en | interest (on money) | Die Bank hat die Zinsen erhöht. | The bank has raised interest rates.
+die Kooperation, -en | cooperation | Die Kooperation mit der Hochschule läuft gut. | The cooperation with the university is going well.
+die Zusammenfassung, -en | summary | Schicken Sie mir nur die Zusammenfassung. | Just send me the summary.
+die Motivation | motivation | Ohne Pause sinkt die Motivation schnell. | Without a break motivation drops fast.
+der Nachfolger, - | successor | Sie arbeitet ihren Nachfolger selbst ein. | She is training her successor herself.
+betrieblich | company, operational | Die betriebliche Altersvorsorge lohnt sich früh. | The company pension scheme pays off early.
+nachträglich | afterwards, belated | Nachträglich lässt sich das kaum ändern. | It can hardly be changed afterwards.
+generell | general, generally | Generell gilt: erst fragen, dann bestellen. | The general rule is: ask first, then order.
+hauptsächlich | mainly | Wir liefern hauptsächlich nach Österreich. | We mainly deliver to Austria.
+ansonsten | otherwise, apart from that | Der Aufzug steht, ansonsten läuft alles. | The lift is out of order, otherwise everything is running.
+versorgen | to supply, to look after | Der Hausdienst versorgt alle Etagen mit Papier. | The caretakers supply every floor with paper.
+verringern | to reduce | Weniger Verpackung verringert die Kosten. | Less packaging reduces costs.
+ausstatten | to equip | Alle Räume sind mit Kameras ausgestattet. | All the rooms are equipped with cameras.
+irgendwie | somehow | Irgendwie haben wir den Termin doch noch geschafft. | Somehow we managed to meet the deadline after all.
+die Wirtschaft | economy | Die Wirtschaft wächst in diesem Jahr nur langsam. | The economy is growing only slowly this year.
+die Einheit, -en | unit | Der Kurs besteht aus zwölf Einheiten zu je neunzig Minuten. | The course consists of twelve units of ninety minutes each.
+die Sicherheit, -en | safety, security | Für Ihre Sicherheit tragen Sie bitte einen Helm. | For your safety, please wear a helmet.
+durchaus | certainly, quite | Der Vorschlag ist teuer, aber durchaus sinnvoll. | The proposal is expensive but certainly sensible.
+die Produktion, -en | production | Die Produktion steht seit dem Stromausfall still. | Production has been at a standstill since the power cut.
+komplex | complex | Das Thema ist zu komplex für eine kurze E-Mail. | The topic is too complex for a short e-mail.
+maximal | at most, maximum | Der Aufzug trägt maximal acht Personen. | The lift carries eight people at most.
+intensiv | intensive, intensively | Wir haben uns intensiv auf die Prüfung vorbereitet. | We prepared intensively for the exam.
+präsentieren | to present | Morgen präsentiert das Team seine Ergebnisse. | Tomorrow the team is presenting its results.
+der Bau, -ten | construction, building | Der Bau der neuen Halle dauert zwei Jahre. | The construction of the new hall will take two years.
+entlang | along | Gehen Sie einfach den Flur entlang bis zur letzten Tür. | Just go along the corridor to the last door.
+die Spitze, -n | tip, top | An der Spitze des Unternehmens stehen jetzt zwei Frauen. | Two women are now at the top of the company.
+der Wille | will | Mit gutem Willen finden wir eine Lösung. | With good will we will find a solution.
+massiv | massive | Die Preise für Holz sind massiv gestiegen. | The prices for wood have risen massively.
+sämtliche | all (of them) | Bitte bringen Sie sämtliche Unterlagen mit. | Please bring all the documents with you.
+elektronisch | electronic, electronically | Die Rechnung kommt elektronisch, nicht per Post. | The invoice comes electronically, not by post.
+ausdrücken | to express | Sie drückt sich immer sehr klar aus. | She always expresses herself very clearly.
+optimal | ideal, optimal | Der Raum ist für kleine Gruppen optimal. | The room is ideal for small groups.
+das Wesen, - | nature, being | Mit seinem ruhigen Wesen beruhigt er jeden Kunden. | With his calm nature he calms down every customer.
+begeistern | to inspire, to fill with enthusiasm | Ihre Idee hat die ganze Abteilung begeistert. | Her idea filled the whole department with enthusiasm.
+potenziell | potential(ly) | Wir haben fünf potenzielle Lieferanten verglichen. | We compared five potential suppliers.
+womöglich | possibly | Womöglich ist die Nachricht im Spam gelandet. | Possibly the message ended up in spam.
+tätig | working, active | Sie ist seit zehn Jahren als Pflegerin tätig. | She has been working as a carer for ten years.
+die Verletzung, -en | injury | Melden Sie auch kleine Verletzungen sofort. | Report even small injuries immediately.
+damalig | at that time, then | Der damalige Chef hat das noch erlaubt. | The boss at that time still allowed that.
+integrieren | to integrate | Wir integrieren den neuen Kalender in unser System. | We are integrating the new calendar into our system.
+das Bewusstsein | awareness, consciousness | Das Bewusstsein für gesunde Ernährung wächst. | Awareness of healthy eating is growing.
+kennzeichnen | to mark, to label | Bitte kennzeichnen Sie alle Kartons mit einer Nummer. | Please label all boxes with a number.
+die Nutzung | use | Die private Nutzung des Dienstwagens ist erlaubt. | Private use of the company car is allowed.
+aufhalten | to hold up, to delay | Ich will Sie nicht lange aufhalten. | I do not want to hold you up for long.
+der Trend, -s | trend | Der Trend geht zu kleineren Büros. | The trend is towards smaller offices.
+die Technologie, -n | technology | Neue Technologien verändern unsere Berufe. | New technologies are changing our jobs.
+die Trennung, -en | separation | Die Trennung von Arbeit und Freizeit fällt mir schwer. | I find the separation of work and free time difficult.
+die Begegnung, -en | encounter, meeting | An die erste Begegnung mit ihr erinnere ich mich genau. | I remember the first meeting with her exactly.
+bedeutend | significant, important | Das war ein bedeutender Schritt für die Firma. | That was an important step for the company.
+der Konsum | consumption | Der Konsum von Fleisch geht langsam zurück. | The consumption of meat is slowly falling.
+winzig | tiny | Der Fehler war winzig, die Folgen waren groß. | The mistake was tiny, the consequences were big.
+ordentlich | tidy, proper | Der Arbeitsplatz muss am Abend ordentlich sein. | The workplace must be tidy in the evening.
+stoppen | to stop | Der Kollege stoppte die Maschine sofort. | The colleague stopped the machine immediately.
+analysieren | to analyse | Wir analysieren zuerst, wo Zeit verloren geht. | First we analyse where time is being lost.
+die Reform, -en | reform | Die Reform der Rente bleibt umstritten. | The reform of pensions remains controversial.
+der Einwohner, - | inhabitant | Die Stadt hat rund achtzigtausend Einwohner. | The town has around eighty thousand inhabitants.
+der Unternehmer, - | entrepreneur | Der Unternehmer begann mit einem einzigen Lastwagen. | The entrepreneur started with a single lorry.
+der Passagier, -e | passenger | Alle Passagiere mussten das Flugzeug wieder verlassen. | All passengers had to leave the plane again.
+der Sitz, -e | seat, headquarters | Die Firma hat ihren Sitz in Bremen. | The company has its headquarters in Bremen.
+friedlich | peaceful, peacefully | Der Streit endete zum Glück friedlich. | Fortunately the dispute ended peacefully.
+der Stil, -e | style | Der Stil Ihrer E-Mail ist zu locker. | The style of your e-mail is too casual.
+die Atmosphäre, -n | atmosphere | In unserem Team herrscht eine offene Atmosphäre. | There is an open atmosphere in our team.
+attraktiv | attractive | Mehr Urlaub macht die Stelle attraktiver. | More holiday makes the job more attractive.
+spätestens | at the latest | Ich brauche die Liste spätestens am Freitag. | I need the list on Friday at the latest.
+der Dialog, -e | dialogue | Beide Seiten suchen wieder den Dialog. | Both sides are seeking dialogue again.
+illegal | illegal | Müll im Wald abzuladen ist illegal. | Dumping rubbish in the forest is illegal.
+effektiv | effective, effectively | Kurze Sitzungen sind oft effektiver als lange. | Short meetings are often more effective than long ones.
+die Herstellung | manufacture, production | Die Herstellung eines Stuhls dauert vier Stunden. | The manufacture of a chair takes four hours.
+sich ausbreiten | to spread | Das Virus breitete sich im ganzen Büro aus. | The virus spread throughout the office.
+der Mittelpunkt, -e | centre, focus | Im Mittelpunkt des Gesprächs stand die Bezahlung. | Pay was the focus of the conversation.
+psychisch | mental, psychological | Psychische Erkrankungen nehmen in vielen Berufen zu. | Mental illnesses are increasing in many jobs.
+empfangen | to receive, to welcome | Frau Lang empfängt die Gäste am Eingang. | Ms Lang welcomes the guests at the entrance.
+der Protest, -e | protest | Nach heftigem Protest nahm die Firma die Regel zurück. | After fierce protest the company withdrew the rule.
+die Distanz, -en | distance | Auf Distanz zu arbeiten fällt manchen Teams schwer. | Some teams find it hard to work at a distance.
+kreativ | creative | Für die Werbung suchen wir kreative Köpfe. | We are looking for creative minds for the advertising.
+die Stille | silence | In der Stille hörte man nur die Uhr. | In the silence you could only hear the clock.
+unheimlich | eerie; incredibly | Nachts ist das leere Gebäude unheimlich. | At night the empty building is eerie.
+logisch | logical | Ihre Erklärung klingt völlig logisch. | Her explanation sounds completely logical.
+die Persönlichkeit, -en | personality | Neben den Noten zählt auch die Persönlichkeit. | Besides the grades, personality counts too.
+überschreiten | to exceed | Die Kosten dürfen das Budget nicht überschreiten. | The costs must not exceed the budget.
+basieren auf | to be based on | Der Bericht basiert auf Daten vom letzten Jahr. | The report is based on data from last year.
+bekämpfen | to fight, to combat | Die Stadt bekämpft den Lärm mit neuen Regeln. | The city is fighting noise with new rules.
+der Reiz, -e | appeal, stimulus | Der Reiz der Arbeit liegt in der Abwechslung. | The appeal of the work lies in the variety.
+das Talent, -e | talent | Sie hat ein Talent für Verhandlungen. | She has a talent for negotiations.
+das Zitat, -e | quotation | Beginnen Sie den Vortrag ruhig mit einem Zitat. | Feel free to begin the talk with a quotation.
+der Höhepunkt, -e | highlight, peak | Der Höhepunkt der Messe war die Preisverleihung. | The highlight of the fair was the award ceremony.
+sich beklagen über | to complain about | Die Nachbarn beklagen sich über den Baulärm. | The neighbours complain about the building noise.
+abwarten | to wait and see | Wir sollten die Entscheidung erst einmal abwarten. | We should wait for the decision first.
+vorhin | just now, a little while ago | Vorhin hat jemand für Sie angerufen. | Somebody called for you just now.
+permanent | permanent(ly) | Das Telefon klingelt heute permanent. | The phone is ringing permanently today.
+professionell | professional(ly) | Sie blieb trotz der Vorwürfe professionell. | She remained professional despite the accusations.
+der Gastgeber, - | host | Der Gastgeber begrüßte jeden persönlich. | The host greeted everyone personally.
+neugierig | curious | Neugierige Mitarbeiter stellen gute Fragen. | Curious employees ask good questions.
+virtuell | virtual(ly) | Die nächste Sitzung findet virtuell statt. | The next meeting will take place virtually.
+das Zeug | stuff | Wem gehört das ganze Zeug auf dem Tisch? | Who does all this stuff on the table belong to?
+das Stichwort, ¨-er | keyword, cue | Ich notiere mir nur Stichwörter, keine ganzen Sätze. | I only note down keywords, not whole sentences.
+geheim | secret | Die Abstimmung ist geheim. | The vote is secret.
+die Leidenschaft, -en | passion | Kochen ist seine Leidenschaft, nicht nur sein Beruf. | Cooking is his passion, not just his job.
+der Export, -e | export | Der Export nach Asien hat sich verdoppelt. | Exports to Asia have doubled.
+das Verbrechen, - | crime | Die Polizei klärt fast jedes Verbrechen dieser Art auf. | The police solve almost every crime of this kind.
+der Anblick, -e | sight | An den Anblick des leeren Büros muss ich mich gewöhnen. | I have to get used to the sight of the empty office.
+fröhlich | cheerful | Die Stimmung auf der Feier war fröhlich. | The mood at the party was cheerful.
+die Öffnung, -en | opening | Stecken Sie das Kabel in die kleine Öffnung. | Put the cable into the small opening.
+der Zaun, ¨-e | fence | Hinter dem Zaun beginnt die Baustelle. | The building site begins behind the fence.
+fix | fixed; quick | Neben dem fixen Gehalt gibt es einen Bonus. | In addition to the fixed salary there is a bonus.
+aggressiv | aggressive | Auf aggressive Anrufe reagiert sie ganz ruhig. | She reacts quite calmly to aggressive calls.
+die Zeichnung, -en | drawing | Auf der Zeichnung sind alle Maße eingetragen. | All measurements are entered in the drawing.
+schlucken | to swallow | Bitte schlucken Sie die Tablette mit viel Wasser. | Please swallow the tablet with plenty of water.
+die Einleitung, -en | introduction | Die Einleitung sollte höchstens zehn Zeilen lang sein. | The introduction should be ten lines long at most.
+die Architektur | architecture | Die Architektur des Bahnhofs beeindruckt viele Reisende. | The architecture of the station impresses many travellers.
+der Applaus | applause | Nach dem Vortrag gab es langen Applaus. | There was long applause after the talk.
+endlos | endless | Die Liste der Aufgaben scheint endlos. | The list of tasks seems endless.
+elegant | elegant | Das ist eine elegante Lösung für ein altes Problem. | That is an elegant solution to an old problem.
+das Chaos | chaos | Nach dem Umzug herrschte zwei Wochen lang Chaos. | After the move there was chaos for two weeks.
+der Schock, -s | shock | Die Kündigung war für alle ein Schock. | The dismissal was a shock for everyone.
+das Image, -s | image | Der Skandal hat dem Image der Marke geschadet. | The scandal damaged the image of the brand.
+lächerlich | ridiculous | Der Preis ist so niedrig, dass er lächerlich wirkt. | The price is so low that it seems ridiculous.
+der Jurist, -en | lawyer | Ein Jurist prüft den Vertrag, bevor wir unterschreiben. | A lawyer checks the contract before we sign.
+der Zwang, ¨-e | compulsion, pressure | Niemand soll aus Zwang an der Feier teilnehmen. | Nobody should take part in the party under compulsion.
+der Beobachter, - | observer | Ein Beobachter hat das Gespräch protokolliert. | An observer took minutes of the conversation.
+die Berufung, -en | vocation; appeal | Für sie ist der Pflegeberuf eine Berufung. | For her, nursing is a vocation.
+der Assistent, -en | assistant | Der Assistent koordiniert alle Termine der Leitung. | The assistant coordinates all the management’s appointments.
+der Container, - | container | Der Container steckt seit Tagen im Hafen fest. | The container has been stuck in the port for days.

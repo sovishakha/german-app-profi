@@ -1,0 +1,1631 @@
+# headword to infinitive where the headword itself is not the infinitive
+=angelehnt=anlehnen
+=erschrocken=erschrecken
+=aufgeladen=aufladen
+=erlebt=erleben
+=gefüllt=füllen
+=passend=passen
+=entscheidend=entscheiden
+# several words that build one verb form: story para.sentence words = explanation
+s01 0.4 verloren hatte=Plusquamperfekt|past perfect|had lost
+s01 1.2 helfen könne=Modalverb + Infinitiv|modal verb|could help
+s01 2.0 gewesen war=Plusquamperfekt|past perfect|had been
+s01 2.2 schwimmen gegangen war=Plusquamperfekt|past perfect|had gone swimming
+s01 2.3 gelegt hatte=Plusquamperfekt|past perfect|had put
+s01 2.4 gefallen war=Plusquamperfekt|past perfect|had fallen
+s01 3.4 vergessen hatte=Plusquamperfekt|past perfect|had forgotten
+s01 4.4 einschlafen konnte=Modalverb + Infinitiv|modal verb|could fall asleep
+s21 1.0 saniert war=Zustandspassiv|passive, a state|was renovated
+s21 1.1 erklären ließen=lassen + Infinitiv|can be done|could be explained
+s21 2.3 sagen können=Modalverb + Infinitiv|modal verb|be able to say
+s21 2.3 beweisen wollte=Modalverb + Infinitiv|modal verb|wanted to prove
+s21 3.2 beschädigt war=Zustandspassiv|passive, a state|was damaged
+s21 4.1 geöffnet geschlossen wurde=Vorgangspassiv|passive, an action|was opened and closed
+s21 5.1 abgebrochen hatte=Plusquamperfekt|past perfect|had dropped out of
+s46 0.0 begründen muss=Modalverb + Infinitiv|modal verb|has to justify
+s46 0.2 langweilen kann=Modalverb + Infinitiv|modal verb|can be bored
+s46 2.1 erledigt hatten=Plusquamperfekt|past perfect|had completed
+s46 3.0 überdehnt werden=Vorgangspassiv|passive, an action|are overstretched
+s46 3.1 verschwunden ist#2=Perfekt|present perfect|has disappeared
+s46 3.2 füllen lassen=lassen + Infinitiv|can be done|can be filled
+s46 3.3 verloren ist=Zustandspassiv|passive, a state|is lost
+s46 4.0 unterscheiden ist=sein + zu + Infinitiv|must be done|must be distinguished
+s46 5.2 verfehlt hat=Perfekt|present perfect|has missed
+s46 5.4 Ausgehalten werden muss=Passiv mit Modalverb|passive with a modal verb|must be endured
+=gestört=stören
+=geschlossen=schließen
+=es gibt=geben
+=gerahmt=rahmen
+=verbunden=verbinden
+=genervt=nerven
+=überrascht=überraschen
+=abgelaufen=ablaufen
+s02 0.4 warten kann=Modalverb + Infinitiv|modal verb|can wait
+s02 4.0 riechen kann=Modalverb + Infinitiv|modal verb|can smell
+s02 5.1 abkühlen muss=Modalverb + Infinitiv|modal verb|has to cool down
+s03 1.0 geplant hatten=Plusquamperfekt|past perfect|had planned
+s03 3.4 gehört hatten=Plusquamperfekt|past perfect|had listened
+s03 4.1 Geschlafen wurde=Vorgangspassiv|passive, an action|people slept (nobody is named)
+s03 4.3 ausgeschaltet wurde=Vorgangspassiv|passive, an action|was switched off
+s04 1.2 geweckt wurde=Vorgangspassiv|passive, an action|was woken
+s04 2.1 kennenlernen wolle=Modalverb + Infinitiv|modal verb|wanted to get to know
+s04 3.1 ausführen könne=Modalverb + Infinitiv|modal verb|could take for a walk
+s04 3.2 annehmen wollte=Modalverb + Infinitiv|modal verb|wanted to accept
+s04 4.4 gegrüßt hatte=Plusquamperfekt|past perfect|had greeted
+s04 5.1 sagen musste=Modalverb + Infinitiv|modal verb|had to say
+s04 5.3 führen wollte=Modalverb + Infinitiv|modal verb|wanted to make (a complaint)
+s05 0.3 passiert ist=Perfekt|present perfect|has happened
+s05 0.4 gelöscht werden=Vorgangspassiv|passive, an action|are deleted
+s05 1.0 Untersucht wird=Vorgangspassiv|passive, an action|is investigated
+s05 1.3 aufgezeichnet werden=Vorgangspassiv|passive, an action|are recorded
+s05 1.5 Ausgewertet wird=Vorgangspassiv|passive, an action|is analysed
+s05 1.7 gehalten hatte=Plusquamperfekt|past perfect|had considered
+s05 2.2 repariert werden=Vorgangspassiv|passive, an action|are repaired
+s05 2.4 ersetzen kann=Modalverb + Infinitiv|modal verb|can replace
+s05 4.4 lösen lässt=lassen + Infinitiv|can be done|can be solved
+s05 5.1 gehen sollte=Modalverb + Infinitiv|modal verb|should go
+s05 5.2 sein soll=Modalverb + Infinitiv|modal verb|should be
+s06 0.4 gefahren war=Plusquamperfekt|past perfect|had ridden
+s06 1.3 prüfen muss=Modalverb + Infinitiv|modal verb|has to check
+s06 2.4 aufsteigen wollte=Modalverb + Infinitiv|modal verb|wanted to get on
+s06 3.0 losgelassen hatte=Plusquamperfekt|past perfect|had let go
+s06 3.4 lernen musste=Modalverb + Infinitiv|modal verb|had to learn
+s07 1.2 gekühlt ist=Zustandspassiv|passive, a state|is refrigerated
+s07 4.3 gedruckt hat=Perfekt|present perfect|has printed
+s07 4.4 Bezahlen kann=Modalverb + Infinitiv|modal verb|can pay
+s07 5.0 verkauft ist=Zustandspassiv|passive, a state|is sold
+s07 5.2 abgebaut gefegt werden=Vorgangspassiv|passive, an action|are taken down and swept
+s08 0.4 gemeint war=Zustandspassiv|passive, a state|was meant
+s08 1.4 lesen konnte=Modalverb + Infinitiv|modal verb|could read
+s08 3.1 gesagt gemeint hatte=Plusquamperfekt|past perfect|had said and meant
+s08 3.2 gedacht hatte=Plusquamperfekt|past perfect|had thought
+s08 3.3 angenommen hatten=Plusquamperfekt|past perfect|had assumed
+s09 0.0 fahren wollte=Modalverb + Infinitiv|modal verb|wanted to travel
+s09 0.4 abfahren sollte=Modalverb + Infinitiv|modal verb|was supposed to leave
+s09 1.5 freigegeben werde=Passiv in indirekter Rede|passive, reported|would be opened again
+s09 1.6 sagen konnte=Modalverb + Infinitiv|modal verb|could say
+s09 3.1 warten mussten=Modalverb + Infinitiv|modal verb|had to wait
+s09 5.2 geworden sei=Perfekt in indirekter Rede|perfect, reported|had become
+s10 0.2 pflanzen dürfe=Modalverb + Infinitiv|modal verb|was allowed to plant
+s10 1.1 geliehen hatten=Plusquamperfekt|past perfect|had borrowed
+s10 4.1 geschnitten hatte=Plusquamperfekt|past perfect|had cut
+s10 5.1 bedeckt wurden=Vorgangspassiv|passive, an action|were covered
+s10 5.1 geschützt ist=Zustandspassiv|passive, a state|is protected
+s10 5.4 geworden ist=Perfekt|present perfect|has become
+s10 5.5 angemeldet hat=Perfekt|present perfect|has signed up
+b11 0.1 hergeschoben hatte=Plusquamperfekt|past perfect|had put off
+b11 1.0 gedacht hatte=Plusquamperfekt|past perfect|had thought
+b11 3.4 schaffen würde=Konjunktiv II mit würde|would + verb|would manage
+b11 4.2 schauen blinken bremsen musste=Modalverb + Infinitiv|modal verb|had to look, signal and brake
+b11 5.5 angemeldet hat=Perfekt|present perfect|has enrolled
+b12 1.4 benutzt hatte=Plusquamperfekt|past perfect|had used
+b12 2.1 sinken lässt=lassen + Infinitiv|to let, to allow|lets sink
+b12 2.4 hätte gemacht=Konjunktiv II der Vergangenheit|would have + verb|would have taken
+b12 3.1 konnte prüfen löschen=Modalverb + Infinitiv|modal verb|could check, could delete
+b12 3.2 hatte erlebt=Plusquamperfekt|past perfect|had experienced
+b12 4.1 nachgedacht hatte=Plusquamperfekt|past perfect|had thought about it
+b12 4.6 hatte#1 gewartet=Plusquamperfekt|past perfect|had waited
+b12 4.6 gegangen war=Plusquamperfekt|past perfect|had gone
+# one form that the rules can't name: ! story para.sentence word=infinitive|form|English
+! s02 4.4 sehe=sehen|Konjunktiv I|reported speech
+! s04 2.1 wolle=wollen|Konjunktiv I|reported speech
+! s04 2.3 sei=sein|Konjunktiv I|reported speech
+! s04 2.3 schlafe=schlafen|Konjunktiv I|reported speech
+! s04 2.4 belle=bellen|Konjunktiv I|reported speech
+! s04 3.1 sei=sein|Konjunktiv I|reported speech
+! s04 3.3 tue=guttun|Konjunktiv I|reported speech
+! s05 0.1 mache=machen|Konjunktiv I|reported speech
+! s06 0.2 übst=üben|Präsens|present, du
+! s06 2.2 schau=schauen|Imperativ|command, to du
+! s06 4.3 weißt=wissen|Präsens|present, du
+! s07 2.0 sei=sein|Konjunktiv I|reported speech
+! s08 0.2 Kommen=kommen|Imperativ|polite command, to Sie
+! s09 1.3 habe=haben|Konjunktiv I|reported speech
+! s09 1.5 werde=werden|Konjunktiv I|reported speech
+! s09 5.2 sei=sein|Konjunktiv I|reported speech
+! s10 0.2 dürfe=dürfen|Konjunktiv I|reported speech
+! s10 0.3 Versuchen=versuchen|Imperativ|polite command, to Sie
+! s10 1.2 halte=halten|Konjunktiv I|reported speech
+! b11 3.4 würde=werden|Konjunktiv II|would
+! b11 5.4 sei=sein|Konjunktiv I|reported speech
+! b12 0.3 sei=sein|Konjunktiv I|reported speech
+! b12 1.2 entwickle=entwickeln|Konjunktiv I|reported speech
+! b12 2.4 hätte=haben|Konjunktiv II|would have
+! b12 4.4 sehe=aussehen|Konjunktiv I|reported speech
+# plural present that looks like the infinitive: + story para.sentence words
++ s02 1.0 denken
++ s02 1.1 unterscheiden
++ s02 2.2 arbeiten machen
++ s03 5.4 planen
++ s05 0.4 bleiben werden
++ s05 1.1 schlafen
++ s05 1.2 messen
++ s05 1.3 werden
++ s05 2.0 wiederholen
++ s05 2.2 werden
++ s05 3.1 zeigen
++ s05 4.3 empfehlen
++ s05 5.0 helfen
++ s05 5.3 machen
++ s07 0.1 kommen
++ s07 0.3 liegen
++ s07 2.0 glauben
++ s07 3.1 stehen
++ s07 3.2 unterhalten
++ s07 4.2 fragen
++ s07 5.2 werden
++ s08 1.6 entstehen
++ s08 4.0 fehlen
++ s08 4.2 entstehen
++ s08 4.3 empfehlen
++ s08 5.4 verhindern
++ s10 4.4 klingen
++ s10 5.2 planen
++ b12 5.4 zwingen
+! s05 5.1 sollte=sollen|Konjunktiv II|should, advice
+=aus etwas wird etwas=werden
++ s07 3.2 bleiben
++ s08 4.0 machen
+# ---- B1+
+p01 1.2 geschafft haben=Infinitiv Perfekt|to have done|to have achieved
+p01 1.4 sortieren könne=Modalverb + Infinitiv|modal verb|can sort
+p01 2.1 durfte wechseln prüfen anreichen=Modalverb + Infinitiv|modal verb|was allowed to change, check, hand over
+p01 3.2 geblieben war=Plusquamperfekt|past perfect|had stayed
+p01 4.1 hatte gemerkt=Plusquamperfekt|past perfect|had noticed
+p01 5.0 vorstellen könne=Modalverb + Infinitiv|modal verb|could imagine
+p01 5.1 wolle wiederkommen=Modalverb + Infinitiv|modal verb|wanted to come back
+p01 5.3 Gelernt habe=Perfekt im Konjunktiv I|perfect, reported speech|had learned
+p02 0.1 verkauft wird=Vorgangspassiv|passive, an action|is sold
+p02 0.3 wäre genäht worden=Passiv im Konjunktiv II|passive, unreal|had been sewn
+p02 2.0 hätte wegwerfen können=Konjunktiv II der Vergangenheit|unreal past|could have thrown away
+p02 3.2 hatte gehört=Plusquamperfekt|past perfect|had belonged to
+p02 3.2 gestorben war=Plusquamperfekt|past perfect|had died
+p02 3.3 hatte abgegeben=Plusquamperfekt|past perfect|had given away
+p02 3.4 getragen habe=Perfekt im Konjunktiv I|perfect, reported speech|had worn
+p02 3.5 habe gelassen=Perfekt im Konjunktiv I|perfect, reported speech|had left
+p02 4.1 wolle haben=Modalverb + Infinitiv|modal verb|wanted to have
+p02 4.2 getragen wird=Vorgangspassiv|passive, an action|is worn
+p03 0.1 warten muss=Modalverb + Infinitiv|modal verb|have to wait
+p03 1.0 könne nehmen=Modalverb + Infinitiv|modal verb|could take
+p03 1.2 gekommen waren=Plusquamperfekt|past perfect|had got (upstairs)
+p03 2.2 hatte gebeten=Plusquamperfekt|past perfect|had asked for
+p03 3.0 hatte gewonnen=Plusquamperfekt|past perfect|had won
+p03 3.3 abgenommen wurde=Vorgangspassiv|passive, an action|was taken down
+p03 5.0 wollte fortsetzen=Modalverb + Infinitiv|modal verb|wanted to continue
+p04 0.3 gesehen hatte=Plusquamperfekt|past perfect|had seen
+p04 2.1 hatte geklebt=Plusquamperfekt|past perfect|had stuck
+p04 2.3 geschrieben habe=Perfekt im Konjunktiv I|perfect, reported speech|had written
+p04 2.4 war formuliert=Zustandspassiv|passive, a state|was worded
+p04 3.2 wurden verboten=Vorgangspassiv|passive, an action|were forbidden
+p04 4.1 musste erinnern=Modalverb + Infinitiv|modal verb|had to remind
+p04 4.2 wohnen wollte=Modalverb + Infinitiv|modal verb|wanted to live
+p04 4.3 war vermietet=Zustandspassiv|passive, a state|was let
+p04 5.0 habe gelernt=Perfekt im Konjunktiv I|perfect, reported speech|had learned
+p05 2.2 wurden zurückgegeben=Vorgangspassiv|passive, an action|were returned
+p05 3.3 habe gemerkt=Perfekt im Konjunktiv I|perfect, reported speech|had noticed
+p05 4.1 lasse verbinden=lassen + Infinitiv|can be done|can be connected
+p05 4.2 sei bauen=sein + zu + Infinitiv|can be done|is (harder) to build
+p05 4.5 kann benutzen=Modalverb + Infinitiv|modal verb|can use
+p05 5.3 muss erklären=Modalverb + Infinitiv|modal verb|has to explain
+p05 5.4 haben ausprobiert=Perfekt|present perfect|have tried out
+p06 0.3 lässt nachvollziehen=lassen + Infinitiv|can be done|can be traced
+p06 0.4 Bestellt hatte=Plusquamperfekt|past perfect|had ordered
+p06 0.6 hatte gebracht=Plusquamperfekt|past perfect|had led (him) to
+p06 2.1 war verreist=Plusquamperfekt|past perfect|had gone away
+p06 4.4 hatte stehen lassen=Plusquamperfekt|past perfect|had left standing
+p06 4.5 war ausgegangen=Plusquamperfekt|past perfect|had assumed
+p06 4.5 melden würde=würde + Infinitiv|would do|would get in touch
+p06 5.0 gemacht hat=Perfekt|present perfect|has made
+p06 5.2 weitergegeben wurden=Vorgangspassiv|passive, an action|were passed on
+p06 5.3 hätte verhindert=Konjunktiv II der Vergangenheit|unreal past|would have prevented
++ p02 0.0 brauchen
++ p03 0.0 arbeiten
++ p03 3.2 teilen
++ p03 4.0 halten
++ p04 3.2 erreichen
++ p04 5.1 belasten
++ p04 5.4 sehen
++ p05 0.1 halten
++ p05 5.0 fragen
++ p05 5.4 haben
+! p01 1.4 finde=wiederfinden|Konjunktiv I|reported speech
+! p01 5.3 habe=haben|Konjunktiv I|reported speech
+! p02 0.3 worden=werden|Partizip II|past participle in the passive
+! p02 3.4 habe=haben|Konjunktiv I|reported speech
+! p02 3.5 habe=haben|Konjunktiv I|reported speech
+! p02 5.2 wählten=wählen|Konjunktiv II|reported speech, looks like the simple past
+! p04 2.3 habe=haben|Konjunktiv I|reported speech
+! p04 5.0 habe=haben|Konjunktiv I|reported speech
+! p05 3.3 habe=haben|Konjunktiv I|reported speech
+! p05 5.2 würden=werden|Konjunktiv II|reported speech
+! p06 4.5 würde=werden|Konjunktiv II|would
+p07 0.2 Teilnehmen musste=Modalverb + Infinitiv|modal verb|had to take part
+p07 0.3 sollten schreiben=Modalverb + Infinitiv|modal verb|were supposed to write
+p07 0.4 hatten eingebracht=Plusquamperfekt|past perfect|had put forward
+p07 1.2 habe gefragt=Perfekt im Konjunktiv I|perfect, reported speech|had wondered
+p07 2.1 stattgefunden hätten=Konjunktiv II der Vergangenheit|unreal past|would have taken place
+p07 2.2 seien eingeschlafen=Perfekt im Konjunktiv I|perfect, reported speech|had fallen asleep
+p07 2.3 sei gewesen=Perfekt im Konjunktiv I|perfect, reported speech|had been
+p07 3.1 konnten erreichen=Modalverb + Infinitiv|modal verb|could reach
+p07 3.2 geändert wurde=Vorgangspassiv|passive, an action|was changed
+p07 3.5 absagen konnten=Modalverb + Infinitiv|modal verb|could cancel
+p07 4.0 wollte wiederholen=Modalverb + Infinitiv|modal verb|wanted to repeat
+p07 4.1 hätten gelernt=Vergangenheit in indirekter Rede|reported speech, past|had learned
+p07 4.3 hatten beibehalten=Plusquamperfekt|past perfect|had kept
+p07 5.2 hätten bewirkt=Vergangenheit in indirekter Rede|reported speech, past|had achieved
+p07 5.4 haben übernommen=Perfekt|present perfect|have adopted
+p08 0.1 Gekocht wird=Vorgangspassiv|passive, an action|people cook (nobody is named)
+p08 0.1 verkaufen können=Modalverb + Infinitiv|modal verb|can sell
+p08 0.3 lässt anbieten=lassen + Infinitiv|can be done|can be offered
+p08 1.2 wird gewogen=Vorgangspassiv|passive, an action|is weighed
+p08 1.4 hatte zugesagt=Plusquamperfekt|past perfect|had agreed
+p08 1.5 gearbeitet hatte=Plusquamperfekt|past perfect|had worked
+p08 1.6 zurückgebracht wurden=Vorgangspassiv|passive, an action|were returned
+p08 3.0 Gegessen wird=Vorgangspassiv|passive, an action|people eat (nobody is named)
+p08 3.1 wird kontrolliert gefragt=Vorgangspassiv|passive, an action|is checked or asked
+p08 4.5 hätte gebraucht=Konjunktiv II der Vergangenheit|unreal past|would have needed
+p08 5.1 werde gegessen=Passiv im Konjunktiv I|passive, reported speech|is eaten
+p08 5.2 ändern wolle=Modalverb + Infinitiv|modal verb|wants to change
+p08 5.2 müsse ansetzen=Modalverb + Infinitiv|modal verb|has to start
+p09 1.1 sind geschützt=Zustandspassiv|passive, a state|are protected
+p09 1.3 Erlaubt wäre=Passiv im Konjunktiv II|passive, unreal|would be allowed
+p09 1.6 hätte gedauert=Konjunktiv II der Vergangenheit|unreal past|would have taken
+p09 1.6 wäre geworden=Konjunktiv II der Vergangenheit|unreal past|would have become
+p09 2.0 war beendet=Zustandspassiv|passive, a state|was over
+p09 2.3 Gesprochen wurde=Vorgangspassiv|passive, an action|people talked (nobody is named)
+p09 3.1 hatte nachgefragt=Plusquamperfekt|past perfect|had asked
+p09 3.2 würde entfernen=würde + Infinitiv|would do|would remove
+p09 4.0 wurde angenommen=Vorgangspassiv|passive, an action|was accepted
+p09 4.3 abgelehnt hatten=Plusquamperfekt|past perfect|had rejected
+p09 5.0 gestellt hatte=Plusquamperfekt|past perfect|had made (an application)
+p09 5.1 hätte vermisst=Konjunktiv II der Vergangenheit|unreal past|would have missed
+p09 5.2 sei gewesen=Perfekt im Konjunktiv I|perfect, reported speech|had been
+p09 5.3 habe gegolten=Perfekt im Konjunktiv I|perfect, reported speech|had been about
+p09 5.3 gehört werden=Infinitiv Passiv|passive infinitive|to be heard
+p09 5.4 klären ist=sein + zu + Infinitiv|must be done|must be cleared up
+p10 0.1 hatte gelernt=Plusquamperfekt|past perfect|had learned
+p10 0.3 gehört hatte=Plusquamperfekt|past perfect|had heard
+p10 1.6 wurde nachgefragt=Vorgangspassiv|passive, an action|people asked (nobody is named)
+p10 2.2 sprechen wollte=Modalverb + Infinitiv|modal verb|wanted to speak
+p10 2.3 bemerkt hatte=Plusquamperfekt|past perfect|had noticed
+p10 3.1 schiefgegangen waren=Plusquamperfekt|past perfect|had gone wrong
+p10 4.0 Gelernt hat=Perfekt|present perfect|has learned
+p10 4.2 konnte warten=Modalverb + Infinitiv|modal verb|could wait
+p10 4.2 gefunden hatte=Plusquamperfekt|past perfect|had found
+p10 4.3 habe verändert=Perfekt im Konjunktiv I|perfect, reported speech|had changed
+p11 0.2 müssen gebracht werden=Passiv mit Modalverb|passive with a modal verb|must be put
+p11 1.3 suchen muss=Modalverb + Infinitiv|modal verb|has to search
+p11 2.1 lässt umstellen=lassen + Infinitiv|can be done|can be adjusted
+p11 2.4 wegorganisieren kann=Modalverb + Infinitiv|modal verb|can organise away
+p11 3.0 Bezahlt wird=Vorgangspassiv|passive, an action|is paid
+p11 3.3 bringen will=Modalverb + Infinitiv|modal verb|wants to take
+p11 4.1 Gesprochen wird=Vorgangspassiv|passive, an action|people talk (nobody is named)
+p11 4.2 gebacken hat=Perfekt|present perfect|has baked
+p11 4.4 wäre auszuhalten=sein + zu + Infinitiv|can be done|could (hardly) be endured
+p11 5.3 gefüllt hat=Perfekt|present perfect|has filled
+p12 0.3 darf tun=Modalverb + Infinitiv|modal verb|is allowed to do
+p12 2.4 wollte verwalten bestellen=Modalverb + Infinitiv|modal verb|wanted to manage, to order
+p12 2.7 hatten übernommen=Plusquamperfekt|past perfect|had taken on
+p12 5.3 seien gescheitert=Perfekt im Konjunktiv I|perfect, reported speech|had failed
++ p07 5.4 haben
++ p08 0.1 können
++ p11 0.2 müssen
++ p11 1.2 brauchen haben
++ p11 1.4 arbeiten
++ p11 2.2 schlafen
++ p11 2.3 empfehlen
++ p11 4.3 halten
++ p07 3.3 zeigen laufen
++ p12 4.3 warnen
+! p07 1.2 habe=haben|Konjunktiv I|reported speech
+! p07 1.2 brauche=brauchen|Konjunktiv I|reported speech
+! p07 2.1 hätten=haben|Konjunktiv II|would have
+! p07 4.1 hätten=haben|Konjunktiv II|reported speech
+! p07 5.1 verändere=verändern|Konjunktiv I|reported speech
+! p07 5.1 mache=machen|Konjunktiv I|reported speech
+! p07 5.2 hätten=haben|Konjunktiv II|reported speech
+! p08 5.0 gehe=gehen|Konjunktiv I|reported speech
+! p08 5.1 werde=werden|Konjunktiv I|reported speech
+! p08 5.2 müsse=müssen|Konjunktiv I|reported speech
+! p09 3.2 würde=werden|Konjunktiv II|would
+! p09 3.3 käme=kommen|Konjunktiv II|would come
+! p09 5.3 habe=haben|Konjunktiv I|reported speech
+! p10 2.2 bin=sein|Präsens|present, ich
+! p10 4.3 habe=haben|Konjunktiv I|reported speech
+! p12 4.3 hänge=hängen|Konjunktiv I|reported speech
+! p12 5.2 habe=haben|Konjunktiv I|reported speech
+d01 0.2 sind gelaufen=Perfekt|present perfect|walked
+d01 0.5 aufstehen muss=Modalverb + Infinitiv|modal verb|have to get up
+d01 1.2 kann mitkommen=Modalverb + Infinitiv|modal verb|can come along
+d01 2.4 hättest sagen können=Konjunktiv II der Vergangenheit|unreal past|could have said
+d01 3.1 waren gestrichen worden=Passiv im Plusquamperfekt|passive, past perfect|had been crossed out
+d01 4.1 wolle kochen=Modalverb + Infinitiv|modal verb|wanted to cook
+d01 4.2 haben diskutiert=Perfekt|present perfect|have discussed
+d01 5.1 musste gehen=Modalverb + Infinitiv|modal verb|had to go
+d03 0.1 habe geschrieben=Perfekt|present perfect|have written
+d03 1.2 musste lachen=Modalverb + Infinitiv|modal verb|had to laugh
+d03 2.1 hatte behalten=Plusquamperfekt|past perfect|had kept
+d03 3.0 vorbeikommen wolle=Modalverb + Infinitiv|modal verb|wanted to come round
+d03 3.1 müsst kochen=Modalverb + Infinitiv|modal verb|have to cook
+d03 3.3 musste nachdenken=Modalverb + Infinitiv|modal verb|had to think
+d03 3.5 mitbringen würde=würde + Infinitiv|would do|would bring along
+d03 5.4 solle melden=Modalverb + Infinitiv|modal verb|should get in touch
+d04 0.1 Unterschrieben war=Zustandspassiv|passive, a state|was signed
+d04 1.1 Willst sagen=Modalverb + Infinitiv|modal verb|want to say
+d04 1.2 geschrieben habe=Perfekt|present perfect|have written
+d04 1.6 wollte erwidern=Modalverb + Infinitiv|modal verb|wanted to reply
+d04 2.0 vorgekommen war=Plusquamperfekt|past perfect|had happened
+d04 2.1 geschrieben hatte=Plusquamperfekt|past perfect|had written
+d04 2.2 wollte angreifen=Modalverb + Infinitiv|modal verb|wanted to attack
+d04 3.1 angerührt hatte=Plusquamperfekt|past perfect|had touched
+d04 4.3 ansprechen kann=Modalverb + Infinitiv|modal verb|can speak to
+d04 5.1 musste erinnert werden=Passiv mit Modalverb|passive with a modal verb|had to be reminded
+d04 5.3 passieren konnte=Modalverb + Infinitiv|modal verb|could happen
+d05 1.0 ließ heben senken=lassen + Infinitiv|have somebody do something|had (him) raise and lower
+d05 2.0 hatten gesagt=Plusquamperfekt|past perfect|had said
+d05 2.0 solle bewegen=Modalverb + Infinitiv|modal verb|should move
+d05 2.1 hatte verschrieben=Plusquamperfekt|past perfect|had prescribed
+d05 3.1 verändert habe=Perfekt im Konjunktiv I|perfect, reported speech|had changed
+d05 3.3 ist gestorben=Perfekt|present perfect|died
+d05 4.1 trennen lassen=lassen + Infinitiv|can be done|can be separated
+d05 5.4 konnte heben=Modalverb + Infinitiv|modal verb|could lift
+e03 1.1 sind erlaubt=Zustandspassiv|passive, a state|are allowed
+e03 2.1 sollen beteiligen=Modalverb + Infinitiv|modal verb|are supposed to take part
+e03 3.3 wird gestritten=Vorgangspassiv|passive, an action|people argue (nobody is named)
+e03 4.0 darf wiederholen=Modalverb + Infinitiv|modal verb|may repeat
+e03 4.2 wird kritisiert=Vorgangspassiv|passive, an action|is criticised
+e07 2.2 wurde gefordert=Vorgangspassiv|passive, an action|was demanded
+e07 4.1 hätte gereicht=Konjunktiv II der Vergangenheit|unreal past|would have been enough
+e07 5.0 war gerettet=Zustandspassiv|passive, a state|was saved
+e13 0.0 lässt schaffen=lassen + Infinitiv|can be done|can be done
+e13 0.3 hat durchgesetzt=Perfekt|present perfect|has become established
+e13 5.3 lässt ablesen=lassen + Infinitiv|can be done|can be read off
++ d01 4.2 haben
++ d01 4.3 fühlen
++ d01 5.3 fragen
++ d01 5.4 planen
++ d03 3.2 kochen
++ d05 0.6 werden
++ e03 1.5 betreuen korrigieren
++ e03 1.6 stehen
++ e03 2.1 sitzen sollen
++ e03 3.2 reservieren lassen
++ e03 4.3 halten
++ e03 5.0 empfinden
++ e07 1.2 haben
++ e07 2.4 kommen
++ e07 5.1 liegen
++ e13 1.2 beginnen
++ e13 2.2 wachsen
++ e13 2.3 folgen
++ e13 4.0 unterscheiden
++ e13 4.5 stehen stammen
+! d01 2.4 hättest=haben|Konjunktiv II|would have, du
+! d01 3.1 worden=werden|Partizip II|past participle in the passive
+! d03 0.0 lebst=leben|Präsens|present, du
+! d03 3.1 müsst=müssen|Präsens|present, ihr
+! d03 3.4 bring=mitbringen|Imperativ|command, to du
+! d03 3.5 würde=werden|Konjunktiv II|would
+! d04 1.1 Willst=wollen|Präsens|present, du
+! d04 1.5 Weißt=wissen|Präsens|present, du
+! d04 2.3 sag=sagen|Imperativ|command, to du
+! d04 4.0 hängten=hängen|Präteritum|simple past, plural · with an object: hängte
+! d04 4.4 hängten=hängen|Präteritum|simple past, plural · with an object: hängte
+! d05 1.1 Spüren=spüren|Präsens|present, Sie
+! d05 2.2 schlafe=schlafen|Konjunktiv I|reported speech
+! d05 3.1 arbeite=arbeiten|Konjunktiv I|reported speech
+! d05 3.1 treibe=treiben|Konjunktiv I|reported speech
+! d05 3.1 habe=haben|Konjunktiv I|reported speech
+! d05 4.2 heiße=heißen|Konjunktiv I|reported speech
+! d05 4.3 ablegen=ablegen|Präsens|present, Sie
+! e13 5.1 ginge=gehen|Konjunktiv II|would go
+! e13 5.1 sähe=sehen|Konjunktiv II|would see
+! e07 3.1 erwartet=erwarten|Partizip II|past participle
+! e03 3.2 lassen=lassen|Präsens|present, plural
+# ---- B2, batch 1
+! s17 1.1 Erwartet=erwarten|Partizip II|past participle
+! s17 1.2 habe=haben|Konjunktiv I|reported speech
+! s17 5.0 habe=haben|Konjunktiv I|reported speech
+! s17 5.3 fühle=anfühlen|Konjunktiv I|reported speech
+s17 0.0 geschafft sei=Zustandspassiv im Konjunktiv I|passive state, reported speech|was done
+s17 0.3 wurde berücksichtigt=Vorgangspassiv|passive, an action|was considered
+s17 1.1 Erwartet wird=Vorgangspassiv|passive, an action|is expected
+s17 1.2 habe buchstabieren müssen=Perfekt mit Modalverb|perfect with a modal verb: the infinitive instead of „gemusst“|had to spell
+s17 1.6 gekostet hatte=Plusquamperfekt|past perfect|had cost
+s17 2.1 lesen musste=Modalverb + Infinitiv|modal verb|had to read
+s17 5.0 habe gekostet=Perfekt im Konjunktiv I|perfect, reported speech|cost
+! d02 0.0 Erzählen=erzählen|Imperativ|command, to Sie
+! d02 0.0 haben=haben|Präsens|present, Sie
+! d02 2.0 gefallen=gefallen|Partizip II|past participle
+! d02 2.2 kritisieren=kritisieren|Präsens|present, Sie
+! d02 2.4 erwähne=erwähnen|Konjunktiv I|reported speech
+! d02 4.5 habe=haben|Konjunktiv I|reported speech
+! d02 5.2 haben=haben|Präsens|present, Sie
+! d02 5.3 helfe=helfen|Konjunktiv I|reported speech
++ d02 5.2 stellen
+d02 0.0 beworben haben=Perfekt|perfect|applied
+d02 0.2 gesagt hatte=Plusquamperfekt|past perfect|had said
+d02 0.3 hatte geübt=Plusquamperfekt|past perfect|had practised
+d02 1.1 habe angesehen=Perfekt|perfect|looked at
+d02 1.3 ist aufgefallen=Perfekt|perfect|struck (you)
+d02 2.0 gefallen hatten=Plusquamperfekt|past perfect|had pleased
+d02 2.3 gesehen habe=Perfekt|perfect|saw
+d02 4.0 durfte fragen=Modalverb + Infinitiv|modal verb|was allowed to ask
+d02 4.1 gescheitert sei=Perfekt im Konjunktiv I|perfect, reported speech|had failed
+d02 4.3 sei gekippt=Perfekt im Konjunktiv I|perfect, reported speech|turned
+d02 4.4 gewesen sei=Perfekt im Konjunktiv I|perfect, reported speech|had been
+d02 4.5 habe getraut=Perfekt im Konjunktiv I|perfect, reported speech|had dared
+d02 5.2 haben gestellt=Perfekt|perfect|asked
+! s27 2.0 wiederholt=wiederholen|Partizip II|past participle
++ s27 2.3 erreichen
++ s27 5.2 scheitern
++ s27 4.0 nutzen
+s27 2.0 wurde wiederholt=Vorgangspassiv|passive, an action|was repeated
+s27 4.2 wird reduziert geordnet=Vorgangspassiv|passive, an action|is reduced and arranged
+s27 5.3 erleichtern will=Modalverb + Infinitiv|modal verb|wants to make easier
+s27 5.3 muss wegnehmen ordnen=Modalverb + Infinitiv|modal verb|has to take away, organise
++ s30 0.0 sagen
++ s30 0.1 erkennen bevorzugen
++ s30 1.3 unterscheiden
++ s30 2.0 fallen
++ s30 2.3 nennen
++ s30 3.0 arbeiten
++ s30 5.1 werden
++ s30 5.2 verschieben
++ s30 5.4 glauben
++ s30 5.5 wiedererkennen
+! s30 0.0 habe=haben|Konjunktiv I|reported speech
+! s30 3.2 begründet=begründen|Partizip II|past participle
+s30 0.3 will überzeugen halten=Modalverb + Infinitiv|modal verb|wants to convince, to keep
+s30 1.3 muss herstellen=Modalverb + Infinitiv|modal verb|has to create
+s30 1.4 wurden ausgetauscht=Vorgangspassiv|passive, an action|were replaced
+s30 3.1 wird verknüpft=Vorgangspassiv|passive, an action|is linked
+s30 3.2 begründet ist=Zustandspassiv|passive, a state|is justified
+s30 4.0 verschoben hat=Perfekt|perfect|has shifted
+s30 4.2 optimiert wird=Vorgangspassiv|passive, an action|is optimised
+s30 4.3 lässt messen=sich lassen + Infinitiv|can be done|can be measured
+s30 4.3 wird unterschätzt=Vorgangspassiv|passive, an action|is underestimated
+s30 5.0 schützen will=Modalverb + Infinitiv|modal verb|wants to protect
+s30 5.1 festgelegt werden=Vorgangspassiv|passive, an action|are laid down
++ e15 4.1 zeigen
++ e15 4.3 belohnen bestrafen verlieren
++ e15 5.3 gehen
+! e15 1.1 müsste=müssen|Konjunktiv II|ought to
+! e15 4.4 Untersucht=untersuchen|Partizip II|past participle
+! e15 5.2 haben=haben|Präsens|present, wir
+e15 0.0 sein wollte=Modalverb + Infinitiv|modal verb|wanted to be
+e15 0.2 hatte mitgeteilt=Plusquamperfekt|past perfect|had communicated
+e15 0.3 hatte gesprochen=Plusquamperfekt|past perfect|had spoken
+e15 1.1 liegen müsste=Modalverb + Infinitiv|modal verb|ought to lie
+e15 1.2 verteidigen wolle=Modalverb + Infinitiv|modal verb|wanted to defend
+e15 2.3 geleitet hat=Perfekt|perfect|has led
+e15 3.1 ließ halten=sich lassen + Infinitiv|can be done|could be met
+e15 3.2 Gesagt hat=Perfekt|perfect|said
+e15 3.2 überbringen wollte=Modalverb + Infinitiv|modal verb|wanted to deliver
+e15 4.2 zugegeben wird=Vorgangspassiv|passive, an action|is admitted
+e15 4.4 Untersucht wurden=Vorgangspassiv|passive, an action|were examined
+e15 4.6 Umgesetzt wird=Vorgangspassiv|passive, an action|is put into practice
+e15 5.0 wurde abgeschlossen=Vorgangspassiv|passive, an action|was completed
+e15 5.2 haben gemerkt gesagt=Perfekt|perfect|noticed, said
+! s37 1.6 habe=haben|Konjunktiv I|reported speech
+! s37 4.3 habe=haben|Konjunktiv I|reported speech
+! s37 4.1 informiert=informieren|Partizip II|past participle
+s37 0.2 war aufgebraucht aufgelöst=Zustandspassiv|passive, a state|was used up, dissolved
+s37 0.3 sei gewesen=Perfekt im Konjunktiv I|perfect, reported speech|had been
+s37 1.1 hatten gearbeitet=Plusquamperfekt|past perfect|had worked
+s37 1.3 erzwungen hätte=Konjunktiv II der Vergangenheit|unreal past|would have forced
+s37 1.5 wurden protokolliert verfolgt=Vorgangspassiv|passive, an action|were minuted, pursued
+s37 1.6 habe gefallen=Perfekt im Konjunktiv I|perfect, reported speech|had been made
+s37 2.0 hatte gesprochen=Plusquamperfekt|past perfect|had spoken
+s37 2.1 hatte geprüft=Plusquamperfekt|past perfect|had checked
+s37 3.2 gedeutet wurde=Vorgangspassiv|passive, an action|was interpreted
+s37 4.1 mussten gekündigt gelöscht informiert werden=Passiv mit Modalverb|passive with a modal verb|had to be cancelled, deleted, informed
+s37 4.3 habe gelernt=Perfekt im Konjunktiv I|perfect, reported speech|had learned
+! s37 5.1 würde=werden|Konjunktiv II|would
+s37 5.1 würde nutzen=würde + Infinitiv|unreal: would do|would use
++ s30 4.1 erfassen
+=zugesagt bekommen=zusagen
+# ---- B2, batch 2
+s34 3.2 erfasst sind=Zustandspassiv|passive, a state|are covered
+s34 5.1 gesehen hat=Perfekt|perfect|has seen
+s34 5.1 aufgebaut ist=Zustandspassiv|passive, a state|is built
+s34 5.4 geöffnet hat=Perfekt|perfect|has opened
+s22 1.0 Unterschieden wird=Vorgangspassiv|passive, an action|a distinction is made
+s22 1.2 wird aktiviert=Vorgangspassiv|passive, an action|is activated
+s22 2.2 gewählt wurde=Vorgangspassiv|passive, an action|was chosen
+s22 3.3 hat geändert=Perfekt|perfect|has changed
+s22 4.0 dokumentiert ist=Zustandspassiv|passive, a state|is documented
+s22 5.2 hat gesenkt=Perfekt|perfect|has reduced
+s25 0.2 Angeschafft wurde=Vorgangspassiv|passive, an action|was bought
+s25 1.0 werden erprobt=Vorgangspassiv|passive, an action|are (being) tested
+s25 1.2 informiert wurden=Vorgangspassiv|passive, an action|were informed
+s25 1.4 Erhoben wurden=Vorgangspassiv|passive, an action|were recorded
+s25 3.2 verwendet wird=Vorgangspassiv|passive, an action|is used
+s25 4.1 eingespart werde=Passiv im Konjunktiv I|passive, reported speech|was being cut
+! s25 4.1 werde=werden|Konjunktiv I|reported speech
+e14 0.0 überprüft hatte=Plusquamperfekt|past perfect|had checked
+e14 0.3 hatte bezeichnet=Plusquamperfekt|past perfect|had described
+e14 0.5 Geprüft wird=Vorgangspassiv|passive, an action|is checked
+e14 2.0 Aufgefallen ist=Perfekt|perfect|was noticed
+e14 3.5 hat gelogen=Perfekt|perfect|has lied
+e14 5.1 Korrigiert wurde=Vorgangspassiv|passive, an action|was corrected
+e14 5.1 hingewiesen hat=Perfekt|perfect|has pointed out
+! e14 4.2 wären=sein|Konjunktiv II|would be, plural
+s20 0.0 habe getauscht=Perfekt im Konjunktiv I|perfect, reported speech|(people) had exchanged
+! s20 0.0 habe=haben|Konjunktiv I|reported speech
+s20 1.0 Belegt ist=Zustandspassiv|passive, a state|is documented
+s20 1.6 Geschrieben wurde=Vorgangspassiv|passive, an action|people wrote; literally: was written
+s20 3.0 wurde betrachtet=Vorgangspassiv|passive, an action|was viewed
+s20 5.2 Verändert hat=Perfekt|perfect|has changed
+s20 5.3 sei beglichen=Zustandspassiv im Konjunktiv I|passive state, reported speech|had been settled
+e08 0.2 wird finanziert=Vorgangspassiv|passive, an action|is financed
+! e08 1.1 investiere=investieren|Konjunktiv I|reported speech
+! e08 1.1 spare=sparen|Konjunktiv I|reported speech
+! e08 1.1 verschiebe=verschieben|Konjunktiv I|reported speech
+! e08 1.3 wachse=wachsen|Konjunktiv I|reported speech
+e08 1.2 saniert wird=Vorgangspassiv|passive, an action|is repaired
+e08 2.1 Gemessen wird=Vorgangspassiv|passive, an action|is measured
+e08 4.2 durchgesetzt hat=Perfekt|perfect|has become established
+! e08 4.5 würde=werden|Konjunktiv II|would
+e08 4.5 würde erhöhen kürzen=würde + Infinitiv|unreal: would do|would raise or cut
+e08 5.4 gestrichen wurde=Vorgangspassiv|passive, an action|was cut
++ s34 0.1 bringen
++ s34 0.1 funktionieren
++ s34 0.2 helfen
++ s34 0.2 reparieren
++ s34 1.2 existieren
++ s34 1.3 folgen
++ s34 2.0 verlassen
++ s34 2.3 machen
++ s34 3.2 halten
++ s34 4.3 unterschreiben
++ s34 5.2 werden
++ s34 5.2 stellen
++ s22 0.1 entstehen
++ s22 0.2 funktionieren
++ s22 0.3 führen
++ s22 1.3 entstehen
++ s22 2.3 beginnen
++ s22 3.0 stehen
++ s22 3.2 halten
++ s22 4.1 überschätzen
++ s22 4.1 gewinnen
++ s25 0.2 kosten
++ s25 1.0 werden
++ s25 5.2 fordern
++ s20 0.1 halten
++ s20 1.1 verzeichnen
++ s20 1.5 belegen
++ s20 4.0 zeigen
++ s20 4.1 abheben
++ s20 4.2 existieren
++ s20 4.3 sollen
++ e08 0.1 stammen
++ e08 1.0 halten
++ e08 1.3 entgegnen
++ e08 2.2 steigen
++ e08 3.1 Steigen
++ e08 3.3 bremsen
++ e08 3.3 verteuern
++ e08 4.1 einzahlen
++ e08 4.1 beziehen
++ e08 5.2 lassen
+# ---- B2, batch 3
+e10 1.0 Wird anerkannt=Vorgangspassiv|passive, an action|is approved
+e10 5.0 wird beschrieben=Vorgangspassiv|passive, an action|is described
+e10 5.3 ist gescheitert=Perfekt|perfect|has failed
+s16 0.1 gedeutet wird=Vorgangspassiv|passive, an action|is interpreted
+s16 0.3 habe gegeben=Perfekt im Konjunktiv I|perfect, reported speech|there had been
+! s16 0.3 habe=haben|Konjunktiv I|reported speech
+s16 1.0 Untersucht wurde=Vorgangspassiv|passive, an action|was investigated
+s16 1.3 hinzugefügt hatte=Plusquamperfekt|past perfect|had added
+s16 1.4 aufbewahrt hatte=Plusquamperfekt|past perfect|had kept
+s16 2.0 hatte durchgeführt=Plusquamperfekt|past perfect|had carried out
+s16 2.0 angekündigt war=Zustandspassiv|passive, a state|had been announced
+s16 2.2 gelesen hatten=Plusquamperfekt|past perfect|had read
+s16 3.1 wird weitergegeben=Vorgangspassiv|passive, an action|is passed on
+s16 4.0 Verstärkt wird=Vorgangspassiv|passive, an action|is intensified
+s16 5.3 gefüllt ist=Zustandspassiv|passive, a state|is filled
+e06 0.2 gelehrt werden=Vorgangspassiv|passive, an action|are taught
+e06 1.2 erwähnt werden=Infinitiv Passiv|passive infinitive|(without) being mentioned
+e06 1.3 platziert werden=Vorgangspassiv|passive, an action|are placed
+e06 4.1 werden festgehalten=Vorgangspassiv|passive, an action|are recorded
+e06 4.3 berichtet wird=Vorgangspassiv|passive, an action|reporting is done
+e06 5.2 wird verglichen=Vorgangspassiv|passive, an action|is compared
+s33 0.1 Verhandelt werden=Vorgangspassiv|passive, an action|are heard
+s33 0.2 veranschlagt sind=Zustandspassiv|passive, a state|are planned
+s33 1.3 wird genutzt=Vorgangspassiv|passive, an action|is used
+s33 1.5 Genannt werden=Vorgangspassiv|passive, an action|are named
+s33 2.1 hat zurückgehalten=Perfekt|perfect|has held back
+s33 3.3 werden geteilt=Vorgangspassiv|passive, an action|are shared
+s33 4.1 eingehalten worden waren=Passiv im Plusquamperfekt|passive, past perfect|had been met
+e04 1.5 bestimmt werden=Vorgangspassiv|passive, an action|are chosen
+e04 2.1 muss gebildet werden=Passiv mit Modalverb|passive with a modal verb|must be formed
+e04 4.0 wird entschieden=Vorgangspassiv|passive, an action|is decided
+e04 4.3 ist festgelegt=Zustandspassiv|passive, a state|is laid down
+e04 4.4 wird geführt=Vorgangspassiv|passive, an action|is led
+e04 5.0 wird gestritten=Vorgangspassiv|passive, an action|people argue
+! e04 5.2 schütze=schützen|Konjunktiv I|reported speech
+e04 5.3 wurde entworfen=Vorgangspassiv|passive, an action|was designed
+e05 0.2 ermittelt wird=Vorgangspassiv|passive, an action|there is an investigation
+e05 1.0 Wird ermittelt=Vorgangspassiv|passive, an action|if there is an investigation
+e05 1.3 zugelassen wird=Vorgangspassiv|passive, an action|is admitted
+e05 2.0 missverstanden wird=Vorgangspassiv|passive, an action|is misunderstood
+e05 2.5 Wurde benutzt=Vorgangspassiv|passive, an action|if (a weapon) was used
+e05 4.2 ausgesetzt werden=Vorgangspassiv|passive, an action|are suspended
+e05 5.3 wird untersucht=Vorgangspassiv|passive, an action|has been studied
+e05 5.4 Anerkannt ist=Zustandspassiv|passive, a state|is accepted
++ e10 2.3 arbeiten
++ e10 3.2 dürfen
++ e10 4.1 vermitteln melden
++ e10 4.2 hängen
++ e10 5.4 fehlen
++ e10 5.5 ausbilden lösen
++ s16 2.3 zeigen
++ s16 3.2 bevorzugen passen
++ s16 3.3 nennen
++ s16 4.0 einschätzen
++ s16 4.3 erreichen
++ e06 0.1 erhalten
++ e06 0.2 werden
++ e06 0.3 gelten
++ e06 1.3 beginnen werden
++ e06 3.0 arbeiten
++ e06 3.1 vermitteln
++ e06 3.2 warnen nennen lassen
++ e06 3.3 schieben
++ e06 4.1 werden
++ e06 4.2 umsetzen
++ e06 5.3 ersetzen
++ s33 0.0 erwarten
++ s33 0.1 werden
++ s33 0.2 stehen
++ s33 1.1 sprechen
++ s33 1.5 werden
++ s33 2.3 einigen
++ s33 3.1 schildern widersprechen
++ s33 3.2 existieren
++ s33 3.3 werden
++ s33 4.3 entscheiden
++ s33 5.1 enden
++ e04 0.0 wählen
++ e04 1.1 veröffentlichen
++ e04 1.2 begleiten
++ e04 1.5 werden
++ e04 2.2 dauern
++ e04 4.1 liegen
++ e04 4.2 wählen
++ e04 5.1 halten
++ e04 5.2 entgegnen
++ e05 0.3 enden
++ e05 2.2 Bleiben
++ e05 2.4 wiegen
++ e05 3.1 bleiben
++ e05 3.2 verteidigen halten
++ e05 4.1 verhängen
++ e05 4.2 werden
++ e05 5.2 arbeiten
++ e05 5.5 erfahren
+! s33 4.1 worden=werden|Partizip II|past participle in the passive
+# ---- B2, batch 4
+s13 0.0 gegeben hatte=Plusquamperfekt|past perfect|had existed
+s13 3.0 Aufgeflogen ist=Perfekt|perfect|was found out
+s13 3.2 hatte gekauft=Plusquamperfekt|past perfect|had bought
+s13 3.3 kontrolliert hatte=Plusquamperfekt|past perfect|had checked
+s13 5.4 habe gefälscht geschlossen=Perfekt im Konjunktiv I|perfect, reported speech|had forged, had closed
+s11 0.0 sind rationiert=Zustandspassiv|passive, a state|are rationed
+s11 3.2 wurde gegessen=Vorgangspassiv|passive, an action|was eaten
+s11 4.1 wird gebraten=Vorgangspassiv|passive, an action|is fried
+s11 5.0 werden verzehrt=Vorgangspassiv|passive, an action|are eaten
+s19 0.1 hat überstanden=Perfekt|perfect|has survived
+s19 0.3 habe vorhergesagt=Perfekt im Konjunktiv I|perfect, reported speech|had predicted
+s19 1.3 habe gemacht=Perfekt im Konjunktiv I|perfect, reported speech|had made
+s19 2.0 hätte ruiniert=Konjunktiv II der Vergangenheit|unreal past|would have ruined
+s19 2.3 Gerettet hat=Perfekt|perfect|saved
+s19 4.2 Verdient wird=Vorgangspassiv|passive, an action|money is made
+s19 5.3 sei gestellt=Zustandspassiv im Konjunktiv I|passive, a state, reported speech|has been asked
+! s19 0.3 habe=haben|Konjunktiv I|reported speech
+! s19 1.3 habe=haben|Konjunktiv I|reported speech
+! s19 3.3 bespreche=besprechen|Konjunktiv I|reported speech
+! s19 3.3 konsumiere=konsumieren|Konjunktiv I|reported speech
+! s13 5.4 habe=haben|Konjunktiv I|reported speech
+s18 3.0 gespeichert werden#1=Vorgangspassiv|passive, an action|are stored
+s18 3.1 sind verknüpft=Zustandspassiv|passive, a state|are linked
+s18 3.2 gehört hat=Perfekt|perfect|has heard
+s18 4.0 hat entwickelt=Perfekt|perfect|has developed
+s18 4.1 wird genutzt=Vorgangspassiv|passive, an action|is used
+s18 4.3 Erklärt wird=Vorgangspassiv|passive, an action|is explained
+s18 5.0 wird eingesetzt=Vorgangspassiv|passive, an action|is used
+s18 5.1 ausgewählt abgestimmt ist#2=Zustandspassiv|passive, a state|is chosen and matched
+s14 0.0 wird benutzt=Vorgangspassiv|passive, an action|is used
+s14 1.0 ist transportiert worden=Passiv im Perfekt|passive, perfect|has been transported
+! s14 1.0 worden=werden|Partizip II|past participle in the passive
+s14 2.0 wird verarbeitet=Vorgangspassiv|passive, an action|is processed
+s14 2.1 wird#1 verbrannt=Vorgangspassiv|passive, an action|is burnt
+s14 3.2 wurde nachgewiesen=Vorgangspassiv|passive, an action|was detected
+s14 3.3 ist geklärt=Zustandspassiv|passive, a state|is settled
+s14 4.2 gemischt werden=Vorgangspassiv|passive, an action|are mixed
+s14 5.3 getroffen wird=Vorgangspassiv|passive, an action|is made
+s14 5.4 Entschieden wird=Vorgangspassiv|passive, an action|the decision is made
+s12 1.3 haben verändert=Perfekt|perfect|have changed
+s12 2.1 werden behandelt=Vorgangspassiv|passive, an action|are treated
+s12 4.0 hat verändert=Perfekt|perfect|has changed
+s12 4.2 Gepflanzt werden=Vorgangspassiv|passive, an action|are planted
+s12 5.1 werden umgebaut=Vorgangspassiv|passive, an action|are converted
++ s11 0.3 liefern
++ s11 2.3 stehen
++ s11 4.2 reichen
++ s11 5.2 streiten
++ s19 4.0 vermuten
++ s19 5.1 steigen
++ s19 5.3 stehen
++ s18 0.1 hören
++ s18 0.3 sprechen
++ s18 1.1 zeigen
++ s18 1.2 reagieren
++ s18 2.1 erkennen finden
++ s18 3.3 sprechen
++ s18 4.2 gehen
++ s14 0.2 trennen
++ s14 0.3 lassen
++ s14 1.4 machen
++ s14 4.3 entstehen
++ s14 5.0 halten
++ s14 5.2 verlangen
++ s12 0.2 sprechen belasten
++ s12 0.3 kühlen
++ s12 1.1 aufheizen
++ s12 1.3 machen
++ s12 3.1 bekommen
++ s12 3.2 schädigen
++ s12 4.1 leiden
++ s12 4.3 warnen bieten
++ s12 5.0 setzen
++ s12 5.1 speichern
++ s12 5.2 dauern wirken
++ s12 0.3 verdunsten
++ s12 1.0 einsetzen
++ s11 0.2 vorantreiben
+s23 0.0 muss lassen=Modalverb + Infinitiv|modal verb|has to leave
+s23 0.1 sind untersagt=Zustandspassiv|passive, a state|have been prohibited
+s23 1.2 abgestimmt ist=Zustandspassiv|passive, a state|is matched
+s23 1.3 hat akzeptiert=Perfekt|perfect|has accepted
+s23 1.5 wird abgeholt nachgeliefert=Vorgangspassiv|passive, an action|is collected and delivered
+s23 1.6 erlebt hat=Perfekt|perfect|has experienced
+s23 2.1 könnten beschädigen=Modalverb + Infinitiv|modal verb|could damage
+s23 2.3 begründet wird=Vorgangspassiv|passive, an action|is justified
+s23 3.0 angepasst haben=Perfekt|perfect|have adapted
+s23 3.2 hat geprägt=Perfekt|perfect|has shaped
+s23 4.2 hat zugenommen=Perfekt|perfect|has increased
+s23 4.3 ersetzen sollten=Modalverb + Infinitiv|modal verb|were supposed to replace
+! s23 2.1 könnten=können|Konjunktiv II|could
++ s23 0.3 fahren
++ s23 1.1 stehen
++ s23 3.1 liefern planen
++ s23 3.3 fahren
++ s23 5.2 verschieben
++ s23 5.3 verändern
+s24 0.2 konnte sitzen=Modalverb + Infinitiv|modal verb|was able to sit
+s24 1.0 Verbreitet hat=Perfekt|perfect|spread
+s24 1.2 gesprochen wurde=Vorgangspassiv|passive, an action|people talked
+s24 2.1 wurden vorgelesen geprüft gestreut=Vorgangspassiv|passive, an action|were read out, checked or spread
+s24 3.1 schließen lassen=lassen + Infinitiv|have somebody do something|to have closed
+s24 3.2 zurückgenommen wurde=Vorgangspassiv|passive, an action|was withdrawn
+s24 4.2 gemeint war=Zustandspassiv|passive, a state|was meant
+s24 5.3 übernommen wurde=Vorgangspassiv|passive, an action|was taken over
+s24 5.5 haben verändert=Perfekt|perfect|have changed
+! s24 0.1 schufen=schaffen|Präteritum|simple past, plural
+s31 0.1 sind gekommen=Perfekt|perfect|have lost their lives
+s31 1.2 wurde diskutiert=Vorgangspassiv|passive, an action|was discussed
+s31 3.1 investiert hat=Perfekt|perfect|has invested
+s31 3.2 spielen dürften=Modalverb + Infinitiv|modal verb|ought not to matter (with keine)
+s31 4.0 wird mitdiskutiert=Vorgangspassiv|passive, an action|is included in the discussion
+s31 4.3 verhandelt werden dürfen=Passiv mit Modalverb|passive with a modal verb|may be negotiated
+s31 5.0 hat reagiert=Perfekt|perfect|has reacted
+s31 5.2 wäre durchzusetzen=sein + zu + Infinitiv|can be done|would be hard to enforce
+s31 5.2 würde verlagern=würde + Infinitiv|unreal: would do|would shift
+s31 5.3 regulieren will=Modalverb + Infinitiv|modal verb|wants to regulate
+s31 5.3 muss verstehen=Modalverb + Infinitiv|modal verb|has to understand
+! s31 3.2 erbrachten=erbringen|Partizip II|past participle, used as an adjective
+! s31 3.2 dürften=dürfen|Konjunktiv II|should, ought to
+! s31 5.2 würde=werden|Konjunktiv II|would
++ s31 0.2 versuchen
++ s31 0.3 stehen
++ s31 2.2 passieren nachlassen
++ s31 2.3 unterschätzen
++ s31 3.0 erklären
++ s31 3.2 beeinflussen
++ s31 3.3 setzen
++ s31 4.3 gelten
++ s31 5.1 begrenzen
++ s31 5.3 suchen
+s26 0.2 Bedroht ist=Zustandspassiv|passive, a state|is threatened
+s26 1.2 kann sein=Modalverb + Infinitiv|modal verb|can be
+s26 1.5 ausgestellt werden=Vorgangspassiv|passive, an action|are issued
+s26 4.1 Aufgenommen werden=Vorgangspassiv|passive, an action|are recorded
+s26 5.3 ist bewahrt=Zustandspassiv|passive, a state|is preserved
+s26 5.3 wird gesprochen=Vorgangspassiv|passive, an action|is spoken
+! s26 0.0 bedroht=bedrohen|Partizip II|past participle, used as an adjective
+! s26 5.4 Erhalten=erhalten|Partizip II|past participle, used as an adjective
++ s26 0.0 gelten
++ s26 0.2 sprechen lernen
++ s26 2.1 kodieren
++ s26 3.0 sterben ablehnen
++ s26 3.1 erscheinen
++ s26 3.2 sprechen
++ s26 4.2 mitbestimmen
+s32 0.1 gestanden hatten=Plusquamperfekt|past perfect|had stood
+s32 0.3 waren zurückgegangen=Plusquamperfekt|past perfect|had declined
+s32 1.1 war geschlagen worden=Passiv im Plusquamperfekt|passive, past perfect|had been cut down
+s32 1.1 nachgepflanzt wurde=Vorgangspassiv|passive, an action|was replanted
+s32 1.2 hatten abgefressen=Plusquamperfekt|past perfect|had eaten bare
+s32 1.4 Beteiligt waren=Zustandspassiv|passive, a state|were involved
+s32 1.5 hätte zuordnen können=Konjunktiv II der Vergangenheit|unreal past|could have linked to
+s32 3.3 verteidigen muss=Modalverb + Infinitiv|modal verb|has to defend
+s32 4.0 Finanziert wurde=Vorgangspassiv|passive, an action|was financed
+s32 4.2 erhoben hatte=Plusquamperfekt|past perfect|had collected
+s32 5.2 genutzt wird=Vorgangspassiv|passive, an action|is used
+s32 5.3 sei gewesen=Perfekt im Konjunktiv I|perfect, reported speech|had been
+! s32 1.1 worden=werden|Partizip II|past participle in the passive
+! s32 2.2 überlebe=überleben|Konjunktiv I|reported speech
+! s32 3.1 nähmen=nehmen|Konjunktiv II|used here for reported speech
++ s32 3.3 gehören
++ s32 5.0 wachsen
++ s32 5.1 sprechen
++ s32 5.2 liegen
+s28 0.2 kann besitzen vertreten werden=Modalverb + Infinitiv|modal verb|can own … and be represented
+s28 1.1 müssten klagen können=Modalverb + Infinitiv|modal verb|should be able to sue
+s28 1.2 wurde erwähnt=Vorgangspassiv|passive, an action|was mentioned
+s28 2.0 Vorausgegangen war=Plusquamperfekt|past perfect|had come before
+s28 3.1 muss nachweisen=Modalverb + Infinitiv|modal verb|has to prove
+s28 3.3 verschoben habe=Perfekt im Konjunktiv I|perfect, reported speech|has shifted
+s28 4.1 anfassen kann=Modalverb + Infinitiv|modal verb|can touch
+s28 5.1 wird diskutiert=Vorgangspassiv|passive, an action|is being discussed
+! s28 1.1 müssten=müssen|Konjunktiv II|ought to, used here for reported speech
+! s28 1.5 kenne=kennen|Konjunktiv I|reported speech
+! s28 1.6 rechne=rechnen|Konjunktiv I|reported speech
+! s28 3.3 habe=haben|Konjunktiv I|reported speech
++ s28 0.3 sprechen
++ s28 3.2 halten verweisen
++ s28 3.3 entgegnen
++ s28 4.2 handeln sprechen
++ s28 5.2 verbessern
++ s28 5.3 stellen
+s15 0.1 ausgeliehen worden sind=Passiv im Perfekt|passive, perfect|have been borrowed
+s15 0.2 berührt hätte=Konjunktiv II der Vergangenheit|unreal past|having touched
+s15 1.1 sollte markieren=Modalverb + Infinitiv|modal verb|was supposed to mark
+s15 1.5 habe bewertet=Perfekt im Konjunktiv I|perfect, reported speech|had assessed
+s15 1.6 wurde hinterfragt=Vorgangspassiv|passive, an action|was questioned
+s15 2.0 müssten aussortiert verkauft werden=Passiv mit Modalverb|passive with a modal verb|ought to be removed and sold
+s15 2.1 sei gebraucht worden=Passiv im Konjunktiv I|passive, reported speech|had been needed
+s15 3.1 versucht hatte=Plusquamperfekt|past perfect|had tried
+s15 5.1 hätte gemocht=Konjunktiv II der Vergangenheit|unreal past|would have liked
+s15 5.3 sei verloren=Zustandspassiv im Konjunktiv I|passive state, reported speech|was lost
+s29 0.1 wollte verkaufen=Modalverb + Infinitiv|modal verb|wanted to sell
+s29 0.2 war weggezogen=Plusquamperfekt|past perfect|had moved away
+s29 0.2 hatte gepflegt=Plusquamperfekt|past perfect|had cared for
+s29 1.3 geleistet hat=Perfekt|perfect|has provided
+s29 1.4 Erstellt hatte=Plusquamperfekt|past perfect|had drawn up
+s29 1.5 war eingebunden=Zustandspassiv|passive, a state|was involved
+s29 1.6 hatte gegeben=Plusquamperfekt|past perfect|had been
+s29 2.1 habe abgenabelt=Perfekt im Konjunktiv I|perfect, reported speech|had become independent
+s29 2.2 gewesen sei=Perfekt im Konjunktiv I|perfect, reported speech|had been
+s29 3.1 kann leisten=Modalverb + Infinitiv|modal verb|can afford
+s29 3.2 streiten musste=Modalverb + Infinitiv|modal verb|had to argue
+s29 3.3 aufbringen konnte=Modalverb + Infinitiv|modal verb|was able to raise
+s29 5.0 wurde unterschrieben=Vorgangspassiv|passive, an action|was signed
+s29 5.0 gefeiert hat=Perfekt|perfect|celebrated
+s29 5.1 habe begriffen=Perfekt im Konjunktiv I|perfect, reported speech|had understood
+s29 5.1 gewesen sei=Perfekt im Konjunktiv I|perfect, reported speech|had been
+s29 5.2 lesen konnte=Modalverb + Infinitiv|modal verb|was able to read
+s39 0.1 Eingeladen waren=Zustandspassiv|passive, a state|were invited
+s39 0.3 hatte verteilt vorbereitet=Plusquamperfekt|past perfect|had handed out, had prepared
+s39 1.0 war überrascht=Zustandspassiv|passive, a state|was surprised
+s39 1.4 Eingeladen wurde=Vorgangspassiv|passive, an action|people were invited
+s39 3.2 verändert hatten=Plusquamperfekt|past perfect|had changed
+s39 5.3 Finanziert werden=Vorgangspassiv|passive, an action|are financed
+s35 0.1 war datiert=Zustandspassiv|passive, a state|was dated
+s35 0.2 abgeschickt worden war=Passiv im Plusquamperfekt|passive, past perfect|had been sent off
+s35 0.3 war geschlossen worden=Passiv im Plusquamperfekt|passive, past perfect|had been closed
+s35 1.0 war geblieben=Plusquamperfekt|past perfect|had remained
+s35 1.3 verschlossen war=Zustandspassiv|passive, a state|was sealed
+s35 1.6 geöffnet war=Zustandspassiv|passive, a state|was opened
+s35 2.0 war gerichtet=Zustandspassiv|passive, a state|was addressed
+s35 2.2 zurückgeben wollte=Modalverb + Infinitiv|modal verb|wanted to give back
+s35 3.2 bestehen würde=würde + Infinitiv|would do|would last
+s35 3.2 konnte wissen=Modalverb + Infinitiv|modal verb|could know
+s35 3.3 hat behalten=Perfekt|perfect|kept
+s35 4.1 gewusst hatte=Plusquamperfekt|past perfect|had known
+s35 4.3 geschrieben wird=Vorgangspassiv|passive, an action|is written
+s35 4.3 gelesen werden=Infinitiv Passiv|passive infinitive|to be read
+s35 5.0 hat versucht=Perfekt|perfect|has tried
+s35 5.1 ist gestorben=Perfekt|perfect|died
+s35 5.2 hat geschickt=Perfekt|perfect|has sent
+s35 5.3 hat erwähnt=Perfekt|perfect|mentioned
+s36 0.0 kann überspringen=Modalverb + Infinitiv|modal verb|can skip
+s36 0.1 wird geleitet=Vorgangspassiv|passive, an action|is sent
+s36 1.4 Getestet wird=Vorgangspassiv|passive, an action|is tested
+s36 1.4 benennen sollen=Modalverb + Infinitiv|modal verb|are supposed to name
+s36 2.0 wurde benannt=Vorgangspassiv|passive, an action|was named
+s36 2.3 lassen hervorrufen=sich lassen + Infinitiv|can be done|can be triggered
+s36 3.1 lassen entwickeln=lassen + Infinitiv|have somebody do something|have … developed
+s36 3.2 verknüpft ist=Zustandspassiv|passive, a state|is linked
+s36 3.3 wird beurteilt=Vorgangspassiv|passive, an action|is judged
+s36 4.3 geschärft wird=Vorgangspassiv|passive, an action|is sharpened
+s36 5.1 sein kann=Modalverb + Infinitiv|modal verb|can be
+s36 5.2 Trainieren lässt=sich lassen + Infinitiv|can be done|can be trained
+s36 5.3 erwartet hätte=Konjunktiv II der Vergangenheit|unreal past|would have expected
+s36 5.4 Trainiert wird=Vorgangspassiv|passive, an action|is trained
+s38 1.6 ist untersucht=Zustandspassiv|passive, a state|has been studied
+s38 3.3 verhandelt wird=Vorgangspassiv|passive, an action|is negotiated
+s38 4.0 Erschwert wird=Vorgangspassiv|passive, an action|is made harder
+s38 5.1 lässt halten=sich lassen + Infinitiv|can be done|can be kept
+s38 5.1 lassen#1 senken=sich lassen + Infinitiv|can be done|can be lowered
+s38 5.1 lassen#2 schließen=sich lassen + Infinitiv|can be done|can be closed
+s38 5.2 überprüft gebunden werden=Vorgangspassiv|passive, an action|are checked and tied
+s38 5.4 Beantwortet wird=Vorgangspassiv|passive, an action|is answered
+e09 0.2 waren getötet worden=Passiv im Plusquamperfekt|passive, past perfect|had been killed
+e09 0.3 wurde geschwiegen=Vorgangspassiv|passive, an action|people stayed silent
+e09 2.1 vernichtet hatte=Plusquamperfekt|past perfect|had destroyed
+e09 2.2 gewesen war=Plusquamperfekt|past perfect|had been
+e09 2.3 lässt ertragen=sich lassen + Infinitiv|can be done|can be borne
+e09 3.2 ersetzen können=Modalverb + Infinitiv|modal verb|can replace
+e09 3.3 ist niedergelegt=Zustandspassiv|passive, a state|is laid down
+e09 4.1 war vereint=Zustandspassiv|passive, a state|was united
+s40 1.0 wird überschätzt=Vorgangspassiv|passive, an action|is overestimated
+s40 1.4 Gemessen wird=Vorgangspassiv|passive, an action|is measured
+s40 2.2 senken wollen=Modalverb + Infinitiv|modal verb|want to lower
+s40 4.0 Unterschieden werden muss=Passiv mit Modalverb|passive with a modal verb|a distinction must be made
+s40 4.1 verfolgt wird=Vorgangspassiv|passive, an action|is persecuted
+s40 5.2 finanziert hat=Perfekt|perfect|has financed
+e11 0.1 gegeben hat=Perfekt|perfect|have existed
+e11 1.1 lässt fassen=sich lassen + Infinitiv|can be done|can be put
+e11 4.0 wurde diskutiert=Vorgangspassiv|passive, an action|was discussed
+e11 4.3 lassen entscheiden=sich lassen + Infinitiv|can be done|can be decided
+e11 4.4 kann vermitteln=Modalverb + Infinitiv|modal verb|can convey
+e11 4.5 widersprechen würden=würde + Infinitiv|would do|would contradict
+e11 4.6 lässt messen steuern=sich lassen + Infinitiv|can be done|can be measured, can be controlled
+! s15 0.1 worden=werden|Partizip II|past participle in the passive
+! s15 2.1 worden=werden|Partizip II|past participle in the passive
+! s15 1.5 habe=haben|Konjunktiv I|reported speech
+! s15 2.0 müssten=müssen|Konjunktiv II|ought to
+! s29 2.1 habe=haben|Konjunktiv I|reported speech
+! s29 5.1 habe=haben|Konjunktiv I|reported speech
+! s39 5.0 ersetze=ersetzen|Konjunktiv I|reported speech
+! s39 5.1 wirke=wirken|Konjunktiv I|reported speech
+! s35 0.2 worden=werden|Partizip II|past participle in the passive
+! s35 0.3 worden=werden|Partizip II|past participle in the passive
+! s35 2.2 stehe=stehen|Konjunktiv I|reported speech
+! s35 3.0 schreib=schreiben|Imperativ|request, du
+! s35 3.2 würde=werden|Konjunktiv II|would
+! s35 3.3 behalten=behalten|Partizip II|past participle
+! e09 0.2 worden=werden|Partizip II|past participle in the passive
+! e09 5.1 entscheide=entscheiden|Konjunktiv I|reported speech
+! s40 0.0 wanderten=auswandern|Konjunktiv II|used here for reported speech
+! e11 4.2 ersetze=ersetzen|Konjunktiv I|reported speech
+! e11 4.5 würden=werden|Konjunktiv II|would
++ s15 0.1 stehen
++ s15 0.2 warten
++ s15 3.2 stehen
++ s15 3.3 stammen
++ s15 4.3 ergeben
++ s15 5.2 fragen
++ s29 5.3 telefonieren
++ s39 1.1 vermeiden
++ s39 5.2 existieren
++ s39 5.3 haben
++ s36 0.2 führen
++ s36 0.3 wirken
++ s36 1.1 existieren
++ s36 1.2 benennen
++ s36 2.1 sprechen
++ s36 4.0 behandeln
++ s36 4.1 existieren nennen
++ s36 4.2 benennen
++ s38 0.3 speichern
++ s38 1.1 untersagen
++ s38 1.2 betreffen auffallen
++ s38 1.5 signalisieren
++ s38 2.0 gehen
++ s38 2.2 richten
++ s38 2.3 entscheiden gelten
++ s38 4.3 wirken
++ s38 5.0 existieren
++ e09 4.2 unterscheiden
++ s40 1.1 leben
++ s40 1.2 verschieben
++ s40 1.5 fallen
++ s40 2.0 nennen
++ s40 2.2 unterschätzen
++ s40 2.3 wirken
++ s40 3.1 leben sinken
++ s40 3.2 entstehen
++ s40 4.2 entscheiden
++ s40 4.3 vermischen unterscheiden
++ s40 5.1 übersteigen
++ s40 5.2 fehlen
++ e11 0.1 weinen wissen
++ e11 0.2 übernehmen
++ e11 1.0 einschätzen
++ e11 1.3 greifen interessieren
++ e11 3.0 herankommen
+w01 0.0 hatte gearbeitet=Plusquamperfekt|past perfect|had worked
+w01 0.1 versteckt hätte=Konjunktiv II der Vergangenheit|unreal past|would have hidden
+w01 0.2 hatte geraten=Plusquamperfekt|past perfect|had advised
+w01 0.3 würde bemerken=würde + Infinitiv|would + verb|would notice
+w01 1.2 haben entschieden=Perfekt|perfect|have decided
+w01 2.1 getan hatte=Plusquamperfekt|past perfect|had done
+w01 2.2 hatte gepflegt gestellt verhandelt=Plusquamperfekt|past perfect|had cared for, submitted and negotiated
+w01 2.3 hatte geführt=Plusquamperfekt|past perfect|had kept
+w01 4.2 geübt hatte=Plusquamperfekt|past perfect|had practised
+w01 4.3 wollte wissen=Modalverb + Infinitiv|modal verb|wanted to know
+! w01 4.3 zutraue=zutrauen|Konjunktiv I|reported speech
+w01 5.1 entschieden habe=Perfekt im Konjunktiv I|perfect, reported speech|had decided
+w01 5.2 hätten gelegen=Konjunktiv II der Vergangenheit|here: reported speech|had been lying
+w01 5.3 habe gewusst=Perfekt im Konjunktiv I|perfect, reported speech|had known
+w02 0.0 öffnen ließ=sich lassen + Infinitiv|could be done|could be opened
+w02 0.1 sollte bekommen=Modalverb + Infinitiv|modal verb|was supposed to get
+w02 1.2 müssen angemeldet werden=Passiv mit Modalverb|passive with modal verb|have to be registered
+w02 1.4 wird erfasst=Vorgangspassiv|passive, an action|is recorded
+w02 1.5 gelesen verstanden habe=Perfekt im Konjunktiv I|perfect, reported speech|had read and understood
+w02 2.1 reparieren kann=Modalverb + Infinitiv|modal verb|can repair
+! w02 2.2 Fragen=fragen|Imperativ|command, to Sie
+w02 2.3 werde angeboten vorausgesetzt=Passiv im Konjunktiv I|passive, reported speech|was offered, not taken for granted
+w02 3.4 gegangen war=Plusquamperfekt|past perfect|had retired
+w02 3.5 hatte gestanden=Plusquamperfekt|past perfect|had been written
+w02 4.0 hätte zurückgestellt=Konjunktiv II der Vergangenheit|unreal past|would have put back
+w02 4.1 gewesen sei=Perfekt im Konjunktiv I|perfect, reported speech|had been
+w02 4.3 habe erkannt=Perfekt im Konjunktiv I|perfect, reported speech|had recognised
+w03 1.2 müsste sprechen=Modalverb + Infinitiv|modal verb|ought to speak
+w03 1.2 hatte gesagt=Plusquamperfekt|past perfect|had said
+w03 1.3 sollte klären=Modalverb + Infinitiv|modal verb|should sort out
+w03 1.3 hatte ergänzt=Plusquamperfekt|past perfect|had added
+w03 1.4 hatte gefragt=Plusquamperfekt|past perfect|had asked
+! w03 2.1 störe=stören|Konjunktiv I|reported speech
+! w03 3.1 ergänzen=ergänzen|Imperativ|command, to Sie
+w03 3.3 wollte wissen=Modalverb + Infinitiv|modal verb|wanted to know
+w03 3.4 habe aufgeschrieben=Perfekt im Konjunktiv I|perfect, reported speech|had written down
+w03 3.4 beschlossen worden sei=Passiv im Konjunktiv I|passive, reported speech|had been decided
+w03 5.3 sei verschwunden=Perfekt im Konjunktiv I|perfect, reported speech|had disappeared
+w04 1.4 waren verstehen=sein + zu + Infinitiv|could be done|could be made out
+w04 1.5 hatte vergessen=Plusquamperfekt|past perfect|had forgotten
+w04 2.0 wird melden=Futur|future|will get in touch
+w04 3.3 wollte machen=Modalverb + Infinitiv|modal verb|wanted to cause
+w04 4.3 könne vergessen=Modalverb + Infinitiv|modal verb, reported speech|could forget
+w04 5.0 wurde geändert=Vorgangspassiv|passive, an action|was changed
+w04 5.3 hat angerufen=Perfekt|perfect|has called
++ w03 5.1 hören
+! w01 0.3 würde=werden|Konjunktiv II|would
+! w01 5.2 hätten=haben|Konjunktiv II|reported speech
+! w03 1.2 müsste=müssen|Konjunktiv II|ought to
+! w03 3.4 worden=werden|Partizip II|past participle in the passive
+w05 0.1 Bestellt hatte=Plusquamperfekt|past perfect|had ordered
+w05 0.1 geliefert worden waren=Vorgangspassiv, Plusquamperfekt|passive, past perfect|had been delivered
+w05 0.2 sollte aufmachen=Modalverb + Infinitiv|modal verb|was supposed to open
+w05 0.3 anfangen solle=Modalverb + Infinitiv|modal verb, reported speech|should start
+w05 2.3 habe#1 bezahlt=Perfekt|perfect|have paid
+w05 2.3 bekommen habe#2=Perfekt|perfect|have received
+w05 2.4 können liefern=Modalverb + Infinitiv|modal verb|can deliver
+w05 4.1 seien vertauscht worden=Vorgangspassiv, Perfekt|passive, reported speech|had been mixed up
+w06 0.2 hatte abgenommen=Plusquamperfekt|past perfect|had taken off
+w06 1.2 muss melden=Modalverb + Infinitiv|modal verb|must report
+w06 1.3 beigebracht hat=Perfekt|perfect|has taught
+w06 3.0 ließ unterbrechen=lassen + Infinitiv|to have something done|had (work) interrupted
+w06 3.3 sei passiert=Perfekt|perfect, reported speech|had happened
+w06 3.4 könne lernen=Modalverb + Infinitiv|modal verb, reported speech|could learn
+w06 4.1 hast#1 gesehen=Perfekt|perfect|have seen
+w06 4.1 hast#2 gesagt=Perfekt|perfect|have said
+w06 4.2 habe getraut=Perfekt|perfect, reported speech|had dared
+w06 4.4 habe beigebracht=Perfekt|perfect|have taught
+w07 0.3 hatte erfahren=Plusquamperfekt|past perfect|had learned
+w07 1.1 sollten arbeiten=Modalverb + Infinitiv|modal verb|were to work
+w07 1.4 war gewesen=Plusquamperfekt|past perfect|had been
+w07 1.5 hätte haben können=Modalverb im Konjunktiv II der Vergangenheit|possible in the past, but not done|could have had
+w07 2.0 wollte abschaffen=Modalverb + Infinitiv|modal verb|wanted to abolish
+w07 2.3 hatte geschrieben=Plusquamperfekt|past perfect|had written
+w07 2.4 habe kennengelernt=Perfekt|perfect, reported speech|had got to know
+w07 2.4 fragen könne=Modalverb + Infinitiv|modal verb, reported speech|could ask
+w07 3.1 sind verboten=Zustandspassiv|passive, a state|are forbidden
+w07 3.4 fahren muss=Modalverb + Infinitiv|modal verb|has to travel
+w07 4.2 hatte gefragt=Plusquamperfekt|past perfect|had asked
+w07 5.0 ist geworden=Perfekt|perfect|has become
+w08 0.0 war gefahren=Plusquamperfekt|past perfect|had driven
+w08 1.2 gefallen habe=Perfekt|perfect, reported speech|had liked
+w08 1.3 musste überlegen=Modalverb + Infinitiv|modal verb|had to think
+w08 1.4 habe repariert=Perfekt|perfect, reported speech|had repaired
+! w05 0.3 solle=sollen|Konjunktiv I|reported speech
+! w05 2.1 sei=sein|Konjunktiv I|reported speech
+! w05 4.1 worden=werden|Partizip II|past participle in the passive
+! w05 0.1 worden=werden|Partizip II|past participle in the passive
+! w05 4.1 seien=sein|Konjunktiv I|reported speech
+! w05 4.2 wundere=wundern|Konjunktiv I|reported speech
+! w05 5.3 sei=sein|Konjunktiv I|reported speech
+! w06 3.3 sei=sein|Konjunktiv I|reported speech
+! w06 3.4 könne=können|Konjunktiv I|reported speech
+! w06 4.2 habe=haben|Konjunktiv I|reported speech
+! w07 1.5 hätte=haben|Konjunktiv II|would have
+! w07 2.4 habe=haben|Konjunktiv I|reported speech
+! w07 2.4 könne=können|Konjunktiv I|reported speech
+! w07 4.2 mache=machen|Konjunktiv I|reported speech
+! w07 5.3 rufe=anrufen|Konjunktiv I|reported speech
+! w08 0.1 mitmache=mitmachen|Konjunktiv I|reported speech
+! w08 1.2 habe=haben|Konjunktiv I|reported speech
+! w08 1.4 habe=haben|Konjunktiv I|reported speech
+! w08 5.1 sei=sein|Konjunktiv I|reported speech
+! w06 4.1 hast=haben|Präsens|present, du
+s44 0.0 lasse übertragen=sich lassen + Infinitiv|can be done, reported speech|can be transferred
+s44 1.2 gelassen hat=Perfekt|perfect|left open
+s44 1.3 enthalten ist=Zustandspassiv|passive, a state|is contained
+s44 2.1 lässt erzeugen=sich lassen + Infinitiv|can be done|can be produced
+s44 2.2 wird hergestellt=Vorgangspassiv|passive, an action|is created
+s44 2.3 ausgemacht hat=Perfekt|perfect|made the text what it was
+s44 3.0 haben erzielt=Perfekt|perfect|have made (progress)
+s44 4.0 hat umgeschichtet=Perfekt|perfect|has shifted
+s44 4.1 sind gefallen=Perfekt|perfect|have fallen
+s44 4.2 Verlangt wird=Vorgangspassiv|passive, an action|is demanded
+s44 5.2 ausgeschlossen hat=Perfekt|perfect|has ruled out
+s44 5.4 Verlangt wird=Vorgangspassiv|passive, an action|is demanded
++ s44 0.2 erfassen verschieben
++ s44 2.2 sprechen
++ s44 3.2 liefern
++ s44 5.0 verschieben
+s42 0.3 sein wird=Futur|future|will be
+s42 0.3 formuliert werden=Vorgangspassiv|passive, an action|are being worded
+s42 1.0 hat vervielfacht=Perfekt|perfect|has multiplied
+s42 1.3 gespeichert wird=Vorgangspassiv|passive, an action|is stored
+s42 3.0 hat behoben verändert=Perfekt|perfect|has solved, has changed
+s42 3.2 interpretieren kann=Modalverb + Infinitiv|modal verb|can interpret
+s42 3.2 ist vernichtet=Zustandspassiv|passive, a state|is destroyed
+s42 4.1 sollen sichern=Modalverb + Infinitiv|modal verb|are meant to safeguard
+s42 5.1 Verlangt wird=Vorgangspassiv|passive, an action|is demanded
++ s42 0.0 gelten
++ s42 0.2 entscheiden unterliegen
++ s42 4.1 dauern
++ s42 4.2 schützen
+s43 0.2 gesucht wurde=Vorgangspassiv|passive, an action|was being looked for
+s43 1.1 wurde entlehnt=Vorgangspassiv|passive, an action|was borrowed
+s43 1.6 Verkürzt wird=Vorgangspassiv|passive, an action|is reduced
+s43 2.1 dokumentiert verworfen wurden=Vorgangspassiv|passive, an action|were documented and dismissed
+s43 2.2 formulieren ließ=sich lassen + Infinitiv|can be done|could be put as a question
+s43 3.1 beschreiben lassen=lassen + Infinitiv|to have something done|have the results described
+s43 3.2 finden wird=Futur|future|will find
+s43 4.1 sei beabsichtigt gewesen=Zustandspassiv|passive, as if|as if it had been intended
++ s43 2.3 nennen
++ s43 3.1 bevorzugen
++ s43 3.3 reagieren ausschreiben
++ s43 4.1 erzählen
++ s43 4.3 verschwinden
+! s43 0.0 vollziehe=vollziehen|Konjunktiv I|reported speech
+s45 0.0 haben gezeigt=Perfekt|perfect|have shown
+s45 1.1 Verglichen wurden=Vorgangspassiv|passive, an action|were compared
+s45 1.2 angemerkt wird=Vorgangspassiv|passive, an action|is noted
+s45 1.2 gezogen sind=Zustandspassiv|passive, a state|are drawn
+s45 1.4 Erhoben werden=Vorgangspassiv|passive, an action|are collected
+s45 2.1 erwähnt wird=Vorgangspassiv|passive, an action|is mentioned
+s45 4.0 werden verwendet=Vorgangspassiv|passive, an action|are used
+s45 4.3 erlebt wird=Vorgangspassiv|passive, an action|is experienced
+s45 5.1 kann zulassen=Modalverb + Infinitiv|modal verb|can allow
+s45 5.2 lässt abschätzen=sich lassen + Infinitiv|can be done|can be estimated
++ s45 0.0 wachsen
++ s45 0.1 steigen
++ s45 1.0 stammen
++ s45 1.3 verändern
++ s45 1.5 fehlen
++ s45 2.3 entstammen
++ s45 3.2 übersehen entstehen
++ s45 4.2 sagen
++ s45 5.3 ausschließen
+! s45 2.0 begünstige=begünstigen|Konjunktiv I|reported speech
+s41 0.1 wird gedacht=Vorgangspassiv|passive, an action|is thought through
+s41 0.3 wird verschenkt eingetauscht=Vorgangspassiv|passive, an action|is given away, is exchanged
+s41 1.0 wird angeführt=Vorgangspassiv|passive, an action|is cited
+s41 1.1 hätten ausgelöst=Perfekt|perfect, reported speech|are said to have caused
+s41 2.0 gekoppelt sind=Zustandspassiv|passive, a state|are tied
+s41 3.1 lässt belegen=sich lassen + Infinitiv|can be done|can be shown
+s41 3.2 verteilt sind=Zustandspassiv|passive, a state|are distributed
+s41 5.0 wird verhandelt=Vorgangspassiv|passive, an action|is negotiated
+s41 5.2 bewirkt haben=Perfekt|perfect|have achieved
++ s41 2.0 optimieren
++ s41 3.1 entwickeln
++ s41 3.2 verlangen
++ s41 4.3 existieren gelten
++ s41 5.1 stehen
++ s41 5.2 genügen
++ s41 5.3 verbringen
+! s41 1.1 hätten=haben|Konjunktiv II|reported speech
+! s41 3.0 unterstelle=unterstellen|Konjunktiv I|reported speech
+c12 0.1 beschrieben wird=Vorgangspassiv|passive, an action|is described
+c12 0.2 werden gelesen=Vorgangspassiv|passive, an action|are read
+c12 0.3 ist entschieden=Zustandspassiv|passive, a state|is decided
+c12 2.0 wird angeführt=Vorgangspassiv|passive, an action|is put forward
+c12 2.1 behalten haben=Perfekt|perfect|have remembered
+c12 2.4 Belegt wurde=Vorgangspassiv|passive, an action|was shown
+c12 2.5 wurde vertauscht=Vorgangspassiv|passive, an action|was swapped round
+c12 3.1 gekommen ist=Perfekt|perfect|has got to
+c12 3.2 vermuten würde=Konjunktiv II mit würde|would + verb|would suspect
+c12 5.2 verstanden haben=Infinitiv Perfekt|perfect infinitive with „zu“|to have understood
+e01 0.1 ist umgeben=Zustandspassiv|passive, a state|is surrounded
+e01 0.2 aufgebaut sind=Zustandspassiv|passive, a state|are built up
+e01 1.1 verknüpft werden=Vorgangspassiv|passive, an action|are linked
+e01 1.3 kann zerstören=Modalverb + Infinitiv|modal verb|can destroy
+e01 2.1 verbraucht werden=Vorgangspassiv|passive, an action|to be used up
+e01 2.5 kann machen=Modalverb + Infinitiv|modal verb|can make
+e01 3.3 kann vorstellen=Modalverb + Infinitiv|modal verb|can imagine
+e01 4.3 bezeichnen soll=Modalverb + Infinitiv|modal verb|should describe
+e01 5.0 herstellen kann=Modalverb + Infinitiv|modal verb|can produce
+e01 5.1 müssen aufgenommen verteilt werden=Passiv mit Modalverb|passive with a modal verb|must be taken in and distributed
+e12 2.5 wird diskutiert=Vorgangspassiv|passive, an action|is discussed
+e12 3.1 sind gleichgestellt=Zustandspassiv|passive, a state|are on an equal footing
+e12 3.2 verhandeln könnte=Modalverb + Infinitiv|modal verb|could negotiate
+e12 5.1 können glauben=Modalverb + Infinitiv|modal verb|can believe
+e12 5.5 Gemeint ist=Zustandspassiv|passive, a state|is meant
+c11 0.0 wird versucht=Vorgangspassiv|passive, an action|attempts are made
+c11 0.3 gemessen werden soll=Passiv mit Modalverb|passive with a modal verb|should be measured
+c11 1.3 gefragt wurde=Vorgangspassiv|passive, an action|was asked
+c11 1.4 Erhoben werden=Vorgangspassiv|passive, an action|are collected
+c11 2.2 gedeutet werden=Vorgangspassiv|passive, an action|are interpreted
+c11 2.3 hat vollzogen=Perfekt|perfect|has carried out
+c11 3.1 können aufweisen=Modalverb + Infinitiv|modal verb|can show
+c11 4.0 haben aufgenommen=Perfekt|perfect|have included
+c11 4.3 gemessen wird=Vorgangspassiv|passive, an action|is measured
+c11 4.3 lässt verteidigen=sich lassen + Infinitiv|can be done|can be defended
+c11 5.1 abfragen lässt=sich lassen + Infinitiv|can be done|can be asked for
+e02 0.2 kann berechnen=Modalverb + Infinitiv|modal verb|can calculate
+e02 0.2 gemessen haben=Infinitiv Perfekt|perfect infinitive with „zu“|having measured
+e02 0.5 kann prüfen=Modalverb + Infinitiv|modal verb|can check
+e02 3.1 lässt beschreiben=sich lassen + Infinitiv|can be done|can be described
+e02 4.3 abgegeben wird=Vorgangspassiv|passive, an action|is given off
+e02 5.1 lassen erfassen=sich lassen + Infinitiv|can be done|can be captured
+s47 0.0 werden eröffnet=Vorgangspassiv|passive, an action|are opened
+s47 0.0 wird verwaltet=Vorgangspassiv|passive, an action|is administered
+s47 1.0 Beziffern lässt=sich lassen + Infinitiv|can be done|a figure can be put on it
+s47 1.1 wird angegeben=Vorgangspassiv|passive, an action|is stated
+s47 1.2 erhoben werden=Vorgangspassiv|passive, an action|are collected
+s47 1.4 Erschwert wird=Vorgangspassiv|passive, an action|is made more difficult
+s47 1.7 Gefordert wird=Vorgangspassiv|passive, an action|is demanded
+s47 2.0 ist beschrieben=Zustandspassiv|passive, a state|has been described
+s47 3.0 Verschärft wird=Vorgangspassiv|passive, an action|is made worse
+s47 3.0 erfasst ist=Zustandspassiv|passive, a state|is recorded
+s47 4.1 werden#1 ausgebildet=Vorgangspassiv|passive, an action|are trained
+s47 4.2 bewilligt sind=Zustandspassiv|passive, a state|are approved
+s47 5.1 werden gebunden=Vorgangspassiv|passive, an action|are tied up
+s47 5.1 entzogen sind=Zustandspassiv|passive, a state|are out of reach
+s47 5.4 ausgeblieben ist=Perfekt|perfect|has failed to happen
+s48 0.0 werden eingeführt=Vorgangspassiv|passive, an action|are introduced
+s48 1.1 verteilt waren=Zustandspassiv|passive, a state|were distributed
+s48 1.2 erfüllt sei=Zustandspassiv im Konjunktiv I|passive state, reported speech|was met
+s48 1.4 Veröffentlicht wurde=Vorgangspassiv|passive, an action|was published
+s48 1.5 zitiert wird=Vorgangspassiv|passive, an action|is quoted
+s48 1.6 zurücknehmen musste=Modalverb + Infinitiv|modal verb|had to take back
+s48 2.1 kann verlangen=Modalverb + Infinitiv|modal verb|can demand
+s48 3.0 wird getroffen=Vorgangspassiv|passive, an action|is made
+s48 4.1 muss erfahren können=Modalverb + Infinitiv|modal verb|must be able to find out
+s48 5.1 könnte angeben=Modalverb + Infinitiv|modal verb|could state
+s48 5.3 sollte benennen=Modalverb + Infinitiv|modal verb|should name
+s49 0.2 wurden behandelt=Vorgangspassiv|passive, an action|were treated
+s49 0.3 habe gekannt=Perfekt im Konjunktiv I|perfect, reported speech|had known
+s49 1.0 Belegt wird=Vorgangspassiv|passive, an action|is supported
+s49 1.2 geschlossen werden darf=Passiv mit Modalverb|passive with a modal verb|may be concluded
+s49 1.2 ist bestritten=Zustandspassiv|passive, a state|is disputed
+s49 1.4 Überliefert sind=Zustandspassiv|passive, a state|have been handed down
+s49 1.6 anerkannt wurde=Vorgangspassiv|passive, an action|was recognised
+s49 2.0 Ausgelöst wurde=Vorgangspassiv|passive, an action|was triggered
+s49 3.2 werden angesprochen=Vorgangspassiv|passive, an action|are addressed
+s49 4.3 wurde geschützt anerkannt=Vorgangspassiv|passive, an action|was protected and recognised
+s50 0.0 wird belegt=Vorgangspassiv|passive, an action|is proved
+s50 0.3 Gemeint ist=Zustandspassiv|passive, a state|is meant
+s50 1.1 Verwendet wurde=Vorgangspassiv|passive, an action|was used
+s50 1.2 hinterfragt wird=Vorgangspassiv|passive, an action|is questioned
+s50 1.3 überprüft wurde=Vorgangspassiv|passive, an action|was checked
+s50 2.0 lässt erwerben=sich lassen + Infinitiv|can be done|can be acquired
+s50 2.1 durchgearbeitet hat=Perfekt|perfect|has worked through
+s50 3.0 unterschätzt wird=Vorgangspassiv|passive, an action|is underestimated
+s50 4.0 untersucht wurde=Vorgangspassiv|passive, an action|was investigated
+s50 4.3 Erklärt wird=Vorgangspassiv|passive, an action|is explained
+s50 5.4 Geprüft wird=Vorgangspassiv|passive, an action|is checked
++ c12 0.0 zeigen
++ c12 1.0 kommen
++ c12 1.1 unterscheiden
++ c12 2.1 überschätzen lesen
++ c12 3.3 ersetzen bedeuten
++ c12 4.4 einladen
++ c12 5.0 empfehlen
++ e01 0.2 schwimmen
++ e01 0.3 bilden
++ e01 1.1 entstehen
++ e01 1.2 liegen
++ e01 2.1 beschleunigen
++ e01 2.3 beruhen
++ e01 3.1 reisen binden
++ e01 4.0 funktionieren
++ e01 4.1 besitzen bestehen
++ e01 5.2 sorgen verlassen
++ e12 1.1 strukturieren
++ e12 2.1 betreiben
++ e12 2.2 genießen
++ e12 2.4 halten genießen
++ e12 4.0 verschwinden
++ e12 4.2 entstehen erfüllen
++ e12 5.3 messen
++ e12 5.6 geben
++ c11 1.0 beruhen
++ c11 1.2 reagieren
++ e02 1.1 Wirken addieren
++ e02 1.3 aufheben
++ e02 2.1 wandern
++ e02 3.0 wiederholen
++ e02 3.3 unterscheiden
++ e02 4.0 bewegen
++ e02 4.1 tun
++ s47 1.2 schwanken
++ s47 1.6 beruhen
++ s47 2.1 wachsen
++ s47 2.2 genügen
++ s47 3.1 verteilen
++ s47 4.2 bleiben
++ s47 5.0 zielen
++ s47 5.2 veröffentlichen
++ s48 0.1 verschieben
++ s48 2.0 ausschließen
++ s48 2.1 bedeuten
++ s48 3.1 festlegen kalibrieren
++ s48 3.2 verlangen
++ s48 4.3 zutreffen
++ s49 1.1 erscheinen
++ s49 1.4 stützen
++ s49 3.0 verschieben
++ s49 3.3 verlaufen
++ s50 3.2 erkennen deuten
++ s50 4.1 erkennen
++ s50 5.1 auffallen
+! c11 2.0 wären=sein|Konjunktiv II|would be
+! e01 2.2 liefen=ablaufen|Konjunktiv II|would happen
+! e01 2.2 stattfänden=stattfinden|Konjunktiv II|would take place
+! s50 0.0 verliere=verlieren|Konjunktiv I|reported speech
+! s50 2.2 sei=sein|Konjunktiv I|reported speech
+! c12 3.2 würde=werden|Konjunktiv II|would
+! e12 3.2 könnte=können|Konjunktiv II|could
+! s48 5.1 könnte=können|Konjunktiv II|could
++ e01 5.1 müssen
++ e12 5.1 können
++ c11 3.1 können
++ c11 4.0 haben
++ e02 5.1 lassen
+w09 0.2 gesetzt hatte=Plusquamperfekt|past perfect|had sat down
+w09 1.0 hätte gerechnet nachgegeben geärgert=Konjunktiv II der Vergangenheit|did not happen, or only in the past|would have calculated, given in, been annoyed
+w09 1.3 wäre gelöst=Zustandspassiv|passive, a state|would be solved
+w09 2.1 müsse abnehmen=Modalverb + Infinitiv|modal verb, reported speech|had to take
+w09 2.2 habe angesprochen=Perfekt im Konjunktiv I|perfect, reported speech|had raised
+w09 2.3 hatte mitgegeben=Plusquamperfekt|past perfect|had given him to take along
+w09 4.0 wollte kommen=Modalverb + Infinitiv|modal verb|wanted to come
+w09 4.2 hatte aufgeschrieben=Plusquamperfekt|past perfect|had written down
+w09 5.0 mitgebracht hatte=Plusquamperfekt|past perfect|had brought along
+w09 5.2 herausgeholt haben=Perfekt|perfect|have got out of it
+w09 5.3 ausgetrunken hatte=Plusquamperfekt|past perfect|had finished
+w10 0.2 ist explodiert=Perfekt|perfect|has shot up
+w10 1.1 waren befragt worden=Passiv im Plusquamperfekt|passive, past perfect|had been surveyed
+w10 2.0 melden sollte=Modalverb + Infinitiv|modal verb|should put up her hand
+w10 2.2 gestrichen wurden=Vorgangspassiv|passive, an action|were cut
+w10 4.0 hat gesehen=Perfekt|perfect|has seen
+w10 5.4 wurden gestrichen=Vorgangspassiv|passive, an action|were cut
+w11 0.2 hatte vorbereitet=Plusquamperfekt|past perfect|had prepared
+w11 2.1 habe mitgezählt=Perfekt|perfect|have kept count
+w11 2.1 bin unterbrochen worden=Passiv im Perfekt|passive, perfect|have been interrupted
+w11 2.2 habe wiederholt bekommen=Perfekt im Konjunktiv I|perfect, reported speech|had repeated, had received
+w11 2.3 habe gestammt=Perfekt im Konjunktiv I|perfect, reported speech|had come from
+w11 3.0 solle zurückweisen=Modalverb + Infinitiv|modal verb, reported speech|should reject
+w11 3.2 ist aufgefallen=Perfekt|perfect|has struck (me)
+w11 3.3 wollte sagen=Modalverb + Infinitiv|modal verb|wanted to tell
+w11 4.1 übersehen haben=Infinitiv Perfekt|perfect infinitive|to have overlooked
+w11 4.2 aufgehört haben=Infinitiv Perfekt|perfect infinitive|to have stopped
+w11 4.3 Vereinbart wurden=Vorgangspassiv|passive, an action|were agreed
+w11 5.3 wurde unterbrochen=Vorgangspassiv|passive, an action|was interrupted
+w12 0.0 Angefangen hatte=Plusquamperfekt|past perfect|had started
+w12 1.2 habe geführt=Perfekt im Konjunktiv I|perfect, reported speech|had kept
+w12 2.3 müsse wiederholen=Modalverb + Infinitiv|modal verb, reported speech|had to repeat
+w12 2.3 gesagt habe=Perfekt im Konjunktiv I|perfect, reported speech|had said
+w12 3.0 haben gesagt=Perfekt|perfect|have said
+w12 3.2 hatte#1 gewusst=Plusquamperfekt|past perfect|had known
+w12 3.2 hatte#2 erwähnt=Plusquamperfekt|past perfect|had mentioned
+w12 3.4 haben gesagt=Perfekt|perfect|have said
+w12 3.5 habe festgesteckt=Perfekt im Konjunktiv I|perfect, reported speech|had been stuck
+w12 4.0 hatte gesagt=Plusquamperfekt|past perfect|had told
+w12 4.1 hatten gestritten gemeint=Plusquamperfekt|past perfect|had argued, had meant
+w12 5.3 Hat erledigt=Perfekt|perfect|has been settled
+w13 0.1 sollen kontaktiert werden=Passiv mit Modalverb|passive with a modal verb|should be contacted
+w13 1.1 war angerufen worden=Passiv im Plusquamperfekt|passive, past perfect|had been called
+w13 1.2 hatte abgenommen geholfen gefragt=Plusquamperfekt|past perfect|had answered, helped, asked
+w13 1.2 gewesen sei=Perfekt im Konjunktiv I|perfect, reported speech|had been
+w13 1.3 hatte gewusst=Plusquamperfekt|past perfect|had known
+w13 1.4 hatte verlangt=Plusquamperfekt|past perfect|had demanded
+w13 2.1 müsse handeln können=Modalverb + Infinitiv|two modal verbs, reported speech|had to be able to act
+w13 2.2 gewesen sei=Perfekt im Konjunktiv I|perfect, reported speech|had been
+w13 2.3 habe gefragt=Perfekt im Konjunktiv I|perfect, reported speech|had asked
+w13 2.4 musste lachen=Modalverb + Infinitiv|modal verb|had to laugh
+w13 2.4 war gewesen=Plusquamperfekt|past perfect|had been
+w13 3.2 warten konnte=Modalverb + Infinitiv|modal verb|could wait
+w13 4.0 wurde eingerichtet bezahlt=Vorgangspassiv|passive, an action|was set up, paid
+w13 4.1 darf vorwerfen=Modalverb + Infinitiv|modal verb|may hold against
+w13 4.2 Wird angerufen=Vorgangspassiv|passive, an action|if someone is called
+w13 4.3 wird überprüft=Vorgangspassiv|passive, an action|is reviewed
+w13 5.3 ließ klingeln=lassen + Infinitiv|to let something happen|let ring
+w14 0.0 Passiert war=Plusquamperfekt|past perfect|had happened
+w14 0.2 war gewesen=Plusquamperfekt|past perfect|had been
+w14 0.2 hatte gesperrt=Plusquamperfekt|past perfect|had locked
+w14 0.4 fragen konnte=Modalverb + Infinitiv|modal verb|could ask
+w14 1.0 hatte gezeigt=Plusquamperfekt|past perfect|had pointed
+w14 1.2 hätte#1 schweigen können=Modalverb im Konjunktiv II der Vergangenheit|possible in the past, but not done|could have kept quiet
+w14 1.2 hätte#2 erfahren=Konjunktiv II der Vergangenheit|did not happen|would have found out
+w14 1.3 erkennen sei=sein + zu + Infinitiv|can be done, reported speech|could be made out
+w14 2.1 muss melden=Modalverb + Infinitiv|modal verb|have to report
+w14 2.4 müsse gemeldet werden=Passiv mit Modalverb|passive with a modal verb, reported speech|had to be reported
+w14 3.0 geschehen war=Plusquamperfekt|past perfect|had happened
+w14 3.2 wollte eintragen=Modalverb + Infinitiv|modal verb|wanted to enter
+w14 4.0 mussten geschrieben werden=Passiv mit Modalverb|passive with a modal verb|had to be written
+w14 4.3 sehen waren=sein + zu + Infinitiv|can be done|could be seen
+w15 0.1 hatte gesagt=Plusquamperfekt|past perfect|had said
+w15 0.3 konnte reinigen=Modalverb + Infinitiv|modal verb|could clean
+w15 2.2 beantwortet wurden=Vorgangspassiv|passive, an action|were answered
+w15 3.2 hätte darüberlegen sprechen können=Modalverb im Konjunktiv II der Vergangenheit|possible in the past, but not done|could have put over it, could have talked
+w15 3.4 ist verstopft=Zustandspassiv|passive, a state|is blocked
+w15 4.4 reparieren könne=Modalverb + Infinitiv|modal verb, reported speech|could repair
+w15 5.3 geblieben waren=Plusquamperfekt|past perfect|had been left
+w16 0.3 hatte gearbeitet=Plusquamperfekt|past perfect|had worked
+w16 1.0 war gewesen=Plusquamperfekt|past perfect|had been
+w16 1.1 hat versucht geschafft=Perfekt|perfect|has tried, has (not) managed
+w16 1.2 müsse formuliert sein=Zustandspassiv|passive, a state, with a modal verb|has to be worded
+w16 1.3 habe entwickelt=Perfekt im Konjunktiv I|perfect, reported speech|had developed
+w16 2.3 war erwähnt=Zustandspassiv|passive, a state|was mentioned
+w16 3.1 hatte zurechtgelegt=Plusquamperfekt|past perfect|had prepared
+w16 3.4 habe geschrieben zusammengesucht=Perfekt im Konjunktiv I|perfect, reported speech|had written, had collected
+w16 3.5 habe#1 gefallen=Perfekt im Konjunktiv I|perfect, reported speech|had pleased
+w16 3.5 gegeben habe#2=Perfekt im Konjunktiv I|perfect, reported speech|had made (an effort)
+w16 4.0 hätte gelacht=Konjunktiv II der Vergangenheit|did not quite happen|would (almost) have laughed
+w16 5.3 darf lesen=Modalverb + Infinitiv|modal verb|may read
+! w10 1.1 worden=werden|Partizip II|past participle in the passive
+! w11 2.1 worden=werden|Partizip II|past participle in the passive
+! w13 1.1 worden=werden|Partizip II|past participle in the passive
+! w09 1.3 kämen=entgegenkommen|Konjunktiv II|would come
+! w09 3.2 bliebe=bleiben|Konjunktiv II|would stay
+! w09 3.2 vorausgesetzt=voraussetzen|Partizip II|past participle, used like a conjunction
+! w12 4.4 bekäme=bekommen|Konjunktiv II|would get
+! w15 1.5 Sagen=sagen|Imperativ|command, to Sie
+! w15 2.3 wechsle=wechseln|Konjunktiv I|reported speech
+! w16 2.1 bedaure=bedauern|Konjunktiv I|reported speech
+! w10 5.2 begrenzt=begrenzen|Partizip II|past participle, used as an adjective
+! w13 0.2 übersetzt=übersetzen|Partizip II|past participle
+! w09 2.0 platze=platzen|Konjunktiv I|reported speech
+! w09 2.1 liege=liegen|Konjunktiv I|reported speech
+! w09 2.2 habe=haben|Konjunktiv I|reported speech
+! w09 3.2 binde=binden|Konjunktiv I|reported speech
+! w10 2.3 brauche=brauchen|Konjunktiv I|reported speech
+! w10 3.0 täusche=täuschen|Konjunktiv I|reported speech
+! w10 3.1 habe=haben|Konjunktiv I|reported speech
+! w10 3.1 komme=kommen|Konjunktiv I|reported speech
+! w11 1.3 sage=sagen|Konjunktiv I|reported speech
+! w11 1.4 erwarte=erwarten|Konjunktiv I|reported speech
+! w11 2.2 habe=haben|Konjunktiv I|reported speech
+! w11 2.3 habe=haben|Konjunktiv I|reported speech
+! w12 1.0 telefoniere=telefonieren|Konjunktiv I|reported speech
+! w12 1.1 knalle=zuknallen|Konjunktiv I|reported speech
+! w12 1.2 habe=haben|Konjunktiv I|reported speech
+! w12 2.3 antworte=antworten|Konjunktiv I|reported speech
+! w12 2.3 habe=haben|Konjunktiv I|reported speech
+! w12 3.5 habe=haben|Konjunktiv I|reported speech
+! w13 2.3 habe=haben|Konjunktiv I|reported speech
+! w15 1.3 mache=machen|Konjunktiv I|reported speech
+! w15 2.3 koste=kosten|Konjunktiv I|reported speech
+! w15 2.3 passiere=passieren|Konjunktiv I|reported speech
+! w15 4.2 betreibe=betreiben|Konjunktiv I|reported speech
+! w15 4.2 gehe=kaputtgehen|Konjunktiv I|reported speech
+! w15 4.3 glaube=glauben|Konjunktiv I|reported speech
+! w16 1.3 habe=haben|Konjunktiv I|reported speech
+! w16 1.3 klinge=klingen|Konjunktiv I|reported speech
+! w16 3.4 habe=haben|Konjunktiv I|reported speech
+! w16 3.5 habe=haben|Konjunktiv I|reported speech
+! w11 2.1 bin=sein|Präsens|present, ich
+! w12 1.1 anrufe=anrufen|Konjunktiv I|reported speech
+! w15 5.2 verkauft=verkaufen|Partizip II|past participle
+! w10 0.1 steigende=steigen|Partizip I|present participle, used as an adjective
+k01 1.4 hat gehört=Perfekt|perfect|belonged
+k01 2.3 hat mitgenommen=Perfekt|perfect|took along
+k01 3.0 hat gekündigt=Perfekt|perfect|resigned
+k01 3.1 hat verabschiedet=Perfekt|perfect|said goodbye
+k01 3.2 hat gelacht gesagt=Perfekt|perfect|laughed and said
+k01 4.2 hatte notiert=Plusquamperfekt|past perfect|had noted
+k02 5.2 hatte geschrieben=Plusquamperfekt|past perfect|had written
+k02 5.3 Kann vertrauen=Modalverb + Infinitiv|modal verb|can trust
+k03 0.1 hatte geschickt=Plusquamperfekt|past perfect|had sent
+k03 0.3 unterschreiben=Modalverb + Infinitiv|modal verb|have to sign
+k03 1.2 gestritten=Perfekt|perfect|argued
+k03 1.3 konnte hören=Modalverb + Infinitiv|modal verb|could hear
+k03 5.2 hatte unterschrieben=Plusquamperfekt|past perfect|had signed
+k04 0.2 wurde geredet=Vorgangspassiv|passive, an action|people were talking
+k04 3.1 hatte verlassen=Plusquamperfekt|past perfect|had left
+k05 0.3 wurde geflüstert=Vorgangspassiv|passive, an action|people were whispering
+k05 2.1 habe gestanden=Perfekt|perfect|stood
+k05 2.3 hätte gesehen=Konjunktiv II der Vergangenheit|unreal past|would have seen
+k06 1.0 habe gekündigt=Perfekt|perfect|resigned
+k06 1.1 waren aufgefallen=Plusquamperfekt|past perfect|had been noticed
+k06 1.1 wollte melden=Modalverb + Infinitiv|modal verb|wanted to report
+k06 1.2 wurde verschickt=Vorgangspassiv|passive, an action|was sent
+k06 1.3 sind gefälscht=Zustandspassiv|passive, a state|are forged
+k06 2.1 hat gelogen=Perfekt|perfect|lied
+k07 0.0 wurden bestellt=Vorgangspassiv|passive, an action|were called to
+k07 0.2 gemeint ist=Zustandspassiv|passive, a state|is meant
+k07 1.0 kaufen=Modalverb + Infinitiv|modal verb|would like to buy
+k07 2.3 gesehen habe=Perfekt|perfect|have seen
+k07 2.3 erzählt wurde=Vorgangspassiv|passive, an action|was told
+k07 3.0 habe gewusst=Perfekt im Konjunktiv I|perfect, reported speech|had known (she says)
+k07 3.2 sei versichert=Zustandspassiv im Konjunktiv I|passive state, reported speech|is insured (he says)
+k07 4.2 wollte haben=Modalverb + Infinitiv|modal verb|wanted to have
+k07 5.0 wurde gerufen=Vorgangspassiv|passive, an action|was called
+k07 5.1 wurden überwiesen=Vorgangspassiv|passive, an action|were transferred
+k07 5.3 geklärt ist=Zustandspassiv|passive, a state|has been cleared up
+k07 5.3 sind freigestellt=Zustandspassiv|passive, a state|are suspended
+k08 0.0 ausgesucht hat=Perfekt|perfect|has chosen
+k08 0.1 kennen konnte=Modalverb + Infinitiv|modal verb|could know
+k08 0.2 hatte gesehen=Plusquamperfekt|past perfect|had looked
+k08 1.2 beworben hatte=Plusquamperfekt|past perfect|had applied
+k08 1.3 hatte gearbeitet=Plusquamperfekt|past perfect|had worked
+k08 3.0 dürfe stehen=Modalverb + Infinitiv|modal verb, reported speech|must not be written (she says)
+k08 3.0 müsse achten=Modalverb + Infinitiv|modal verb, reported speech|has to pay attention (she says)
+k08 3.1 habe erledigt=Perfekt im Konjunktiv I|perfect, reported speech|has dealt with (she says)
+k08 5.0 unterschrieben hat=Perfekt|perfect|signed
+k08 5.2 hatte behauptet=Plusquamperfekt|past perfect|had claimed
+k08 5.2 kennengelernt haben=Infinitiv Perfekt|perfect infinitive with „zu“|to have met
+k09 1.0 sei aufgetaucht=Perfekt im Konjunktiv I|perfect, reported speech|has turned up (she says)
+k09 1.2 habe versteckt=Perfekt im Konjunktiv I|perfect, reported speech|has hidden (she says)
+k10 0.2 habe erfahren dürfen=Perfekt im Konjunktiv I|perfect, reported speech|had been allowed to find out (he says)
+k10 1.0 hatte beiseitegeschafft=Plusquamperfekt|past perfect|had put aside
+k10 1.0 greifen konnten=Modalverb + Infinitiv|modal verb|could reach for
+k10 2.0 haben verdächtigt=Perfekt|perfect|suspected
+k10 2.2 hatten verschwiegen=Plusquamperfekt|past perfect|had kept secret
+k10 2.3 hatten gestoppt=Plusquamperfekt|past perfect|had stopped
+k10 3.2 sei verschwunden=Perfekt im Konjunktiv I|perfect, reported speech|had disappeared (he says)
+k10 4.2 habe behauptet=Perfekt|perfect|have claimed
+k10 5.1 hat gefragt=Perfekt|perfect|asked
+! k01 1.2 fragen=fragen|Imperativ|polite command, to Sie
+! k03 2.0 Kennst=kennen|Präsens|present, du
+! k05 1.1 wissen=wissen|Präsens|present, with Sie
+! k05 2.3 wäre=sein|Konjunktiv II|part of the unreal past: had been
+! k05 2.3 gewesen=sein|Partizip II|part of the unreal past: had been
+! k05 4.3 wüsste=wissen|Konjunktiv II|unreal: knew
+! k05 5.2 Fragen=fragen|Imperativ|polite command, to Sie
+! k05 5.4 Kommen=kommen|Imperativ|polite command, to Sie
+! k06 0.1 Setzen=setzen|Imperativ|polite command, to Sie
+! k06 5.3 könnten=können|Konjunktiv II|as if they could not
+! k07 1.3 stünde=stehen|Konjunktiv II|as if there were
+! k07 2.2 Lies=lesen|Imperativ|command, to du
+! k08 3.0 dürfe=dürfen|Konjunktiv I|reported speech
+! k08 3.0 fehle=fehlen|Konjunktiv I|reported speech
+! k08 3.1 verfolge=verfolgen|Konjunktiv I|reported speech
+! k08 3.1 habe=haben|Konjunktiv I|reported speech
+! k08 3.2 Such=suchen|Imperativ|command, to du
+! k08 5.0 sieh=ansehen|Imperativ|command, to du
+! k09 1.0 liege=liegen|Konjunktiv I|reported speech
+! k09 1.1 befinde=befinden|Konjunktiv I|reported speech
+! k09 1.2 habe=haben|Konjunktiv I|reported speech
+! k09 4.1 kenne=kennen|Konjunktiv I|as if somebody knew
+! k07 3.0 habe=haben|Konjunktiv I|reported speech
+! k10 0.0 bestehlen=bestehlen|Präsens|present, with Sie
+! k10 0.2 habe=haben|Konjunktiv I|reported speech
+! k10 4.1 weißt=wissen|Präsens|present, du
+! k10 4.2 wüsste=wissen|Konjunktiv II|did not know
++ k01 1.2 wollen
++ k03 0.3 müssen
++ k03 1.2 haben
++ k03 2.2 bezahlen
++ k03 4.2 stehlen
++ k05 4.0 suchen
++ k05 4.1 suchen
++ k06 0.1 haben
++ k06 3.3 duzen sagen
++ k06 4.1 haben
++ k06 5.3 tun
++ k07 1.1 zahlen
++ k08 3.2 umgehen
++ k08 5.3 lügen
++ k09 0.1 haben
++ k10 2.0 haben
+! k06 2.0 sammle=sammeln|Präsens|present, ich

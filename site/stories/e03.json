@@ -1,0 +1,2236 @@
+{
+ "id": "e03",
+ "title": "Das erste Semester",
+ "level": "B1+",
+ "theme": "Studium & Hochschule",
+ "blurb": "Vorlesung, Seminar, Klausur: wie ein deutsches Studium von innen aussieht.",
+ "paragraphs": [
+  {
+   "de": [
+    "Ein Studium an einer deutschen Hochschule beginnt im Oktober oder im {{April}}.",
+    "Das Wintersemester dauert bis Februar, das Sommersemester bis {{Juli}}.",
+    "Wer sich einschreibt, wählt zuerst einen {{Studiengang}} und danach die einzelnen Kurse.",
+    "Wie viel Freiheit man dabei hat, hängt stark vom Fach {{ab}}."
+   ],
+   "enS": [
+    "A degree at a German university begins in October or in April.",
+    "The winter semester lasts until February, the summer semester until July.",
+    "Anyone enrolling first chooses a course of study and then the individual classes.",
+    "How much freedom you have in this depends greatly on the subject."
+   ],
+   "f": [
+    {
+     "6": 0
+    },
+    {
+     "2": 1
+    },
+    {
+     "2": 2,
+     "3": 3
+    },
+    {
+     "5": 4,
+     "6": 5,
+     "10": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     7,
+     10
+    ],
+    [
+     11,
+     12,
+     13,
+     14,
+     15,
+     11,
+     16,
+     14,
+     17
+    ],
+    [
+     18,
+     19,
+     -21,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    [
+     30,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     35
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In einer Vorlesung spricht eine Professorin oder ein Professor vor bis zu vierhundert {{Studierenden}}.",
+    "Fragen sind erlaubt, kommen in der Praxis aber eher {{selten}}.",
+    "Meist gibt es dazu ein Skript, das den Stoff Kapitel für Kapitel {{ordnet}}.",
+    "Wer nur das Skript liest, besteht die Klausur allerdings in den seltensten {{Fällen}}.",
+    "Jede Professur gehört zu einem {{Lehrstuhl}} mit eigenen Mitarbeitern.",
+    "Diese Wissenschaftlerinnen betreuen die Übungen und korrigieren später die {{Klausuren}}.",
+    "Die Anforderungen stehen in der Prüfungsordnung, die kaum jemand freiwillig {{liest}}."
+   ],
+   "enS": [
+    "In a lecture a professor speaks to up to four hundred students.",
+    "Questions are permitted but in practice come rather rarely.",
+    "Usually there is a set of lecture notes that organises the material chapter by chapter.",
+    "Anyone who reads only the notes, however, passes the exam in only the rarest of cases.",
+    "Every professorship belongs to a chair with its own staff.",
+    "These academics supervise the tutorials and later mark the exams.",
+    "The requirements are set out in the examination regulations, which hardly anyone reads voluntarily."
+   ],
+   "f": [
+    {
+     "3": 7
+    },
+    {
+     "1": 8,
+     "2": 9,
+     "3": 10
+    },
+    {
+     "1": 11,
+     "12": 12
+    },
+    {
+     "4": 13,
+     "5": 14
+    },
+    {
+     "2": 15
+    },
+    {
+     "2": 16,
+     "6": 17
+    },
+    {
+     "2": 18,
+     "10": 13
+    }
+   ],
+   "w": [
+    [
+     39,
+     3,
+     40,
+     41,
+     42,
+     43,
+     9,
+     0,
+     44,
+     45,
+     46,
+     46,
+     47,
+     48
+    ],
+    [
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58
+    ],
+    [
+     59,
+     60,
+     61,
+     62,
+     0,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     67,
+     69
+    ],
+    [
+     18,
+     70,
+     11,
+     63,
+     71,
+     72,
+     73,
+     74,
+     75,
+     39,
+     76,
+     77,
+     78
+    ],
+    [
+     79,
+     -81,
+     81,
+     81,
+     82,
+     -84,
+     84,
+     85,
+     86
+    ],
+    [
+     87,
+     88,
+     -90,
+     27,
+     90,
+     25,
+     91,
+     92,
+     27,
+     74
+    ],
+    [
+     27,
+     -94,
+     94,
+     39,
+     54,
+     -96,
+     96,
+     97,
+     98,
+     99,
+     71
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein Seminar funktioniert nach ganz anderen {{Regeln}}.",
+    "Dort sitzen zwanzig bis dreißig Personen, und alle sollen sich {{beteiligen}}.",
+    "Häufig hält jede Person einmal im Semester einen {{Vortrag}} über ein Thema.",
+    "Am Ende steht meist keine Klausur, sondern eine schriftliche {{Arbeit}}."
+   ],
+   "enS": [
+    "A seminar works by completely different rules.",
+    "Twenty to thirty people sit there, and everyone is supposed to take part.",
+    "Often each person gives one presentation on a topic during the semester.",
+    "At the end there is usually no exam but a written paper."
+   ],
+   "f": [
+    {
+     "2": 19
+    },
+    {
+     "1": 20,
+     "8": 21,
+     "10": 22
+    },
+    {
+     "1": 23
+    },
+    {
+     "2": 24
+    }
+   ],
+   "w": [
+    [
+     0,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105
+    ],
+    [
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     25,
+     112,
+     113,
+     19,
+     114
+    ],
+    [
+     115,
+     -117,
+     79,
+     111,
+     117,
+     7,
+     118,
+     23,
+     116,
+     119,
+     0,
+     120
+    ],
+    [
+     121,
+     122,
+     123,
+     59,
+     124,
+     74,
+     125,
+     42,
+     126,
+     127
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Bibliothek ist für viele der eigentliche {{Arbeitsort}}.",
+    "In der Prüfungszeit sind die Plätze morgens um acht bereits {{besetzt}}.",
+    "Manche Studierende reservieren einen Tisch, indem sie ihre Sachen dort liegen {{lassen}}.",
+    "Über diese Gewohnheit wird an jeder Universität regelmäßig {{gestritten}}."
+   ],
+   "enS": [
+    "For many the library is the real place of work.",
+    "In the exam period the seats are already taken by eight in the morning.",
+    "Some students reserve a desk by leaving their things lying there.",
+    "This habit is argued about regularly at every university."
+   ],
+   "f": [
+    {
+     "2": 25
+    },
+    {
+     "3": 26
+    },
+    {
+     "2": 27,
+     "10": 28,
+     "11": 29
+    },
+    {
+     "3": 30,
+     "8": 31
+    }
+   ],
+   "w": [
+    [
+     73,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134
+    ],
+    [
+     39,
+     54,
+     135,
+     50,
+     27,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141
+    ],
+    [
+     142,
+     48,
+     143,
+     23,
+     144,
+     -146,
+     146,
+     147,
+     148,
+     106,
+     149,
+     149
+    ],
+    [
+     150,
+     87,
+     151,
+     152,
+     153,
+     154,
+     155,
+     156,
+     157
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wer eine Klausur nicht besteht, darf sie normalerweise zweimal {{wiederholen}}.",
+    "Beim dritten Versuch geht es dann um den gesamten {{Abschluss}}.",
+    "Diese Regel wird oft kritisiert, weil sie den Druck unnötig {{erhöhe}}.",
+    "Andere halten sie für nötig, damit ein Abschluss überhaupt etwas {{bedeutet}}."
+   ],
+   "enS": [
+    "Anyone who fails an exam is normally allowed to repeat it twice.",
+    "On the third attempt the whole degree is then at stake.",
+    "This rule is often criticised for raising the pressure unnecessarily.",
+    "Others consider it necessary so that a degree means anything at all."
+   ],
+   "f": [
+    {
+     "4": 14,
+     "5": 32,
+     "9": 33
+    },
+    {},
+    {
+     "2": 34,
+     "4": 35,
+     "10": 36
+    },
+    {
+     "1": 37,
+     "10": 38
+    }
+   ],
+   "w": [
+    [
+     18,
+     42,
+     74,
+     158,
+     72,
+     159,
+     160,
+     161,
+     162,
+     163
+    ],
+    [
+     164,
+     165,
+     166,
+     167,
+     167,
+     168,
+     167,
+     65,
+     169,
+     170
+    ],
+    [
+     87,
+     105,
+     152,
+     171,
+     172,
+     173,
+     174,
+     65,
+     175,
+     176,
+     177
+    ],
+    [
+     178,
+     179,
+     174,
+     179,
+     180,
+     181,
+     0,
+     170,
+     182,
+     182,
+     183
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das erste Semester empfinden viele als {{anstrengend}}, aber weniger wegen des Stoffs.",
+    "Schwieriger ist, dass niemand kontrolliert, ob man am Montag überhaupt {{aufsteht}}.",
+    "Wer zwei Wochen nichts tut, merkt es erst in der {{Prüfungszeit}}.",
+    "Der wichtigste Rat lautet deshalb: früh eine feste {{Struktur}} bauen, nicht spät.",
+    "Wer sich früh eine Lerngruppe sucht, kommt erfahrungsgemäß deutlich besser {{durch}}.",
+    "Zu zweit erklärt man sich gegenseitig genau das, was allein unklar {{bleibt}}."
+   ],
+   "enS": [
+    "Many find the first semester exhausting, but less because of the material.",
+    "What is harder is that nobody checks whether you even get up on Monday.",
+    "Anyone who does nothing for two weeks only notices it in the exam period.",
+    "The most important piece of advice is therefore: build a fixed structure early, not late.",
+    "Anyone who finds a study group early gets through considerably better, in most people’s experience.",
+    "In a pair you explain to each other exactly what stays unclear on your own."
+   ],
+   "f": [
+    {
+     "3": 39
+    },
+    {
+     "1": 25,
+     "4": 40,
+     "10": 41
+    },
+    {
+     "4": 42,
+     "5": 43
+    },
+    {
+     "3": 44,
+     "9": 45
+    },
+    {
+     "5": 46,
+     "6": 47,
+     "10": 48
+    },
+    {
+     "2": 49,
+     "11": 50
+    }
+   ],
+   "w": [
+    [
+     11,
+     184,
+     118,
+     -186,
+     131,
+     186,
+     187,
+     56,
+     188,
+     189,
+     190,
+     66
+    ],
+    [
+     191,
+     129,
+     192,
+     193,
+     194,
+     195,
+     32,
+     196,
+     197,
+     198,
+     199
+    ],
+    [
+     18,
+     200,
+     201,
+     202,
+     203,
+     204,
+     61,
+     205,
+     39,
+     54,
+     135
+    ],
+    [
+     132,
+     206,
+     207,
+     -209,
+     209,
+     210,
+     42,
+     211,
+     212,
+     213,
+     158,
+     214
+    ],
+    [
+     18,
+     19,
+     210,
+     42,
+     215,
+     216,
+     217,
+     -219,
+     219,
+     220,
+     217
+    ],
+    [
+     221,
+     221,
+     222,
+     32,
+     19,
+     223,
+     224,
+     225,
+     226,
+     227,
+     228,
+     229
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Schule",
+  "Lehrer",
+  "Ferien",
+  "Zeugnis",
+  "Praktikum",
+  "Klasse"
+ ],
+ "glossary": [
+  [
+   "die Hochschule, -n",
+   "university, higher-education institution"
+  ],
+  [
+   "der Studiengang, ¨-e",
+   "course of study, degree programme"
+  ],
+  [
+   "sich einschreiben",
+   "to enrol, register"
+  ],
+  [
+   "die Vorlesung, -en",
+   "lecture"
+  ],
+  [
+   "das Skript, -en",
+   "lecture notes"
+  ],
+  [
+   "die Klausur, -en",
+   "written exam"
+  ],
+  [
+   "der Vortrag, ¨-e",
+   "talk, presentation"
+  ],
+  [
+   "der Abschluss, ¨-e",
+   "degree, qualification"
+  ],
+  [
+   "der Stoff",
+   "material, subject matter"
+  ],
+  [
+   "bestehen",
+   "to pass (an exam)"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wann beginnt ein Studium in Deutschland?",
+   "o": [
+    "Nur im Oktober eines Jahres.",
+    "Im Oktober oder im April.",
+    "Im September oder im März.",
+    "In jedem Monat des Jahres."
+   ],
+   "a": 1,
+   "e": "Winter- und Sommersemester."
+  },
+  {
+   "q": "Was unterscheidet ein Seminar von einer Vorlesung?",
+   "o": [
+    "Es dauert ein ganzes Jahr und hat keine festen Termine.",
+    "Eine Professorin spricht vor vierhundert Studierenden.",
+    "Am Ende steht immer eine besonders schwere Klausur.",
+    "Zwanzig bis dreißig Personen sollen sich beteiligen."
+   ],
+   "a": 3,
+   "e": "Meist mit Vortrag und schriftlicher Arbeit statt Klausur."
+  },
+  {
+   "q": "Worüber wird an jeder Universität gestritten?",
+   "o": [
+    "Über die Prüfungsordnung, die kaum jemand liest.",
+    "Über den Beginn der Vorlesungen am Morgen.",
+    "Über das Reservieren von Plätzen in der Bibliothek.",
+    "Über die Zahl der Bücher in der Bibliothek."
+   ],
+   "a": 2,
+   "e": "Manche legen ihre Sachen auf einen Tisch."
+  },
+  {
+   "q": "Was passiert beim dritten Versuch einer Klausur?",
+   "o": [
+    "Es geht um den gesamten Abschluss.",
+    "Man darf ihn ohne Folgen wiederholen.",
+    "Man wechselt automatisch das Fach.",
+    "Man bekommt eine leichtere Klausur."
+   ],
+   "a": 0,
+   "e": "Deshalb wird die Regel oft kritisiert."
+  },
+  {
+   "q": "Warum ist das erste Semester laut Text anstrengend?",
+   "o": [
+    "Niemand kontrolliert, ob man arbeitet.",
+    "Der Stoff ist viel zu schwer.",
+    "Es gibt jede Woche eine Prüfung.",
+    "Man findet keine Lerngruppe."
+   ],
+   "a": 0,
+   "e": "Wer zwei Wochen nichts tut, merkt es erst in der Prüfungszeit."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen den Unterschied zwischen Vorlesung und Seminar.",
+   "model": "In einer Vorlesung spricht ein Professor vor sehr vielen Studierenden, und Fragen sind selten. Im Seminar dagegen sitzen zwanzig bis dreißig Personen, die sich beteiligen und meist einen Vortrag halten.",
+   "kw": [
+    "Vorlesung",
+    "Professor",
+    "selten",
+    "Seminar",
+    "Vortrag"
+   ]
+  },
+  {
+   "q": "Wie strukturieren Sie Ihr eigenes Lernen? 1–2 Sätze.",
+   "model": "Ich lege mir feste Zeiten fest und arbeite lieber täglich eine Stunde als einmal pro Woche sehr lange. Ohne diese Struktur merke ich erst kurz vor der Prüfung, wie viel noch fehlt.",
+   "kw": [
+    "feste Zeiten",
+    "täglich",
+    "Struktur",
+    "merke",
+    "Prüfung"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „wählt“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “wählt”."
+     ]
+    },
+    {
+     "t": "Verb mit „sich“: sich einschreiben",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich einschreiben",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer sich einschreibt,",
+    "wählt",
+    "zuerst einen Studiengang",
+    "und danach",
+    "die einzelnen Kurse."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Meist“ und nicht das Subjekt. Das Verb „gibt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Meist” stands first, not the subject. The verb “gibt” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „das“",
+     "d": "„das“ gehört zu „ein Skript“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “das”",
+      "“das” refers to “ein Skript”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Meist",
+    "gibt es dazu",
+    "ein Skript,",
+    "das den Stoff",
+    "Kapitel für Kapitel",
+    "ordnet."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Dort“ und nicht das Subjekt. Das Verb „sitzen“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Dort” stands first, not the subject. The verb “sitzen” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „sollen“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „sollen“ und „beteiligen“.",
+     "en": [
+      "Sentence frame with “sollen”",
+      "The modal verb is in second position, the infinitive right at the end: “sollen” and “beteiligen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Dort",
+    "sitzen",
+    "zwanzig bis dreißig Personen,",
+    "und alle sollen",
+    "sich beteiligen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Über diese Gewohnheit“ und nicht das Subjekt. Das Verb „wird“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Über diese Gewohnheit” stands first, not the subject. The verb “wird” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv ohne Subjekt",
+     "d": "„wird“ und „gestritten“: Der Satz sagt nur, was man tut, und hat kein Subjekt. Das Verb steht dann in der 3. Person Singular.",
+     "en": [
+      "Passive without a subject",
+      "“wird” and “gestritten”: the sentence only says what is done and has no subject. The verb is then third person singular."
+     ]
+    }
+   ],
+   "chunks": [
+    "Über diese Gewohnheit",
+    "wird",
+    "an jeder Universität",
+    "regelmäßig",
+    "gestritten."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „darf“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “darf”."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „darf“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „darf“ und „wiederholen“.",
+     "en": [
+      "Sentence frame with “darf”",
+      "The modal verb is in second position, the infinitive right at the end: “darf” and “wiederholen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer eine Klausur",
+    "nicht besteht,",
+    "darf sie",
+    "normalerweise",
+    "zweimal wiederholen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „kommt“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “kommt”."
+     ]
+    },
+    {
+     "t": "Trennbares Verb: durchkommen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „kommt … durch“.",
+     "en": [
+      "Separable verb: durchkommen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “kommt … durch”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer sich früh",
+    "eine Lerngruppe sucht,",
+    "kommt erfahrungsgemäß",
+    "deutlich besser",
+    "durch."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Professor, -en",
+   "professor",
+   "Professor"
+  ],
+  [
+   "das Kapitel, -",
+   "chapter · also: episode, matter",
+   "Kapitel"
+  ],
+  [
+   "das Wintersemester, -",
+   "winter semester (October to February)",
+   "Wintersemester"
+  ],
+  [
+   "das Sommersemester, -",
+   "summer semester (April to July)",
+   "Sommersemester"
+  ],
+  [
+   "der Lehrstuhl, ¨-e",
+   "chair, professorship (with its staff)",
+   "Lehrstuhl"
+  ],
+  [
+   "die Anforderung, -en",
+   "requirement, demand",
+   "Anforderungen"
+  ],
+  [
+   "das Seminar, -e",
+   "seminar, small class",
+   "Seminar"
+  ]
+ ],
+ "words": [
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Studium, Studien",
+   "studies, degree"
+  ],
+  [
+   "an",
+   "at"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "deutsch",
+   "German"
+  ],
+  [
+   "die Hochschule, -n",
+   "university, college"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Oktober",
+   "October"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "der April",
+   "April"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Wintersemester, -",
+   "winter semester"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "bis",
+   "until"
+  ],
+  [
+   "der Februar",
+   "February"
+  ],
+  [
+   "das Sommersemester, -",
+   "summer semester"
+  ],
+  [
+   "der Juli",
+   "July"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "sich einschreiben",
+   "to enrol"
+  ],
+  [
+   "wählen",
+   "to choose"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Studiengang, ¨-e",
+   "degree course"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "einzeln",
+   "single, individual"
+  ],
+  [
+   "der Kurs, -e",
+   "course, class"
+  ],
+  [
+   "wie viel",
+   "how much"
+  ],
+  [
+   "die Freiheit, -en",
+   "freedom"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "dabei",
+   "here, in this"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "abhängen von",
+   "to depend on"
+  ],
+  [
+   "stark",
+   "strong, hard"
+  ],
+  [
+   "abhängen von",
+   "on the · von + dem"
+  ],
+  [
+   "das Fach, ¨-er",
+   "subject"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Vorlesung, -en",
+   "lecture"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Professorin, -nen",
+   "professor (f.)"
+  ],
+  [
+   "der Professor, -en",
+   "professor (m.)"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "bis zu",
+   "up to"
+  ],
+  [
+   "vierhundert",
+   "four hundred"
+  ],
+  [
+   "die Studierenden",
+   "students · plural"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "erlauben",
+   "to allow"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "in der Praxis",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Praxis",
+   "practice"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "eher",
+   "rather"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "meist",
+   "usually, mostly"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "dazu",
+   "to go with it · da + zu"
+  ],
+  [
+   "das Skript, -e",
+   "lecture notes"
+  ],
+  [
+   "das",
+   "which · relative pronoun"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Stoff",
+   "material, subject matter"
+  ],
+  [
+   "das Kapitel, -",
+   "chapter"
+  ],
+  [
+   "für",
+   "by · Kapitel für Kapitel"
+  ],
+  [
+   "ordnen",
+   "to put in order, to sort"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "bestehen",
+   "to pass (an exam)"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Klausur, -en",
+   "written exam"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "selten",
+   "rare · seltenste: rarest"
+  ],
+  [
+   "der Fall, ¨-e",
+   "case"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Professur, -en",
+   "professorship"
+  ],
+  [
+   "gehören zu",
+   "to belong to, to be part of"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Lehrstuhl, ¨-e",
+   "chair (at a university)"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "der Mitarbeiter, -",
+   "employee, member of staff"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Wissenschaftlerin, -nen",
+   "academic, scientist (f.)"
+  ],
+  [
+   "betreuen",
+   "to look after, to supervise"
+  ],
+  [
+   "die Übung, -en",
+   "exercise, practice"
+  ],
+  [
+   "korrigieren",
+   "to correct, to mark"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "die Anforderung, -en",
+   "requirement"
+  ],
+  [
+   "stehen",
+   "to be written"
+  ],
+  [
+   "die Prüfungsordnung, -en",
+   "examination regulations"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "freiwillig",
+   "voluntarily"
+  ],
+  [
+   "das Seminar, -e",
+   "seminar"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "nach",
+   "by, according to"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "bis",
+   "to"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "sollen",
+   "should, to be supposed to"
+  ],
+  [
+   "sich beteiligen",
+   "to take part, to contribute"
+  ],
+  [
+   "häufig",
+   "often, frequently"
+  ],
+  [
+   "einen Vortrag halten",
+   "to give a talk"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "das Semester, -",
+   "semester"
+  ],
+  [
+   "über",
+   "about"
+  ],
+  [
+   "das Thema, Themen",
+   "topic, subject"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "stehen",
+   "to stand; here: there is"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "schriftlich",
+   "written"
+  ],
+  [
+   "die Arbeit, -en",
+   "paper, written assignment"
+  ],
+  [
+   "die Bibliothek, -en",
+   "library"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "eigentlich",
+   "actual, real"
+  ],
+  [
+   "der Arbeitsort, -e",
+   "place of work"
+  ],
+  [
+   "die Prüfungszeit, -en",
+   "exam period"
+  ],
+  [
+   "der Platz, ¨-e",
+   "place, seat"
+  ],
+  [
+   "morgens",
+   "in the morning"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "bereits",
+   "already"
+  ],
+  [
+   "besetzt",
+   "taken, occupied"
+  ],
+  [
+   "manche",
+   "some"
+  ],
+  [
+   "reservieren",
+   "to reserve"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "indem",
+   "by (doing)"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "die Sache, -n",
+   "thing; plural: belongings"
+  ],
+  [
+   "liegen lassen",
+   "to leave lying there"
+  ],
+  [
+   "streiten über",
+   "about · streiten über"
+  ],
+  [
+   "die Gewohnheit, -en",
+   "habit"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "die Universität, -en",
+   "university"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "streiten (über)",
+   "to argue (about)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "sie",
+   "it · die Klausur"
+  ],
+  [
+   "normalerweise",
+   "normally"
+  ],
+  [
+   "zweimal",
+   "twice"
+  ],
+  [
+   "wiederholen",
+   "to repeat"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "der Versuch, -e",
+   "attempt, try"
+  ],
+  [
+   "es geht um",
+   "to be about, to be at stake"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "gesamt",
+   "whole, entire"
+  ],
+  [
+   "der Abschluss, ¨-e",
+   "degree, qualification"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "kritisieren",
+   "to criticise"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "sie",
+   "it · die Regel"
+  ],
+  [
+   "der Druck",
+   "pressure"
+  ],
+  [
+   "unnötig",
+   "unnecessarily"
+  ],
+  [
+   "erhöhen",
+   "to increase"
+  ],
+  [
+   "andere",
+   "others, other people"
+  ],
+  [
+   "halten für",
+   "to consider, to think something is"
+  ],
+  [
+   "nötig",
+   "necessary"
+  ],
+  [
+   "damit",
+   "so that"
+  ],
+  [
+   "überhaupt etwas",
+   "anything at all"
+  ],
+  [
+   "bedeuten",
+   "to mean"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "empfinden (als)",
+   "to feel, to find"
+  ],
+  [
+   "empfinden als",
+   "as · empfinden als"
+  ],
+  [
+   "anstrengend",
+   "exhausting, demanding"
+  ],
+  [
+   "weniger",
+   "less, not so much"
+  ],
+  [
+   "wegen",
+   "because of · with genitive"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "schwierig",
+   "difficult · schwieriger: more difficult"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "kontrollieren",
+   "to check"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "aufstehen",
+   "to get up"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "tun",
+   "to do"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wichtig",
+   "important · wichtigste: most important"
+  ],
+  [
+   "der Rat",
+   "advice"
+  ],
+  [
+   "lauten",
+   "to be, to go (words)"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "früh",
+   "early"
+  ],
+  [
+   "fest",
+   "fixed, regular"
+  ],
+  [
+   "die Struktur, -en",
+   "structure"
+  ],
+  [
+   "bauen",
+   "to build"
+  ],
+  [
+   "spät",
+   "late"
+  ],
+  [
+   "die Lerngruppe, -n",
+   "study group"
+  ],
+  [
+   "suchen",
+   "to look for"
+  ],
+  [
+   "durchkommen",
+   "to get through, to manage"
+  ],
+  [
+   "erfahrungsgemäß",
+   "as experience shows"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "gut",
+   "good · besser: better"
+  ],
+  [
+   "zu zweit",
+   "as a pair, two together"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "gegenseitig",
+   "each other, mutually"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "das",
+   "that, the thing"
+  ],
+  [
+   "was",
+   "which, that"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "unklar",
+   "unclear"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ]
+ ],
+ "forms": [
+  [
+   "beginnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dauern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einschreiben",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "wählen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abhängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abhängen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sprechen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind erlaubt",
+    "Zustandspassiv",
+    "passive, a state",
+    "are allowed"
+   ]
+  ],
+  [
+   "erlauben",
+   "Partizip II",
+   "past participle",
+   [
+    "sind erlaubt",
+    "Zustandspassiv",
+    "passive, a state",
+    "are allowed"
+   ]
+  ],
+  [
+   "kommen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ordnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lesen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bestehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "betreuen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "korrigieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "funktionieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sitzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sollen",
+   "Präsens",
+   "present, plural",
+   [
+    "sollen beteiligen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "are supposed to take part"
+   ]
+  ],
+  [
+   "beteiligen",
+   "Infinitiv",
+   "base form",
+   [
+    "sollen beteiligen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "are supposed to take part"
+   ]
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "reservieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "liegen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird gestritten",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people argue (nobody is named)"
+   ]
+  ],
+  [
+   "streiten",
+   "Partizip II",
+   "past participle",
+   [
+    "wird gestritten",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people argue (nobody is named)"
+   ]
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   [
+    "darf wiederholen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may repeat"
+   ]
+  ],
+  [
+   "wiederholen",
+   "Infinitiv",
+   "base form",
+   [
+    "darf wiederholen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may repeat"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird kritisiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is criticised"
+   ]
+  ],
+  [
+   "kritisieren",
+   "Partizip II",
+   "past participle",
+   [
+    "wird kritisiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is criticised"
+   ]
+  ],
+  [
+   "erhöhen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bedeuten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "empfinden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "kontrollieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufstehen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "tun",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "merken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lauten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bauen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "suchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "durchkommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "durchkommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erklären",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

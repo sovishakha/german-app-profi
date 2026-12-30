@@ -1,0 +1,470 @@
+@ adjdekl | s17,s27,e08 | der neue, ein neuer Vertrag | Die Endung vom Adjektiv hängt vom Wort davor ab. | Zeigt der Artikel schon den Fall (der, das, die), reicht -e. Zeigt er ihn nicht (ein, kein, mein), zeigt das Adjektiv ihn: ein neuer Vertrag, ein neues Konto. In Dativ, Genitiv und Plural nach Artikel steht immer -en. | Einer von beiden muss den Fall zeigen: der Artikel oder das Adjektiv. Genau das ist die ganze Regel. | One of the two has to show gender and case. After der, die, das the adjective takes -e or -en. After ein it shows the ending itself: ein neuer Vertrag.
+Jonas sucht eine {{bezahlbare}} Wohnung in Barmbek. | bezahlbaren ; bezahlbarer | Jonas is looking for an affordable flat in Barmbek. | „die Wohnung“, Akkusativ nach „eine“: Endung -e.
+Der {{alte}} Vertrag läuft noch zwei Monate. | alter ; alten | The old contract runs for another two months. | „der“ zeigt den Fall schon, also reicht -e.
+Er wartet auf einen {{freien}} Termin beim Amt. | freie ; freier | He is waiting for a free appointment at the office. | Akkusativ maskulin: einen freien Termin.
+Im Supermarkt steht ein {{großer}} Stand mit Marmelade. | große ; großen | In the supermarket there is a big stand with jam. | „ein“ zeigt nicht, dass es „der Stand“ ist. Das Adjektiv zeigt es: -er.
+Mit einer {{kleinen}} Auswahl kaufen die Leute mehr. | kleine ; kleiner | With a small selection people buy more. | Dativ nach „mit“: Endung -en.
+Die {{klaren}} Gruppen im Regal helfen den Kunden. | klare ; klarer | The clear groups on the shelf help the customers. | Plural nach „die“: Endung -en.
+Haben Sie schon ein {{eigenes}} Konto bei uns? | eigene ; eigener | Do you already have an account of your own with us? | „das Konto“, nach „ein“ zeigt das Adjektiv -es.
+Wegen des {{schlechten}} Wetters fällt das Fest aus. | schlechte ; schlechtes | Because of the bad weather the party is cancelled. | Genitiv nach „des“: Endung -en.
+Meine {{neue}} Kollegin kommt aus Wien. | neuen ; neuer | My new colleague is from Vienna. | „die Kollegin“, Nominativ: Endung -e.
+@ genprep | s17,s30,s22 | wegen, trotz, während: mit Genitiv | Diese Präpositionen klingen sachlich und stehen oft in Briefen und Berichten. | wegen und aufgrund nennen den Grund, trotz den Gegensatz, während die Zeit, innerhalb eine Grenze. Danach steht der Genitiv: des Umzugs, der Werbung. | „weil es regnet“ hat ein Verb. „wegen des Regens“ hat keins und ist kürzer. Beim Sprechen hören Sie nach „wegen“ oft den Dativ, schreiben Sie den Genitiv. | because of, despite, during, within. These take the genitive in writing: wegen des Regens.
+Wegen {{des Umzugs}} nimmt Jonas zwei Tage frei. | dem Umzug ; der Umzug | Because of the move Jonas takes two days off. | „wegen“ mit Genitiv: der Umzug, des Umzugs.
+{{Trotz}} vieler Absagen sucht er weiter. | Wegen ; Innerhalb | Despite many rejections he keeps looking. | Ein Gegensatz: Absagen, aber er sucht weiter.
+Die Anmeldung muss {{innerhalb}} von zwei Wochen erfolgen. | trotz ; aufgrund | You must register within two weeks. | „innerhalb von zwei Wochen“: nicht später als in zwei Wochen.
+{{Aufgrund}} der Werbung kennt jeder die Marke. | Trotz ; Innerhalb | Because of the advertising everybody knows the brand. | „aufgrund“ nennt den Grund.
+Während {{der Kampagne}} steigt der Verkauf. | die Kampagne ; den Kampagnen | During the campaign sales go up. | „während“ mit Genitiv: die Kampagne, der Kampagne.
+{{Trotz}} des hohen Preises verkauft sich das Handy gut. | Wegen ; Aufgrund | Despite the high price the phone sells well. | Hoher Preis, aber guter Verkauf: ein Gegensatz.
+{{Wegen}} einer Störung fährt heute kein Zug. | Trotz ; Statt | Because of a fault there are no trains today. | Die Störung ist der Grund.
+Trotz {{des Regens}} waren alle pünktlich. | dem Regen ; der Regen | Despite the rain everyone was on time. | „trotz“ mit Genitiv: der Regen, des Regens.
+Bitte rufen Sie während {{der Bürozeiten}} an. | die Bürozeiten ; den Bürozeiten | Please call during office hours. | Genitiv Plural: der Bürozeiten.
+@ falls | s17,s37,s22 | falls, sofern, es sei denn: Bedingungen | Mit diesen Wörtern sagen Sie genau, wann etwas gilt. | falls: vielleicht passiert es. sofern: nur unter dieser Bedingung. Nach beiden steht das Verb am Ende. „es sei denn“ nennt die Ausnahme, danach steht ein normaler Satz. | „wenn“ kann Zeit oder Bedingung sein. „falls“ ist immer eine Bedingung. | in case / if, provided that, unless. After falls and sofern the verb goes to the end. After es sei denn, word order stays normal.
+{{Falls}} ein Dokument fehlt, rufen Sie uns bitte an. | Damit ; Obwohl | If a document is missing, please call us. | Vielleicht fehlt eins: eine Bedingung.
+Sie bekommen die Wohnung, {{sofern}} Sie bis Freitag unterschreiben. | obwohl ; damit | You get the flat provided that you sign by Friday. | „sofern“: nur wenn Sie unterschreiben.
+Die Frist gilt, {{es sei denn}}, Sie bitten um mehr Zeit. | falls ; sofern | The deadline applies unless you ask for more time. | „es sei denn“ nennt die Ausnahme. Danach steht ein normaler Satz.
+Wir investieren, {{sofern}} es genug Kunden gibt. | es sei denn ; obwohl | We will invest provided there are enough customers. | Eine feste Bedingung, das Verb steht am Ende.
+Falls das Geld nicht {{reicht}}, brauchen wir einen neuen Investor. | reichen ; gereicht | If the money is not enough, we need a new investor. | Nach „falls“ steht das Verb am Ende.
+Die Firma schließt, {{es sei denn}}, jemand kauft sie. | sofern ; falls | The company will close unless somebody buys it. | Nur der Käufer ändert etwas: die Ausnahme.
+Nehmen Sie einen Schirm mit, {{falls}} es regnet. | es sei denn ; weil | Take an umbrella in case it rains. | Vielleicht regnet es.
+Ich komme mit, {{es sei denn}}, ich muss arbeiten. | falls ; sofern | I will come along unless I have to work. | Die Arbeit ist die einzige Ausnahme.
+Sofern alle einverstanden {{sind}}, fangen wir an. | seid ; ist | Provided everyone agrees, we will start. | Nach „sofern“ steht das Verb am Ende.
+@ hoeflich | d02,e15,s25 | Könnten Sie …? Höflich im Beruf | Mit dem Konjunktiv II klingen Bitten, Vorschläge und schlechte Nachrichten freundlicher. | könnten, würden, hätte gern, wäre es möglich, dürfte ich. Je unsicherer die Form klingt, desto höflicher ist die Bitte. | „Ich will“ ist ein Wunsch wie bei Kindern. „Ich würde gern“ lässt dem anderen eine Wahl. | Polite requests: könnten Sie, würden Sie, ich hätte gern, wäre es möglich, dürfte ich. The less direct, the more polite.
+{{Könnten}} Sie mir die Aufgaben kurz beschreiben? | Kannten ; Konnten | Could you briefly describe the tasks to me? | „könnten“ ist höflicher als „können“. „konnten“ ist Vergangenheit.
+{{Dürfte}} ich Ihnen zum Schluss eine Frage stellen? | Durfte ; Darfte | Might I ask you a question at the end? | „dürfte ich“ bittet sehr höflich um Erlaubnis.
+Ich {{hätte}} gern eine Stelle in Ihrem Team. | hatte ; habe | I would like a job in your team. | „hätte gern“ drückt einen höflichen Wunsch aus.
+{{Wäre}} es möglich, den Termin zu verschieben? | War ; Sei | Would it be possible to postpone the date? | „wäre es möglich“: eine feste höfliche Bitte.
+Es {{wäre}} gut, wenn wir das Problem heute melden. | war ; würde | It would be good if we reported the problem today. | Ein Vorschlag, kein Befehl.
+Ich {{würde}} vorschlagen, dass wir offen darüber sprechen. | wurde ; werden | I would suggest that we talk about it openly. | „würde“ plus Infinitiv macht den Vorschlag weicher.
+{{Würden}} Sie bitte das Fenster schließen? | Wurden ; Werdet | Would you please close the window? | „würden Sie bitte“: höfliche Bitte an eine Person mit „Sie“.
+Wir {{hätten}} da noch eine kleine Bitte. | hatten ; habt | We have one more small request. | „hätten“ klingt vorsichtiger als „haben“.
+{{Könntest}} du mir kurz helfen? | Konntest ; Kannte | Could you help me for a moment? | Mit Umlaut: höflich. Ohne Umlaut: Vergangenheit.
+@ ndekl | d02,s37,e14 | den Kunden, dem Kollegen: Nomen mit -n | Manche Nomen für Männer und Tiere bekommen überall ein -n oder -en, nur nicht im Nominativ Singular. | der Kollege, den Kollegen, dem Kollegen, des Kollegen. Dazu gehören Wörter auf -e (Kunde, Experte), auf -ent, -ant, -ist (Student, Praktikant, Journalist) und Herr, Nachbar, Mensch. | Achten Sie auf „der … -e“ bei Personen. Da kommt fast immer das -n. | Some masculine nouns add -n or -en in every form except the nominative singular: der Kunde, but den, dem, des Kunden.
+Nadim beantwortet die Frage des {{Kollegen}}. | Kollege ; Kolleges | Nadim answers the colleague’s question. | Genitiv: des Kollegen, ohne -s.
+Fragen Sie bitte {{Herrn}} Nowak aus der Personalabteilung. | Herr ; Herren | Please ask Mr Nowak from human resources. | Akkusativ: Herrn. „Herren“ ist Plural.
+Die Firma sucht einen {{Praktikanten}} für den Sommer. | Praktikant ; Praktikante | The company is looking for an intern for the summer. | Wörter auf -ant bekommen im Akkusativ -en.
+Ohne den {{Kunden}} gibt es kein Geschäft. | Kunde ; Kundes | Without the customer there is no business. | Akkusativ nach „ohne“: den Kunden.
+Lea spricht mit einem {{Experten}} über den Markt. | Experte ; Expertem | Lea talks to an expert about the market. | Dativ nach „mit“: einem Experten.
+Der {{Kunde}} hat die App nie gebraucht. | Kunden ; Kundem | The customer never needed the app. | Nominativ Singular: hier steht kein -n.
+Kennst du unseren {{Nachbarn}} schon? | Nachbar ; Nachbars | Have you met our neighbour yet? | Akkusativ: den Nachbarn.
+Der Journalist hilft einem {{Studenten}}. | Student ; Studente | The journalist helps a student. | „helfen“ mit Dativ: einem Studenten.
+Das ist die Meinung eines einzelnen {{Menschen}}. | Mensch ; Menschs | That is the opinion of a single person. | Genitiv: des Menschen.
+@ nomverb | d02,s37,s20 | eine Entscheidung treffen: feste Paare | Im Beruf stehen oft ein Nomen und ein Verb fest zusammen. Das Nomen trägt den Sinn. | eine Entscheidung treffen, eine Frage stellen, einen Antrag stellen, Kritik üben, zur Verfügung stehen, in Frage kommen, Bescheid geben. | Lernen Sie das Paar als ein Wort. Das Verb lässt sich nicht frei wählen: Man „macht“ keine Frage. | Fixed noun and verb pairs: make a decision, ask a question, be available. Learn each pair as one unit.
+Am Ende darf man selbst Fragen {{stellen}}. | machen ; sagen | At the end you may ask questions yourself. | Festes Paar: eine Frage stellen.
+Nadim {{übt}} offen Kritik an der Website. | macht ; sagt | Nadim openly criticises the website. | Festes Paar: Kritik üben an.
+Wir {{geben}} Ihnen nächste Woche Bescheid. | sagen ; stellen | We will let you know next week. | Festes Paar: Bescheid geben.
+Die Gründer {{treffen}} die Entscheidung zu schnell. | stellen ; geben | The founders make the decision too quickly. | Festes Paar: eine Entscheidung treffen.
+Am Anfang {{steht}} viel Geld zur Verfügung. | kommt ; trifft | At the beginning a lot of money is available. | Festes Paar: zur Verfügung stehen.
+Ein Verkauf {{kommt}} für Lea nicht in Frage. | steht ; geht | A sale is out of the question for Lea. | Festes Paar: in Frage kommen.
+Sie müssen den Antrag bis Montag {{stellen}}. | treffen ; üben | You have to submit the application by Monday. | Festes Paar: einen Antrag stellen.
+Der Chef {{übernimmt}} die Verantwortung für den Fehler. | trifft ; stellt | The boss takes responsibility for the mistake. | Festes Paar: Verantwortung übernehmen.
+Beide Seiten müssen Rücksicht {{nehmen}}. | geben ; machen | Both sides have to be considerate. | Festes Paar: Rücksicht nehmen auf.
+@ relpraep | s27,e15,s25 | die Frage, auf die er wartet | Gehört zum Verb eine Präposition, steht sie im Relativsatz ganz vorn. | Präposition plus der, die, das im richtigen Fall: warten auf → die Antwort, auf die ich warte. Bei „alles, nichts, etwas“ steht wo-: etwas, worauf ich warte. | Fragen Sie zuerst: Welche Präposition braucht das Verb? Dann kommt das Relativpronomen im passenden Fall. | The preposition moves to the front of the relative clause: die Antwort, auf die ich warte. After alles, nichts, etwas use worauf, worüber and so on.
+Das ist der Stand, {{an dem}} viele Leute stehen bleiben. | an den ; der | That is the stand where many people stop. | stehen bleiben an, Dativ: an dem.
+Die Studie, {{über die}} alle sprechen, ist von 1995. | über der ; die | The study everyone is talking about is from 1995. | sprechen über, Akkusativ: über die.
+Es gibt Kunden, {{für die}} eine große Auswahl gut ist. | für denen ; die | There are customers for whom a large choice is good. | „für“ mit Akkusativ: für die.
+Das ist ein Auftrag, {{für den}} niemand zuständig ist. | für dem ; den | That is a job nobody is responsible for. | zuständig für, Akkusativ maskulin: für den.
+Die Gruppe, {{mit der}} sie arbeitet, hat wenig Zeit. | mit die ; der | The group she works with has little time. | „mit“ mit Dativ: mit der.
+Es gab etwas, {{worüber}} niemand sprechen wollte. | über das ; was | There was something nobody wanted to talk about. | Nach „etwas“ steht wo- plus Präposition: worüber.
+Die Firma, {{bei der}} ich arbeite, zieht um. | bei die ; der | The company I work for is moving. | „bei“ mit Dativ: bei der.
+Der Kollege, {{auf den}} wir warten, steht im Stau. | auf dem ; den | The colleague we are waiting for is stuck in traffic. | warten auf, Akkusativ: auf den.
+Das ist alles, {{woran}} ich mich erinnere. | an das ; was | That is all I remember. | sich erinnern an, nach „alles“: woran.
+@ indem | s27,s30,s34 | indem, dadurch dass: Wie macht man das? | Mit „indem“ sagen Sie, auf welche Weise etwas passiert. | indem und dadurch, dass: das Verb steht am Ende. Kürzer geht es mit „durch“ plus Nomen: durch einen Rabatt. | Die Frage ist „Wie?“, nicht „Warum?“. Passt „by doing“ auf Englisch, dann passt „indem“. | by doing something. indem and dadurch, dass send the verb to the end. durch plus a noun is the short form.
+Der Laden hilft den Kunden, {{indem}} er weniger Sorten zeigt. | damit ; obwohl | The shop helps its customers by showing fewer kinds. | Wie hilft er? Mit weniger Sorten.
+Man spart Zeit, indem man vorher eine Liste {{schreibt}}. | schreiben ; geschrieben | You save time by writing a list beforehand. | Nach „indem“ steht das Verb am Ende.
+{{Dadurch}}, dass alles sortiert ist, findet man schneller etwas. | Damit ; Deshalb | Because everything is sorted, you find things faster. | Fest zusammen: dadurch, dass.
+Eine Marke wird bekannt, {{indem}} man sie oft sieht. | bevor ; damit | A brand becomes known by being seen often. | Auf welche Weise? Man sieht sie oft.
+{{Durch}} Wiederholung wird uns ein Name vertraut. | Indem ; Dadurch | Through repetition a name becomes familiar to us. | Vor einem Nomen steht „durch“, nicht „indem“.
+Er schützt sich, {{indem}} er drei Tage wartet. | sodass ; obwohl | He protects himself by waiting three days. | Wie schützt er sich? Er wartet.
+Sie lernt Deutsch, {{indem}} sie jeden Tag Radio hört. | damit ; sodass | She learns German by listening to the radio every day. | Die Frage ist: Wie lernt sie?
+Das Büro spart Strom {{dadurch}}, dass alle das Licht ausmachen. | damit ; dafür | The office saves electricity by everyone switching off the light. | Fest zusammen: dadurch, dass.
+{{Durch}} einen Zufall fand er die Stelle. | Indem ; Dadurch | By chance he found the job. | „durch“ plus Nomen im Akkusativ.
+@ adjpraep | e15,s30,s34 | zuständig für, stolz auf: Adjektive mit Präposition | Viele Adjektive haben eine feste Präposition, genau wie Verben. | zuständig für, verantwortlich für, stolz auf, abhängig von, überzeugt von, bekannt für, einverstanden mit, interessiert an. | Die Präposition passt selten zum Englischen: stolz auf, aber „proud of“. Lernen Sie beides zusammen. | Adjectives with a fixed preposition: responsible for, proud of, dependent on, convinced of, interested in.
+Wer ist {{für}} dieses Projekt zuständig? | an ; auf | Who is responsible for this project? | Fest zusammen: zuständig für.
+Die Leiterin ist mit dem Plan nicht {{einverstanden}}. | überzeugt ; stolz | The manager does not agree with the plan. | Zu „mit“ gehört „einverstanden“.
+Das Ergebnis ist {{von}} den Daten abhängig. | an ; für | The result depends on the data. | Fest zusammen: abhängig von.
+Fast alle sind {{davon}} überzeugt, dass Werbung bei ihnen nicht wirkt. | damit ; daran | Almost everyone is convinced that advertising doesn’t work on them. | überzeugt von, vor einem dass-Satz: davon.
+Die Marke ist {{für}} ihre Farbe bekannt. | mit ; an | The brand is known for its colour. | Fest zusammen: bekannt für.
+Viele Käufer sind {{an}} neuen Produkten interessiert. | für ; auf | Many buyers are interested in new products. | Fest zusammen: interessiert an, mit Dativ.
+Das ganze Team ist stolz {{auf}} den Erfolg. | für ; von | The whole team is proud of the success. | Fest zusammen: stolz auf, mit Akkusativ.
+Sind Sie {{mit}} dem Vorschlag einverstanden? | für ; an | Do you agree with the suggestion? | Fest zusammen: einverstanden mit.
+Eltern sind {{für}} ihre Kinder verantwortlich. | von ; auf | Parents are responsible for their children. | Fest zusammen: verantwortlich für.
+@ nominal | s34,s20,e14 | beim Suchen, zum Öffnen: Verb als Nomen | Aus einem Verb wird ein Nomen. Der Satz wird kürzer und sachlicher. | das + Infinitiv, groß geschrieben: suchen, das Suchen. beim = während man es tut. zum = Zweck. durch = Mittel. | In Anleitungen und Berichten ist diese Form normal. Im Gespräch klingt ein Nebensatz natürlicher. | A verb used as a noun: capital letter and das. beim means while doing it, zum means for doing it, durch means by doing it.
+Zehn Freiwillige helfen beim {{Suchen}} des Fehlers. | suchen ; gesucht | Ten volunteers help with looking for the fault. | Nach „beim“ steht das Verb als Nomen, groß geschrieben.
+{{Zum}} Öffnen braucht man einen kleinen Schraubenzieher. | Vom ; Durch | You need a small screwdriver to open it. | Wozu? Zweck: zum.
+Das {{Reparieren}} macht vielen mehr Spaß als das Kaufen. | Repariert ; Reparatur | Many people enjoy repairing more than buying. | Der Artikel „das“ passt zum Verb als Nomen. „Reparatur“ ist die.
+{{Beim}} Bezahlen vertraut man auf die Bank. | Zum ; Durch | When paying, you trust the bank. | Wann? Während man bezahlt: beim.
+Durch das {{Aufschreiben}} vergaß niemand seine Schulden. | aufschreiben ; Aufgeschrieben | Because they were written down, nobody forgot their debts. | Mittel: durch das + Verb als Nomen.
+Das {{Rechnen}} ist älter als die Münze. | Rechnung ; rechnen | Calculating is older than the coin. | Die Tätigkeit heißt „das Rechnen“. „Rechnung“ ist die.
+{{Beim}} Nachrechnen fand sie den Fehler. | Zum ; Das | She found the mistake while checking the sums. | Wann? Während sie nachrechnete: beim.
+Das {{Weitergeben}} von Zahlen ohne Quelle ist riskant. | weitergeben ; Weitergegebene | Passing on figures without a source is risky. | Verb als Nomen: das Weitergeben.
+{{Zum}} Prüfen reicht oft ein Taschenrechner. | Durch ; Vom | A calculator is often enough for checking. | Wozu reicht er? Zweck: zum.
+@ weniger | e08,s25,s22 | weniger … als, zwar … aber: abwägen | Mit diesen Paaren sagen Sie, was wichtiger ist oder was dagegenspricht. | weniger A als B: B ist wichtiger. zwar A, aber B: A stimmt, B zählt mehr. nicht nur A, sondern auch B: beides. | „Zwar“ kommt nie allein. Es verlangt später ein „aber“. In Diskussionen klingt das fair und klar. | Pairs for weighing things up: less A than B; admittedly A, but B; not only A but also B.
+Es geht weniger um Sparen {{als}} um eine Entscheidung. | wie ; sondern | It is less about saving than about a decision. | Das Paar heißt „weniger … als“.
+Wer nicht baut, spart {{zwar}} heute, zahlt aber morgen. | weniger ; sondern | If you don't build, you admittedly save today but pay tomorrow. | Das „aber“ zeigt: Hier fehlt „zwar“.
+Hohe Zinsen treffen nicht nur Käufer, {{sondern}} auch den Staat. | aber ; als | High interest rates affect not only buyers but also the state. | Das Paar heißt „nicht nur …, sondern auch“.
+Das Projekt scheiterte {{weniger}} an der Technik als an der Planung. | zwar ; nicht nur | The project failed less because of the technology than because of the planning. | Später steht „als“: weniger … als.
+Der Roboter bringt zwar die Wäsche, {{aber}} er tröstet niemanden. | als ; sondern | The robot does bring the laundry, but it comforts nobody. | Nach „zwar“ kommt „aber“.
+Er spart nicht nur Zeit, sondern {{auch}} Kraft. | zwar ; aber | It saves not only time but also strength. | Fest zusammen: sondern auch.
+Checklisten sind {{zwar}} langweilig, aber sie helfen. | nicht nur ; weniger | Checklists are boring, it's true, but they help. | Das „aber“ gehört zu „zwar“.
+Der Fehler lag weniger am Fahrer {{als}} am Zeitdruck. | sondern ; aber | The mistake was due less to the driver than to the time pressure. | weniger … als.
+Sie arbeitet {{nicht nur}} schnell, sondern auch genau. | zwar ; weniger | She works not only fast but also accurately. | „sondern auch“ verlangt „nicht nur“.
+@ vermut | e14,s20,e08 | Das dürfte stimmen: Wie sicher bin ich? | Modalverben zeigen auch, wie sicher Sie etwas wissen. | muss = fast sicher. dürfte = wahrscheinlich. könnte = möglich. kann nicht = unmöglich. soll = andere sagen es. | „Die Zahl soll stimmen“ heißt: Ich habe es gehört, aber nicht geprüft. Im Beruf ist das ein wichtiger Unterschied. | Modal verbs also show how sure you are: muss almost certain, dürfte probably, könnte possibly, kann nicht impossible, soll people say.
+Die Zahl {{kann nicht}} stimmen: So viele Haushalte gibt es hier gar nicht. | dürfte ; muss | The figure can't be right: there aren't that many households here. | Es ist unmöglich: kann nicht.
+Zwei Millionen? Das {{soll}} in einem alten Aufsatz stehen, sagt ein Kollege. | muss ; darf | Two million? That is said to be in an old paper, according to a colleague. | Er gibt weiter, was andere sagen: soll.
+Niemand hat nachgerechnet. Deshalb {{könnte}} die Zahl falsch sein. | darf ; soll | Nobody checked the sums. So the figure could be wrong. | Es ist möglich: könnte.
+Auf der Tafel stehen nur Zahlen. Der Schreiber {{muss}} ein Händler gewesen sein. | kann nicht ; darf | There are only numbers on the tablet. The writer must have been a trader. | Er ist sich fast sicher: muss.
+Die ersten Münzen {{sollen}} aus Lydien stammen, schreibt das Museum. | dürfen ; wollen | The first coins are said to come from Lydia, the museum writes. | Eine Information von anderen: sollen.
+Bargeld {{dürfte}} noch lange wichtig bleiben, meinen viele Fachleute. | darf ; kann nicht | Cash will probably stay important for a long time, many experts think. | Wahrscheinlich: dürfte.
+Der Zuschuss {{dürfte}} weiter steigen, denn immer mehr Menschen gehen in Rente. | kann nicht ; darf | The subsidy will probably keep rising, as more and more people are retiring. | Es gibt einen guten Grund: dürfte.
+Die Brücke ist seit Jahren gesperrt. Die Reparatur {{muss}} sehr teuer sein. | darf nicht ; soll nicht | The bridge has been closed for years. The repair must be very expensive. | Sie schließen es aus den Fakten: muss.
+Vielleicht wird gewählt. Dann {{könnte}} sich der Haushalt noch ändern. | muss ; kann nicht | Perhaps there will be an election. Then the budget could still change. | „Vielleicht“ passt zu „könnte“.
+@ ohnewenn | e10,e05,s33 | Kommt er zu spät, …: Bedingung ohne „wenn“ | In sachlichen Texten fehlt „wenn“ oft. Dann beginnt der Satz mit dem Verb. | Wenn der Antrag fehlt, … wird zu: Fehlt der Antrag, … Das Verb rückt an den Anfang, „wenn“ fällt weg. Der zweite Teil beginnt wieder mit einem Verb. | Ein Verb am Anfang ist meistens eine Frage. Steht nach dem Komma noch ein Verb, ist es eine Bedingung. | Leave out wenn and put the verb first: Fehlt der Antrag, dauert es länger. The second half also starts with its verb.
+{{Wird}} der Antrag abgelehnt, kann man dagegen klagen. | Wenn ; Dass | If the application is rejected, you can take legal action against it. | Ohne „wenn“ steht das Verb ganz vorn: Wird … abgelehnt.
+Fehlt ein Zeugnis, {{dauert}} die Anerkennung länger. | dann es dauert ; das dauert | If a certificate is missing, recognition takes longer. | Nach dem Komma kommt sofort das zweite Verb.
+{{Findet}} die Ärztin früh Arbeit, lernt sie die Sprache schneller. | Finden ; Gefunden | If the doctor finds work early, she learns the language faster. | Das Verb passt zu „die Ärztin“: Findet sie, …
+{{Gibt}} es genug Beweise, kommt der Fall vor Gericht. | Wenn ; Ob | If there is enough evidence, the case goes to court. | „Wenn es genug Beweise gibt“ wird zu „Gibt es genug Beweise“.
+Meldet sich kein Zeuge, {{bleibt}} die Tat oft unklar. | die Tat bleibt ; es bleibt | If no witness comes forward, the crime often remains unclear. | Beide Teile beginnen mit dem Verb: Meldet …, bleibt …
+{{Hat}} jemand Zweifel, darf er schweigen und einen Anwalt anrufen. | Ob ; Falls | If somebody has doubts, they may stay silent and call a lawyer. | „Falls“ braucht das Verb am Ende. Hier fehlt es am Ende, also steht es vorn.
+{{Ist}} die Abrechnung falsch, sollte der Mieter schriftlich antworten. | Wenn ; Sei | If the bill is wrong, the tenant should reply in writing. | „Wenn sie falsch ist“ wird zu „Ist sie falsch“.
+Einigen sich beide Seiten, {{braucht}} es kein Urteil. | dass es braucht ; wenn es braucht | If both sides agree, no judgment is needed. | Nach dem Komma steht das zweite Verb, ohne Verbindungswort.
+{{Kommen}} Sie als Zuschauer, müssen Sie sich nicht anmelden. | Falls ; Wer | If you come as a spectator, you don't have to register. | Auch mit „Sie“ steht das Verb vorn. Das Komma zeigt: Es ist keine Frage.
+@ derendessen | s16,e06,e04 | Anwälte, deren Hilfe …: deren und dessen | „deren“ und „dessen“ sagen, zu wem etwas gehört. | dessen steht für der und das: der Mann, dessen Auto. deren steht für die und für den Plural: die Frau, deren Auto. Das Nomen danach hat keinen Artikel. | Wichtig ist das Wort davor, nicht das Nomen danach: der Mann, dessen Tochter, aber die Frau, deren Sohn. | whose. dessen refers back to der or das, deren to die or a plural. The next noun has no article.
+Der Schüler, {{dessen}} Nachricht alle lasen, hatte sich geirrt. | deren ; der | The pupil whose message everybody read had made a mistake. | „der Schüler“ ist maskulin: dessen.
+Eltern, {{deren}} Kinder die Schule besuchen, bekamen Angst. | dessen ; die | Parents whose children go to the school got scared. | „Eltern“ ist Plural: deren.
+Glauben Sie keinem Gerücht, {{dessen}} Quelle Sie nicht kennen. | deren ; das | Don't believe a rumour whose source you don't know. | „das Gerücht“ ist neutral: dessen.
+Eine Zeitung, {{deren}} Leser mitdenken, macht weniger Fehler. | dessen ; der | A newspaper whose readers think for themselves makes fewer mistakes. | „die Zeitung“ ist feminin: deren.
+Der Reporter, {{dessen}} Artikel falsch war, entschuldigte sich. | deren ; wessen | The reporter whose article was wrong apologised. | „der Reporter“: dessen. „wessen“ gibt es nur in Fragen.
+Es gibt Krisen, von {{deren}} Folgen niemand berichtet. | dessen ; denen | There are crises whose consequences nobody reports on. | „die Krisen“ ist Plural: deren. Die Präposition steht davor.
+Eine Partei, {{deren}} Stimmen nicht reichen, kommt nicht ins Parlament. | dessen ; der | A party that does not have enough votes does not get into parliament. | „die Partei“: deren.
+Das ist ein Kandidat, {{dessen}} Programm ich gelesen habe. | deren ; den | That is a candidate whose programme I have read. | „der Kandidat“: dessen. Danach steht kein Artikel.
+Die Länder, mit {{deren}} Hilfe das Gesetz entstand, stimmten zu. | dessen ; denen | The states with whose help the law was written agreed. | „die Länder“ ist Plural: deren.
+@ relwas | s16,s33,e04 | alles, was …: Relativsatz mit „was“ | Nach alles, nichts, etwas, das und nach einem ganzen Satz steht „was“. | alles, was er sagt. Das Beste, was es gibt. Er kam zu spät, was alle ärgerte: Hier meint „was“ den ganzen Satz davor. | Meint der Satz ein bestimmtes Nomen, nehmen Sie der, die oder das: das Buch, das ich lese. Meint er etwas Offenes, nehmen Sie „was“. | Use was after alles, nichts, etwas, das Beste, and when it refers to the whole sentence before the comma.
+Nicht alles, {{was}} im Gruppenchat steht, ist wahr. | das ; die | Not everything that is in the group chat is true. | Nach „alles“ steht „was“.
+Eine Lehrerin rief die Polizei an, {{was}} die Lage schnell klärte. | das ; die | A teacher called the police, which quickly cleared things up. | „was“ meint den ganzen Satz: dass sie angerufen hat.
+Das Gerücht, {{das}} mittags begann, war abends überall. | was ; dass | The rumour that began at midday was everywhere by evening. | „das Gerücht“ ist ein bestimmtes Nomen: das.
+Der Mieter zahlte nicht, {{was}} ein Fehler war. | das ; der | The tenant did not pay, which was a mistake. | Nicht zahlen war der Fehler: der ganze Satz.
+Es gibt nichts, {{was}} die Richterin noch überrascht. | das ; dass | There is nothing that still surprises the judge. | Nach „nichts“ steht „was“.
+Das Urteil, {{das}} sie morgen spricht, betrifft beide Seiten. | was ; dass | The judgment she will give tomorrow concerns both sides. | „das Urteil“ ist ein bestimmtes Nomen: das.
+Viele wählen gar nicht, {{was}} die Parteien beunruhigt. | das ; die | Many people do not vote at all, which worries the parties. | „was“ meint die ganze Aussage davor.
+Das Wichtigste, {{was}} ein Parlament beschließt, ist der Haushalt. | das ; den | The most important thing a parliament decides is the budget. | Nach „das Wichtigste“ steht „was“.
+Sie sagte etwas, {{was}} mir im Kopf geblieben ist. | das es ; dass | She said something that has stayed in my mind. | Nach „etwas“ steht „was“.
+@ esfunk | e06,s33,e05 | Es geht um …: Was macht „es“? | „es“ steht oft da, ohne dass es etwas Bestimmtes meint. | Fest: es gibt, es geht um, es kommt zu, es handelt sich um. Als Platzhalter: Es ist gut, dass … Steht der dass-Satz vorn, fällt „es“ weg. | Ein deutscher Satz braucht vor dem Verb genau einen Platz. Ist nichts da, füllt „es“ ihn. | es can be fixed (es gibt, es geht um) or hold a place for a later clause: Es ist gut, dass … It disappears when that clause comes first.
+In der Meldung {{geht es um}} einen Unfall. | gibt es um ; ist es um | The report is about an accident. | Das Thema nennt man mit „es geht um“ und Akkusativ.
+Nach dem Spiel {{kam es zu}} einem Streit. | gab es zu ; ging es zu | After the match there was an argument. | „es kommt zu“ mit Dativ klingt sachlich, wie in den Nachrichten.
+Dass die Quelle fehlt, {{ist}} ein Problem. | es ist ; das es ist | It is a problem that the source is missing. | Der dass-Satz steht vorn, also fällt „es“ weg.
+Heute {{handelt es sich um}} einen kleinen Fall. | gibt es sich um ; geht es sich um | Today it is a small case. | „es handelt sich um“ erklärt genauer, was etwas ist.
+{{Es}} ist möglich, dass sich beide Seiten einigen. | Das es ; Man | It is possible that both sides will agree. | „es“ hält den Platz für den dass-Satz.
+Im Saal 114 {{gibt es}} fast nie Zuschauer. | geht es ; ist es | In courtroom 114 there are hardly ever any spectators. | „es gibt“ mit Akkusativ: etwas ist da.
+Ob er schuldig ist, {{bleibt}} offen. | es bleibt ; bleibt es | Whether he is guilty remains open. | Der ob-Satz steht vorn und ist schon das Subjekt. „es“ fällt weg.
+In diesem Verfahren {{geht es um}} viel Geld. | es geht um ; gibt es um | A lot of money is at stake in this case. | Vor dem Verb steht schon etwas, also: geht es.
+{{Es}} fällt vielen schwer, vor Gericht zu sprechen. | Das es ; Sie | Many people find it hard to speak in court. | „es“ hält den Platz für „zu sprechen“.
+@ brauchenzu | e10,e04,e05 | nicht brauchen zu, haben zu: müssen anders sagen | Im Beruf hören Sie oft andere Formen für „müssen“ und „nicht müssen“. | nicht brauchen … zu = nicht müssen: Sie brauchen nicht zu warten. haben … zu = müssen, sehr streng: Sie haben pünktlich zu sein. | „nicht müssen“ heißt: Es ist nicht nötig. „nicht dürfen“ heißt: Es ist verboten. „nicht brauchen zu“ passt nur zum ersten. | nicht brauchen zu means don't have to. haben zu means must and sounds strict. Neither means not allowed.
+Sie {{brauchen}} heute nicht zu kommen, ein Brief reicht. | müssen ; dürfen | You don't have to come today, a letter is enough. | „zu kommen“ zeigt es: nicht brauchen zu.
+Jeder Antragsteller {{hat}} seine Adresse zu melden. | muss ; braucht | Every applicant has to report their address. | haben … zu ist eine strenge Pflicht.
+Mit einem deutschen Zeugnis {{braucht}} man keine Prüfung abzulegen. | muss ; soll | With a German certificate you don't need to take an exam. | „keine … abzulegen“: Es ist nicht nötig.
+Niemand braucht seine Wahl {{zu erklären}}. | erklären ; erklärt | Nobody needs to explain their vote. | Nach „brauchen“ steht der Infinitiv mit „zu“.
+Die Helfer {{haben}} die Stimmen genau zu zählen. | müssen ; brauchen | The helpers have to count the votes exactly. | „zu zählen“ passt nur zu „haben“: eine Pflicht.
+Wer per Brief wählt, {{braucht}} nicht ins Wahllokal zu gehen. | muss ; darf | If you vote by post, you don't have to go to the polling station. | Es ist nicht nötig, aber erlaubt.
+Der Angeklagte braucht nichts {{zu sagen}}. | sagen ; gesagt | The accused does not have to say anything. | „nichts“ und „brauchen“ zusammen: nicht müssen.
+Zeugen {{haben}} die Wahrheit zu sagen. | brauchen ; müssen | Witnesses must tell the truth. | Eine strenge Pflicht mit „zu“: haben zu.
+Das Gericht {{hat}} beide Seiten zu hören. | muss ; braucht | The court must hear both sides. | haben … zu klingt nach Gesetz und Regel.
+@ nompraep | e10,s16,e06 | Bedarf an, Interesse an: Nomen mit Präposition | Viele Nomen haben eine feste Präposition. Lernen Sie beides zusammen. | an + Dativ: Bedarf an, Mangel an, Interesse an. auf + Akkusativ: Antrag auf, Einfluss auf, Antwort auf. Weitere: Grund für, Vertrauen in, Kritik an. | Oft hilft das Verb: antworten auf, die Antwort auf. Es stimmt nicht immer: interessieren für, aber Interesse an. | Many nouns come with a fixed preposition: Bedarf an, Antrag auf, Grund für, Vertrauen in. Learn them as one unit.
+Im Handwerk ist der Bedarf {{an}} Fachkräften groß. | auf ; von | There is a great need for skilled workers in the trades. | Bedarf an + Dativ.
+Sie stellt einen Antrag {{auf}} Anerkennung ihres Abschlusses. | für ; an | She applies for recognition of her qualification. | Antrag auf + Akkusativ.
+Der Mangel {{an}} Wohnungen macht das Ankommen schwer. | von ; auf | The lack of housing makes arriving hard. | Mangel an + Dativ.
+Das Vertrauen {{in}} bekannte Personen ist oft zu groß. | an ; für | Trust in people we know is often too great. | Vertrauen in + Akkusativ.
+Der Grund {{für}} die Aufregung war eine Übung. | an ; auf | The reason for the excitement was an exercise. | Grund für + Akkusativ.
+Die Antwort {{auf}} seine Frage kam erst am Abend. | an ; für | The answer to his question did not come until the evening. | Wie beim Verb: antworten auf, die Antwort auf.
+Der Leser hat wenig Einfluss {{auf}} die Auswahl. | an ; in | The reader has little influence on the selection. | Einfluss auf + Akkusativ.
+Die Kritik {{an}} der Zeitung war berechtigt. | für ; auf | The criticism of the newspaper was justified. | Kritik an + Dativ.
+Viele haben kaum Interesse {{an}} fernen Ländern. | für ; auf | Many people have hardly any interest in distant countries. | Interesse an + Dativ, aber: sich interessieren für.
+@ alsob | s13,s11,s18 | als ob, als wäre: Es sieht nur so aus | So sagen Sie: Es wirkt so, aber es stimmt nicht oder ist nicht sicher. | als ob + Verb am Ende: als ob er reich wäre. Ohne „ob“ steht das Verb direkt nach „als“: als wäre er reich. Meistens steht der Konjunktiv II. | „als“ allein vergleicht echte Dinge: größer als. „als ob“ vergleicht mit etwas, das nicht wahr ist. | as if. With als ob the verb goes to the end. Without ob the verb comes right after als. Usually with wäre, hätte or würde.
+Das Bild sah aus, als ob es hundert Jahre alt {{wäre}}. | wird ; wurde | The picture looked as if it were a hundred years old. | Es war nicht so alt. Darum steht der Konjunktiv II.
+Er tat so, als {{hätte}} sein Großvater die Bilder gesammelt. | ob ; dass | He acted as if his grandfather had collected the pictures. | Ohne „ob“ steht das Verb direkt nach „als“.
+Die Käufer nickten, {{als ob}} sie alles verstanden hätten. | als wenn ob ; dass | The buyers nodded as if they had understood everything. | „hätten“ steht am Ende, also: als ob.
+Es riecht, als {{würde}} jemand Wurst braten. | ob ; dass | It smells as if somebody were frying sausage. | „als“ und dann sofort das Verb: würde.
+Die Leute aßen, als ob sie drei Tage nichts gegessen {{hätten}}. | wären ; werden | The people ate as if they had eaten nothing for three days. | Für früher: Partizip und hätten, am Ende.
+Die Soße schmeckt, als {{käme}} sie aus Indien. | kommt ; dass | The sauce tastes as if it came from India. | Sie kommt aus Berlin: käme zeigt, dass es nicht stimmt.
+Sie singt mit, als {{wäre}} sie wieder sechzehn. | ob ; ist | She sings along as if she were sixteen again. | Sie ist nicht sechzehn. Das Verb steht nach „als“.
+Mir kommt es vor, als ob ich das Lied schon {{kennen würde}}. | würde kennen ; kenne ich | It seems to me as if I already knew the song. | Nach „als ob“ steht „würde“ ganz am Ende.
+Tun Sie nicht so, {{als ob}} Sie mich nicht hören. | dass ; wie | Don't act as if you can't hear me. | „so tun, als ob“ ist fest. Beim Sprechen hören Sie auch den Indikativ.
+@ ohnedass | s13,s18,s14 | ohne dass, statt dass: Etwas passiert nicht | So sagen Sie, was nicht passiert oder was man erwartet hat. | Eine Person für beide Teile: ohne … zu, statt … zu. Zwei verschiedene Personen: ohne dass, statt dass. Danach steht das Verb am Ende. | Fragen Sie: Wer tut es? Ist es dieselbe Person, reicht „zu“. Ist es eine andere, brauchen Sie „dass“. | without / instead of. Same person in both halves: ohne … zu. Different people: ohne dass plus a full clause.
+Er verkaufte Bilder, {{ohne dass}} jemand Fragen stellte. | ohne ; statt | He sold pictures without anybody asking questions. | Er verkauft, ein anderer fragt nicht: zwei Personen.
+Das Museum kaufte das Bild, ohne es {{zu prüfen}}. | prüfen ; geprüft | The museum bought the picture without checking it. | Das Museum kauft und prüft: dieselbe „Person“, also zu.
+{{Statt}} das Labor zu fragen, glaubte man der Geschichte. | Ohne dass ; Trotz | Instead of asking the laboratory, people believed the story. | „statt … zu“: Man tut das eine und nicht das andere.
+Er erkennt das Lied, {{ohne}} den Titel zu wissen. | ohne dass ; statt dass | He recognises the song without knowing the title. | Eine Person und „zu wissen“: ohne.
+Das Gehirn arbeitet mit, ohne dass wir es {{merken}}. | zu merken ; gemerkt | The brain joins in without us noticing. | Nach „ohne dass“ steht ein ganzer Satz.
+{{Statt}} laute Musik zu spielen, wählt die Pflegerin sein Lieblingslied. | Ohne dass ; Während | Instead of playing loud music, the carer chooses his favourite song. | Sie wählt etwas anderes: statt … zu.
+Der Becher landet im Müll, {{ohne dass}} ihn jemand trennt. | ohne ; statt | The pot ends up in the rubbish without anybody separating it. | Der Becher landet, jemand trennt nicht: zwei verschiedene.
+Wir werfen Dinge weg, statt sie {{zu reparieren}}. | reparieren ; repariert | We throw things away instead of repairing them. | „wir“ gilt für beide Teile: statt … zu.
+Es vergeht kein Tag, {{ohne dass}} neuer Müll ins Meer kommt. | ohne ; statt | Not a day goes by without new rubbish getting into the sea. | Der Tag vergeht, der Müll kommt: ohne dass.
+@ nichtpos | s13,s11,s19 | Wo steht „nicht“? | Der Platz von „nicht“ zeigt, was genau nicht stimmt. | Ganzer Satz: „nicht“ steht weit hinten, aber vor Adjektiv, Ort und zweitem Verbteil: Er ist nicht reich. Er hat es nicht gewusst. Ein Teil: „nicht“ steht direkt davor: nicht heute, sondern morgen. | Ein Nomen ohne Artikel oder mit „ein“ verneinen Sie mit „kein“. | nicht goes towards the end, but before adjectives, places and the second verb part. To negate one part only, put nicht right before it.
+Der Käufer hat den Fehler {{nicht bemerkt}}. | bemerkt nicht ; nicht den bemerkt | The buyer did not notice the mistake. | „nicht“ steht vor dem Partizip.
+Das Bild ist {{nicht echt}}. | echt nicht ; kein echt | The picture is not genuine. | „nicht“ steht vor dem Adjektiv.
+{{Nicht er}}, sondern seine Frau verkaufte die Bilder. | Er nicht ; Kein er | It was not him but his wife who sold the pictures. | Nur „er“ ist falsch, also steht „nicht“ direkt davor.
+Sie verkaufte die Soße {{nicht im Laden}}, sondern auf der Straße. | im Laden nicht ; kein im Laden | She did not sell the sauce in a shop but on the street. | „nicht … sondern“: „nicht“ steht vor dem falschen Teil.
+Ich mag diese Soße {{nicht}}. | kein ; keine | I don't like this sauce. | Der ganze Satz ist verneint: „nicht“ steht am Ende.
+Damals hatten viele {{kein Geld}} für ein Restaurant. | nicht Geld ; Geld nicht | At that time many people had no money for a restaurant. | „Geld“ hat keinen Artikel: kein.
+Der Saal war gestern {{nicht voll}}. | voll nicht ; kein voll | The auditorium was not full yesterday. | „nicht“ steht vor „voll“ und nach der Zeit.
+Er will das Kino noch {{nicht schließen}}. | schließen nicht ; nicht zu schließen | He does not want to close the cinema yet. | „nicht“ steht vor dem Infinitiv am Ende.
+Junge Leute gehen heute {{nicht so oft}} ins Kino. | so oft nicht ; kein so oft | Young people don't go to the cinema so often today. | Nur „so oft“ ist verneint, sie gehen aber manchmal.
+@ mittelfeld | s11,s19,s12 | Wer? Wann? Warum? Wo? Die Wortstellung | In der Mitte vom Satz gibt es eine feste Reihenfolge, von der Sie meistens ausgehen können. | Zeit, Grund, Art, Ort: Ich fahre morgen wegen des Wetters schnell nach Hause. Kurze Pronomen stehen ganz früh: Er gibt es mir morgen. Bekanntes steht vor Neuem. | Das Wichtigste steht meistens spät. Was Sie betonen möchten, kann auch ganz vorn stehen. | Usual order in the middle: time, reason, manner, place. Short pronouns come first: Er gibt es mir. New information comes later.
+Sie steht {{jeden Morgen am Stand}}. | am Stand jeden Morgen ; jeden am Stand Morgen | She is at the stand every morning. | Zeit vor Ort.
+Ein Soldat bringt {{ihr das Pulver}}. | das Pulver ihr ; das ihr Pulver | A soldier brings her the powder. | Ein kurzes Pronomen steht vor dem Nomen.
+Er gibt {{es ihr}} am Abend. | ihr es ; am ihr es | He gives it to her in the evening. | Zwei Pronomen: erst Akkusativ, dann Dativ.
+Wir gehen {{am Freitag ins Kino}}. | ins Kino am Freitag ; ins am Freitag Kino | We are going to the cinema on Friday. | Zeit vor Ort.
+Er musste {{2012 wegen der Technik}} viel Geld leihen. | wegen 2012 der Technik ; der Technik wegen 2012 | In 2012 he had to borrow a lot of money because of the technology. | Zeit, dann Grund.
+Die Zuschauer haben {{ihm damals}} geholfen. | damals zu ihm ; zu ihm damals | The audience helped him at that time. | Das Pronomen „ihm“ steht früh, noch vor der Zeit.
+Die Stadt pflanzt {{im Herbst am Bahnhof}} zwanzig Bäume. | am im Herbst Bahnhof ; Bahnhof am im Herbst | In autumn the city is planting twenty trees by the station. | Zeit vor Ort, und das Neue steht zuletzt.
+Im Sommer kühlt sich die Luft {{nachts nur langsam}} ab. | langsam nur nachts sich ; nur sich nachts langsam | In summer the air cools down only slowly at night. | Zeit vor Art und Weise.
+Ich habe {{sie gestern}} im Park gesehen. | gestern ihr ; ihr gestern | I saw her in the park yesterday. | „sie“ ist ein kurzes Pronomen und steht vor der Zeit.
+@ sodass | s19,s18,s12 | sodass, so … dass: Was ist die Folge? | Mit „sodass“ nennen Sie die Folge. Das Verb steht am Ende. | sodass: ein Wort zwischen zwei Sätzen. so + Adjektiv … dass: betont das Adjektiv: Es war so heiß, dass … Mit Nomen: solcher Lärm, dass … | „weil“ nennt den Grund, „sodass“ das Ergebnis. „damit“ ist ein Ziel, das man will. | so that (result). sodass joins two clauses, so … dass stresses the adjective. For a purpose use damit instead.
+Die Filmrollen kamen nicht mehr, {{sodass}} er neue Technik brauchte. | damit ; denn | The film reels no longer came, so he needed new equipment. | Die neue Technik ist die Folge, nicht das Ziel.
+Der Film war {{so}} beliebt, dass er zwölf Tage lief. | sehr ; zu | The film was so popular that it ran for twelve days. | „so“ mit Adjektiv gehört zu „dass“.
+Die Miete ist gestiegen, sodass kaum Gewinn {{bleibt}}. | bleiben ; geblieben | The rent has gone up, so hardly any profit remains. | Nach „sodass“ steht das Verb am Ende.
+Das Lied berührte ihn so, {{dass}} er weinte. | damit ; weil | The song moved him so much that he cried. | „so … dass“: Das Weinen ist die Folge.
+Die Musik war zu laut, {{sodass}} die Patienten unruhig wurden. | damit ; denn | The music was too loud, so the patients became restless. | Niemand wollte das. Es ist eine Folge.
+Rhythmus hilft {{so}} gut, dass manche wieder sicher gehen. | sehr ; zu | Rhythm helps so well that some people walk steadily again. | „so gut, dass“: Folge mit Adjektiv.
+Der Boden ist hart, {{sodass}} die Wurzeln keine Luft bekommen. | damit ; denn | The soil is hard, so the roots get no air. | Die Folge vom harten Boden.
+Es war {{so heiß}}, dass der Asphalt weich wurde. | sehr heiß ; heißer | It was so hot that the asphalt went soft. | Nur „so“ verbindet sich mit „dass“.
+Wir pflanzen Bäume, {{damit}} die Stadt kühler wird. | denn ; obwohl | We plant trees so that the city gets cooler. | Hier ist es ein Ziel, das man will: damit.
+@ vorsilben | s14,s12,s32 | be-, ver-, ent-, zer-: kleine Silben, neuer Sinn | Diese Silben ändern die Bedeutung vom Verb und lassen sich nicht trennen. | zer-: kaputt, in Teile: zerreißen. ent-: weg: entfernen. ver-: oft falsch oder zu Ende: sich verlaufen, verbrauchen. be-: mit direktem Objekt: die Frage beantworten. Partizip ohne ge-: verbraucht. | Man kann viele Wörter erraten, wenn man die Silbe kennt. | zer- into pieces, ent- away, ver- wrongly or used up, be- adds a direct object. They never separate, and the participle has no ge-.
+Der Kunststoff {{zerfällt}} im Meer in kleine Teile. | verfällt ; entfällt | The plastic breaks down into small pieces in the sea. | In kleine Teile: zer-.
+Bitte {{entfernen}} Sie den Deckel vom Becher. | verfernen ; befernen | Please remove the lid from the pot. | Etwas wegnehmen: ent-.
+Wir haben zu viel Plastik {{verbraucht}}. | geverbraucht ; verbrauchen | We have used up too much plastic. | Verben mit ver- haben im Partizip kein ge-.
+Der Regen fehlt, und viele Pflanzen {{vertrocknen}}. | betrocknen ; enttrocknen | There is no rain, and many plants dry up. | Bis zum Ende trocknen: ver-.
+Die Stadt will die Straße {{bepflanzen}}. | zerpflanzen ; entpflanzen | The city wants to put plants along the street. | be- macht aus der Straße ein direktes Objekt.
+Die Wurzeln haben den Gehweg {{zerstört}}. | gezerstört ; verstört | The roots have destroyed the pavement. | zer- heißt kaputt, und das Partizip hat kein ge-.
+Können Sie meine Frage {{beantworten}}? | verantworten ; entantworten | Can you answer my question? | antworten auf eine Frage, aber eine Frage beantworten.
+In der neuen Stadt habe ich mich {{verlaufen}}. | gelaufen ; belaufen | I got lost in the new city. | Falsch gelaufen: sich verlaufen.
+Der Brief war so alt, dass das Papier {{zerriss}}. | verriss ; entriss | The letter was so old that the paper tore. | In Teile: zer-.
+@ endungen | s14,s23,s28 | messbar, wertlos, wertvoll: Adjektive bauen | Aus Verben und Nomen werden mit kleinen Endungen neue Adjektive. | -bar: Man kann es tun: messbar. -los: ohne: arbeitslos. -voll, -reich: mit viel: wertvoll. -haft, -ig, -lich: so wie: fehlerhaft, sonnig, jährlich. | „lässt sich trennen“ heißt auch „ist trennbar“. So sagen Sie dasselbe mit einem Wort. | -bar means can be done (-able), -los without (-less), -voll and -reich full of. trennbar = lässt sich trennen.
+Diese Verpackung lässt sich trennen, sie ist {{trennbar}}. | trennlos ; trennvoll | This packaging can be separated, it is separable. | Man kann es tun: -bar.
+Das Sammeln im Meer ist fast {{aussichtslos}}. | aussichtsbar ; aussichtsvoll | Collecting in the sea is almost hopeless. | Ohne Aussicht auf Erfolg: -los.
+Aluminium ist ein {{wertvolles}} Material. | wertloses ; wertbares | Aluminium is a valuable material. | Es hat viel Wert: -voll.
+Der Unterschied ist klein, aber {{messbar}}. | messlos ; messvoll | The difference is small but measurable. | Man kann ihn messen: -bar.
+Ohne Akku ist das Gerät {{nutzlos}}. | nutzbar ; nutzvoll | Without a battery the device is useless. | Es hat keinen Nutzen: -los.
+Wir suchen eine {{verantwortungsvolle}} Person für die Kasse. | verantwortungslose ; verantwortungsbare | We are looking for a responsible person for the till. | Sie nimmt Verantwortung ernst: -voll.
+Der Bericht erscheint {{jährlich}}. | jahrbar ; jahrlos | The report comes out every year. | Jedes Jahr: jährlich.
+Die Lieferung war leider {{fehlerhaft}}. | fehlerlos ; fehlerbar | Unfortunately the delivery was faulty. | Mit Fehlern: -haft. „leider“ hilft.
+Ihre Schrift ist kaum {{lesbar}}. | lesevoll ; leselos | Her handwriting is hardly legible. | Man kann sie kaum lesen: -bar.
+@ trennum | s23,s24,s31 | um-, über-, unter-: trennbar oder nicht? | Diese Silben sind manchmal trennbar und manchmal nicht. Die Betonung verrät es. | Betonung vorn: trennbar: ich steige UM, bin umgestiegen. Betonung hinten: nicht trennbar: ich überNEHme, habe übernommen, ohne ge-. | Wörtliche Bewegung ist oft trennbar, die übertragene Bedeutung oft nicht. | Stress on the prefix: separable (umsteigen, umgestiegen). Stress on the verb: inseparable, no ge- (übernehmen, übernommen).
+In Täsch {{steigen wir in den Zug um}}. | umsteigen wir in den Zug ; steigen um wir in den Zug | In Täsch we change to the train. | UMsteigen: Betonung vorn, also trennbar.
+Das Hotel hat den Transport {{übernommen}}. | übergenommen ; geübernommen | The hotel has taken over the transport. | überNEHmen ist nicht trennbar: kein ge-.
+Der Ort hat die Straßen {{umgebaut}}. | umbaut ; geumbaut | The village has rebuilt its streets. | UMbauen ist trennbar: ge steht in der Mitte.
+Der König hat die Gäste {{unterschätzt}}. | untergeschätzt ; geunterschätzt | The king underestimated the guests. | unterSCHÄTzen ist nicht trennbar: kein ge-.
+Man {{unterhielt sich}} über Politik. | hielt sich unter ; unterhielte sich | People talked about politics. | sich unterHALten ist nicht trennbar.
+Bitte {{unterschreiben Sie}} den Vertrag hier. | schreiben Sie unter ; unter schreiben Sie | Please sign the contract here. | unterSCHREIben bleibt immer zusammen.
+Kurz vor dem Gipfel {{drehten sie um}}. | umdrehten sie ; drehten um sie | Just before the summit they turned back. | UMdrehen ist trennbar: um steht am Ende.
+Wir haben den Plan noch einmal {{überarbeitet}}. | übergearbeitet ; geüberarbeitet | We have revised the plan once more. | überARbeiten ist nicht trennbar: kein ge-.
+Sie versuchte, das Risiko nicht {{zu übersehen}}. | überzusehen ; übergesehen | She tried not to overlook the risk. | Nicht trennbar: zu steht vor dem ganzen Verb.
+@ bekommenpass | s23,s24,s32 | Er bekommt es gebracht: Passiv mit „bekommen“ | Mit „bekommen“ steht die Person im Mittelpunkt, die etwas erhält. | bekommen + Partizip am Ende: Der Gast bekommt den Koffer gebracht. Die Person steht im Nominativ, nicht im Dativ. | In Gesprächen hört man auch „kriegen“. Im Brief nehmen Sie „bekommen“ oder „erhalten“. | bekommen + past participle: the receiver is the subject. Der Gast bekommt den Koffer gebracht = the suitcase is brought to the guest.
+Die Gäste bekommen ihr Gepäck ins Hotel {{gebracht}}. | bringen ; zu bringen | The guests have their luggage brought to the hotel. | bekommen + Partizip.
+{{Ich bekam}} den Fahrplan zugeschickt. | Mir bekam ; Mich bekam | I was sent the timetable. | Die Person ist das Subjekt: Nominativ.
+{{Wir bekommen}} das Paket morgen geliefert. | Uns bekommt ; Wir werden | We will get the parcel delivered tomorrow. | Wir ist Subjekt, das Verb passt dazu.
+Wer nicht lesen konnte, bekam die Zeitung {{vorgelesen}}. | vorzulesen ; vorlesen | Anyone who could not read had the newspaper read out to them. | bekommen + Partizip.
+{{Der Student bekam}} einen Kaffee ausgegeben. | Dem Studenten bekam ; Den Studenten bekam | The student was treated to a coffee. | Die Person steht im Nominativ.
+Sie hat den Mantel {{gestohlen bekommen}}. | gestohlen geworden ; stehlen bekommen | She had her coat stolen. | Perfekt: Partizip + bekommen + haben.
+Jede Klasse {{bekommt}} einen Baum zugeteilt. | wird ; ist | Each class is given a tree to look after. | Die Klasse erhält etwas: bekommen.
+Ich habe den Weg genau {{erklärt bekommen}}. | erklären bekommen ; erklärt geworden | I had the way explained to me in detail. | Partizip erklärt + bekommen.
+Die Mitarbeiter bekommen die Überstunden {{bezahlt}}. | bezahlen ; zu bezahlen | The employees get their overtime paid. | bekommen + Partizip.
+@ doppelinf | s31,s32,e09 | Ich habe warten müssen: Modalverben im Perfekt | Im Perfekt mit einem zweiten Verb steht das Modalverb im Infinitiv. | haben + Infinitiv + Modalverb: Ich habe warten müssen. Ohne zweites Verb: Ich habe das nicht gewollt. | Beim Sprechen und Schreiben ist das Präteritum oft leichter: Ich musste warten. | Perfect with two verbs: haben + infinitive + modal infinitive: Ich habe warten müssen. Without a second verb: gewollt, gekonnt.
+Die Gruppe hat umdrehen {{müssen}}. | gemusst ; musste | The group had to turn back. | Mit zweitem Verb: Infinitiv müssen, nicht gemusst.
+Wir haben den Gipfel nicht {{sehen können}}. | können sehen ; sehen gekonnt | We could not see the summit. | Erst das Verb, dann das Modalverb.
+Er {{hat}} wegen des Wetters nicht klettern dürfen. | ist ; wurde | He was not allowed to climb because of the weather. | Modalverben bilden das Perfekt mit haben.
+Sie hat das Projekt selbst {{bezahlen müssen}}. | bezahlt müssen ; bezahlen gemusst | She had to pay for the project herself. | Zwei Infinitive am Ende.
+Das habe ich nicht {{gewollt}}. | wollen ; zu wollen | I did not want that. | Kein zweites Verb: Partizip gewollt.
+Niemand hat die Ziegen {{aufhalten können}}. | aufgehalten können ; aufhalten gekonnt | Nobody was able to stop the goats. | Infinitiv + können.
+Ich habe gestern länger {{arbeiten müssen}}. | gearbeitet müssen ; arbeiten gemusst | I had to work longer yesterday. | Infinitiv + müssen.
+Er hat früher gut Russisch {{gekonnt}}. | können ; kennen | He used to know Russian well. | Kein zweites Verb: Partizip gekonnt.
+Wir haben den Termin leider {{absagen müssen}}. | abgesagt müssen ; absagen gemusst | Unfortunately we had to cancel the appointment. | Infinitiv + müssen.
+@ giltals | s31,s26,s28 | gilt als, hält für: Meinungen zuordnen | Mit diesen Verben sagen Sie, wie jemand etwas sieht, ohne selbst zu urteilen. | gelten als + Nominativ: Der Berg gilt als gefährlich. halten für + Akkusativ: Ich halte ihn für gefährlich. ansehen, betrachten, bezeichnen: als. | Sehr nützlich in Berichten: „Das gilt als sicher“ ist vorsichtiger als „Das ist sicher“. | gelten als: is considered (general view). halten für: somebody considers. ansehen, betrachten, bezeichnen go with als.
+Das Matterhorn gilt {{als}} schwieriger Berg. | für ; wie | The Matterhorn is considered a difficult mountain. | gelten geht mit als.
+Ich halte die Tour {{für}} zu gefährlich. | als ; wie | I think the tour is too dangerous. | halten geht mit für.
+Er gilt als {{erfahrener}} Bergführer. | erfahrenen ; erfahrenem | He is considered an experienced mountain guide. | Nach gelten als steht der Nominativ.
+Viele sehen ihre Sprache {{als}} Teil der Familie an. | für ; wie | Many see their language as part of the family. | ansehen als.
+Manche Eltern {{halten}} den Dialekt für ein Problem. | gelten ; betrachten | Some parents consider the dialect a problem. | Mit für passt nur halten.
+Das Dorf betrachtet die Sprache als {{seinen Schatz}}. | seinem Schatz ; seines Schatzes | The village regards the language as its treasure. | betrachten + Akkusativ als Akkusativ.
+Der Fluss {{gilt}} vor Gericht als Person. | hält ; sieht | In court the river counts as a person. | So ist die Regel für alle: gelten als.
+Kritiker bezeichnen das Gesetz {{als}} Symbol. | für ; zu | Critics call the law a symbol. | bezeichnen als.
+Ich halte {{Ihren Vorschlag}} für sinnvoll. | Ihr Vorschlag ; Ihrem Vorschlag | I think your suggestion makes sense. | halten für hat ein Akkusativobjekt.
+@ gegenueber | s24,s26,s28 | während, dagegen: zwei Dinge gegenüberstellen | So zeigen Sie einen Unterschied zwischen zwei Personen, Orten oder Zahlen. | während + Nebensatz, Verb am Ende: Während sie liest, schläft er. dagegen, hingegen im Hauptsatz auf Platz eins oder nach dem Verb. im Gegensatz zu + Dativ. | Gut für Grafiken und Vergleiche: „Im Westen steigt die Zahl, im Osten dagegen sinkt sie.“ | während also means whereas and sends the verb to the end. dagegen and hingegen stand in a main clause. im Gegensatz zu takes the dative.
+Während man im Wirtshaus Bier {{trank}}, blieb man hier nüchtern. | trank man ; hat trinken | Whereas people drank beer in the tavern, here they stayed sober. | während ist ein Nebensatz: Verb am Ende.
+Männer durften hinein, Frauen {{dagegen}} nicht. | während ; obwohl | Men were allowed in, women however were not. | Kein Nebensatz: dagegen.
+Im Gegensatz {{zum}} Wein machte Kaffee wach. | vom ; mit dem | In contrast to wine, coffee kept people awake. | im Gegensatz zu + Dativ.
+Eltern sprechen den Dialekt, {{während}} die Kinder nur Hochdeutsch reden. | dagegen ; trotzdem | The parents speak the dialect, whereas the children only speak standard German. | Das Verb reden steht am Ende: während.
+Diese Sprache wächst. Die andere {{verschwindet dagegen}}. | dagegen verschwindet ; während verschwindet | This language is growing. The other one, by contrast, is disappearing. | Das Verb bleibt auf Platz zwei.
+Im Gegensatz zu {{den Großeltern}} lernt sie Friesisch in der Schule. | die Großeltern ; der Großeltern | Unlike her grandparents, she learns Frisian at school. | zu + Dativ Plural: den.
+Während Firmen klagen können, {{konnten Flüsse}} das lange nicht. | Flüsse konnten ; Flüsse können | Whereas companies can go to court, for a long time rivers could not. | Der Nebensatz steht vorn, danach kommt das Verb.
+Das alte Gesetz schützte Besitzer. Das neue {{hingegen}} schützt den Fluss. | während ; obwohl | The old law protected owners. The new one, by contrast, protects the river. | hingegen steht im Hauptsatz.
+Im Süden stieg der Umsatz, {{während er im Norden sank}}. | während im Norden sank er ; während er sank im Norden | Sales rose in the south, whereas they fell in the north. | Verb am Ende.
+@ futurverm | s26,s29,s35 | Das wird wohl stimmen: Vermuten mit „werden“ | „werden“ + Infinitiv heißt oft nicht Zukunft, sondern: Ich glaube das. | jetzt: Er wird wohl im Stau stehen. früher: Er wird den Zug verpasst haben. Kleine Wörter helfen: wohl, wahrscheinlich, schon. | Für die Zukunft reicht oft das Präsens mit Zeitangabe: Ich komme morgen. | werden + infinitive often means probably. About the past: werden + participle + haben or sein. wohl makes the guess clear.
+Sie geht nicht ans Telefon. Sie {{wird wohl schlafen}}. | wird wohl geschlafen ; will wohl geschlafen | She is not answering the phone. She is probably asleep. | Vermutung über jetzt: werden + Infinitiv.
+Das Wort {{wird}} wohl aus dem Dialekt kommen. | wurde ; würde sein | The word probably comes from the dialect. | wohl + werden + Infinitiv: Ich vermute es.
+Er ist nicht da. Er wird den Bus {{verpasst haben}}. | verpassen haben ; haben verpasst | He is not here. He must have missed the bus. | Vermutung über früher: Partizip + haben.
+Der Chef wird schon {{gegangen sein}}. | gegangen haben ; gehen sein | The boss has probably left already. | gehen bildet das Perfekt mit sein.
+Keine Sorge, das {{wird schon klappen}}. | wird schon geklappt ; ist schon klappen | Don’t worry, it will work out. | werden + schon macht Mut.
+Die Lieferung {{wird wohl erst}} am Montag kommen. | wohl erst wird ; wird erst sein | The delivery will probably not come until Monday. | werden steht auf Platz zwei.
+Warum ist es so laut? {{Das werden}} die Nachbarn sein. | Das wird ; Das worden | Why is it so loud? That will be the neighbours. | die Nachbarn sind Plural: werden.
+Sie wird sich über den Fehler {{geärgert haben}}. | geärgert sein ; ärgern haben | She must have been annoyed about the mistake. | sich ärgern bildet das Perfekt mit haben.
+Ich {{treffe}} den Kunden morgen um neun. | traf ; werde getroffen | I am meeting the client tomorrow at nine. | morgen sagt schon Zukunft: Präsens reicht.
+@ sichdativ | s29,s39,s36 | Ich leiste mir das: sich im Dativ | Wenn es schon ein Objekt im Akkusativ gibt, steht „sich“ im Dativ. | mir, dir, sich, uns, euch, sich: Ich wasche mich. Aber: Ich wasche mir die Hände. Immer Dativ: sich etwas leisten, merken, vorstellen, überlegen, zutrauen. | Nur bei ich und du sehen Sie den Unterschied: mich oder mir, dich oder dir. | With an accusative object, the reflexive is dative: Ich wasche mir die Hände. Always dative: sich etwas leisten, merken, vorstellen, zutrauen.
+Das große Haus kann ich {{mir}} nicht leisten. | mich ; ich | I cannot afford the big house. | Objekt im Akkusativ: das Haus. Also mir.
+Hast du {{dir}} Rat bei einer Freundin geholt? | dich ; du | Did you get advice from a friend? | Akkusativ ist Rat, also dir.
+Ich habe {{mich}} über den Brief geärgert. | mir ; mein | I was annoyed about the letter. | Kein Akkusativobjekt: sich ärgern steht mit mich.
+Das Singen traue ich {{mir}} zu. | mich ; ich | I think I can manage the singing. | sich etwas zutrauen: Dativ.
+Stell {{dir}} vor, der Chor hat jetzt fünfzig Mitglieder! | dich ; du | Imagine, the choir has fifty members now! | sich etwas vorstellen: Dativ.
+Wir haben {{uns}} die Noten genau angesehen. | sich ; wir | We had a close look at the sheet music. | Zu wir gehört uns.
+Diesen Duft kann ich {{mir}} gut merken. | mich ; ich | I can easily remember this scent. | sich etwas merken: Dativ.
+Bevor du kochst, wasch {{dir}} bitte die Hände. | dich ; deine | Before you cook, please wash your hands. | Akkusativ sind die Hände, also dir.
+Ich überlege {{mir}} Ihr Angebot bis Freitag. | mich ; ich | I will think about your offer until Friday. | sich etwas überlegen: Dativ.
+@ dativverb | s39,s38,e11 | Es gelingt mir: Verben mit Dativ | Bei diesen Verben steht die Person im Dativ, auch wenn sie im Englischen Subjekt ist. | gelingen, schwerfallen, fehlen, gefallen, helfen, schaden, gehören, widersprechen, zuhören, vertrauen: + Dativ. Das Verb passt zur Sache: Die Ideen fehlen mir. | Lernen Sie einen kurzen Satz pro Verb: Das fällt mir schwer. | These verbs take the dative. Often the thing is the subject: Es gelingt mir = I manage it. Die Ideen fehlen mir = I lack ideas.
+{{Vielen Patienten}} fällt das Atmen schwer. | Viele Patienten ; Vieler Patienten | Many patients find breathing hard. | schwerfallen + Dativ.
+Nach drei Monaten {{gelang es ihr}}, eine ganze Seite zu singen. | gelang sie ; gelang es sie | After three months she managed to sing a whole page. | gelingen: es gelingt + Dativ.
+Den Mitgliedern {{fehlen}} nur noch die Noten. | fehlt ; fehlst | All the members still lack is the sheet music. | Subjekt sind die Noten: Plural.
+Der trockene Sommer hat {{den Wäldern}} geschadet. | die Wälder ; der Wälder | The dry summer has damaged the forests. | schaden + Dativ.
+Der Brunnen gehört {{der Gemeinde}}. | die Gemeinde ; des Gemeinde | The well belongs to the municipality. | gehören + Dativ.
+Die Firma hat {{dem Bürgermeister}} widersprochen. | den Bürgermeister ; des Bürgermeisters | The company contradicted the mayor. | widersprechen + Dativ.
+Der Roman hat {{mir}} gut gefallen. | mich ; ich | I really liked the novel. | gefallen + Dativ.
+Es ist {{ihm}} nicht gelungen, das Buch zu Ende zu lesen. | er ; ihn | He did not manage to finish the book. | gelingen + Dativ.
+Bitte hören Sie {{dem Kunden}} bis zum Ende zu. | den Kunden ; der Kunde | Please listen to the customer until the end. | zuhören + Dativ.
+@ partadj | s38,s40,s36 | steigende oder gestiegene Preise? | Aus Verben werden Adjektive: Partizip I läuft gerade, Partizip II ist schon passiert. | Partizip I: Infinitiv + d: steigende Preise: Sie steigen jetzt. Partizip II: gestiegene Preise: Sie sind schon gestiegen. Beide mit Adjektivendung. | Bei Verben mit Objekt ist Partizip I aktiv und Partizip II passiv: der prüfende Arzt, der geprüfte Bericht. | Present participle (infinitive + d) means doing it now: steigende Preise = rising prices. Past participle means done: gestiegene Preise. Both take adjective endings.
+Die langsam {{sinkenden}} Brunnenstände machen dem Dorf Sorgen. | gesunkenden ; sinkende | The slowly falling water levels worry the village. | Es passiert gerade: sinken + d + Endung en.
+Das schon {{verbrauchte}} Wasser kommt nicht zurück. | verbrauchende ; verbrauchtes | The water already used up does not come back. | Es ist schon passiert: Partizip II.
+Die Stadt sammelt das {{fallende}} Regenwasser. | gefallende ; fallendes | The city collects the falling rainwater. | Der Regen fällt gerade: Partizip I.
+Die {{ausgewanderten}} Familien schreiben oft nach Hause. | auswandernde ; ausgewanderte | The families who emigrated often write home. | Es ist vorbei: Partizip II. Die, Plural: en.
+Viele {{arbeitende}} Eltern brauchen eine Kita. | gearbeitete ; arbeitenden | Many working parents need a nursery. | Sie arbeiten jetzt: Partizip I. Nach viele: e.
+Die im Ausland {{abgeschlossene}} Ausbildung wird hier geprüft. | abschließende ; abgeschlossenen | Training completed abroad is checked here. | Sie ist fertig: Partizip II.
+Der Duft von frisch {{gebackenem}} Brot weckt Erinnerungen. | backendem ; gebackenen | The smell of freshly baked bread brings back memories. | Das Brot ist fertig. Ohne Artikel, Dativ: em.
+Ein {{schlafendes}} Kind riecht den Rauch nicht. | geschlafenes ; schlafende | A sleeping child does not smell the smoke. | Es schläft gerade: Partizip I.
+Bitte schicken Sie uns das {{unterschriebene}} Formular. | unterschreibende ; unterschriebenes | Please send us the signed form. | Die Unterschrift ist schon da: Partizip II.
+@ erstnur | s15,s35,e09 | erst, nur, schon, noch: kleine Wörter, große Wirkung | Diese Wörter zeigen, was Sie erwartet haben. | erst: später oder weniger als erwartet: Es ist erst acht. nur: nicht mehr als das: Ich habe nur zehn Euro. schon: früher als erwartet. noch: es geht weiter. | „Ich komme erst um acht“ heißt nicht vor acht. „nur um acht“ heißt zu keiner anderen Zeit. | erst with time means not until or only so far. nur means no more than. schon is earlier than expected. noch means still.
+Er hat die Lücke {{erst}} nach Monaten bemerkt. | nur ; schon | He did not notice the gap until months later. | Später als erwartet: erst.
+In dem Regal stehen {{nur}} drei Bücher, mehr nicht. | erst ; schon | There are only three books on the shelf, no more. | Nicht mehr als drei: nur.
+Du bist {{schon}} fertig? Das ging aber schnell! | erst ; noch | You are finished already? That was quick! | Früher als erwartet: schon.
+Seine Tochter ist {{erst}} vier und kann schon lesen. | nur ; noch | His daughter is only four and can already read. | Beim Alter: erst, denn sie wird älter.
+Lebt die Freundin {{noch}} in Berlin, oder ist sie umgezogen? | erst ; nur | Does the friend still live in Berlin, or has she moved? | Es geht weiter wie früher: noch.
+Der Brief lag wochenlang da. Er hat ihn {{erst}} gestern geöffnet. | schon ; noch | The letter lay there for weeks. He only opened it yesterday. | Nicht früher als gestern, also spät: erst.
+1961 war Oma {{erst}} zwanzig Jahre alt. | nur ; noch | In 1961 Grandma was only twenty years old. | Bei Alter und Uhrzeit: erst.
+Ich warte {{schon}} seit einer Stunde! Warum dauert das so lange? | erst ; nur | I have been waiting for an hour already! Why is it taking so long? | Länger als erwartet: schon.
+Der Chef kommt leider {{erst}} am Montag zurück, bis dahin vertrete ich ihn. | schon ; nur | Unfortunately the boss is not back until Monday, I am standing in until then. | Nicht vor Montag, also später als gewünscht: erst.
+@ adjnomen | s39,s36,e09 | der Kranke, etwas Neues: Adjektive als Nomen | Adjektive können Nomen werden. Sie werden großgeschrieben und behalten ihre Endung. | ein Kranker, der Kranke, die Kranken. Nach etwas, nichts, viel, wenig: etwas Neues. Nach alles: alles Gute. | Im Beruf oft: der Angestellte, die Vorgesetzte, der Selbstständige, die Beschäftigten. | Adjectives used as nouns get a capital letter and keep their endings: ein Kranker, der Kranke. After etwas and nichts add -es: etwas Neues.
+Eine {{Kranke}} kam jede Woche zur Probe. | Kranken ; Kranker | A female patient came to the rehearsal every week. | Eine, weiblich: e.
+Der Chor hilft {{den Betroffenen}} im Alltag. | den Betroffene ; die Betroffenen | The choir helps those affected in everyday life. | Dativ Plural: den … en.
+Sie hat {{nichts Schlimmes}} erwartet. | nichts schlimm ; nichts Schlimme | She did not expect anything bad. | Nach nichts: groß und -es.
+Der Duft erinnert mich an {{etwas Schönes}}. | etwas Schöne ; etwas schön | The scent reminds me of something nice. | Nach etwas: groß und -es.
+Ein {{Blinder}} erkennt viele Menschen am Geruch. | Blinde ; Blinden | A blind man recognises many people by their smell. | Ein, männlich: er.
+Zum Geburtstag wünsche ich dir {{alles Gute}}! | alles Gutes ; alles gut | I wish you all the best for your birthday! | Nach alles: e.
+Viele {{Angehörige}} haben nie über den Krieg gesprochen. | Angehöriger ; Angehörigen | Many relatives never spoke about the war. | Nach viele ohne Artikel: e.
+Der Enkel fragte einen {{Verwandten}} nach den Fotos. | Verwandter ; Verwandte | The grandson asked a relative about the photos. | Akkusativ männlich: en.
+Meine {{Vorgesetzte}} hat den Urlaub genehmigt. | Vorgesetzten ; Vorgesetzter | My manager has approved the holiday. | Eine Frau, Nominativ: e.
+@ einer | s15,s29,e11 | einer, keiner, meins: Pronomen statt Nomen | Wenn das Nomen klar ist, reicht das Pronomen allein. | einer, eine, eins, keiner, meiner: mit den Endungen von der, die, das: Hast du einen Stift? Ja, hier ist einer. man im Akkusativ: einen, im Dativ: einem. | Neutrum: eins, keins, meins. Vor dem Nomen aber: ein Buch, mein Haus. | Without a noun, ein, kein, mein take the endings of der, die, das: einer, keiner, meins. The object forms of man are einen and einem.
+Ich suche einen alten Roman. Haben Sie noch {{einen}}? | ein ; einer | I am looking for an old novel. Do you still have one? | Akkusativ männlich: einen.
+Von den sieben Büchern fehlte nur {{eins}}. | ein ; eine | Of the seven books only one was missing. | das Buch: eins.
+Alle kennen den Katalog, aber {{keiner}} liest ihn. | kein ; keinen | Everybody knows the catalogue, but nobody reads it. | Subjekt, allein: keiner.
+Dein Schlüssel ist hier. Wo ist {{meiner}}? | mein ; meinen | Your key is here. Where is mine? | der Schlüssel, Nominativ: meiner.
+Beide Schwestern haben eine Meinung, aber {{keine}} sagt sie. | kein ; keiner | Both sisters have an opinion, but neither says it. | die Schwester: keine.
+Ihr Haus ist groß. {{Unseres}} ist kleiner. | Unser ; Unserer | Her house is big. Ours is smaller. | das Haus, allein: unseres.
+Ein gutes Buch lässt {{einen}} alles vergessen. | man ; einem | A good book makes you forget everything. | man im Akkusativ: einen.
+Gute Figuren bleiben {{einem}} lange im Kopf. | einen ; man | Good characters stay in your head for a long time. | man im Dativ: einem.
+Wir brauchen einen Beamer. Im Lager steht noch {{einer}}. | ein ; einen | We need a projector. There is still one in the storeroom. | Subjekt, männlich: einer.
+@ hinher | s15,s35,e11 | hinauf, herein, raus: hin und her | „hin“ geht weg vom Sprecher, „her“ kommt zum Sprecher. | Kommen Sie herein! Gehen Sie hinein! Fragen: Wohin gehst du? Woher kommst du? Beim Sprechen kurz: rein, raus, rauf, runter. | Viele Verben haben eine übertragene Bedeutung: herausfinden, hervorheben, hinzufügen, herausgeben. | hin is movement away from the speaker, her is towards the speaker. In speech both become r-: rein, raus, rauf, runter.
+Ich bin im Keller. Kommen Sie bitte {{herunter}}! | hinunter ; hinauf | I am in the basement. Please come down! | Zum Sprecher: her.
+Er steht unten und trägt das Buch {{hinauf}}. | herauf ; herunter | He is standing downstairs and carries the book up. | Weg von unten nach oben: hinauf.
+Es klopft. „{{Herein}}, bitte!“ | Hinein ; Heraus | There is a knock. “Come in, please!” | Die Person kommt zum Sprecher: herein.
+Tobias öffnete den Umschlag und nahm den Brief {{heraus}}. | hinaus ; hinein | Tobias opened the envelope and took out the letter. | Zu ihm, aus dem Umschlag: heraus.
+{{Woher}} stammt diese alte Fahrkarte? | Wohin ; Wo | Where does this old ticket come from? | Nach der Herkunft fragt man mit woher.
+Wir haben {{herausgefunden}}, wer den Mantel hatte. | hinausgefunden ; heraufgefunden | We have found out who had the coat. | Festes Verb: herausfinden.
+Der Text möchte eine Frage {{hervorheben}}. | hinheben ; heraufheben | The text wants to highlight one question. | Festes Verb: hervorheben.
+Möchten Sie noch etwas {{hinzufügen}}? | herzufügen ; hineinfügen | Would you like to add anything else? | Festes Verb: hinzufügen.
+Der Aufzug ist kaputt, wir müssen zu Fuß in den fünften Stock {{rauf}}. | rein ; raus | The lift is broken, we have to walk up to the fifth floor. | Nach oben, gesprochen: rauf.
+@ umauf | s38,s40,w05 | um oder auf? Zahlen und Grafiken beschreiben | Mit Präpositionen sagen Sie genau, wie sich eine Zahl verändert. | um: der Unterschied: um 10 Prozent gestiegen. auf: das Ergebnis: auf 50 Euro gestiegen. von … auf. liegen bei: der Wert jetzt. ein Anstieg von. | Verben: steigen, zunehmen, sinken, zurückgehen, sich verdoppeln, gleich bleiben. | um gives the difference, auf gives the final value: von 40 um 10 auf 50 gestiegen. The current value: liegt bei.
+Der Verbrauch sank von 130 {{auf}} 125 Liter. | um ; bei | Consumption fell from 130 to 125 litres. | 125 ist das Ergebnis: auf.
+Der Wasserstand ist {{um}} zwei Meter gesunken, von sieben auf fünf. | auf ; bei | The water level has fallen by two metres, from seven to five. | Zwei Meter sind der Unterschied: um.
+Der Verbrauch liegt zurzeit {{bei}} 125 Litern pro Person. | auf ; um | Consumption is currently 125 litres per person. | Der Wert jetzt: liegen bei.
+Die Zahl der Auswanderer hat {{sich verdoppelt}}. | verdoppelt sich ; sich doppelt | The number of emigrants has doubled. | sich verdoppeln: zweimal so viel.
+Der Anteil {{bleibt}} seit Jahren fast gleich. | sinkt ; wächst | The share has stayed almost the same for years. | Keine Änderung: gleich bleiben. „seit“ steht mit dem Präsens.
+2023 gab es einen Anstieg {{von}} fünf Prozent. | um zu ; auf zu | In 2023 there was an increase of five per cent. | Nach dem Nomen Anstieg passt von.
+Die Preise sind {{von 20 auf 25 Euro}} gestiegen. | um 20 auf 25 Euro ; von 20 um 25 Euro | Prices have risen from 20 to 25 euros. | Anfang mit von, Ergebnis mit auf.
+Rund {{ein Drittel}} der Kunden zahlt mit Karte. | ein Dritter ; eine Dritte | About a third of customers pay by card. | Bruchzahl: das Drittel.
+Im Mai war der Umsatz {{doppelt so hoch wie}} im April. | doppelt höher als ; zweimal hoch wie | In May sales were twice as high as in April. | doppelt so + Adjektiv + wie.
+@ jenachdem | s40,w06,w07 | je nachdem, ob …: Es kommt darauf an | So sagen Sie, dass etwas von einer Bedingung abhängt. | je nachdem + ob, wie, wer, wann: Verb am Ende: Je nachdem, wie das Wetter ist, bleiben wir hier. je nach + Dativ: je nach Wetter. | Als kurze Antwort im Gespräch: „Kommst du mit?“ „Je nachdem.“ | je nachdem + ob or a question word, verb at the end: depending on whether. With a noun: je nach + dative.
+{{Je nachdem, ob}} sie Arbeit findet, bleibt sie im Ausland. | Je nach, ob ; Je desto, ob | Depending on whether she finds work, she will stay abroad. | je nachdem + ob.
+{{Je nach Land}} dauert die Anerkennung Monate oder Jahre. | Je nachdem Land ; Je Land nach | Depending on the country, recognition takes months or years. | Mit Nomen: je nach + Dativ.
+Der Weg ist leicht oder schwer, je nachdem, {{wen man kennt}}. | wen kennt man ; man kennt wen | The path is easy or hard, depending on who you know. | Nebensatz: Verb am Ende.
+Ich nehme den Bus oder das Rad, je {{nach Wetter}}. | nachdem Wetter ; nach dem ob | I take the bus or the bike, depending on the weather. | je nach + Nomen.
+Je nachdem, {{wie lange es dauert}}, machen wir eine Pause. | wie lange dauert es ; es dauert wie lange | Depending on how long it takes, we will have a break. | Verb am Ende.
+Der Preis ist anders, je nachdem, {{wann}} Sie buchen. | dass ; weil | The price differs depending on when you book. | Nach je nachdem kommt ob oder ein Fragewort.
+„Hilfst du mir am Samstag?“ „{{Je nachdem}}, wann denn?“ | Je nach ; Je mehr | “Will you help me on Saturday?” “That depends, when?” | Kurze Antwort: Je nachdem.
+Je nach {{Größe}} kostet das Paket fünf bis zehn Euro. | ob Größe ; wie groß | Depending on size, the parcel costs five to ten euros. | Mit Nomen: je nach.
+Wir treffen uns online oder im Büro, {{je nachdem, wer}} Zeit hat. | je nach wer ; je nachdem, dass | We meet online or in the office, depending on who has time. | je nachdem + Fragewort.
+@ ratbitte | w01,w02,w04 | Ich rate Ihnen, …: raten, empfehlen, bitten | Mit diesen Verben geben Sie Rat oder bitten um etwas. Achten Sie auf den Fall der Person. | Dativ: jemandem raten, empfehlen, vorschlagen. Akkusativ: jemanden bitten. Danach ein Satz mit zu + Infinitiv: Ich rate Ihnen, früh anzufangen. | bitten + um: Ich bitte Sie um Geduld. raten + zu: Ich rate dir zu einem Gespräch. | raten, empfehlen and vorschlagen take a dative person, bitten takes the accusative. Then zu + infinitive: Ich rate Ihnen, zu warten.
+Eine Freundin riet {{ihr}}, in der Personalabteilung anzurufen. | sie ; ihre | A friend advised her to call the HR department. | raten + Dativ: ihr.
+Ich empfehle Ihnen, das Anschreiben {{zu kürzen}}. | kürzen ; gekürzt | I recommend that you shorten the cover letter. | empfehlen + zu + Infinitiv.
+Er bat {{sie}}, die drei Jahre kurz zu erklären. | ihr ; ihre | He asked her to explain the three years briefly. | bitten + Akkusativ: sie.
+Ich rate {{dem neuen Kollegen}}, alles zu fragen. | den neuen Kollegen ; der neue Kollege | I advise the new colleague to ask everything. | raten + Dativ.
+Darf ich {{Sie}} um Ihren Ausweis bitten? | Ihnen ; Ihr | May I ask you for your pass? | bitten + Akkusativ + um.
+Frau Wessel schlug {{ihm}} vor, sich zu duzen. | ihn ; er | Ms Wessel suggested to him that they use first names. | vorschlagen + Dativ.
+Wir bitten Sie {{um}} einen Rückruf bis 17 Uhr. | für ; an | We ask you to call us back by 5 pm. | bitten + um + Akkusativ.
+Ich empfehle {{Ihnen}} einen Termin am Vormittag. | Sie ; Ihr | I recommend an appointment in the morning to you. | empfehlen + Dativ + Akkusativ.
+Ich rate Ihnen {{zu}} einer neuen Pumpe. | für ; um | I advise you to get a new pump. | raten + zu + Dativ.
+@ fristen | w01,w03,w06 | spätestens, innerhalb, ab sofort: Fristen nennen | So sagen Sie genau, bis wann oder ab wann etwas gilt. | innerhalb + Genitiv: innerhalb einer Woche. bis zum 3. Mai, spätestens am Freitag, frühestens im Juli, ab sofort, ab dem 1. Juni. | innerhalb von geht mit Dativ: innerhalb von drei Tagen. bis sagt das Ende, ab den Anfang. | innerhalb + genitive or innerhalb von + dative means within. spätestens is at the latest, frühestens at the earliest, ab is from.
+Bitte schicken Sie Ihre Unterlagen {{bis zum}} 15. März. | seit dem ; bis den | Please send your documents by 15 March. | Das Ende der Zeit: bis zum.
+Sie erhalten {{innerhalb}} einer Woche eine Antwort. | während ; außerhalb | You will receive an answer within a week. | innerhalb + Genitiv: einer Woche.
+Der Vertrag ist befristet {{auf}} ein Jahr. | um ; ab | The contract is limited to one year. | befristet auf + Akkusativ.
+Die Felder müssen {{spätestens}} am Mittwoch ausgefüllt sein. | frühestens ; meistens | The fields must be filled in by Wednesday at the latest. | Nicht später als Mittwoch.
+{{Ab}} dem 1. Oktober gilt die neue Adresse des Lagers. | Bis ; Um | From 1 October the new address of the warehouse applies. | Der Anfang in der Zukunft: ab.
+Der Umzug kann {{frühestens}} im September beginnen, vorher ist die Halle nicht frei. | spätestens ; zuletzt | The move can begin in September at the earliest, the hall is not free before then. | Nicht früher als September.
+{{Ab sofort}} tragen alle auf der Baustelle einen Helm. | Seit sofort ; Bis sofort | With immediate effect everybody on the building site wears a helmet. | Es gilt von jetzt an: ab sofort.
+Unfälle müssen innerhalb {{von drei Tagen}} gemeldet werden. | drei Tage ; für drei Tage | Accidents must be reported within three days. | innerhalb von + Dativ.
+Die Prüfung der Leitern findet {{einmal im Jahr}} statt. | einmal ins Jahr ; einmal das Jahr | The ladders are checked once a year. | im Jahr: pro Jahr.
+@ mailbezug | w01,w04,w05 | wie besprochen, im Anhang: Sätze für E-Mails | Feste Formulierungen verbinden Ihre E-Mail mit einem Gespräch, einer Anzeige oder einer Rechnung. | bezüglich + Genitiv: bezüglich Ihrer Anfrage. wie besprochen, wie vereinbart. im Anhang finden Sie. vielen Dank für + Akkusativ. | Nach der Anrede mit Komma schreiben Sie klein weiter: Sehr geehrte Frau Lind, vielen Dank für … | Set phrases that link an email to something earlier: bezüglich + genitive (regarding), wie besprochen (as discussed), im Anhang (attached). After the greeting and comma, start with a small letter.
+{{Im Anhang}} finden Sie meinen Lebenslauf und zwei Zeugnisse. | Am Anhang ; Zum Anhang | Attached you will find my CV and two references. | Feste Formulierung: im Anhang.
+Ich {{beziehe}} mich auf Ihre Anzeige vom 3. April. | ziehe ; nehme | I am referring to your advertisement of 3 April. | sich beziehen auf + Akkusativ.
+Vielen Dank {{für}} die Einladung zum Gespräch. | um ; über | Many thanks for the invitation to the interview. | danken für + Akkusativ.
+{{Wie besprochen}} kommt unser Monteur am Dienstag. | Als besprochen ; So besprochen | As discussed, our fitter will come on Tuesday. | wie + Partizip II.
+Ich melde mich {{bezüglich}} Ihrer Nachricht vom Montag. | betrifft ; gegenüber | I am getting in touch regarding your message of Monday. | bezüglich + Genitiv.
+Bei Fragen {{stehe}} ich Ihnen gern zur Verfügung. | bin ; komme | If you have any questions I will be happy to help. | Fest: zur Verfügung stehen.
+{{Leider}} muss ich Ihnen mitteilen, dass die Ware beschädigt ist. | Schade ; Traurig | Unfortunately I have to inform you that the goods are damaged. | leider steht als Adverb im Satz.
+Bitte bestätigen Sie mir den {{Eingang}} dieser E-Mail. | Einstieg ; Eintritt | Please confirm receipt of this email. | der Eingang: Die Mail ist angekommen.
+Ich bitte Sie, mir {{bis Freitag}} zu antworten. | um Freitag ; zu Freitag | I ask you to reply to me by Friday. | Frist: bis.
+@ regeln | w02,w06,w07 | verboten, erlaubt, verpflichtet: Regeln erklären | Mit diesen Formen sagen Sie im Beruf, was man darf und was man muss. | dürfen + nicht: Sie dürfen hier nicht rauchen. Es ist verboten, hier zu rauchen. Sie sind verpflichtet, einen Helm zu tragen. | nicht müssen heißt: Es ist nicht nötig. nicht dürfen heißt: Es ist verboten. | nicht dürfen means must not, nicht müssen means don’t have to. Es ist verboten and Sie sind verpflichtet are followed by zu + infinitive.
+Im Lager {{dürfen}} Sie nicht rauchen. | brauchen ; möchten | You must not smoke in the warehouse. | Verbot: nicht dürfen.
+Sie {{müssen}} mich nicht siezen, aber Sie dürfen es gern. | verbieten ; lassen | You don’t have to call me “Sie”, but you are welcome to. | Nicht nötig: nicht müssen.
+Es ist {{verboten}}, Besucher ohne Anmeldung hereinzulassen. | verbieten ; Verbot | It is forbidden to let visitors in without registration. | Es ist verboten + zu + Infinitiv.
+Auf der Baustelle ist jeder {{verpflichtet}}, einen Helm zu tragen. | Pflicht ; verpflichten | On the building site everybody is obliged to wear a helmet. | verpflichtet sein + zu + Infinitiv.
+Das Betreten der Halle ist nur mit Schuhen aus Stahl {{gestattet}}. | gestatten ; gestaltet | Entering the hall is only permitted with steel shoes. | gestattet: erlaubt.
+Das Telefonieren auf der Leiter ist {{untersagt}}. | gesagt ; absagt | Phoning on the ladder is prohibited. | untersagt: verboten.
+Dienstags {{gilt}} im Büro Anwesenheitspflicht. | gelte es ; geht | On Tuesdays attendance in the office is compulsory. | eine Regel gilt.
+An den anderen Tagen {{brauchen}} Sie nicht ins Büro zu kommen. | dürfen ; müssen | On the other days you don’t need to come to the office. | nicht brauchen + zu.
+Es ist {{erlaubt}}, zwei Tage pro Woche zu Hause zu arbeiten. | Erlaubnis ; erlauben | It is permitted to work at home two days a week. | Es ist erlaubt + zu + Infinitiv.
+@ redefrage | w02,w03,w08 | Er fragte, ob …: Fragen und Bitten wiedergeben | So berichten Sie, was jemand gefragt, gebeten oder erzählt hat. | Frage ohne Fragewort: ob. Frage mit Fragewort: wann, wo, warum. Bitte: Er sagte, ich solle warten. Vergangenheit: sie habe gewartet, er sei gegangen. | Ich wird zu er oder sie, heute zu an diesem Tag, morgen zu am nächsten Tag. | Reported questions use ob or the question word. Reported requests use solle. Reported past uses habe or sei plus participle.
+Der Pförtner fragte, {{ob}} Emre einen Termin habe. | dass ; wenn | The gatekeeper asked whether Emre had an appointment. | Frage ohne Fragewort: ob.
+Sie sagte, er {{solle}} sie lieber dreimal fragen. | soll es ; sollst | She said he should rather ask her three times. | Bitte oder Rat: solle.
+Frau Wessel erzählte, Herr Brandt {{sei}} im Frühjahr gegangen. | habe ; wäre es | Ms Wessel said Mr Brandt had left in the spring. | gehen bildet das Perfekt mit sein: sei gegangen.
+Die Geschäftsführerin fragte, wer den Vermieter {{anrufe}}. | anruft es ; anzurufen | The managing director asked who would call the landlord. | Indirekte Frage: Verb am Ende.
+Tomasz antwortete, das {{habe}} niemand beschlossen. | haben ; hatten | Tomasz replied that nobody had decided that. | Vergangenheit: habe beschlossen.
+Ines wollte wissen, {{warum}} die Spalten leer seien. | dass ; weil | Ines wanted to know why the columns were empty. | Das Fragewort bleibt.
+Die Beraterin fragte, {{ob}} er sich eine Ausbildung vorstellen könne. | dass ; als | The adviser asked whether he could imagine doing an apprenticeship. | Frage ohne Fragewort: ob.
+Seine Tochter sagte, er {{solle}} es einfach versuchen. | soll er ; sollten | His daughter said he should simply try it. | Aufforderung: solle.
+Er erzählte, er {{habe}} zwanzig Jahre lang Lkw gefahren. | sein ; hatten | He said he had driven lorries for twenty years. | Mit Objekt, Lkw fahren: habe gefahren.
+@ grund2 | w04,w05,w08 | nämlich, da, schließlich: Gründe nennen | Nicht nur mit „weil“ kann man etwas begründen. | da: wie weil, steht oft am Anfang: Da es kalt war, … nämlich: nach dem Verb, nie am Anfang. schließlich: Der Grund ist doch bekannt. | aus: aus Angst, aus Versehen. vor: vor Kälte zittern, vor Freude lachen. | da is like weil and often comes first. nämlich gives a reason after the verb, never at the start. aus is a motive, vor a physical reaction.
+{{Da}} es draußen fror, fielen viele Heizungen aus. | Denn ; Nämlich | As it was freezing outside, many heating systems broke down. | da + Verb am Ende.
+Lejla rief zurück. Die Dame hatte {{nämlich}} ihren Namen vergessen. | denn ; weil | Lejla called back. The lady had forgotten to give her name, you see. | nämlich steht nach dem Verb.
+Frau Albers zitterte {{vor}} Kälte. | aus ; für | Ms Albers was shivering with cold. | Körperliche Reaktion: vor.
+Ich bestehe auf neuer Ware, {{schließlich}} habe ich sie bezahlt. | nämlich ; weil | I insist on new goods, after all I paid for them. | schließlich: Der Grund ist klar.
+{{Da}} die Rechnung schon bezahlt war, rief er sofort an. | Deshalb ; Denn | As the bill had already been paid, he phoned at once. | da leitet den Nebensatz ein.
+Jemand hat {{aus}} Versehen die falsche Nummer notiert. | vor ; wegen | Somebody wrote down the wrong number by mistake. | Fest: aus Versehen.
+Er blieb {{aus}} Angst vor der Prüfung lange wach. | vor der ; durch den | He stayed awake for a long time out of fear of the exam. | Motiv: aus Angst.
+Er lernte nachts, tagsüber musste er {{nämlich}} arbeiten. | weil ; denn | He studied at night because he had to work during the day. | nämlich steht mitten im Satz.
+Als er das Ergebnis las, lachte er {{vor}} Freude. | aus dem ; durch | When he read the result he laughed for joy. | Spontane Reaktion: vor Freude.
+@ beschluss | w03,w07,w08 | Wir einigen uns auf …: Ergebnisse festhalten | Mit diesen Sätzen halten Sie fest, was entschieden wurde und was offen bleibt. | sich einigen auf + Akkusativ, sich entscheiden für, beschließen + zu, zustimmen + Dativ, ablehnen + Akkusativ. | Offen bleibt, ob … Einig sind wir uns darin, dass … | Phrases for results: sich einigen auf (agree on), beschließen (resolve), zustimmen + dative (agree to), ablehnen + accusative (reject). Offen bleibt, ob = it remains open whether.
+Wir haben uns {{auf}} einen Termin im September geeinigt. | für ; über | We have agreed on a date in September. | sich einigen auf + Akkusativ.
+Alle stimmten {{dem Vorschlag}} zu. | den Vorschlag ; der Vorschlag | Everybody agreed to the suggestion. | zustimmen + Dativ.
+Offen {{bleibt}}, wer die Kosten übernimmt. | ist es ; steht | It remains open who will pay the costs. | Feste Formulierung: offen bleiben.
+Das Team hat {{beschlossen}}, dienstags gemeinsam zu essen. | entschieden sich ; geschlossen | The team has decided to eat together on Tuesdays. | beschließen + zu + Infinitiv.
+Zwei Kolleginnen lehnten {{den festen Tag}} ab. | dem festen Tag ; der feste Tag | Two colleagues rejected the fixed day. | ablehnen + Akkusativ.
+Einig waren sich alle {{darin}}, dass der Raum zu klein ist. | davon ; dafür | Everybody agreed that the room is too small. | sich einig sein in: darin.
+Er hat sich {{für}} die Ausbildung entschieden. | auf ; an | He decided in favour of the apprenticeship. | sich entscheiden für + Akkusativ.
+Die Firma hat {{dem Antrag}} auf Bildungsurlaub zugestimmt. | den Antrag ; des Antrags | The company approved the application for study leave. | zustimmen + Dativ.
+Nach dem Gespräch stand {{fest}}, dass er im August anfängt. | klar ; sicher | After the conversation it was certain that he would start in August. | feststehen: Es ist entschieden.

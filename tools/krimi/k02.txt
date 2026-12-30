@@ -1,0 +1,31 @@
+# k02 | Der warme Kaffee | B1 | Im Keller arbeitet seit Jahren niemand mehr. Wer hat dann angerufen?
+==
+Samira nahm den Hörer ab. „Buchhaltung, Haddad, guten Tag?“ = Samira picked up the receiver. “Accounts, Haddad, hello?”
+Niemand antwortete. = Nobody answered.
+Sie hörte nur, wie jemand atmete. = She only heard somebody breathing.
+Im Hintergrund tickte eine Uhr. = In the background a clock was ticking.
+Dann war die Leitung tot. = Then the line was dead.
+==
+„Nebenstelle 117?“, fragte Renate. „Das ist das alte Archiv im Keller.“ = “Extension 117?” asked Renate. “That is the old archive in the basement.”
+„Dort arbeitet seit Jahren niemand mehr.“ = “Nobody has worked there for years.”
+„Nur Tomasz, unser Hausmeister, hat noch einen Schlüssel.“ = “Only Tomasz, our caretaker, still has a key.”
+==
+Tomasz Wilk saß in der Werkstatt und trank Tee. = Tomasz Wilk was sitting in the workshop drinking tea.
+„Im Archiv war ich noch nie“, sagte er. „Da unten gibt es nur Staub und alte Akten.“ = “I have never been in the archive,” he said. “Down there, there is only dust and old files.”
+Er nahm den Schlüssel, aber er sah Samira dabei nicht an. = He took the key, but he did not look at Samira as he did so.
+==
+Im Keller war es dunkel und kalt. = In the basement it was dark and cold.
+Tomasz schloss die Tür auf. = Tomasz unlocked the door.
+„Vorsicht“, sagte er, bevor er das Licht anmachte. „Hinter der Tür kommt noch eine Stufe.“ = “Careful,” he said before he switched on the light. “Behind the door there is another step.”
+Samira ging langsam hinein. = Samira went in slowly.
+==
+Auf allen Regalen lag Staub. = There was dust on all the shelves.
+Nur auf dem Telefon lag keiner. = Only on the telephone there was none.
+An der Wand tickte eine alte Uhr. = On the wall an old clock was ticking.
+Auf dem Tisch stand ein Becher Kaffee, und er war noch warm. = On the table stood a mug of coffee, and it was still warm.
+==
+Neben dem Becher lag eine Liste mit Rechnungen. = Next to the mug lay a list of invoices.
+Alle kamen von derselben Firma, der Elster GmbH. = They all came from the same company, Elster GmbH.
+Ganz unten hatte jemand etwas mit der Hand geschrieben. = At the very bottom somebody had written something by hand.
+„Neue Kollegin: S. Haddad“, las Samira. „Kann man ihr vertrauen?“ = “New colleague: S. Haddad,” Samira read. “Can she be trusted?”
+K 3.2 | Woran merkt Samira, dass Tomasz nicht die Wahrheit sagt? | Er kennt die Stufe, obwohl er nie im Archiv war. ; Er hat gar keinen Schlüssel für das Archiv. ; Er trinkt Tee, aber im Archiv steht Kaffee. | Er warnt vor der Stufe, bevor das Licht an ist. Das kann nur jemand, der den Raum kennt.

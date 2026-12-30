@@ -1,0 +1,420 @@
+@ a_praesens
+„fahren“ changes its vowel: ich fahre, du fährst, er fährt.
+„lesen“ gets „ie“ with „du“ and „er“: du liest, er liest.
+„ihr“ has the ending -t. After „arbeit-“ an extra -e- makes it easier to say.
+„sprechen“ becomes „spricht“: e turns into i.
+„haben“ is irregular: ich habe, du hast, er hat.
+„Meine Eltern“ are two people, so it is plural: sie wohnen.
+„anfangen“ gets an umlaut: er fängt an.
+„sein“: wir sind, ihr seid, sie sind.
+„wissen“: ich weiß, du weißt, er weiß. There is no ending with „er“ here.
+@ a_platz2
+„Morgen“ is in position 1, then comes the verb, then „ich“.
+„Am Wochenende“ is position 1, even though it is two words.
+In a yes/no question the verb comes first.
+The question word is in position 1, the verb in position 2.
+A place or a time comes first, so „er“ comes after the verb.
+Position 1: „Um acht Uhr“, position 2: „beginnt“.
+The object may come first too. The verb stays in position 2.
+Question word, verb, then the subject.
+„Danach“ counts as position 1.
+@ a_artikel
+Nouns in -ung are always „die“.
+The ending -chen makes a noun neuter: das Mädchen.
+das Kind, die Kinder: plural in -er.
+Nouns in -keit are always „die“.
+Many nouns in -er do not change in the plural: der Drucker, die Drucker.
+Nouns in -um are usually „das“.
+die Woche, die Wochen: nouns in -e usually get -n.
+Nouns in -o, -a and -i get -s in the plural.
+Nouns in -ion are „die“.
+@ a_akk
+What do I need? der Termin, so „einen Termin“.
+What have you read? der Vertrag becomes „den Vertrag“.
+der Parkplatz: kein becomes keinen.
+„das Brot“ is neuter and does not change in the accusative.
+Whom do you know? der Bruder, so „meinen Bruder“.
+„die Wohnung“ stays the same in the accusative.
+The technician does something, the lift is the object: den Aufzug.
+der Apfel: what do I eat? Einen Apfel.
+„es gibt“ is always followed by the accusative.
+@ a_dat
+„helfen“ needs the dative: die Dame, der Dame.
+„gehören“ takes the dative: who does it belong to?
+Who am I writing to? der Vermieter, dem Vermieter.
+In the dative plural the noun gets an -n.
+„gefallen“ needs the dative: Ihre Frau, Ihrer Frau.
+„danken“ takes the dative: das Team, dem Team.
+„passen“ needs the dative: das Kind, dem Kind.
+„helfen“ with the dative: eine Freundin, einer Freundin.
+„antworten“ with the dative plural: den Kunden.
+@ a_pron
+Who do you send the file to? Dative: mir.
+„anrufen“ takes the accusative: whom do I call?
+„kennen“ with the accusative: der Herr, ihn.
+Who do I give something to? The dative of „sie“ is „ihr“.
+„wehtun“ needs the dative: Sie, Ihnen.
+„der Kuchen“ is masculine, so it is „ihn“ and not „es“.
+„ihr“ becomes „euch“ in both the accusative and the dative.
+Who do I bring soup to? Dative: ihm.
+„Wie geht es …?“ always takes the dative.
+@ a_poss
+Anna is the owner, so „ihr“. After „mit“ comes the dative.
+Paul: sein. „die Brille“ needs the ending -e.
+„das Auto“ is neuter, so there is no ending: Ihr Auto.
+„die Möbel“ is plural: unsere.
+„ihr“ goes with „euer“. With an ending one e disappears: eure.
+Accusative masculine: meinen Großvater.
+„die Firma“ is feminine, so „ihr“. der Name in the accusative: ihren Namen.
+„die Tasse“: deine.
+„das Kind“ goes with „sein“. den Ball: seinen.
+@ a_nichtkein
+„Zeit“ has no article: keine Zeit.
+Here the verb is negated.
+Before „mein“ you use „nicht“.
+„Brot“ without an article, das Brot: kein Brot.
+„teuer“ is an adjective, so „nicht“.
+der Kaffee in the accusative: keinen Kaffee.
+The place „im Büro“ is negated with „nicht“.
+Plural without an article: keine Fragen.
+„den Kollegen“ has a definite article, so „nicht“.
+@ a_praepfest
+„mit“ always takes the dative: der Zug, dem Zug.
+„für“ always takes the accusative.
+„nach“ always takes the dative: die Arbeit, der Arbeit.
+„ohne“ always takes the accusative.
+„bei“ with the dative plural: ihren Eltern.
+„seit“ always takes the dative: ein Jahr, einem Jahr.
+„durch“ always takes the accusative.
+„zu“ with the dative: zu dem becomes „zum“.
+„gegen“ always takes the accusative.
+@ a_zeitort
+Days of the week take „am“.
+Clock times take „um“.
+Months and seasons take „im“.
+Where to? nach Hause.
+Where? zu Hause.
+Countries and cities without an article: nach.
+Countries with an article need „in“: in die Schweiz, in die Türkei.
+die Bank: zu der becomes „zur“.
+Where is he? With a person: beim Zahnarzt.
+@ a_partizip
+„zumachen“ is separable: ge goes in the middle.
+Verbs in -ieren have no ge-.
+„sehen“ is irregular: gesehen.
+Verbs with ver- have no ge-.
+„schlafen“ is irregular: geschlafen.
+Verbs with er- have no ge-.
+„einkaufen“ is separable: ein-ge-kauft.
+„machen“ is regular: ge-mach-t.
+„schreiben“ is irregular: ei becomes ie, geschrieben.
+@ a_praet
+„Gestern“ is over: ich war.
+„haben“ in the past: hatte.
+„können“ loses its umlaut: wir konnten.
+„müssen“ without an umlaut: ich musste. „müsste“ means “would have to”.
+ihr wart, wir waren, du warst.
+ich wollte, er wollte: neither has a -t at the end.
+„dürfen“ without an umlaut: man durfte.
+Besuch haben (have visitors): du hattest.
+„Die Prüfungen“ is plural: waren.
+@ a_imperativ
+With „Sie“ the verb comes first.
+„geben“ changes to i: Gib!
+Several people you call „ihr“: Wartet!
+„sein“ is irregular: Sei! Seid! Seien Sie!
+The du-form without -st: Ruf an!
+„lesen“ changes to ie: Lies!
+Formal: verb plus „Sie“.
+Verbs with a get no umlaut in the imperative: Fahr!
+Two people you say „du“ to: Kommt!
+@ a_superlativ
+Without a noun after it: am schnellsten.
+Before a noun: article plus -ste.
+gern, lieber, am liebsten.
+gut, besser, am besten.
+After ß, t and d there is an extra -e-: heißeste.
+viel, mehr, am meisten.
+jung gets an umlaut: jünger, jüngste.
+hoch, höher, am höchsten.
+nah, näher, am nächsten.
+@ a_undaber
+„denn“ does not count as a position. After it the order is normal: ich bin.
+After „nicht“ the correct information follows with „sondern“.
+A contrast without a negative: aber.
+Two possibilities: oder.
+After „und“ the normal order stays.
+The second sentence gives the reason.
+After the negative: sondern.
+„aber“ stands outside the sentence; after it: ich muss.
+Two pieces of information that go together: und.
+@ a_adj
+der Vorschlag: „ein“ does not show the -er, so the adjective shows it.
+das Zimmer: ein ruhiges Zimmer.
+After „die“ in the singular: -e.
+Accusative masculine: always -en.
+After „sein“ the adjective has no ending.
+die Tüte: eine kleine Tüte.
+Plural after „die“: -en.
+„den Text“ is accusative masculine: -en.
+After „das“: -e. „das“ already shows the article.
+@ a_datakk
+First the person in the dative, then the thing.
+The pronoun „es“ comes before the person.
+Who do you give something to? Dative: deiner Schwester.
+mir (person), then ein Rezept (thing).
+Two pronouns: first accusative, then dative.
+uns (person), then den Weg (thing).
+Who does she tell it to? Dative plural: den Kindern.
+die Rechnung becomes „sie“ and comes first.
+To whom? Dative: mir.
+@ a_dieser
+der Platz: dieser Platz.
+der Bus in the accusative: welchen Bus.
+Times without a preposition are in the accusative.
+das Angebot: dieses Angebot.
+Where? Dative: die Straße, in welcher Straße.
+The verb „bekommen“ is plural, so „alle“.
+das Kind: jedes Kind, singular.
+„mit“ plus dative: das Ticket, diesem Ticket.
+die Größe: welche Größe.
+@ a_moechte
+When ordering: ich hätte gern plus the thing.
+„würde gern“ plus the infinitive „reisen“.
+er/sie mag, without -t at the end.
+A polite offer with „Sie“: Möchten Sie?
+ich möchte, er möchte: both without -t.
+„sprechen“ is an infinitive, so „würden gern“.
+du möchtest.
+mögen: ich mag, du magst, er mag.
+After „möchte“ the infinitive comes at the end without „zu“.
+@ a_etwas
+A person you do not know: jemand.
+No thing: nichts.
+„man“ takes the er-form, and the verb stays in position 2.
+A thing you do not name exactly: etwas.
+No person: niemand.
+People in the plural: alle. The verb is „sind“.
+Things taken together: alles, with the singular „war“.
+Position 2 is the verb, then „man“ with the er-form.
+Whom? Accusative: niemanden.
+@ nebensatz
+After „dass“ the conjugated verb „hat“ goes right to the end, even behind the participle.
+„ob“ opens an indirect question. That is why „ist“ moves to the end.
+The subordinate clause fills position 1. The verb comes at once in position 2, and only then „wir“.
+The modal verb is conjugated, so „muss“ is at the end with the infinitive before it.
+After the comma the main clause starts with its verb, here in the imperative.
+Question words open subordinate clauses too. At the end the separable verb is together again: „abfährt“.
+The verb at the end agrees with „Frau Brenner“: sie hat.
+Subordinate clause in position 1, verb „ging“ in position 2.
+„hast“ is conjugated and therefore comes after „geholfen“.
+@ plusquam
+First the key got lost, then she stood at the door. The earlier event is in the past perfect.
+„anfangen“ forms its participle with „haben“, so „hatte angefangen“.
+„gehen“ is a verb of movement and takes „sein“: „war gegangen“.
+After „nachdem“ you often find the past perfect: first eat, then go for a walk.
+„abfahren“ is movement, so „war abgefahren“.
+First search, then find. „suchen“ takes „haben“.
+„wohnen“ is not a change of place and takes „haben“.
+„gehen“ takes „sein“, and „alle Gäste“ is plural: „waren“.
+„sich treffen“ takes „haben“. The meeting was earlier.
+@ wechsel
+Where does she put the jacket? A goal, so accusative: der Schrank, in den Schrank.
+Where is the key? A place, so dative: die Bank, unter der Bank.
+„sich setzen“ is a movement to the table. Where to? Accusative.
+Where is it? Dative plural: neben den Mülltonnen.
+Where should the picture go? Accusative: das Sofa stays „das“.
+Where did we work? Dative: in dem becomes „im“.
+„stellen“ asks where to: accusative.
+Where does it sleep? Dative: das Sofa, auf dem Sofa.
+Where are we going? in das becomes „ins“.
+@ konj1
+„besitze“ is Konjunktiv I. The sentence leaves open whether it is really true.
+Past events in reported speech: „habe“ or „sei“ plus past participle.
+The Konjunktiv I of „sein“ has no ending with „er“: er sei.
+Stem „geb-“ plus -e. This form is very common in the news.
+„sie haben“ would look like the normal form. So it is the Konjunktiv II here: „hätten“.
+Stem „komm-“ plus -e.
+Modal verbs form the Konjunktiv I with the umlaut of the infinitive: er könne.
+Something in the future in reported speech: „werde“ plus infinitive.
+„das Haus“ is singular: es sei.
+@ relativ
+„Schritte“ is plural and the subject of the relative clause: nominative „die“.
+„die Wohnung“ is feminine and the subject of „gehörte“.
+„mit“ needs the dative: feminine dative is „der“.
+I met whom? Accusative masculine: „den“.
+I lent it to whom? Dative masculine: „dem“.
+The dative plural in a relative clause is „denen“, not „den“.
+Whose roof? Genitive neuter: „dessen“.
+Whose practice? Genitive feminine: „deren“.
+After „alles“, „nichts“ and „etwas“ you use „was“.
+@ passiv
+Something happens here: action passive with „wurde“.
+It is about the state when she moved in, not about the work: „war“.
+Perfect passive: „ist“ plus participle plus „worden“, without „ge-“.
+„gerade“ shows that the action is going on: „wird gebaut“.
+„schon“ shows the result: state passive with „ist“.
+Passive with a modal verb: past participle plus „werden“ at the end.
+The person who acts comes with „von“ plus dative.
+A general action without a particular person. „Kaffee“ is singular: „wird“.
+In the passive the participle of „werden“ is always „worden“.
+@ partizip
+The benefit was described: past participle plus the ending -e.
+The break was filled, so it is participle II. „die“ needs the ending -e.
+In full: eine Beschäftigung, die als sinnvoll empfunden wird.
+The amount is still growing: participle I, wachsen plus -d plus ending.
+„bereits“ shows that it is finished. Plural after „die“ has the ending -en.
+The man himself is waiting, right now: participle I.
+In full: das Kino, das vor Jahren geschlossen wurde.
+„zu“ plus participle I means: the task must be solved.
+Prices are rising now. After „trotz“ without an article the genitive plural ending is -er.
+@ seinzu
+It means: one must distinguish.
+„lassen sich füllen“ means: they can be filled.
+With separable verbs „zu“ goes in the middle. „kaum“ shows a possibility.
+A duty. „die Unterlagen“ is plural, so „sind“.
+With „nicht“ it is about possibility: you cannot reject it.
+„das Problem“ is singular: „lässt sich lösen“.
+„-bar“ means that you can do it. Something you can read is lesbar.
+„haben“ plus „zu“ is active: the people themselves have to do something.
+„noch nicht“ shows possibility: one cannot foresee them.
+@ infinitiv
+One thing replaces the other: „statt … zu“.
+Two different subjects, „Pausen“ and „eine Entscheidung“. So „ohne dass“ with the verb at the end.
+A purpose and the same subject: „um … zu“.
+The same subject, and an action is missing: „ohne … zu“.
+Two subjects, „ich“ and „alle“: „damit“ instead of „um … zu“.
+„statt“ is followed by the infinitive with „zu“.
+„ankommen“ is separable; „zu“ goes in the middle.
+„er“ and „wir“ are different subjects: „ohne dass“.
+A purpose. In specialist texts „um … zu“ is also used with the passive.
+@ komparativ
+The comparative takes the ending -er. „mehr kräftig“ does not exist in German.
+After a comparative you use „als“. You only need „wie“ when things are equal.
+„so … wie“ compares with the basic form. So it is „weich“ and not „weicher“.
+„viel“ is irregular: viel, mehr, am meisten.
+„als“ shows that a comparative is missing here, so klar plus -er.
+Even without „als“ it is a comparison: slower than now.
+„gut“ is irregular: gut, besser, am besten.
+„alt“ gets an umlaut in the comparative: älter.
+„lieber“ is the comparative of „gern“. „als“ follows it.
+@ passiv1
+Passive in the present: „werden“ plus past participle. „die Muskeln“ is plural.
+In the passive „werden“ is followed by the past participle: gelöscht. With the infinitive it would be the future.
+„der Puls“ is singular, so „wird“.
+„die Stände“ is plural, so „werden“.
+The past participle goes to the end: ge-liefer-t.
+„gestern“ is the past, so „wurde“ and not „wird“.
+„letzten März“ is the past and „die Kisten“ is plural: wurden.
+In the passive the person who does something comes after „von“ with the dative.
+Something is done to the tree, so „werden“ plus participle. The present can also refer to the future.
+@ modal
+After a modal verb the infinitive has no „zu“.
+With modal verbs „man“ takes no ending: man kann.
+„Sie“ takes the form in -en: Sie dürfen.
+„als Kind“ is the past: musste, without an umlaut.
+„konnte“ is the past and really happened. „könnte“ with an umlaut would only be possible.
+„nicht müssen“ means: it is not necessary. „darfst nicht“ would be a ban.
+„man“ takes the form without an ending: man muss.
+„nicht dürfen“ is a ban. „nicht müssen“ only means that it is not necessary.
+After „wollte“ too the infinitive comes at the end without „zu“.
+@ zuinf
+„es ist wichtig“ is followed by „zu“ plus infinitive. „wiederholen“ is not separable here.
+With separable verbs „zu“ goes between prefix and verb: an-zu-rufen.
+„ohne“ needs „zu“. „zuhören“ is separable, so there are two „zu“: zu-zu-hören.
+„versuchen“ needs „zu“ plus infinitive.
+A purpose with the same subject: „um … zu“. „für“ only goes before a noun.
+„keine Zeit haben“ is followed by „zu“ plus infinitive.
+„es lohnt sich“ needs „zu“ plus infinitive.
+„anfangen“ is followed by „zu“ plus infinitive.
+„ohne … zu“ means: he said nothing. „damit“ would need a whole clause with a subject.
+@ trennbar
+aufstehen: the verb is in position 2, the prefix „auf“ at the end.
+In a main clause „aufbauen“ is split: bauen … auf.
+In the participle -ge- goes between prefix and verb: ab-ge-holt.
+„ausfallen“ is split in a main clause: fällt … aus.
+In a subordinate clause the verb is at the end and stays together: ankommt.
+„müssen“ is followed by the infinitive. It stays together.
+„anklopfen“: in the imperative too the prefix goes to the end.
+mitbringen, mitgebracht: -ge- goes in the middle.
+„ausführen“ is split: führt … aus.
+@ reflexiv
+With „sie“ in the plural the pronoun is „sich“.
+„eine Schaufel“ is already accusative, so the pronoun is in the dative: mir.
+„wir“ goes with „uns“.
+„sich erholen“: with „der Körper“ the pronoun is „sich“.
+„sich legen“ has no other object here, so accusative: mich.
+„sich erinnern“ takes the accusative: du dich.
+„sie“ in the plural goes with „sich“.
+„sich interessieren für“ with the accusative: du dich.
+„eine Jacke“ is the accusative object, so dative: mir.
+@ praep
+warten auf plus accusative. Not „for“ as in English.
+suchen nach plus dative.
+erzählen von plus dative.
+denken an takes the accusative: der Morgen, an den Morgen.
+sich beschweren über plus accusative.
+denken an: for things you ask with „wo(r)“ plus preposition, so „woran“.
+warnen vor plus dative.
+sich freuen auf: the trip is still to come. You use „über“ when something is already there.
+achten auf plus accusative.
+@ temporal
+You only turn seven once, and it is over: als.
+„immer“ shows that it happens often: wenn.
+First check, then ride: bevor.
+Both happen at the same time: während.
+„gekauft hatten“ is earlier than „planten“, so nachdem.
+A single moment in the past: als.
+That happened once in the past: als.
+This is true every time, and in the future too: wenn.
+„bis“ names the end of a period.
+@ konnektor
+The second sentence is the result of the first: deshalb.
+You would not expect that: trotzdem. After „obwohl“ the verb would have to be at the end.
+„deshalb“ fills position 1, and the verb follows at once.
+You expect somebody to knock. The opposite happens: trotzdem.
+After „denn“ the normal order stays. After „weil“, „arbeitet“ would be at the end.
+The verb „ist“ is at the end, so „weil“ and not „denn“.
+What he does does not match his opinion: trotzdem.
+After „deshalb“ in position 1 comes the verb, then the subject.
+The verb „war“ is at the end, so it is a subordinate clause with „obwohl“.
+@ relativ1
+der Regen, and it beats: subject, so „der“.
+das Dorf is neuter. Nominative and accusative are both „das“.
+They met whom? Accusative masculine: den.
+der Hund, and he barks: subject, so „der“.
+die Nachbarin is feminine and the subject: die. „sie“ cannot open a relative clause.
+He brought what? Accusative masculine: den.
+der Zug, and it goes: subject, so „der“.
+die Ansage is feminine. Nominative and accusative are both „die“.
+She met whom? Accusative masculine: den.
+@ perfekt
+„einschlafen“ is a change: sein.
+schlafen, geschlafen: the participle is irregular and ends in -en.
+„passieren“ forms the perfect with „sein“.
+„fahren“ is movement from A to B: sein.
+„loslassen“ has an object in the accusative: haben.
+A regular participle: ge-üb-t.
+„bestehen“ has an object, die Prüfung: haben.
+„fahren“ as movement forms the perfect with „sein“.
+A regular participle: ge-wechsel-t.
+@ rede
+„sein“ in the Konjunktiv I: er sei, without -t and without -e.
+Reported speech about the past: habe plus past participle.
+können in the Konjunktiv I: er könne. The umlaut stays.
+wollen: stem „woll-“ plus -e: sie wolle.
+„sterben“ forms the perfect with „sein“, so here too: sei gestorben.
+Regular: stem „erklär-“ plus -e.
+One course, so singular: sei. The plural would be „seien“.
+Regular: stem „kost-“ plus -e: es koste.
+„man“ is singular: man brauche.
+@ gegensatz
+The verb „hat“ is at the end: subordinate clause with „obwohl“.
+The verb „geht“ comes right after the word: trotzdem.
+Only a noun follows, not a whole clause: trotz plus genitive.
+The verb „ist“ is at the end: obwohl.
+„trotzdem“ can also stand in the middle of the main clause.
+The subordinate clause comes first. Then the main clause starts with its verb at once.
+The verb „waren“ comes right after it: trotzdem.
+The verb „ist“ is at the end: subordinate clause.
+„des Putzplans“ is a noun in the genitive: trotz.

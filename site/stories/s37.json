@@ -1,0 +1,2429 @@
+{
+ "id": "s37",
+ "title": "Das Startup, das scheiterte",
+ "level": "B2",
+ "theme": "Wirtschaft & Arbeit",
+ "blurb": "Vier Gründer, zwei Millionen Kapital, achtzehn Monate – und ein Fehler, der schon im Namen steckte.",
+ "paragraphs": [
+  {
+   "de": [
+    "Die Idee klang überzeugend: eine App, die Handwerkertermine automatisch {{vermittelt}}.",
+    "Vier Gründer sammelten innerhalb eines halben Jahres zwei Millionen Euro {{Kapital}} ein.",
+    "Nach achtzehn Monaten war das Geld aufgebraucht und die Firma {{aufgelöst}}.",
+    "Rückblickend, sagt Mitgründerin Lea Sommer, sei der Fehler früh und deutlich sichtbar {{gewesen}}."
+   ],
+   "enS": [
+    "The idea sounded convincing: an app that automatically arranges tradesmen’s appointments.",
+    "Four founders raised two million euros of capital within half a year.",
+    "After eighteen months the money was used up and the company dissolved.",
+    "Looking back, co-founder Lea Sommer says, the mistake was visible early and clearly."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "9": 1
+    },
+    {
+     "2": 2,
+     "11": 3
+    },
+    {
+     "3": 4,
+     "6": 5,
+     "10": 6
+    },
+    {
+     "1": 7,
+     "5": 8,
+     "12": 9
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     -10
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     -21,
+     12
+    ],
+    [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     0,
+     29,
+     -31
+    ],
+    [
+     -32,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     28,
+     40,
+     41,
+     42
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Gründung selbst verlief ungewöhnlich {{reibungslos}}.",
+    "Zwei der vier Gründer hatten zuvor gemeinsam bei einem größeren Anbieter {{gearbeitet}}.",
+    "Ihr Netzwerk erklärte, warum die Finanzierung so schnell {{zustande}} kam.",
+    "Gerade dieser leichte Anfang verhinderte die unbequemen Fragen, die ein schwieriger erzwungen {{hätte}}.",
+    "Zwei der Investoren stellten von Anfang an kritische {{Fragen}}.",
+    "Ihre Bedenken wurden protokolliert, aber nicht weiter {{verfolgt}}.",
+    "Rückblickend, sagt Sommer, habe genau dort die Entscheidung {{gefallen}}."
+   ],
+   "enS": [
+    "The founding itself went unusually smoothly.",
+    "Two of the four founders had previously worked together at a larger provider.",
+    "Their network explained why the financing came about so quickly.",
+    "It was precisely this easy start that prevented the uncomfortable questions a difficult one would have forced.",
+    "Two of the investors asked critical questions from the outset.",
+    "Their reservations were minuted but not pursued further.",
+    "Looking back, Sommer says, it was precisely there that the decision was made."
+   ],
+   "f": [
+    {
+     "3": 10
+    },
+    {
+     "4": 11,
+     "11": 12
+    },
+    {
+     "2": 13,
+     "9": 14
+    },
+    {
+     "4": 15,
+     "11": 16,
+     "12": 17
+    },
+    {
+     "3": 18
+    },
+    {
+     "2": 19,
+     "3": 20,
+     "7": 21
+    },
+    {
+     "1": 7,
+     "3": 22,
+     "8": 23
+    }
+   ],
+   "w": [
+    [
+     0,
+     -44,
+     44,
+     45,
+     46,
+     -48
+    ],
+    [
+     17,
+     37,
+     10,
+     11,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     -55,
+     55
+    ],
+    [
+     56,
+     57,
+     58,
+     59,
+     0,
+     -61,
+     61,
+     62,
+     -64,
+     63
+    ],
+    [
+     64,
+     65,
+     66,
+     67,
+     -69,
+     69,
+     70,
+     71,
+     69,
+     72,
+     73,
+     -75,
+     75
+    ],
+    [
+     17,
+     76,
+     77,
+     78,
+     79,
+     67,
+     80,
+     81,
+     71
+    ],
+    [
+     82,
+     -84,
+     84,
+     -86,
+     86,
+     87,
+     88,
+     -90
+    ],
+    [
+     31,
+     32,
+     35,
+     90,
+     91,
+     92,
+     0,
+     93,
+     94
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das Team hatte ausschließlich mit Kunden gesprochen, die einen Handwerker {{suchten}}.",
+    "Niemand hatte systematisch geprüft, ob Handwerker überhaupt neue Aufträge {{brauchten}}.",
+    "Tatsächlich waren die meisten Betriebe über Monate {{ausgebucht}} und hatten kein Interesse an weiterer Nachfrage.",
+    "Die App löste damit ein Problem, das nur eine Seite des Marktes {{hatte}}."
+   ],
+   "enS": [
+    "The team had spoken exclusively with customers who were looking for a tradesman.",
+    "Nobody had systematically checked whether tradesmen actually needed new jobs.",
+    "In fact most firms were booked up for months and had no interest in further demand.",
+    "So the app solved a problem that only one side of the market had."
+   ],
+   "f": [
+    {
+     "2": 24,
+     "6": 25,
+     "10": 26
+    },
+    {
+     "1": 27,
+     "3": 28,
+     "9": 29
+    },
+    {
+     "1": 30,
+     "9": 31
+    },
+    {
+     "2": 32,
+     "12": 33
+    }
+   ],
+   "w": [
+    [
+     25,
+     95,
+     48,
+     -97,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103
+    ],
+    [
+     104,
+     48,
+     105,
+     106,
+     107,
+     102,
+     108,
+     109,
+     -111,
+     111
+    ],
+    [
+     112,
+     113,
+     6,
+     114,
+     115,
+     116,
+     23,
+     117,
+     28,
+     48,
+     118,
+     119,
+     120,
+     121,
+     -123
+    ],
+    [
+     0,
+     5,
+     123,
+     124,
+     72,
+     125,
+     126,
+     127,
+     4,
+     128,
+     129,
+     130,
+     48
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Statt die Annahme zu überprüfen, investierte das Team in {{Wachstum}}.",
+    "Man stellte Personal ein, buchte Werbung und baute Funktionen, die niemand {{verlangte}}.",
+    "Jede Zahl im Dashboard stieg, allerdings nur auf der Nachfrageseite, was intern lange als Erfolg {{gedeutet}} wurde.",
+    "Erst als ein Investor nach den Wiederbuchungsraten fragte, wurde das Muster {{offensichtlich}}."
+   ],
+   "enS": [
+    "Instead of checking the assumption, the team invested in growth.",
+    "They hired staff, booked advertising and built features nobody had asked for.",
+    "Every figure in the dashboard rose, though only on the demand side, which internally was long interpreted as success.",
+    "Only when an investor asked about the rebooking rates did the pattern become obvious."
+   ],
+   "f": [
+    {
+     "4": 34,
+     "5": 35
+    },
+    {
+     "1": 36,
+     "3": 37,
+     "4": 38,
+     "7": 39,
+     "11": 40
+    },
+    {
+     "4": 41,
+     "15": 42,
+     "16": 43
+    },
+    {
+     "7": 44,
+     "8": 45
+    }
+   ],
+   "w": [
+    [
+     131,
+     0,
+     -133,
+     133,
+     -135,
+     135,
+     25,
+     95,
+     136,
+     -138
+    ],
+    [
+     138,
+     -140,
+     140,
+     139,
+     141,
+     142,
+     28,
+     143,
+     144,
+     69,
+     104,
+     145
+    ],
+    [
+     146,
+     147,
+     148,
+     149,
+     150,
+     151,
+     127,
+     152,
+     153,
+     154,
+     155,
+     156,
+     157,
+     158,
+     159,
+     -161,
+     161
+    ],
+    [
+     162,
+     162,
+     72,
+     77,
+     163,
+     164,
+     165,
+     166,
+     161,
+     25,
+     167,
+     -169
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Auflösung dauerte länger als der {{Aufbau}}.",
+    "Verträge mussten gekündigt, Daten gelöscht und Investoren informiert {{werden}}.",
+    "Am schwierigsten war laut Sommer das Gespräch mit den neun {{Angestellten}}.",
+    "Sie habe damals gelernt, dass ein klares Datum weniger grausam ist als eine vage {{Hoffnung}}."
+   ],
+   "enS": [
+    "The winding-up took longer than the building-up.",
+    "Contracts had to be cancelled, data deleted and investors informed.",
+    "The hardest thing, according to Sommer, was the conversation with the nine employees.",
+    "She learned at the time that a clear date is less cruel than a vague hope."
+   ],
+   "f": [
+    {
+     "2": 46
+    },
+    {
+     "1": 47,
+     "2": 48,
+     "4": 49,
+     "7": 50,
+     "8": 51
+    },
+    {
+     "2": 52
+    },
+    {
+     "1": 53,
+     "3": 54,
+     "10": 55
+    }
+   ],
+   "w": [
+    [
+     0,
+     -170,
+     170,
+     171,
+     172,
+     37,
+     173
+    ],
+    [
+     174,
+     175,
+     176,
+     177,
+     178,
+     28,
+     77,
+     179,
+     180
+    ],
+    [
+     181,
+     182,
+     24,
+     -184,
+     35,
+     25,
+     184,
+     97,
+     164,
+     185,
+     186
+    ],
+    [
+     187,
+     90,
+     188,
+     189,
+     190,
+     72,
+     191,
+     192,
+     193,
+     -195,
+     195,
+     172,
+     4,
+     196,
+     197
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sommer arbeitet heute als Beraterin und stellt Gründern immer dieselbe erste {{Frage}}.",
+    "Sie lautet nicht „Wer würde das nutzen?“, sondern „Wer verliert etwas, wenn es das nicht {{gibt}}?“",
+    "Scheitern gilt in Deutschland noch häufig als persönliches {{Versagen}}, was offene Analysen erschwert.",
+    "Dabei wäre gerade die genaue Beschreibung eines Fehlers der wertvollste Teil der {{Erfahrung}}."
+   ],
+   "enS": [
+    "Sommer works today as a consultant and always asks founders the same first question.",
+    "It is not \"Who would use this?\" but \"Who loses something if it does not exist?\"",
+    "In Germany failure is still often regarded as personal inadequacy, which makes open analyses difficult.",
+    "Yet precisely the exact description of a mistake would be the most valuable part of the experience."
+   ],
+   "f": [
+    {
+     "1": 56,
+     "6": 57
+    },
+    {
+     "1": 58,
+     "4": 59,
+     "6": 60,
+     "9": 61,
+     "15": 62
+    },
+    {
+     "1": 63,
+     "12": 64
+    },
+    {
+     "1": 65
+    }
+   ],
+   "w": [
+    [
+     35,
+     55,
+     198,
+     158,
+     199,
+     28,
+     78,
+     11,
+     200,
+     201,
+     202,
+     71
+    ],
+    [
+     203,
+     204,
+     87,
+     205,
+     206,
+     25,
+     207,
+     208,
+     205,
+     209,
+     210,
+     211,
+     212,
+     25,
+     87,
+     212
+    ],
+    [
+     213,
+     214,
+     136,
+     215,
+     216,
+     217,
+     214,
+     218,
+     -220,
+     155,
+     220,
+     221,
+     -223
+    ],
+    [
+     223,
+     224,
+     225,
+     0,
+     226,
+     227,
+     14,
+     38,
+     37,
+     228,
+     229,
+     153,
+     230
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Umsatz",
+  "Gehalt",
+  "planen",
+  "Kunde",
+  "Vertrag",
+  "Markt"
+ ],
+ "glossary": [
+  [
+   "vermitteln",
+   "to arrange, broker"
+  ],
+  [
+   "das Kapital",
+   "capital"
+  ],
+  [
+   "auflösen",
+   "to dissolve, wind up"
+  ],
+  [
+   "ausgebucht",
+   "fully booked"
+  ],
+  [
+   "die Annahme, -n",
+   "assumption"
+  ],
+  [
+   "überprüfen",
+   "to verify"
+  ],
+  [
+   "deuten als",
+   "to interpret as"
+  ],
+  [
+   "offensichtlich",
+   "obvious"
+  ],
+  [
+   "das Versagen",
+   "failure, inadequacy"
+  ],
+  [
+   "die Nachfrage",
+   "demand"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was war der zentrale Fehler des Teams?",
+   "o": [
+    "Es prüfte nur eine Seite des Marktes.",
+    "Es hatte zu wenig Kapital gesammelt.",
+    "Es machte kaum Werbung für die App.",
+    "Es stellte viel zu spät Personal ein."
+   ],
+   "a": 0,
+   "e": "Man sprach nur mit Kunden, nicht mit Handwerkern."
+  },
+  {
+   "q": "Warum hatten Handwerker kein Interesse?",
+   "o": [
+    "Sie fanden die App viel zu teuer.",
+    "Sie arbeiteten lieber ohne Handy.",
+    "Sie waren über Monate ausgebucht.",
+    "Sie kannten die Gründer nicht."
+   ],
+   "a": 2,
+   "e": "Sie brauchten keine zusätzliche Nachfrage."
+  },
+  {
+   "q": "Wie reagierte das Team auf die Situation?",
+   "o": [
+    "Es prüfte sofort seine Annahme.",
+    "Es investierte in Wachstum.",
+    "Es wechselte die Zielgruppe.",
+    "Es löste die Firma schnell auf."
+   ],
+   "a": 1,
+   "e": "Personal, Werbung und neue Funktionen statt Überprüfung."
+  },
+  {
+   "q": "Wodurch wurde das Problem sichtbar?",
+   "o": [
+    "Durch die Beschwerde eines Handwerkers in der Presse.",
+    "Durch eine Studie über den Markt für Handwerker.",
+    "Durch die Kündigung von neun Angestellten.",
+    "Durch die Frage eines Investors nach Wiederbuchungsraten."
+   ],
+   "a": 3,
+   "e": "Die Wachstumszahlen betrafen nur die Nachfrageseite."
+  },
+  {
+   "q": "Welche Frage stellt Sommer heute zuerst?",
+   "o": [
+    "„Wer würde das jeden Tag nutzen, wenn es das gäbe?“",
+    "„Wie schnell kann diese Firma im Jahr wachsen?“",
+    "„Wie viel Kapital brauchen wir für den Anfang?“",
+    "„Wer verliert etwas, wenn es das nicht gibt?“"
+   ],
+   "a": 3,
+   "e": "Sie fragt nach echtem Bedarf statt nach Interesse."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum die Wachstumszahlen irreführend waren.",
+   "model": "Die Zahlen stiegen nur auf der Nachfrageseite, während das Angebot fehlte. Weil intern nur dieses Wachstum betrachtet wurde, blieb das eigentliche Problem lange unbemerkt.",
+   "kw": [
+    "stiegen",
+    "Nachfrageseite",
+    "Angebot",
+    "betrachtet",
+    "unbemerkt"
+   ]
+  },
+  {
+   "q": "Wie würden Sie eine Geschäftsidee prüfen, bevor Sie investieren? 1–2 Sätze.",
+   "model": "Ich würde zuerst mit beiden Seiten des Marktes sprechen und fragen, wer konkret einen Nachteil hat, wenn das Angebot fehlt. Erst wenn beide Seiten Bedarf zeigen, würde ich Geld einsetzen.",
+   "kw": [
+    "würde",
+    "beiden Seiten",
+    "Nachteil",
+    "erst wenn",
+    "Bedarf"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „sei … gewesen“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “sei … gewesen”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Rückblickend,",
+    "sagt Mitgründerin Lea Sommer,",
+    "sei der Fehler",
+    "früh",
+    "und deutlich sichtbar",
+    "gewesen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „die unbequemen Fragen“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “die unbequemen Fragen”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Konjunktiv II: „erzwungen hätte“",
+     "d": "Das ist nicht wirklich so, sondern nur vorgestellt oder möglich.",
+     "en": [
+      "Konjunktiv II: “erzwungen hätte”",
+      "This is not real, only imagined or possible."
+     ]
+    }
+   ],
+   "chunks": [
+    "Gerade dieser leichte Anfang",
+    "verhinderte",
+    "die unbequemen Fragen,",
+    "die ein schwieriger",
+    "erzwungen hätte."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "„damit“ als Adverb",
+     "d": "„damit“ heißt hier: mit dieser Sache, dadurch. Es ist kein Nebensatz, das Verb bleibt an seinem Platz.",
+     "en": [
+      "“damit” as an adverb",
+      "“damit” means “with this, thereby” here. It does not open a subordinate clause, so the verb keeps its place."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „das“",
+     "d": "„das“ gehört zu „ein Problem“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “das”",
+      "“das” refers to “ein Problem”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die App",
+    "löste damit",
+    "ein Problem,",
+    "das nur",
+    "eine Seite des Marktes",
+    "hatte."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "statt … zu",
+     "d": "„statt … zu überprüfen“: Das eine passiert nicht, das andere passiert dafür.",
+     "en": [
+      "statt … zu (instead of)",
+      "“statt … zu überprüfen”: the one thing is not done, the other is done instead."
+     ]
+    },
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Statt … zu überprüfen,“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „investierte“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Statt … zu überprüfen,” fills position one. So the verb of the main clause follows at once: “investierte”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Statt",
+    "die Annahme",
+    "zu überprüfen,",
+    "investierte",
+    "das Team",
+    "in Wachstum."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Passiv mit Modalverb",
+     "d": "Modalverb + Partizip II + werden: „mussten“ und „gekündigt … gelöscht … informiert werden“.",
+     "en": [
+      "Passive with a modal verb",
+      "Modal verb + past participle + werden: “mussten” and “gekündigt … gelöscht … informiert werden”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Verträge",
+    "mussten gekündigt,",
+    "Daten gelöscht",
+    "und Investoren",
+    "informiert werden."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Konjunktiv II: „würde … nutzen“",
+     "d": "Das ist nicht wirklich so, sondern nur vorgestellt oder möglich.",
+     "en": [
+      "Konjunktiv II: “würde … nutzen”",
+      "This is not real, only imagined or possible."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie lautet nicht",
+    "„Wer würde",
+    "das nutzen?“,",
+    "sondern „Wer",
+    "verliert etwas,",
+    "wenn es das",
+    "nicht gibt?“"
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Analyse, -n",
+   "analysis",
+   "Analysen"
+  ],
+  [
+   "verfolgen",
+   "to pursue, follow up · also: to persecute",
+   "verfolgt"
+  ],
+  [
+   "kritisch",
+   "critical",
+   "kritische"
+  ],
+  [
+   "das Wachstum",
+   "growth",
+   "Wachstum"
+  ],
+  [
+   "der Auftrag, ¨-e",
+   "order, commission · im Auftrag von: on behalf of",
+   "Aufträge"
+  ],
+  [
+   "investieren",
+   "to invest",
+   "investierte"
+  ],
+  [
+   "das Netzwerk, -e",
+   "network",
+   "Netzwerk"
+  ],
+  [
+   "intern",
+   "internal · adverbially: internally, in-house",
+   "intern"
+  ],
+  [
+   "der Investor, -en",
+   "investor",
+   "Investoren"
+  ],
+  [
+   "wertvoll",
+   "valuable",
+   "wertvollste"
+  ],
+  [
+   "das Personal",
+   "staff, personnel",
+   "Personal"
+  ]
+ ],
+ "words": [
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Idee, -n",
+   "idea"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "überzeugend",
+   "convincing"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die App, -s",
+   "app"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Handwerkertermin, -e",
+   "appointment with a tradesman"
+  ],
+  [
+   "automatisch",
+   "automatically"
+  ],
+  [
+   "vermitteln",
+   "to arrange, to find (for somebody)"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "der Gründer, -",
+   "founder"
+  ],
+  [
+   "einsammeln",
+   "to collect, to raise (money)"
+  ],
+  [
+   "innerhalb (von)",
+   "within"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "das Kapital",
+   "capital, money to invest"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "achtzehn",
+   "eighteen"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "aufbrauchen",
+   "to use up"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "auflösen",
+   "to close down, to dissolve"
+  ],
+  [
+   "rückblickend",
+   "looking back"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "die Mitgründerin, -nen",
+   "co-founder (f.)"
+  ],
+  [
+   "Lea",
+   "a first name"
+  ],
+  [
+   "der Sommer, -",
+   "summer"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "früh",
+   "early"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "sichtbar",
+   "visible, visibly"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "die Gründung, -en",
+   "founding, starting a company"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "verlaufen",
+   "to go, to proceed"
+  ],
+  [
+   "ungewöhnlich",
+   "unusually"
+  ],
+  [
+   "reibungslos",
+   "smoothly, without problems"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "zuvor",
+   "before"
+  ],
+  [
+   "gemeinsam",
+   "together"
+  ],
+  [
+   "bei",
+   "at, for (a company)"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "groß",
+   "big · größer: bigger"
+  ],
+  [
+   "der Anbieter, -",
+   "provider, supplier"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "ihr",
+   "their; her"
+  ],
+  [
+   "das Netzwerk, -e",
+   "network"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "die Finanzierung, -en",
+   "funding"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "zustande kommen",
+   "to come about, to happen"
+  ],
+  [
+   "gerade",
+   "precisely, just"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "leicht",
+   "easy"
+  ],
+  [
+   "der Anfang, ¨-e",
+   "beginning"
+  ],
+  [
+   "verhindern",
+   "to prevent"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "unbequem",
+   "uncomfortable"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "schwierig",
+   "difficult · ein schwieriger: a difficult one"
+  ],
+  [
+   "erzwingen",
+   "to force"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "der Investor, -en",
+   "investor"
+  ],
+  [
+   "eine Frage stellen",
+   "to ask a question"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "kritisch",
+   "critical"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "das Bedenken, -",
+   "doubt, reservation"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "protokollieren",
+   "to put in the minutes"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "weiter",
+   "further, on, to keep doing something"
+  ],
+  [
+   "verfolgen",
+   "to follow up, to pursue"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "fallen",
+   "to fall; a decision: to be made"
+  ],
+  [
+   "das Team, -s",
+   "team"
+  ],
+  [
+   "ausschließlich",
+   "exclusively, only"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Kunde, -n",
+   "customer"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Handwerker, -",
+   "tradesman, craftsman"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "systematisch",
+   "systematically"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "der Auftrag, ¨-e",
+   "job, order, assignment"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "tatsächlich",
+   "in fact, actually"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "die meisten",
+   "most"
+  ],
+  [
+   "der Betrieb, -e",
+   "business, firm"
+  ],
+  [
+   "über",
+   "for (a period)"
+  ],
+  [
+   "ausgebucht",
+   "booked up"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Interesse, -n",
+   "interest"
+  ],
+  [
+   "Interesse an",
+   "interest in"
+  ],
+  [
+   "weitere",
+   "further"
+  ],
+  [
+   "die Nachfrage, -n",
+   "demand"
+  ],
+  [
+   "lösen",
+   "to solve"
+  ],
+  [
+   "damit",
+   "with it, with that"
+  ],
+  [
+   "das Problem, -e",
+   "problem"
+  ],
+  [
+   "das",
+   "which · relative pronoun"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "die Seite, -n",
+   "side"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Markt, ¨-e",
+   "market"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "die Annahme, -n",
+   "assumption"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "überprüfen",
+   "to check, to review"
+  ],
+  [
+   "investieren",
+   "to invest"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "das Wachstum",
+   "growth"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "einstellen",
+   "to hire"
+  ],
+  [
+   "das Personal",
+   "staff"
+  ],
+  [
+   "buchen",
+   "to book"
+  ],
+  [
+   "die Werbung, -en",
+   "advertising"
+  ],
+  [
+   "bauen",
+   "to build"
+  ],
+  [
+   "die Funktion, -en",
+   "function, feature"
+  ],
+  [
+   "verlangen",
+   "to demand, to require"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Dashboard, -s",
+   "page with the main figures"
+  ],
+  [
+   "steigen",
+   "to rise"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Nachfrageseite, -n",
+   "demand side"
+  ],
+  [
+   "was",
+   "which · refers to the whole clause"
+  ],
+  [
+   "intern",
+   "internally"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "der Erfolg, -e",
+   "success"
+  ],
+  [
+   "deuten",
+   "to interpret"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "erst als",
+   "only when"
+  ],
+  [
+   "nach",
+   "about"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Wiederbuchungsrate, -n",
+   "share of customers who book again"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "das Muster, -",
+   "pattern"
+  ],
+  [
+   "offensichtlich",
+   "obvious"
+  ],
+  [
+   "die Auflösung, -en",
+   "closing down, winding up"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "lang",
+   "long · länger: longer"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "der Aufbau",
+   "building up, setting up"
+  ],
+  [
+   "der Vertrag, ¨-e",
+   "contract"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "kündigen",
+   "to cancel, to give notice"
+  ],
+  [
+   "die Daten (plural)",
+   "data"
+  ],
+  [
+   "löschen",
+   "to delete"
+  ],
+  [
+   "informieren",
+   "to inform"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "am schwierigsten",
+   "most difficult"
+  ],
+  [
+   "schwierig",
+   "difficult · am schwierigsten: most difficult"
+  ],
+  [
+   "laut",
+   "according to · with dative"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "der Angestellte, -n",
+   "employee"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "damals",
+   "back then, at the time"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "klar",
+   "clear"
+  ],
+  [
+   "das Datum, Daten",
+   "date"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "grausam",
+   "cruel"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "vage",
+   "vague"
+  ],
+  [
+   "die Hoffnung, -en",
+   "hope"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "die Beraterin, -nen",
+   "consultant (f.)"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "sie",
+   "it: the question"
+  ],
+  [
+   "lauten",
+   "to be, to go (words)"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "nutzen",
+   "to use"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "das Scheitern",
+   "failure, failing"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "häufig",
+   "often, frequently"
+  ],
+  [
+   "persönlich",
+   "personal"
+  ],
+  [
+   "das Versagen",
+   "failure, not being good enough"
+  ],
+  [
+   "offen",
+   "open"
+  ],
+  [
+   "die Analyse, -n",
+   "analysis"
+  ],
+  [
+   "erschweren",
+   "to make harder"
+  ],
+  [
+   "dabei",
+   "yet"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "gerade",
+   "just now, at the moment"
+  ],
+  [
+   "genau",
+   "exact"
+  ],
+  [
+   "die Beschreibung, -en",
+   "description"
+  ],
+  [
+   "wertvoll",
+   "valuable · wertvollste: most valuable"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "die Erfahrung, -en",
+   "experience"
+  ]
+ ],
+ "forms": [
+  [
+   "klingen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vermitteln",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einsammeln",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "einsammeln",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war aufgebraucht aufgelöst",
+    "Zustandspassiv",
+    "passive, a state",
+    "was used up, dissolved"
+   ]
+  ],
+  [
+   "aufbrauchen",
+   "Partizip II",
+   "past participle",
+   [
+    "war aufgebraucht aufgelöst",
+    "Zustandspassiv",
+    "passive, a state",
+    "was used up, dissolved"
+   ]
+  ],
+  [
+   "auflösen",
+   "Partizip II",
+   "past participle",
+   [
+    "war aufgebraucht aufgelöst",
+    "Zustandspassiv",
+    "passive, a state",
+    "was used up, dissolved"
+   ]
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei gewesen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "sei gewesen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "verlaufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "hatten gearbeitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had worked"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Partizip II",
+   "past participle",
+   [
+    "hatten gearbeitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had worked"
+   ]
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verhindern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erzwingen",
+   "Partizip II",
+   "past participle",
+   [
+    "erzwungen hätte",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have forced"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "erzwungen hätte",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have forced"
+   ]
+  ],
+  [
+   "stellen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "wurden protokolliert verfolgt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were minuted, pursued"
+   ]
+  ],
+  [
+   "protokollieren",
+   "Partizip II",
+   "past participle",
+   [
+    "wurden protokolliert verfolgt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were minuted, pursued"
+   ]
+  ],
+  [
+   "verfolgen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurden protokolliert verfolgt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were minuted, pursued"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gefallen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been made"
+   ]
+  ],
+  [
+   "fallen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gefallen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been made"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gesprochen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had spoken"
+   ]
+  ],
+  [
+   "sprechen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gesprochen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had spoken"
+   ]
+  ],
+  [
+   "suchen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte geprüft",
+    "Plusquamperfekt",
+    "past perfect",
+    "had checked"
+   ]
+  ],
+  [
+   "prüfen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte geprüft",
+    "Plusquamperfekt",
+    "past perfect",
+    "had checked"
+   ]
+  ],
+  [
+   "brauchen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "lösen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überprüfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "investieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einstellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einstellen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "buchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verlangen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "steigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "deuten",
+   "Partizip II",
+   "past participle",
+   [
+    "gedeutet wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was interpreted"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "gedeutet wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was interpreted"
+   ]
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dauern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "mussten gekündigt gelöscht informiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be cancelled, deleted, informed"
+   ]
+  ],
+  [
+   "kündigen",
+   "Partizip II",
+   "past participle",
+   [
+    "mussten gekündigt gelöscht informiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be cancelled, deleted, informed"
+   ]
+  ],
+  [
+   "löschen",
+   "Partizip II",
+   "past participle",
+   [
+    "mussten gekündigt gelöscht informiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be cancelled, deleted, informed"
+   ]
+  ],
+  [
+   "informieren",
+   "Partizip II",
+   "past participle",
+   [
+    "mussten gekündigt gelöscht informiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be cancelled, deleted, informed"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "mussten gekündigt gelöscht informiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be cancelled, deleted, informed"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gelernt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had learned"
+   ]
+  ],
+  [
+   "lernen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gelernt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had learned"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stellen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lauten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Konjunktiv II",
+   "would",
+   [
+    "würde nutzen",
+    "würde + Infinitiv",
+    "unreal: would do",
+    "would use"
+   ]
+  ],
+  [
+   "nutzen",
+   "Infinitiv",
+   "base form",
+   [
+    "würde nutzen",
+    "würde + Infinitiv",
+    "unreal: would do",
+    "would use"
+   ]
+  ],
+  [
+   "verlieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erschweren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ]
+ ]
+}

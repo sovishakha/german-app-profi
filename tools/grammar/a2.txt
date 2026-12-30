@@ -1,0 +1,201 @@
+# A1/A2 revision, no stories: the story field is "-". Otherwise the same format as topics.txt.
+@ a_praesens | - | Verben im Präsens: ich fahre, du fährst | Das Verb richtet sich nach der Person, die etwas tut. | ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Manche Verben ändern bei „du“ und „er/sie/es“ den Vokal: fahren, du fährst; lesen, er liest; geben, sie gibt. | Die Endung hört man sofort. Sie ist die häufigste Kleinigkeit, die auch auf B1 noch schiefgeht. | The ending follows the person. Some verbs also change their vowel for du and er/sie/es.
+Mein Kollege {{fährt}} jeden Tag mit dem Rad zur Arbeit. | fahrt ; fahren | My colleague cycles to work every day. | „fahren“ ändert den Vokal: ich fahre, du fährst, er fährt.
+{{Liest}} du abends noch lange? | Lest ; Lese | Do you still read for long in the evening? | „lesen“ wird bei „du“ und „er“ zu „ie“: du liest, er liest.
+Ihr {{arbeitet}} heute im dritten Stock, oder? | arbeiten ; arbeitest | You are working on the third floor today, aren't you? | „ihr“ hat die Endung -t. Nach „arbeit-“ kommt ein -e- dazu, damit man es sprechen kann.
+Frau Aydin {{spricht}} vier Sprachen. | sprecht ; sprechen | Ms Aydin speaks four languages. | „sprechen“ wird zu „spricht“: e wird i.
+Du {{hast}} morgen einen Termin beim Zahnarzt. | habst ; hat | You have a dental appointment tomorrow. | „haben“ ist unregelmäßig: ich habe, du hast, er hat.
+Meine Eltern {{wohnen}} seit zwanzig Jahren in Kassel. | wohnt ; wohne | My parents have been living in Kassel for twenty years. | „Meine Eltern“ sind zwei Personen, also Plural: sie wohnen.
+Wann {{fängt}} der Kurs an? | fangt ; fange | When does the course start? | „anfangen“ bekommt einen Umlaut: er fängt an.
+Wie lange {{seid}} ihr schon in Deutschland? | sind ; bist | How long have you been in Germany? | „sein“: wir sind, ihr seid, sie sind.
+Der Chef {{weiß}} noch nichts von dem Problem. | wisst ; wissen | The boss doesn't know about the problem yet. | „wissen“: ich weiß, du weißt, er weiß. „er“ hat hier keine Endung.
+@ a_platz2 | - | Das Verb auf Platz 2 | Im normalen Satz steht das konjugierte Verb auf Platz 2, egal was am Anfang steht. | Beginnt der Satz mit einer Zeit oder einem Ort, kommt die Person erst nach dem Verb: Heute gehe ich. In Ja/Nein-Fragen steht das Verb ganz vorn. | So dürfen Sie den Satz beginnen, wie Sie wollen. Nur das Verb bleibt an seinem Platz. | The conjugated verb is always the second element. If time or place comes first, the subject goes after the verb.
+Morgen {{habe ich}} leider keine Zeit. | ich habe ; haben ich | Unfortunately I don't have time tomorrow. | „Morgen“ steht auf Platz 1, dann kommt das Verb, dann „ich“.
+Am Wochenende {{besuchen wir}} meine Schwester. | wir besuchen ; besucht wir | At the weekend we are visiting my sister. | „Am Wochenende“ ist Platz 1, auch mit zwei Wörtern.
+{{Kommen Sie}} aus Berlin? | Sie kommen ; Kommt Sie | Do you come from Berlin? | In einer Ja/Nein-Frage steht das Verb am Anfang.
+Wo {{haben Sie}} so gut Deutsch gelernt? | Sie haben ; hat Sie | Where did you learn German so well? | Das Fragewort steht auf Platz 1, das Verb auf Platz 2.
+In der Pause {{trinkt er}} immer zwei Tassen Kaffee. | er trinkt ; trinken er | During the break he always drinks two cups of coffee. | Der Ort oder die Zeit steht vorn, also kommt „er“ nach dem Verb.
+Um acht Uhr {{beginnt die}} Besprechung. | die beginnt ; beginnen die | The meeting starts at eight o'clock. | Platz 1: „Um acht Uhr“, Platz 2: „beginnt“.
+Dieses Formular {{brauchen wir}} bis Freitag. | wir brauchen ; braucht wir | We need this form by Friday. | Auch das Objekt darf vorn stehen. Das Verb bleibt auf Platz 2.
+Warum {{ist der}} Aufzug schon wieder kaputt? | der ist ; sind der | Why is the lift broken again? | Fragewort, Verb, dann das Subjekt.
+Danach {{gehen wir}} zusammen essen. | wir gehen ; geht wir | After that we are going to eat together. | „Danach“ zählt als Platz 1.
+@ a_artikel | - | der, die, das und der Plural | Jedes Nomen hat einen Artikel. Im Plural heißt er immer „die“. | Hilfen: -ung, -heit, -keit, -schaft und -ion sind „die“. -chen und -um sind „das“. -er für Personen und die Wochentage sind „der“. Den Plural lernt man am besten gleich mit. | Mit dem Artikel lernen Sie auch den Fall. Wer „der Termin“ kennt, sagt richtig „den Termin“. | Learn every noun with its article. Endings help: -ung, -heit, -keit, -ion are feminine, -chen is neuter.
+Haben Sie {{die}} Rechnung schon bezahlt? | der ; das | Have you already paid the bill? | Nomen auf -ung sind immer „die“.
+{{Das}} Mädchen wartet vor der Schule. | Die ; Der | The girl is waiting in front of the school. | Die Endung -chen macht das Nomen neutral: das Mädchen.
+Am Montag kommen alle {{Kinder}} wieder in den Kindergarten. | Kinds ; Kinden | On Monday all the children are coming back to nursery school. | das Kind, die Kinder: Plural auf -er.
+{{Die}} Freundlichkeit der Nachbarn hat mich überrascht. | Der ; Das | The neighbours' friendliness surprised me. | Nomen auf -keit sind immer „die“.
+Im Büro stehen drei neue {{Drucker}}. | Druckers ; Druckern | There are three new printers in the office. | Viele Nomen auf -er ändern sich im Plural nicht: der Drucker, die Drucker.
+Wie heißt {{das}} Zentrum in Ihrer Stadt? | der ; die | What is the centre in your town called? | Nomen auf -um sind meistens „das“.
+In den letzten {{Wochen}} hat es viel geregnet. | Woche ; Wochs | It has rained a lot in the last few weeks. | die Woche, die Wochen: Nomen auf -e bekommen meistens -n.
+Zwei {{Autos}} stehen vor der Einfahrt. | Auto ; Autoen | Two cars are parked in front of the driveway. | Nomen auf -o, -a und -i bekommen im Plural -s.
+{{Die}} Situation ist nicht einfach. | Das ; Der | The situation is not easy. | Nomen auf -ion sind „die“.
+@ a_akk | - | Akkusativ: den, einen, keinen | Das Objekt vieler Verben steht im Akkusativ: Wen oder was? | Nur „der“ ändert sich: der wird den, ein wird einen, kein wird keinen, mein wird meinen. „die“ und „das“ bleiben gleich. | Es ist nur ein kleines -en, aber es zeigt, wer etwas tut und wen es trifft. | Only masculine words change in the accusative: der, ein, mein become den, einen, meinen.
+Ich brauche {{einen}} Termin bei Frau Doktor Wolf. | ein ; einem | I need an appointment with Doctor Wolf. | Was brauche ich? der Termin, also „einen Termin“.
+Haben Sie {{den}} Vertrag schon gelesen? | der ; dem | Have you already read the contract? | Was haben Sie gelesen? der Vertrag wird zu „den Vertrag“.
+Wir haben leider {{keinen}} Parkplatz am Haus. | kein ; keinem | Unfortunately we don't have a parking space by the house. | der Parkplatz: kein wird zu keinen.
+Kaufst du bitte noch {{ein}} Brot? | einen ; einem | Could you buy a loaf of bread, please? | „das Brot“ ist neutral und ändert sich im Akkusativ nicht.
+Kennst du {{meinen}} Bruder schon? | mein ; meinem | Do you already know my brother? | Wen kennst du? der Bruder, also „meinen Bruder“.
+Sie sucht seit Monaten {{eine}} Wohnung. | einen ; einer | She has been looking for a flat for months. | „die Wohnung“ bleibt im Akkusativ gleich.
+Der Techniker repariert heute {{den}} Aufzug. | der ; dem | The technician is repairing the lift today. | Der Techniker tut etwas, der Aufzug ist das Objekt: den Aufzug.
+Zum Frühstück esse ich {{einen}} Apfel. | ein ; eine | I eat an apple for breakfast. | der Apfel: Was esse ich? Einen Apfel.
+Hier gibt es {{einen}} guten Bäcker. | ein ; einem | There is a good baker here. | Nach „es gibt“ steht immer der Akkusativ.
+@ a_dat | - | Dativ: dem, der, den Kindern | Der Dativ zeigt oft die Person, die etwas bekommt oder der man hilft: Wem? | der und das werden zu dem, die wird zu der. Im Plural heißt es „den“, und das Nomen bekommt ein -n: den Kindern. | Einige Verben brauchen immer den Dativ: helfen, danken, gefallen, gehören, antworten, passen. | Dative: dem, der, dem, plural den + n. Some verbs always take it: helfen, danken, gefallen, gehören.
+Können Sie {{der}} alten Dame bitte helfen? | die ; den | Could you help the old lady, please? | „helfen“ braucht den Dativ: die Dame, der Dame.
+Der Mantel gehört {{meinem}} Kollegen. | meinen ; mein | The coat belongs to my colleague. | „gehören“ steht mit Dativ: Wem gehört er?
+Ich schreibe {{dem}} Vermieter heute eine E-Mail. | den ; der | I'm writing the landlord an e-mail today. | Wem schreibe ich? der Vermieter, dem Vermieter.
+Die Lehrerin erklärt den {{Schülern}} die Aufgabe. | Schüler ; Schülers | The teacher explains the exercise to the pupils. | Im Dativ Plural bekommt das Nomen ein -n.
+Gefällt {{Ihrer}} Frau die neue Küche? | Ihre ; Ihren | Does your wife like the new kitchen? | „gefallen“ braucht den Dativ: Ihre Frau, Ihrer Frau.
+Wir danken {{dem}} ganzen Team. | das ; den | We thank the whole team. | „danken“ steht mit Dativ: das Team, dem Team.
+Die Schuhe passen {{dem}} Kind nicht mehr. | das ; den | The shoes no longer fit the child. | „passen“ braucht den Dativ: das Kind, dem Kind.
+Ich habe {{einer}} Freundin beim Umzug geholfen. | eine ; einen | I helped a friend move house. | „helfen“ mit Dativ: eine Freundin, einer Freundin.
+Antworten Sie {{den}} Kunden bitte noch heute. | die ; der | Please answer the customers today. | „antworten“ mit Dativ Plural: den Kunden.
+@ a_pron | - | mir oder mich? Personen als Pronomen | Pronomen stehen für Personen und Dinge und haben auch einen Fall. | Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie/Sie. Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen. | Das Verb entscheidet: Ich sehe dich, aber ich helfe dir. Lernen Sie Verben am besten mit „jemanden“ oder „jemandem“. | Accusative mich, dich, ihn. Dative mir, dir, ihm. The verb decides which one you need.
+Kannst du {{mir}} bitte die Datei schicken? | mich ; ich | Can you send me the file, please? | Wem schickst du die Datei? Dativ: mir.
+Ich rufe {{dich}} heute Abend an. | dir ; du | I'll call you this evening. | „anrufen“ steht mit Akkusativ: Wen rufe ich an?
+Das ist Herr Brandt. Kennen Sie {{ihn}}? | ihm ; er | This is Mr Brandt. Do you know him? | „kennen“ mit Akkusativ: der Herr, ihn.
+Meine Mutter hat Geburtstag. Ich schenke {{ihr}} Blumen. | sie ; ihm | It's my mother's birthday. I'm giving her flowers. | Wem schenke ich etwas? Dativ von „sie“ ist „ihr“.
+Tut {{Ihnen}} der Rücken noch weh? | Sie ; Ihr | Does your back still hurt? | „wehtun“ braucht den Dativ: Sie, Ihnen.
+Der Kuchen ist fertig. Möchtest du {{ihn}} probieren? | ihm ; er | The cake is ready. Would you like to try it? | „der Kuchen“ ist maskulin, deshalb „ihn“ und nicht „es“.
+Wir haben {{euch}} gestern im Kino gesehen. | ihr ; ihnen | We saw you at the cinema yesterday. | „ihr“ wird im Akkusativ und im Dativ zu „euch“.
+Mein Bruder ist krank. Ich bringe {{ihm}} Suppe. | ihn ; er | My brother is ill. I'm bringing him some soup. | Wem bringe ich Suppe? Dativ: ihm.
+Wie geht es {{dir}}? | dich ; du | How are you? | „Wie geht es …?“ steht immer mit Dativ.
+@ a_poss | - | mein, dein, sein, ihr | Diese Wörter zeigen, wem etwas gehört. | ich mein, du dein, er/es sein, sie ihr, wir unser, ihr euer, sie ihr, Sie Ihr. Die Endungen sind wie bei „ein“: mein Vater, meine Mutter, meinen Vater. | „sein“ und „ihr“ richten sich zuerst nach dem Besitzer: Paul und seine Frau, Anna und ihr Mann. | The word follows the owner (er: sein, sie: ihr), the ending follows the thing owned.
+Anna kommt heute mit {{ihrem}} Mann. | ihrer ; ihren | Anna is coming with her husband today. | Anna ist die Besitzerin, also „ihr“. Nach „mit“ steht der Dativ.
+Paul hat {{seine}} Brille vergessen. | seinen ; sein | Paul has forgotten his glasses. | Paul: sein. „die Brille“ braucht die Endung -e.
+Wo haben Sie {{Ihr}} Auto geparkt? | ihre ; Ihren | Where did you park your car? | „das Auto“ ist neutral, also ohne Endung: Ihr Auto.
+Wir verkaufen {{unsere}} alten Möbel. | unser ; unseren | We're selling our old furniture. | „die Möbel“ ist Plural: unsere.
+Habt ihr {{eure}} Koffer schon gepackt? | euer ; euren | Have you packed your suitcases yet? | „ihr“ hat „euer“. Mit Endung fällt ein e weg: eure.
+Ich besuche morgen {{meinen}} Großvater. | mein ; meinem | I'm visiting my grandfather tomorrow. | Akkusativ maskulin: meinen Großvater.
+Die Firma hat {{ihren}} Namen geändert. | ihrem ; ihr | The company has changed its name. | „die Firma“ ist feminin, also „ihr“. der Name im Akkusativ: ihren Namen.
+Ist das {{deine}} Tasse? | dein ; deinen | Is that your cup? | „die Tasse“: deine.
+Das Kind sucht {{seinen}} Ball. | seine ; sein | The child is looking for its ball. | „das Kind“ hat „sein“. den Ball: seinen.
+@ a_nichtkein | - | nicht oder kein? | Beide Wörter sagen Nein, aber zu verschiedenen Dingen. | „kein“ steht vor einem Nomen ohne Artikel oder mit „ein“: kein Geld, keine Zeit. „nicht“ verneint alles andere: Verben, Adjektive, Orte und Nomen mit „der“ oder „mein“. | Fragen Sie sich: Würde ich ohne das Nein „ein“ oder gar nichts sagen? Dann „kein“. | kein negates nouns with ein or without an article. nicht negates everything else.
+Ich habe heute {{keine}} Zeit für ein Gespräch. | nicht ; kein | I have no time for a talk today. | „Zeit“ steht ohne Artikel: keine Zeit.
+Der Drucker funktioniert {{nicht}}. | kein ; keinen | The printer isn't working. | Hier wird das Verb verneint.
+Das ist {{nicht}} mein Koffer. | kein ; keiner | That is not my suitcase. | Vor „mein“ steht „nicht“.
+Wir haben {{kein}} Brot mehr zu Hause. | nicht ; keine | We have no bread left at home. | „Brot“ ohne Artikel, das Brot: kein Brot.
+Die Wohnung ist {{nicht}} teuer. | keine ; kein | The flat is not expensive. | „teuer“ ist ein Adjektiv, also „nicht“.
+Sie trinkt {{keinen}} Kaffee, nur Tee. | nicht ; kein | She doesn't drink coffee, only tea. | der Kaffee im Akkusativ: keinen Kaffee.
+Herr Lehmann ist heute {{nicht}} im Büro. | kein ; keine | Mr Lehmann is not in the office today. | Der Ort „im Büro“ wird mit „nicht“ verneint.
+Ich habe {{keine}} Fragen mehr. | nicht ; kein | I have no more questions. | Plural ohne Artikel: keine Fragen.
+Den neuen Kollegen kenne ich noch {{nicht}}. | keinen ; kein | I don't know the new colleague yet. | „den Kollegen“ hat einen bestimmten Artikel, also „nicht“.
+@ a_praepfest | - | mit, für, ohne: Präpositionen mit festem Fall | Diese Präpositionen haben immer denselben Fall. | Immer Dativ: aus, bei, mit, nach, seit, von, zu. Immer Akkusativ: durch, für, gegen, ohne, um. | Hier müssen Sie nicht nach „wo“ oder „wohin“ fragen. Lernen Sie die zwei Reihen einfach auswendig. | Always dative: aus, bei, mit, nach, seit, von, zu. Always accusative: durch, für, gegen, ohne, um.
+Ich fahre heute mit {{dem}} Zug. | den ; der | I'm going by train today. | „mit“ hat immer den Dativ: der Zug, dem Zug.
+Das Geschenk ist für {{meinen}} Vater. | meinem ; mein | The present is for my father. | „für“ hat immer den Akkusativ.
+Nach {{der}} Arbeit gehe ich einkaufen. | die ; den | After work I go shopping. | „nach“ hat immer den Dativ: die Arbeit, der Arbeit.
+Ohne {{einen}} Ausweis kommen Sie nicht hinein. | einem ; ein | You can't get in without an ID card. | „ohne“ hat immer den Akkusativ.
+Sie wohnt noch bei {{ihren}} Eltern. | ihre ; ihrer | She still lives with her parents. | „bei“ mit Dativ Plural: ihren Eltern.
+Seit {{einem}} Jahr lerne ich Deutsch. | ein ; einen | I have been learning German for a year. | „seit“ hat immer den Dativ: ein Jahr, einem Jahr.
+Wir gehen durch {{den}} Park nach Hause. | dem ; der | We walk home through the park. | „durch“ hat immer den Akkusativ.
+Kommst du mit {{zum}} Arzt? | zur ; zu den | Are you coming with me to the doctor? | „zu“ mit Dativ: zu dem wird zu „zum“.
+Er hat etwas gegen {{den}} neuen Plan. | dem ; der | He has something against the new plan. | „gegen“ hat immer den Akkusativ.
+@ a_zeitort | - | am, um, im und nach, zu, in | Kleine Wörter für Zeit und Ort. | Zeit: am Montag, um neun Uhr, im Mai. Wohin? nach Berlin, nach Hause, zum Arzt, in die Schweiz. Wo? in Berlin, zu Hause, beim Arzt. | „nach Hause“ ist die Richtung, „zu Hause“ ist der Ort. Das hört man jeden Tag. | am + day, um + clock time, im + month. nach Hause = (to) home, zu Hause = at home.
+Der Termin ist {{am}} Donnerstag. | im ; um | The appointment is on Thursday. | Vor Wochentagen steht „am“.
+Wir treffen uns {{um}} halb acht vor dem Kino. | am ; im | We're meeting at half past seven in front of the cinema. | Vor der Uhrzeit steht „um“.
+{{Im}} August ist die Kantine geschlossen. | Am ; Um | The canteen is closed in August. | Vor Monaten und Jahreszeiten steht „im“.
+Ich gehe jetzt {{nach}} Hause. | zu ; in | I'm going home now. | Wohin? nach Hause.
+Bleibst du heute {{zu}} Hause? | nach ; im | Are you staying at home today? | Wo? zu Hause.
+Im Sommer fliegen wir {{nach}} Portugal. | zu ; in | We're flying to Portugal in summer. | Länder und Städte ohne Artikel: nach.
+Sie fahren jeden Winter {{in die}} Schweiz. | nach ; zu | They go to Switzerland every winter. | Länder mit Artikel brauchen „in“: in die Schweiz, in die Türkei.
+Ich muss heute noch {{zur}} Bank. | nach ; zum | I still have to go to the bank today. | die Bank: zu der wird zu „zur“.
+Mein Mann ist gerade {{beim}} Zahnarzt. | zum ; nach dem | My husband is at the dentist's right now. | Wo ist er? Bei einer Person: beim Zahnarzt.
+@ a_partizip | - | gemacht, gesehen, eingekauft: das Partizip II | Für das Perfekt brauchen Sie das Partizip II. | Regelmäßig: ge…t (gemacht). Unregelmäßig: ge…en (gesehen). Trennbar: ge in der Mitte (eingekauft). Ohne ge: Verben mit be-, ver-, er-, ent- und auf -ieren (besucht, telefoniert). | Die unregelmäßigen Formen kommen besonders oft vor. Lernen Sie sie immer mit dem Verb. | Regular ge…t, irregular ge…en, separable eingekauft. No ge- after be-, ver-, er- or with -ieren.
+Hast du die Tür {{zugemacht}}? | gezumacht ; zumacht | Did you close the door? | „zumachen“ ist trennbar: ge steht in der Mitte.
+Wir haben gestern lange {{telefoniert}}. | getelefoniert ; telefonieren | We talked on the phone for a long time yesterday. | Verben auf -ieren haben kein ge-.
+Ich habe den Film schon {{gesehen}}. | geseht ; gesieht | I've already seen the film. | „sehen“ ist unregelmäßig: gesehen.
+Er hat seinen Schlüssel {{vergessen}}. | gevergessen ; vergesst | He has forgotten his key. | Verben mit ver- haben kein ge-.
+Haben Sie gut {{geschlafen}}? | geschlaft ; schlafen | Did you sleep well? | „schlafen“ ist unregelmäßig: geschlafen.
+Sie hat uns alles genau {{erklärt}}. | geerklärt ; erklären | She explained everything to us in detail. | Verben mit er- haben kein ge-.
+Am Samstag haben wir für die ganze Woche {{eingekauft}}. | geeinkauft ; einkauft | On Saturday we did the shopping for the whole week. | „einkaufen“ ist trennbar: ein-ge-kauft.
+Was habt ihr am Wochenende {{gemacht}}? | gemachen ; macht | What did you do at the weekend? | „machen“ ist regelmäßig: ge-mach-t.
+Ich habe dir einen Brief {{geschrieben}}. | geschreibt ; schreiben | I've written you a letter. | „schreiben“ ist unregelmäßig: ei wird ie, geschrieben.
+@ a_praet | - | war, hatte, konnte: kurz über früher | Bei diesen Verben sagt man auch im Gespräch das Präteritum. | sein: war, warst, war, waren. haben: hatte. Modalverben: konnte, musste, wollte, durfte, sollte. Ich und er haben dieselbe Form. | „Ich war krank“ klingt natürlicher als „Ich bin krank gewesen“. | In speech Germans use war, hatte and the past modals (konnte, musste, wollte) instead of the Perfekt.
+Gestern {{war}} ich den ganzen Tag im Büro. | bin ; hatte | Yesterday I was in the office all day. | „Gestern“ ist vorbei: ich war.
+Als Kind {{hatte}} sie einen Hund. | hat ; war | As a child she had a dog. | „haben“ in der Vergangenheit: hatte.
+Gestern {{konnten}} wir den Weg nicht finden. | könnten ; konnte | Yesterday we couldn't find the way. | „können“ verliert den Umlaut: wir konnten.
+Letzten Sonntag {{musste}} ich leider arbeiten. | müsste ; muss | Unfortunately I had to work last Sunday. | „müssen“ ohne Umlaut: ich musste. „müsste“ heißt „would have to“.
+{{Wart}} ihr schon einmal in Hamburg? | Waren ; Warst | Have you ever been to Hamburg? | ihr wart, wir waren, du warst.
+Er {{wollte}} eigentlich Koch werden. | wollt ; willte | He actually wanted to become a cook. | ich wollte, er wollte: beide ohne -t am Ende.
+Früher {{durfte}} man im Zug rauchen. | dürfte ; darf | You used to be allowed to smoke on the train. | „dürfen“ ohne Umlaut: man durfte.
+{{Hattest}} du gestern Besuch? | Warst ; Hattet | Did you have visitors yesterday? | Besuch haben: du hattest.
+Die Prüfungen {{waren}} leichter als gedacht. | war ; hatten | The exams were easier than expected. | „Die Prüfungen“ ist Plural: waren.
+@ a_imperativ | - | Komm! Kommt! Kommen Sie! | Mit dem Imperativ bitten Sie jemanden, etwas zu tun, oder geben einen Rat. | du: ohne -st und ohne „du“ (Komm!). ihr: wie im Präsens, ohne „ihr“ (Kommt!). Sie: Verb zuerst, dann „Sie“ (Kommen Sie!). e wird auch hier zu i: Gib! Nimm! Lies! | Mit „bitte“ und „doch“ oder „mal“ klingt er freundlich und nicht wie ein Befehl. | du: Komm! ihr: Kommt! Sie: Kommen Sie! Add bitte, doch or mal to sound friendly.
+{{Nehmen Sie}} bitte Platz! | Sie nehmen ; Nimm Sie | Please take a seat! | Bei „Sie“ steht das Verb zuerst.
+{{Gib}} mir bitte mal den Stift. | Gebst ; Geb | Give me the pen, please. | „geben“ wechselt zu i: Gib!
+Kinder, {{wartet}} an der Ampel! | warte ; wartest | Children, wait at the traffic lights! | Mehrere Personen mit „ihr“: Wartet!
+{{Sei}} doch nicht so ungeduldig! | Bist ; Sein | Don't be so impatient! | „sein“ ist unregelmäßig: Sei! Seid! Seien Sie!
+{{Ruf}} mich an, wenn du da bist. | Rufst ; Rufen | Call me when you get there. | du-Form ohne -st: Ruf an!
+{{Lies}} die Anleitung erst einmal durch. | Les ; Liest | Read through the instructions first. | „lesen“ wechselt zu ie: Lies!
+{{Unterschreiben Sie}} bitte hier unten. | Sie unterschreiben ; Unterschreibt Sie | Please sign down here. | Formell: Verb plus „Sie“.
+{{Fahr}} vorsichtig, es ist glatt! | Fähr ; Fährst | Drive carefully, it's slippery! | Verben mit a bekommen im Imperativ keinen Umlaut: Fahr!
+Anna und Ben, {{kommt}} bitte zum Essen! | komm ; kommst | Anna and Ben, come and eat, please! | Zwei Personen, die man duzt: Kommt!
+@ a_superlativ | - | am besten, der größte: Superlativ | Der Superlativ nennt die Nummer eins. | Nach dem Verb: am …-sten (am schnellsten). Vor dem Nomen: der, die, das …-ste (der schnellste Weg). Unregelmäßig: gut, am besten; viel, am meisten; gern, am liebsten; hoch, am höchsten. | Ein Extrawort wie das englische „most“ gibt es nicht. Alles steckt in der Endung. | am schnellsten after the verb, der schnellste before a noun. Irregular: am besten, am meisten, am liebsten.
+Mit dem Rad bin ich {{am schnellsten}}. | schnellsten ; am schneller | I'm fastest by bike. | Ohne Nomen dahinter: am schnellsten.
+Das ist der {{schönste}} Platz in der ganzen Stadt. | am schönsten ; schönere | That's the most beautiful square in the whole city. | Vor einem Nomen steht der Artikel plus -ste.
+Am {{liebsten}} trinke ich Tee mit Milch. | gernsten ; lieberen | I like tea with milk best. | gern, lieber, am liebsten.
+Welches Handy ist {{am besten}}? | am gutsten ; beste | Which mobile phone is the best? | gut, besser, am besten.
+Der Juli ist oft der {{heißeste}} Monat. | heißte ; am heißesten | July is often the hottest month. | Nach ß, t und d kommt ein -e- dazu: heißeste.
+In der Weihnachtszeit haben wir {{am meisten}} zu tun. | am vielsten ; mehrsten | We have the most to do at Christmas time. | viel, mehr, am meisten.
+Meine {{jüngste}} Schwester wohnt in Wien. | jungste ; am jüngsten | My youngest sister lives in Vienna. | jung bekommt einen Umlaut: jünger, jüngste.
+Die Zugspitze ist der {{höchste}} Berg in Deutschland. | hochste ; höhere | The Zugspitze is the highest mountain in Germany. | hoch, höher, am höchsten.
+Von allen Kollegen wohnt sie {{am nächsten}}. | am nahsten ; nächste | Of all my colleagues she lives closest. | nah, näher, am nächsten.
+@ a_undaber | - | und, aber, oder, denn: Sätze verbinden | Diese vier Wörter und „sondern“ verbinden zwei Hauptsätze. | Sie stehen zwischen den Sätzen und zählen nicht als Platz 1. Danach bleibt die normale Reihenfolge: Person, dann Verb. „sondern“ kommt nur nach einem Nein. | Bei „weil“ wandert das Verb ans Ende, bei „denn“ nicht. Beide nennen einen Grund. | und, aber, oder, denn, sondern don't change the word order. sondern follows a negative.
+Ich bleibe zu Hause, denn {{ich bin}} krank. | bin ich ; ich krank bin | I'm staying at home because I'm ill. | „denn“ zählt nicht als Platz. Danach normal: ich bin.
+Er wohnt nicht in Köln, {{sondern}} in Bonn. | aber ; denn | He doesn't live in Cologne but in Bonn. | Nach „nicht“ folgt die richtige Information mit „sondern“.
+Die Wohnung ist klein, {{aber}} sehr hell. | sondern ; oder | The flat is small but very bright. | Ein Gegensatz ohne Nein: aber.
+Möchten Sie bar zahlen {{oder}} mit Karte? | aber ; denn | Would you like to pay cash or by card? | Zwei Möglichkeiten: oder.
+Ich räume auf, und {{du kochst}} etwas Leckeres. | kochst du ; du kochen | I'll tidy up and you cook something tasty. | Nach „und“ bleibt die normale Reihenfolge.
+Sie nimmt den Bus, {{denn}} ihr Auto ist kaputt. | sondern ; oder | She takes the bus because her car is broken. | Der zweite Satz nennt den Grund.
+Wir treffen uns nicht am Montag, {{sondern}} erst am Mittwoch. | aber ; oder | We're not meeting on Monday but on Wednesday. | Nach dem Nein: sondern.
+Ich möchte kommen, aber {{ich muss}} noch arbeiten. | muss ich ; ich noch muss | I'd like to come, but I still have to work. | „aber“ steht außerhalb, danach: ich muss.
+Der Kaffee ist gut {{und}} nicht teuer. | sondern ; denn | The coffee is good and not expensive. | Zwei passende Informationen: und.
+@ a_adj | - | der alte Tisch, ein alter Tisch | Vor einem Nomen bekommt das Adjektiv eine Endung. | Nach „der, die, das“: -e (der alte Tisch). Nach „ein“ zeigt das Adjektiv den Artikel: ein alter Tisch, ein altes Bett, eine alte Lampe. Akkusativ maskulin und Plural mit Artikel: -en. | Nach dem Verb „sein“ gibt es keine Endung: Der Tisch ist alt. | After der/die/das: -e. After ein the adjective shows the gender: alter, altes, alte. Masculine accusative: -en.
+Das ist ein {{guter}} Vorschlag. | gute ; gut | That's a good suggestion. | der Vorschlag: „ein“ zeigt kein -er, also zeigt es das Adjektiv.
+Wir suchen ein {{ruhiges}} Zimmer. | ruhiger ; ruhige | We're looking for a quiet room. | das Zimmer: ein ruhiges Zimmer.
+Die {{neue}} Kollegin kommt aus Polen. | neuer ; neu | The new colleague comes from Poland. | Nach „die“ im Singular: -e.
+Er trägt heute einen {{blauen}} Anzug. | blauer ; blaue | He's wearing a blue suit today. | Akkusativ maskulin: immer -en.
+Der Kaffee hier ist wirklich {{gut}}. | guter ; gute | The coffee here is really good. | Nach „sein“ steht das Adjektiv ohne Endung.
+Ich hätte gern eine {{kleine}} Tüte. | kleiner ; kleinen | I'd like a small bag, please. | die Tüte: eine kleine Tüte.
+Die {{alten}} Fenster sind nicht dicht. | alte ; alter | The old windows are not airtight. | Plural nach „die“: -en.
+Hast du den {{langen}} Text schon gelesen? | lange ; langer | Have you read the long text yet? | „den Text“ ist Akkusativ maskulin: -en.
+Das {{kleine}} Café an der Ecke ist neu. | kleines ; kleiner | The little café on the corner is new. | Nach „das“: -e. „das“ zeigt den Artikel schon.
+@ a_datakk | - | Ich gebe dir das Buch: zwei Objekte | Verben wie geben, schenken, zeigen, schicken und erklären haben zwei Objekte: eine Person im Dativ und eine Sache im Akkusativ. | Zwei Nomen: erst Person, dann Sache. Ist die Sache ein Pronomen, steht sie zuerst: Ich gebe es dir. | Die Reihenfolge klingt am Anfang komisch, aber „Ich gebe dir es“ sagt fast niemand. | Person (dative) before thing (accusative). But if the thing is a pronoun, it comes first: Ich gebe es dir.
+Ich zeige {{Ihnen das}} Zimmer. | das Ihnen ; Sie das | I'll show you the room. | Erst die Person im Dativ, dann die Sache.
+Das Buch ist gut. Ich leihe {{es dir}} gern. | dir es ; es dich | The book is good. I'm happy to lend it to you. | Das Pronomen „es“ steht vor der Person.
+Schenkst du {{deiner}} Schwester etwas zum Geburtstag? | deine ; deinen | Are you giving your sister something for her birthday? | Wem schenkst du etwas? Dativ: deiner Schwester.
+Der Arzt hat {{mir ein}} Rezept gegeben. | ein mir ; mich ein | The doctor gave me a prescription. | mir (Person), dann ein Rezept (Sache).
+Wo ist der Brief? Hast du {{ihn ihr}} gegeben? | ihr ihn ; ihm sie | Where is the letter? Have you given it to her? | Zwei Pronomen: erst Akkusativ, dann Dativ.
+Können Sie {{uns den}} Weg erklären? | den uns ; wir den | Can you explain the way to us? | uns (Person), dann den Weg (Sache).
+Oma erzählt {{den}} Kindern eine Geschichte. | die ; der | Grandma tells the children a story. | Wem erzählt sie? Dativ Plural: den Kindern.
+Die Rechnung? Ich schicke {{sie Ihnen}} heute noch. | Ihnen sie ; ihr Sie | The invoice? I'll send it to you today. | die Rechnung wird „sie“ und steht zuerst.
+Bringen Sie {{mir bitte}} die Speisekarte. | mich bitte ; ich bitte | Please bring me the menu. | Wem? Dativ: mir.
+@ a_dieser | - | dieser, jeder, welcher | Diese Wörter haben dieselben Endungen wie „der, die, das“. | dieser Mann, diese Frau, dieses Kind, diese Leute. Akkusativ maskulin: diesen, jeden, welchen. Dativ: diesem, dieser. „jeder“ gibt es nur im Singular, im Plural sagt man „alle“. | Kennen Sie den Artikel, dann kennen Sie die Endung. | dieser, jeder, welcher take the same endings as der, die, das. jeder is singular, alle is plural.
+{{Dieser}} Platz ist leider schon besetzt. | Diese ; Dieses | This seat is already taken, I'm afraid. | der Platz: dieser Platz.
+{{Welchen}} Bus muss ich nehmen? | Welcher ; Welches | Which bus do I have to take? | der Bus im Akkusativ: welchen Bus.
+Ich gehe {{jeden}} Morgen eine halbe Stunde spazieren. | jeder ; jede | I go for a half-hour walk every morning. | Zeitangaben ohne Präposition stehen im Akkusativ.
+{{Dieses}} Angebot gilt nur heute. | Dieser ; Diese | This offer is valid today only. | das Angebot: dieses Angebot.
+In {{welcher}} Straße wohnen Sie? | welche ; welchem | Which street do you live in? | Wo? Dativ: die Straße, in welcher Straße.
+{{Alle}} Mitarbeiter bekommen eine E-Mail. | Jeder ; Jede | All employees will receive an e-mail. | Das Verb „bekommen“ ist Plural, also „alle“.
+{{Jedes}} Kind bekommt ein Stück Kuchen. | Jeder ; Alle | Every child gets a piece of cake. | das Kind: jedes Kind, Singular.
+Mit {{diesem}} Ticket können Sie den ganzen Tag fahren. | dieses ; diesen | With this ticket you can travel all day. | „mit“ plus Dativ: das Ticket, diesem Ticket.
+{{Welche}} Größe haben Sie? | Welcher ; Welches | What size are you? | die Größe: welche Größe.
+@ a_moechte | - | möchte, mag, würde gern: Wünsche | So sagen Sie, was Sie wollen und was Ihnen gefällt. | „möchte“ ist ein höflicher Wunsch jetzt. „mögen“ (ich mag) heißt, dass Ihnen etwas gefällt. „würde gern“ plus Infinitiv nennt einen Wunsch oder Traum. „hätte gern“ sagt man beim Bestellen. | „Ich will“ ist grammatisch richtig, klingt im Geschäft aber unhöflich. | möchte = would like (now), mag = like, würde gern + infinitive = would love to, hätte gern = I'd like (when ordering).
+Guten Tag, ich {{hätte}} gern zwei Brötchen. | würde ; mag | Hello, I'd like two rolls, please. | Beim Bestellen: ich hätte gern plus Sache.
+Ich {{würde}} gern einmal nach Japan reisen. | hätte ; wird | I'd love to travel to Japan one day. | „würde gern“ plus Infinitiv „reisen“.
+Meine Tochter {{mag}} keinen Fisch. | mögt ; mögen | My daughter doesn't like fish. | er/sie mag, ohne -t am Ende.
+{{Möchten}} Sie noch einen Tee? | Möchte ; Mag | Would you like another tea? | Höfliches Angebot mit „Sie“: Möchten Sie?
+Er {{möchte}} einen Tisch für vier Personen reservieren. | möchtet ; möchten | He would like to book a table for four. | ich möchte, er möchte: beide ohne -t.
+Wir {{würden}} gern mit dem Chef sprechen. | würde ; hätten | We'd like to speak to the boss. | „sprechen“ ist ein Infinitiv, also „würden gern“.
+Was {{möchtest}} du am Wochenende machen? | möchtet ; möchte | What would you like to do at the weekend? | du möchtest.
+{{Magst}} du klassische Musik? | Mögst ; Mag | Do you like classical music? | mögen: ich mag, du magst, er mag.
+Ich möchte ein Konto {{eröffnen}}. | zu eröffnen ; eröffne | I'd like to open an account. | Nach „möchte“ steht der Infinitiv ohne „zu“ am Ende.
+@ a_etwas | - | etwas, nichts, jemand, niemand | Wörter für Personen und Dinge, die man nicht genau nennt. | Dinge: etwas oder nichts. Personen: jemand oder niemand. „man“ heißt „die Leute allgemein“ und steht mit er-Form. „alle“ ist Plural, „alles“ ist Singular. | „nichts“ und „niemand“ sind schon Nein. Ein zweites „nicht“ ist falsch. | etwas/nichts for things, jemand/niemand for people. man = people in general. alle = everyone, alles = everything.
+Hat {{jemand}} meine Brille gesehen? | etwas ; man | Has anyone seen my glasses? | Eine Person, die man nicht kennt: jemand.
+Im Kühlschrank ist {{nichts}} mehr. | nicht ; niemand | There's nothing left in the fridge. | Keine Sache: nichts.
+Hier {{darf man}} nicht parken. | dürfen man ; man darf | You're not allowed to park here. | „man“ steht mit der er-Form, und das Verb bleibt auf Platz 2.
+Möchten Sie {{etwas}} trinken? | jemand ; niemand | Would you like something to drink? | Eine Sache, nicht genau genannt: etwas.
+Am Sonntag ist {{niemand}} im Büro. | keine ; nicht | There's nobody in the office on Sunday. | Keine Person: niemand.
+Sind {{alle}} da? Dann fangen wir an. | alles ; jeder | Is everyone here? Then let's begin. | Personen im Plural: alle. Das Verb heißt „sind“.
+Vielen Dank, {{alles}} war sehr lecker. | alle ; jemand | Thank you, everything was delicious. | Dinge zusammen: alles, mit Singular „war“.
+In Deutschland {{trennt man}} den Müll. | trennen man ; man trennt | In Germany people separate their rubbish. | Platz 2 ist das Verb, dann „man“ mit er-Form.
+Ich habe {{niemanden}} erreicht. | nicht ; niemandem | I couldn't reach anyone. | Wen? Akkusativ: niemanden.

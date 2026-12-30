@@ -1,0 +1,1365 @@
+{
+ "id": "k04",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Samstag feierte die Firma ihren fünfundsiebzigsten Geburtstag.",
+    "In der Halle spielte eine Band, und es gab Sekt und kleine Würstchen.",
+    "Am Buffet wurde geredet: über Jaspers neues Auto, über die Scheidung von Frau Voss und natürlich über Ines.",
+    "„Die liegt bestimmt mit unserem Geld am Strand“, sagte jemand."
+   ],
+   "enS": [
+    "On Saturday the company celebrated its seventy-fifth birthday.",
+    "In the hall a band was playing, and there was sparkling wine and little sausages.",
+    "At the buffet people talked: about Jasper’s new car, about Ms Voss’s divorce and of course about Ines.",
+    "“She’s surely lying on a beach with our money,” said somebody."
+   ],
+   "en": "On Saturday the company celebrated its seventy-fifth birthday. In the hall a band was playing, and there was sparkling wine and little sausages. At the buffet people talked: about Jasper’s new car, about Ms Voss’s divorce and of course about Ines. “She’s surely lying on a beach with our money,” said somebody.",
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "3": 1,
+     "8": 2
+    },
+    {
+     "2": 3,
+     "3": 4
+    },
+    {
+     "1": 5,
+     "8": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     15,
+     16,
+     14,
+     17,
+     18
+    ],
+    [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     23,
+     3,
+     -28,
+     28,
+     29,
+     30,
+     14,
+     31,
+     23,
+     32
+    ],
+    [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Auf der Bühne stand der „alte Wilhelm“, der erste Tresor der Firma.",
+    "Viktor Brandt, der Chef, legte stolz die Hand darauf.",
+    "„Hier drin liegt der Plan für unser neues Schloss“, sagte er. „Er ist unsere Zukunft.“",
+    "„Und die Kombination kenne nur ich.“"
+   ],
+   "enS": [
+    "On the stage stood “old Wilhelm”, the company’s first safe.",
+    "Viktor Brandt, the boss, proudly put his hand on it.",
+    "“In here lies the plan for our new lock,” he said. “It is our future.”",
+    "“And I am the only one who knows the combination.”"
+   ],
+   "en": "On the stage stood “old Wilhelm”, the company’s first safe. Viktor Brandt, the boss, proudly put his hand on it. “In here lies the plan for our new lock,” he said. “It is our future.” “And I am the only one who knows the combination.”",
+   "f": [
+    {
+     "3": 7
+    },
+    {
+     "4": 8
+    },
+    {
+     "2": 5,
+     "9": 6,
+     "12": 9
+    },
+    {
+     "3": 10
+    }
+   ],
+   "w": [
+    [
+     43,
+     9,
+     -45,
+     45,
+     46,
+     47,
+     48,
+     46,
+     49,
+     50,
+     9,
+     4
+    ],
+    [
+     51,
+     52,
+     46,
+     53,
+     54,
+     55,
+     3,
+     56,
+     57
+    ],
+    [
+     58,
+     59,
+     34,
+     46,
+     60,
+     61,
+     37,
+     25,
+     -63,
+     41,
+     63,
+     63,
+     64,
+     37,
+     65
+    ],
+    [
+     14,
+     3,
+     66,
+     67,
+     68,
+     69
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um neun Uhr ging plötzlich das Licht aus.",
+    "Jemand schrie, und ein Glas fiel auf den Boden.",
+    "Nach zwei Minuten wurde es wieder hell.",
+    "Der Tresor stand da wie vorher, und Herr Brandt wischte sich die Stirn ab."
+   ],
+   "enS": [
+    "At nine o’clock the light suddenly went out.",
+    "Somebody screamed, and a glass fell on the floor.",
+    "After two minutes it was light again.",
+    "The safe stood there as before, and Mr Brandt wiped his forehead."
+   ],
+   "en": "At nine o’clock the light suddenly went out. Somebody screamed, and a glass fell on the floor. After two minutes it was light again. The safe stood there as before, and Mr Brandt wiped his forehead.",
+   "f": [
+    {
+     "3": 11,
+     "7": 12
+    },
+    {
+     "1": 13,
+     "5": 14
+    },
+    {
+     "3": 15
+    },
+    {
+     "2": 7,
+     "9": 16,
+     "13": 17
+    }
+   ],
+   "w": [
+    [
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     73
+    ],
+    [
+     42,
+     -78,
+     14,
+     78,
+     79,
+     80,
+     43,
+     81,
+     82
+    ],
+    [
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89
+    ],
+    [
+     46,
+     50,
+     45,
+     90,
+     91,
+     92,
+     14,
+     93,
+     52,
+     -95,
+     94,
+     3,
+     -96,
+     94
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Wo waren Sie, als es dunkel wurde?“, fragte Samira später Frau Voss.",
+    "„Ich hatte die Halle schon verlassen, als die Band anfing“, antwortete sie kühl.",
+    "Jasper erzählte etwas anderes.",
+    "„Frau Voss? Die stand um neun doch direkt neben mir.“"
+   ],
+   "enS": [
+    "“Where were you when it went dark?” Samira later asked Ms Voss.",
+    "“I had already left the hall when the band started,” she answered coolly.",
+    "Jasper told a different story.",
+    "“Ms Voss? But she was standing right next to me at nine.”"
+   ],
+   "en": "“Where were you when it went dark?” Samira later asked Ms Voss. “I had already left the hall when the band started,” she answered coolly. Jasper told a different story. “Ms Voss? But she was standing right next to me at nine.”",
+   "f": [
+    {
+     "1": 18,
+     "6": 15,
+     "7": 19
+    },
+    {
+     "1": 20,
+     "5": 21,
+     "9": 22,
+     "10": 23
+    },
+    {
+     "1": 24
+    },
+    {
+     "3": 7
+    }
+   ],
+   "w": [
+    [
+     96,
+     97,
+     98,
+     99,
+     87,
+     100,
+     86,
+     101,
+     102,
+     103,
+     29,
+     30
+    ],
+    [
+     69,
+     104,
+     3,
+     10,
+     105,
+     106,
+     99,
+     3,
+     13,
+     107,
+     108,
+     109,
+     110
+    ],
+    [
+     111,
+     112,
+     113,
+     114
+    ],
+    [
+     29,
+     30,
+     33,
+     45,
+     70,
+     71,
+     115,
+     116,
+     117,
+     118
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um zehn Uhr drehte Herr Brandt langsam am Schloss des Tresors.",
+    "Alle zählten laut mit.",
+    "Die schwere Tür ging auf, und dann wurde es ganz still.",
+    "Der Plan war weg."
+   ],
+   "enS": [
+    "At ten o’clock Mr Brandt slowly turned the lock of the safe.",
+    "Everybody counted along loudly.",
+    "The heavy door opened, and then it became completely quiet.",
+    "The plan was gone."
+   ],
+   "en": "At ten o’clock Mr Brandt slowly turned the lock of the safe. Everybody counted along loudly. The heavy door opened, and then it became completely quiet. The plan was gone.",
+   "f": [
+    {
+     "3": 25
+    },
+    {
+     "1": 26,
+     "3": 27
+    },
+    {
+     "3": 28,
+     "4": 29,
+     "7": 15
+    },
+    {
+     "2": 30
+    }
+   ],
+   "w": [
+    [
+     70,
+     119,
+     72,
+     120,
+     93,
+     52,
+     121,
+     122,
+     62,
+     123,
+     50
+    ],
+    [
+     124,
+     125,
+     126,
+     125
+    ],
+    [
+     3,
+     127,
+     128,
+     129,
+     129,
+     14,
+     130,
+     86,
+     87,
+     131,
+     132
+    ],
+    [
+     46,
+     60,
+     133,
+     134
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nur eine kleine weiße Karte lag noch im Tresor.",
+    "Herr Brandt las sie vor, und seine Stimme zitterte.",
+    "„Danke für fünfundsiebzig schöne Jahre.“",
+    "Darunter stand ein Name, den alle kannten: Ines."
+   ],
+   "enS": [
+    "Only a small white card was still lying in the safe.",
+    "Mr Brandt read it out, and his voice was shaking.",
+    "“Thank you for seventy-five lovely years.”",
+    "Below it stood a name that everybody knew: Ines."
+   ],
+   "en": "Only a small white card was still lying in the safe. Mr Brandt read it out, and his voice was shaking. “Thank you for seventy-five lovely years.” Below it stood a name that everybody knew: Ines.",
+   "f": [
+    {
+     "5": 31
+    },
+    {
+     "2": 32,
+     "4": 33,
+     "8": 34
+    },
+    {},
+    {
+     "1": 7,
+     "6": 35
+    }
+   ],
+   "w": [
+    [
+     68,
+     12,
+     17,
+     135,
+     136,
+     34,
+     137,
+     138,
+     50
+    ],
+    [
+     93,
+     52,
+     139,
+     140,
+     139,
+     14,
+     141,
+     142,
+     -144
+    ],
+    [
+     144,
+     61,
+     145,
+     146,
+     147
+    ],
+    [
+     148,
+     149,
+     78,
+     150,
+     151,
+     152,
+     153,
+     32
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Der alte Wilhelm",
+ "level": "B1+",
+ "blurb": "Die Firma feiert Geburtstag, und um neun Uhr geht das Licht aus.",
+ "clue": {
+  "at": [
+   3,
+   1
+  ],
+  "q": "Wann ist Frau Voss gegangen, wenn ihr Satz stimmt?",
+  "o": [
+   "Bevor die Musik begann.",
+   "Als die Musik aufhörte.",
+   "Nachdem das Licht ausgegangen war."
+  ],
+  "x": "„Ich hatte verlassen, als die Band anfing“: Das Plusquamperfekt zeigt, was zuerst passiert ist. Dann stand sie um neun aber nicht neben Jasper. Einer von beiden lügt."
+ },
+ "words": [
+  [
+   "am",
+   "on (a day)"
+  ],
+  [
+   "der Samstag, -e",
+   "Saturday"
+  ],
+  [
+   "feiern",
+   "to celebrate"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "ihr",
+   "her · dative plural"
+  ],
+  [
+   "fünfundsiebzigste",
+   "seventy-fifth"
+  ],
+  [
+   "der Geburtstag, -e",
+   "birthday"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Halle, -n",
+   "hall"
+  ],
+  [
+   "spielen",
+   "to play"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Band, -s",
+   "band"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "der Sekt",
+   "sparkling wine"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "das Würstchen, -",
+   "(small) sausage"
+  ],
+  [
+   "am",
+   "at the · an + dem"
+  ],
+  [
+   "das Buffet, -s",
+   "buffet"
+  ],
+  [
+   "werden",
+   "here: people were talking (passive)"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "über",
+   "about"
+  ],
+  [
+   "Jasper",
+   "a first name, here: Jasper’s"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "das Auto, -s",
+   "car"
+  ],
+  [
+   "die Scheidung, -en",
+   "divorce"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Voss",
+   "a surname"
+  ],
+  [
+   "natürlich",
+   "of course"
+  ],
+  [
+   "Ines",
+   "a first name"
+  ],
+  [
+   "die",
+   "she (that one, informal)"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "bestimmt",
+   "surely, certainly"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "am",
+   "at the, on the · an + dem"
+  ],
+  [
+   "der Strand, ¨-e",
+   "beach"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die Bühne, -n",
+   "stage"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "Wilhelm",
+   "a first name, here: the name of the safe"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "der Tresor, -e",
+   "safe (for money)"
+  ],
+  [
+   "Viktor",
+   "a first name"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "stolz",
+   "proud"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "darauf",
+   "on it · da + auf"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "hier drin",
+   "in here"
+  ],
+  [
+   "der Plan, ¨-e",
+   "plan"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "das Schloss, ¨-er",
+   "lock"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Zukunft",
+   "future"
+  ],
+  [
+   "die Kombination, -en",
+   "combination"
+  ],
+  [
+   "kennen",
+   "to know (a person or thing)"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "Uhr",
+   "o’clock"
+  ],
+  [
+   "ausgehen",
+   "to go out (light)"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Licht, -er",
+   "light"
+  ],
+  [
+   "schreien",
+   "to scream, to shout"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Glas, ¨-er",
+   "glass"
+  ],
+  [
+   "fallen",
+   "to fall"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Boden, ¨-",
+   "floor"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "hell",
+   "light, bright"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "wie",
+   "as"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "Herr (title)",
+   "Mr"
+  ],
+  [
+   "sich abwischen",
+   "to wipe"
+  ],
+  [
+   "die Stirn, -en",
+   "forehead"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "als",
+   "when"
+  ],
+  [
+   "dunkel",
+   "dark"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "verlassen",
+   "to leave"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "kühl",
+   "cool"
+  ],
+  [
+   "Jasper",
+   "a first name"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "etwas anderes",
+   "something else"
+  ],
+  [
+   "doch",
+   "but, after all"
+  ],
+  [
+   "direkt",
+   "directly, right"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "drehen",
+   "to turn"
+  ],
+  [
+   "langsam",
+   "slow(ly)"
+  ],
+  [
+   "am",
+   "here: at the · an + dem"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "alle",
+   "all, everybody"
+  ],
+  [
+   "mitzählen",
+   "to count along"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "schwer",
+   "heavy"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "aufgehen",
+   "to open"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "still",
+   "quiet, silent"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "weg",
+   "gone"
+  ],
+  [
+   "weiß",
+   "white"
+  ],
+  [
+   "die Karte, -n",
+   "card"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "vorlesen",
+   "to read out"
+  ],
+  [
+   "sie",
+   "it (the card)"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "zittern",
+   "to tremble, to shake"
+  ],
+  [
+   "danke",
+   "thank you"
+  ],
+  [
+   "fünfundsiebzig",
+   "seventy-five"
+  ],
+  [
+   "schön",
+   "beautiful, nice"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "darunter",
+   "below it, underneath"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "den",
+   "that, which · accusative masculine"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "kennen",
+   "to know (a person, a place)"
+  ]
+ ],
+ "forms": [
+  [
+   "feiern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "spielen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde geredet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people were talking"
+   ]
+  ],
+  [
+   "reden",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde geredet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people were talking"
+   ]
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kennen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "ausgehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "schreien",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abwischen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abwischen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte verlassen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had left"
+   ]
+  ],
+  [
+   "verlassen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte verlassen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had left"
+   ]
+  ],
+  [
+   "anfangen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "drehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitzählen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "mitzählen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "aufgehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zittern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ]
+ ]
+}

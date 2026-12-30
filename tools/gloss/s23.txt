@@ -1,0 +1,12 @@
+stehen@0.0 lassen@0.0=stehen lassen|to leave (standing), to leave behind
+holen@3.1 ab@3.1=abholen|to pick up, to collect
+sieht@3.3 aus@3.3=aussehen|to look (a certain way)
+ihre@4.2=ihr|their
+Wahl@5.2=die Wahl, -en|choice
+begrenzt@5.0=begrenzt|limited, to a limited extent
+schlecht@4.1=schlecht|bad(ly)
+Dass@2.3=dass|the fact that
+ihn@1.6=er|it
+Einschränkung@1.6 Einschränkung@3.2=die Einschränkung, -en|restriction, limitation
+liefern@3.1=liefern|to deliver
+aus@2.0=aus|out of, for (a reason)

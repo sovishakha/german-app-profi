@@ -1,0 +1,17 @@
+gilt@0.0=gelten als|to be regarded as
+trifft@0.0 zu@0.0=zutreffen|to be true, to apply
+sanken@0.2 ab@0.2=absinken|to sink, to drop
+Böden@0.3=der Boden, ¨-|soil
+Ihre@1.3=ihr|their
+vor@1.4 allem@1.4=vor allem|above all, mainly
+entscheiden@2.3=entscheiden über|to decide on
+dagegen@2.3=dagegen|by contrast, however
+gelten@2.3=gelten|to be valid, to apply
+führte@3.0=führen zu|to lead to
+zu@3.0=führen zu|to lead to
+seiner@3.1=sein|his, its · genitive
+wirken@4.3=wirken|to have an effect, to work
+schlecht@0.3=schlecht|bad(ly)
+lässt@5.1 sich@5.1#1 sich@5.1#2 sich@5.1#3=sich lassen|can be (done)
+lassen@5.1#1 lassen@5.1#2=sich lassen|can be (done)
+halten@5.1=halten|to hold, to keep

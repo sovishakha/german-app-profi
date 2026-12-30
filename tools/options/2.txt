@@ -1,0 +1,71 @@
+e02 1 | Dass sie über besonders viele Messdaten verfügt. / Dass ihre Mathematik so schwierig ist. / Dass jede Kraft einzeln gemessen wird.
+e02 2 | Weil sie sich ständig verändert. / Weil man sie nur so messen kann. / Weil sie in jedem Körper gleich ist.
+e02 4 | Durch den Stoff, in dem sie sich bewegen. / Durch die Temperatur der Quelle. / Dadurch, dass nur Licht eine Welle ist.
+e02 5 | Die Menge der Strahlung. / Den Druck in einem Gefäß. / Das Volumen eines Gases.
+e03 1 | Nur im Oktober eines Jahres. / Im September oder im März. / In jedem Monat des Jahres.
+e03 2 | Es dauert ein ganzes Jahr und hat keine festen Termine. / Eine Professorin spricht vor vierhundert Studierenden. / Am Ende steht immer eine besonders schwere Klausur.
+e03 3 | Über die Prüfungsordnung, die kaum jemand liest. / Über den Beginn der Vorlesungen am Morgen. / Über die Zahl der Bücher in der Bibliothek.
+e03 4 | Man darf ihn ohne Folgen wiederholen. / Man wechselt automatisch das Fach. / Man bekommt eine leichtere Klausur.
+e03 5 | Der Stoff ist viel zu schwer. / Es gibt jede Woche eine Prüfung. / Man findet keine Lerngruppe.
+e04 2 | Sie bekommen nur halb so viele Sitze. / Sie gehen automatisch in die Opposition. / Sie dürfen den Kanzler nicht mitwählen.
+e04 3 | Das Grundgesetz schreibt mindestens zwei Parteien vor. / Der Kanzler darf keiner Partei angehören. / Die Länder verlangen eine gemeinsame Regierung.
+e04 4 | Die Ministerinnen und Minister vorzuschlagen. / Die Interessen der Länder in Berlin zu vertreten. / Den Vertrag der Koalition gemeinsam zu schreiben.
+e04 5 | Eine der Ebenen werde bald abgeschafft. / Andere Länder seien noch langsamer. / In Wahrheit gehe alles sehr schnell.
+e05 2 | Die Unschuld, und zwar durch die angeklagte Person. / Schuld und Unschuld, je zur Hälfte. / Gar nichts, das Gericht entscheidet frei.
+e05 3 | Die ganze Wahrheit über die Tat zu finden. / Die Interessen des Opfers zu vertreten. / Eine gerechte Strafe vorzuschlagen.
+e05 4 | Deutlich härter und länger. / Genau gleich, nur schneller. / Ausschließlich mit Geldstrafen.
+e05 5 | Es kostet sie viel Geld, ist immer öffentlich und bringt keine Entschädigung. / Es findet ohne sie statt, und das Urteil erfahren sie erst aus der Zeitung. / Es geht zu schnell, prüft kaum Beweise und endet fast immer mit Haft.
+e06 2 | Wahrheit, Länge und gute Bilder. / Kosten, Zeit und Personal. / Sprache, Stil und Humor.
+e06 3 | Durch die Leser, die Fehler öffentlich melden. / Durch die Technik, mit der Meldungen verschickt werden. / Durch die Auswahl der Ereignisse in der Agentur.
+e06 4 | Es ist fast immer falsch und macht den Lesern Angst. / Es ist für die meisten Leser zu wissenschaftlich. / Es verrät, welche Experten bezahlt wurden.
+e06 5 | Wer hat es geschrieben, und wann wurde es zuletzt geändert? / Ist es wahr, und haben es auch andere Zeitungen gemeldet? / Wer bezahlt die Redaktion, und wer liest die Zeitung?
+e07 2 | Das direkte Spiel zwischen den beiden Mannschaften. / Ein zusätzliches Spiel auf einem neutralen Platz. / Die Zahl der Zuschauer im eigenen Stadion.
+e07 3 | Er entließ den Trainer. / Er verkaufte den Kapitän. / Er trat selbst zurück.
+e07 4 | Die Rückkehr des Kapitäns. / Der Sieg am letzten Spieltag. / Das Geld neuer Sponsoren.
+e07 5 | Vor allem von Fernsehgeldern. / Von der Stadt und vom Land. / Vom Verkauf junger Spieler.
+e08 1 | Aus Krediten, deren Höhe begrenzt ist. / Aus Gebühren für öffentliche Leistungen. / Aus Beiträgen der Europäischen Union.
+e08 2 | Sie sei viel zu locker und lasse immer neue Schulden zu. / Sie erhöhe die Inflation und senke dadurch die Löhne. / Sie nütze nur den Ländern und schade dem Bund.
+e08 4 | Sie erhöhen die Löhne im öffentlichen Dienst. / Sie lassen die Preise noch schneller steigen. / Sie senken automatisch die Renten.
+e08 5 | Es gibt keine Vorschläge. / Die Zentralbank ist dagegen. / Der Zuschuss sinkt von allein.
+e09 1 | Der Krieg endete, und die Verbündeten teilten das Land in vier Zonen. / Quer durch Berlin wurde eine Mauer gebaut, die die Stadt teilte. / Ost und West wurden vereint, blieben aber wirtschaftlich ungleich.
+e09 2 | Die ehemaligen Verbündeten. / Die Generation, die den Krieg erlebte. / Die Regierung der DDR.
+e09 3 | Sie beschäftige sich nur mit den Opfern. / Sie koste jedes Jahr zu viel Geld. / Sie werde in Schulen zu selten behandelt.
+e09 4 | Wirtschaftlich schnell ausgeglichen. / Vereint und politisch ohne jeden Ärger. / Weiterhin durch eine Grenze geteilt.
+e09 5 | Über alte Fragen sollte man nicht mehr sprechen. / Geschichte ist ein abgeschlossener Vorgang. / Für die Erinnerung zählen allein die Akten.
+e10 1 | Der Integrationskurs mit sechshundert Stunden. / Die Prüfungen für ausländische Abschlüsse. / Die Reise nach Deutschland.
+e10 3 | Einen Sprachtest ablegen und danach sofort in einer Klinik beginnen. / Ihr Studium in Deutschland noch einmal ganz von vorn beginnen. / Einen Antrag beim Bund stellen, der in wenigen Wochen entscheidet.
+e10 4 | Davon, aus welchem Land die Menschen kommen. / Davon, wie alt sie bei der Ankunft sind. / Davon, in welcher Gemeinde sie wohnen.
+e10 5 | Sie sind für kleine Gemeinden zu teuer. / Sie gelten nur für das Handwerk. / Sie werden vom Bund nicht anerkannt.
+e11 1 | Romane beruhen meistens auf wahren Ereignissen. / Wir prüfen beim Lesen jede Szene sehr genau. / Lange Texte wirken stärker als kurze Berichte.
+e11 2 | Ob genug Menschen befragt worden sind. / Ob der Effekt auch bei Kindern auftritt. / Ob Vielleser die Wahrheit gesagt haben.
+e11 3 | Einen Namen, einen Beruf und eine Familie. / Eine Vorgeschichte, ein Geheimnis und einen Gegner. / Einen Plan, viel Glück und ein gutes Ende.
+e11 4 | Ob die Geschichte wirklich passiert ist. / Wie viele Seiten der Roman hat. / Wie der Leser am Ende urteilt.
+e11 5 | Jeden Klassiker bis zum Ende zu lesen. / Mehrere Bücher zur gleichen Zeit zu lesen. / Vor allem politische Romane zu lesen.
+e12 1 | Wegen ihres verlorenen Glaubens. / Wegen eines Umzugs. / Wegen langer Gottesdienste.
+e12 3 | Streng getrennt, ohne gemeinsame Aufgaben. / Feindlich, mit ständigen Prozessen. / Eng verbunden, mit einer Staatskirche.
+e12 4 | Das Grundgesetz verbietet es ausdrücklich. / Ihr Anteil an der Bevölkerung ist zu klein. / Sie haben es bisher selbst abgelehnt.
+e12 5 | Eine Überzeugung. / Eine Hoffnung. / Eine Gewohnheit.
+e13 1 | Die Sprache, die man im Zug hört. / Das Klima, sobald man im Süden ist. / Die Form der Innenstädte.
+e13 2 | Um etwa einen Grad pro zehn Meter. / Um fünf Grad pro hundert Meter. / Um ein halbes Grad pro tausend Meter.
+e13 3 | Sie sind in Europa fast überall verschwunden. / Sie fallen genau mit den Staatsgrenzen zusammen. / Sie folgen immer den Flüssen und Bergen.
+e13 4 | An einem großen Hafen. / An einer Bahnstrecke. / An einem Bergwerk oder Wald.
+e13 5 | Er ist fast immer billiger und auch schneller als das Flugzeug. / Man kann unterwegs in jeder Stadt kostenlos aussteigen. / Man kommt ohne Pause in einer einzigen Nacht an.
+e14 1 | Auf einer amtlichen Volkszählung aus dem Jahr 2011. / Auf einer Umfrage bei zwei Millionen Haushalten. / Auf einer Berechnung einer Doktorandin.
+e14 2 | Die Zahl wurde jedes Mal etwas größer. / Eine neue Quelle wurde ergänzt. / Jemand rechnete die Zahl noch einmal nach.
+e14 3 | Ein Journalist, der die Rede für seine Zeitung prüfte. / Der Autor, der seinen eigenen Aufsatz wieder las. / Eine Mitarbeiterin der zuständigen Behörde.
+e14 5 | Einen Experten nach seiner Meinung zu fragen. / Die Zahl in einer Datenbank zu suchen. / Die Zahl mit dem Vorjahr zu vergleichen.
+e15 1 | Das System war erst ein Jahr alt und lief noch ohne jedes Problem. / Der Kunde hatte den Auftrag schon einmal an eine andere Firma gegeben. / Die Geschäftsführung wollte dafür kein Geld und kein Personal geben.
+e15 2 | Alle meldeten sich gleichzeitig. / Die Sitzung wurde sofort vertagt. / Man stimmte über den Termin ab.
+e15 3 | Zwei Personen aus der Gruppe hatten gekündigt. / Das Geld für das Projekt war aufgebraucht. / Der Kunde wollte das System nicht mehr.
+e15 4 | Die technische Lösung für die Daten. / Die lange Nachbesprechung im September. / Die fünf Personen in der Projektgruppe.
+e15 5 | Kein Projekt beginnt mehr ohne Zeitreserve. / Die Gruppe trifft sich einmal pro Woche. / Schlechte Zahlen werden zuerst intern geprüft.
+p01 1 | Er brauchte Geld für den Sommer. / Sein Vater arbeitete in der Werkstatt. / Die Schule verlangte einen Bericht.
+p01 2 | Reifen wechseln und Öl prüfen. / Rechnungen schreiben und ablegen. / Kundinnen und Kunden beraten.
+p01 3 | Er schimpfte laut vor allen Kollegen. / Er machte die Arbeit wortlos selbst fertig. / Er schickte ihn für einen Tag nach Hause.
+p01 4 | Der Meister gab ihr einen kleinen Rabatt. / Ein Fehler in der Rechnung wurde korrigiert. / Yusuf entschuldigte sich höflich bei ihr.
+p01 5 | Ein Plan für die Pausen. / Ein neuer Platz für das Werkzeug. / Eine Nachricht an die Kunden.
+p02 1 | Sie bleibt bis zum nächsten Jahr im Regal. / Sie wird am Ende billiger angeboten. / Sie landet im Müll hinter dem Laden.
+p02 2 | Die Familie war umgezogen. / Eine Zahl war nicht lesbar. / Sie gehörte einem Geschäft.
+p02 3 | Über die alte Telefonnummer auf der Quittung. / Über Frau Ristić, die die Familie kannte. / Über eine Anzeige in der Zeitung.
+p02 4 | Sie nahm den Mantel dankbar zurück. / Sie wollte den Mantel im Keller aufheben. / Sie wollte ihr dafür Geld geben.
+p02 5 | Sie verkauft keine alten Mäntel mehr im Laden. / Sie hat alle Preise ein wenig erhöht. / Sie sucht in allen Taschen nach Papieren.

@@ -1,0 +1,64 @@
+# w12 | Zwei Büros, eine Tür | C1 | Beruf & Konflikte | Wegen einer Tür reden zwei Kollegen seit Monaten nicht mehr, und beide haben gute Gründe.
+==
+Angefangen hatte es mit einer {{Tür}}. = It had started with a door.
+Benedikt Haas aus der Buchhaltung wollte sie geschlossen, Milena Petrova aus dem Vertrieb wollte sie {{offen}}. = Benedikt Haas from accounting wanted it closed, Milena Petrova from sales wanted it open.
+Inzwischen schrieben sich die beiden E-Mails, obwohl zwischen ihren Tischen keine vier Meter {{lagen}}. = By now the two of them were writing each other e-mails although there were less than four metres between their desks.
+In Kopie standen erst eine, dann drei und schließlich neun {{Personen}}. = Copied in were first one, then three and finally nine people.
+Der Betreff lautete seit Monaten unverändert: „{{Luft}}“. = For months the subject line had been the same: “Air”.
+==
+Haas behauptete, Petrova telefoniere {{absichtlich}} laut. = Haas claimed that Petrova was making phone calls loudly on purpose.
+Petrova behauptete, Haas knalle die Tür {{zu}}, sobald ein Kunde anrufe. = Petrova claimed that Haas slammed the door as soon as a customer rang.
+Angeblich habe er sogar einen Zettel mit {{Uhrzeiten}} geführt. = Allegedly he had even kept a list with times.
+Das stimmte, allerdings führte sie {{ebenfalls}} einen. = That was true, though she was keeping one as well.
+==
+Schließlich bat die Geschäftsleitung Yusuf Aydın um {{Vermittlung}}. = Finally the management asked Yusuf Aydın to mediate.
+Yusuf war eigentlich für die Kantine {{zuständig}}, hatte aber eine Ausbildung als Mediator. = Yusuf was actually responsible for the canteen but was trained as a mediator.
+Er stellte drei Stühle in den leeren Speisesaal und eine einzige {{Regel}} auf. = He put three chairs in the empty dining hall and set one single rule.
+Bevor jemand antworte, müsse er wiederholen, was der andere gesagt {{habe}}. = Before anyone answered, they had to repeat what the other had said.
+Haas fand das {{albern}}, Petrova fand es überflüssig, und beide blieben sitzen. = Haas found it silly, Petrova found it unnecessary, and both remained seated.
+==
+„Sie haben gesagt, dass Sie sich bei Lärm verrechnen“, {{wiederholte}} Petrova widerwillig. = “You said that you make mistakes in your calculations when it is noisy,” Petrova repeated reluctantly.
+„Seit meinem Hörsturz“, ergänzte Haas, und es wurde {{still}}. = “Since my sudden hearing loss,” added Haas, and it became quiet.
+Davon hatte sie nichts {{gewusst}}, und er hatte es auch nie erwähnt. = She had known nothing about that, and he had never mentioned it either.
+Dann war er an der {{Reihe}}. = Then it was his turn.
+„Sie haben gesagt, dass Sie bei geschlossener Tür keine Luft {{bekommen}}“, sagte er langsam. = “You said that you cannot breathe when the door is closed,” he said slowly.
+Sie habe als Kind einmal vier Stunden im Aufzug {{festgesteckt}}, sagte Petrova. = As a child she had once been stuck in a lift for four hours, said Petrova.
+==
+Keiner von beiden war also {{rücksichtslos}}, und keiner hatte es dem anderen gesagt. = So neither of them was inconsiderate, and neither had told the other.
+Sie hatten monatelang über eine Tür gestritten und jeweils etwas anderes {{gemeint}}. = For months they had argued about a door and each had meant something different.
+Yusuf holte drei Teller Suppe, denn {{Lösungen}} findet man seiner Erfahrung nach nicht hungrig. = Yusuf fetched three plates of soup, because in his experience solutions are not found on an empty stomach.
+Beim zweiten Löffel schlug Haas vor, die Zimmer zu {{tauschen}}. = At the second spoonful Haas suggested swapping rooms.
+Er bekäme das hintere ohne Durchgang, sie das vordere mit den großen {{Fenstern}}. = He would get the one at the back that nobody walks through, she the front one with the big windows.
+==
+Der Umzug dauerte einen {{Vormittag}}. = The move took one morning.
+Seitdem ist die Tür mal offen und mal zu, ohne dass jemand darüber {{Buch}} führt. = Since then the door has sometimes been open and sometimes closed without anybody keeping a record of it.
+Die letzte E-Mail zum Thema „Luft“ ging noch einmal an alle neun {{Empfänger}}. = The last e-mail on the subject of “Air” went to all nine recipients once more.
+Sie bestand aus einem einzigen {{Satz}}: „Hat sich erledigt.“ = It consisted of a single sentence: “This has been resolved.”
+X Streit, Chef, Pause, Telefon, Meinung, Kompromiss
+G der Vertrieb=sales department ; die Buchhaltung, -en=accounting ; die Vermittlung, -en=mediation ; der Mediator, -en=mediator ; der Hörsturz, ¨-e=sudden hearing loss ; widerwillig=reluctant(ly) ; albern=silly ; überflüssig=unnecessary, superfluous ; rücksichtslos=inconsiderate ; der Empfänger, -=recipient
+Q Was zeigt die Zahl der Personen in Kopie? | Dass alle die Tür benutzen. ; Dass der Konflikt immer größer wird. ; Dass die Firma wächst. ; Dass E-Mails verloren gehen. | 2 | Erst eine, dann drei, schließlich neun Personen.
+Q Welche Regel stellt Yusuf auf? | Niemand darf lauter werden. ; Jeder spricht nur eine Minute. ; Man muss zuerst wiederholen, was der andere gesagt hat. ; Die Tür bleibt offen. | 3 | So hört jeder dem anderen wirklich zu.
+Q Warum will Haas die Tür geschlossen halten? | Er mag Petrova nicht. ; Er verrechnet sich seit einem Hörsturz bei Lärm. ; Ihm ist kalt. ; Er telefoniert viel. | 2 | Das hatte er vorher nie erwähnt.
+Q Warum braucht Petrova die offene Tür? | Sie wartet auf Kunden. ; Sie kontrolliert ihre Kollegen. ; Sie raucht. ; Sie bekommt in geschlossenen Räumen Angst. | 4 | Als Kind steckte sie vier Stunden im Aufzug fest.
+Q Wie wird der Streit gelöst? | Die beiden tauschen die Zimmer. ; Die Tür wird entfernt. ; Einer von beiden kündigt. ; Die Geschäftsleitung entscheidet. | 1 | Den Vorschlag macht Haas beim zweiten Löffel Suppe.
+W Erklären Sie in 1–2 Sätzen, worüber die beiden eigentlich gestritten haben. | Vordergründig ging es um eine Tür, tatsächlich aber um Ruhe auf der einen und um Angst vor engen Räumen auf der anderen Seite. Weil niemand seinen Grund nannte, hielt jeder den anderen für rücksichtslos. | Vordergründig ; tatsächlich ; Weil ; rücksichtslos
+W Ein Kollege hört im Großraumbüro laut Musik. Schreiben Sie ihm eine freundliche Nachricht: Beschreiben Sie die Situation, die Wirkung auf Sie, Ihren Wunsch und einen Vorschlag. | Hallo Jonas, ich möchte etwas ansprechen, was mir schon länger auf dem Herzen liegt. Mir ist aufgefallen, dass du nachmittags oft Musik über den Lautsprecher hörst. Du meinst das sicher nicht böse, aber ich kann mich dann kaum konzentrieren und muss am Telefon mehrmals nachfragen. Ich würde mir wünschen, dass wir eine Lösung finden, mit der wir beide gut arbeiten können. Wäre es für dich in Ordnung, Kopfhörer zu benutzen? Alternativ könnten wir feste ruhige Stunden vereinbaren. Lass uns gern morgen beim Kaffee darüber reden. Viele Grüße, Dana | aufgefallen ; konzentrieren ; würde mir wünschen ; Alternativ ; vereinbaren | Mir ist aufgefallen, dass … ; Das führt dazu, dass ich … ; Ich würde mir wünschen, dass … ; Wäre es für dich in Ordnung, … ? ; Du meinst das sicher nicht böse, aber …
+B 0 2 Inzwischen / schrieben / sich die beiden / E-Mails, / obwohl / zwischen ihren Tischen / keine vier Meter lagen. | neben | Nebensatz mit „obwohl“ | „keine vier Meter“ heißt: weniger als vier Meter.
+B 1 1 Petrova behauptete, / Haas / knalle / die Tür zu, / sobald / ein Kunde / anrufe. | ki | Indirekte Rede ohne „dass“ | knalle, anrufe: Petrova sagt es, bewiesen ist es nicht.
+B 2 3 Bevor / jemand antworte, / müsse er / wiederholen, / was / der andere / gesagt habe. | ki | Eine Regel in indirekter Rede | Alle drei Verben stehen im Konjunktiv I: antworte, müsse, habe.
+B 3 5 Sie / habe / als Kind einmal / vier Stunden / im Aufzug / festgesteckt, / sagte Petrova. | ki | Konjunktiv I der Vergangenheit | habe + Partizip II, ein Verb wie „feststecken“ ist trennbar: festgesteckt.
+B 4 3 Beim zweiten Löffel / schlug / Haas vor, / die Zimmer / zu tauschen. | inf | vorschlagen + zu | Beim zweiten Löffel: Die Zeitangabe steht vorn, das Verb folgt sofort.
+B 5 1 Seitdem / ist die Tür / mal offen / und mal zu, / ohne dass / jemand darüber / Buch führt. | neben | ohne dass | Zwei verschiedene Subjekte: Dann braucht man „ohne dass“ statt „ohne … zu“.
+C unverändert=unchanged=unverändert ; sich verrechnen=to miscalculate=verrechnen ; erwähnen=to mention=erwähnt ; ergänzen=to add=ergänzte ; jeweils=each, in each case=jeweils ; an der Reihe sein=to be someone’s turn=Reihe ; bestehen aus=to consist of=bestand ; sich erledigen=to be settled, to resolve itself=erledigt
+T call | Nachricht von Yusuf Aydın | Hallo Frau Petrova, hier ist Yusuf Aydın aus der Kantine. Es geht um unser Gespräch zu dritt. Herr Haas ist mit Mittwoch einverstanden, allerdings erst ab halb drei, weil er vorher einen Arzttermin hat. Wir treffen uns im Speisesaal, da ist es um diese Zeit ruhig. Bitte bringen Sie keine Unterlagen mit, auch keine Listen. Rechnen Sie mit etwa neunzig Minuten. Wenn Ihnen der Termin nicht passt, geben Sie mir bitte bis morgen Mittag Bescheid. Danke und bis Mittwoch.
+Anruf von: Yusuf {{Aydın;Aydoğan;Aymaz}}, Mediator
+Thema: {{Gespräch zu dritt;Gespräch zu viert;Gespräch mit dem Chef}}
+Termin: {{Mittwoch;Montag;Mittag}}, ab {{14:30;15:30;13:30}} Uhr
+Ort: {{Speisesaal;Sitzungssaal;Büro}}
+Dauer: ungefähr {{90;60;19}} Minuten
+Mitbringen: {{nichts;eine Liste;alle Unterlagen}}
+Absage möglich bis: {{morgen Mittag;Mittwoch;heute Abend}}
+V Konflikte am Arbeitsplatz: ansprechen oder abwarten? | Ein typischer Konflikt ; Was passiert, wenn man schweigt ; Wie man ein Gespräch beginnt ; Wann man Hilfe von außen braucht | Ein Konflikt, den wohl jeder kennt, ist … ; Wartet man zu lange, … ; Bewährt hat sich, … ; Spätestens wenn …, sollte man … | Konflikte gibt es überall, wo Menschen zusammenarbeiten. Ein Konflikt, den wohl jeder kennt, ist die schmutzige Küche im Büro. Wartet man zu lange, wird aus einer Tasse ein persönlicher Streit. Bewährt hat sich, von der eigenen Situation zu sprechen, statt dem anderen etwas vorzuwerfen. Man sagt also: Ich ärgere mich, wenn ich morgens erst spülen muss. Spätestens wenn beide nicht mehr miteinander reden, sollte man jemanden dazuholen, der neutral ist. Mein Fazit lautet: früh ansprechen, ruhig bleiben, zuhören.
+N Gibt es auch Konflikte, die man besser ignoriert? | Ja, Kleinigkeiten, die nur einmal vorkommen. Wenn mich etwas aber nach drei Tagen immer noch ärgert, spreche ich es an.
+N Was tun Sie, wenn Ihr Chef selbst Teil des Konflikts ist? | Dann bitte ich um ein Gespräch unter vier Augen und bereite mich gut vor. Führt das zu nichts, wende ich mich an den Betriebsrat.
+L Zwei Kolleginnen wollen beide in derselben Woche im August Urlaub nehmen. Nur eine kann gehen. Sie sprechen als eine der beiden. | Ich habe die Reise schon gebucht, da kann ich leider nichts mehr machen. | Das ist jetzt schwierig, denn … ; Lässt sich … noch umbuchen? ; Wenn du mir dafür … , dann … ; Einverstanden, unter einer Bedingung: … | Das ist jetzt schwierig, denn meine Kinder haben nur in diesen Wochen Ferien. Lässt sich deine Reise vielleicht um ein paar Tage umbuchen? Wenn das nicht geht, könnte ich in diesem Jahr tauschen. Einverstanden wäre ich unter einer Bedingung: Im nächsten Sommer darf ich zuerst wählen, und das schreiben wir jetzt schon in den Plan.

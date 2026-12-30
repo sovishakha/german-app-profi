@@ -1,0 +1,2139 @@
+{
+ "id": "s08",
+ "title": "Ein Missverständnis am Telefon",
+ "level": "B1",
+ "theme": "Kommunikation",
+ "blurb": "Zwei Menschen, ein Termin, drei falsche Annahmen – und eine Regel, die alles vermeidet.",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Montag rief Herr Bauer bei einer Werkstatt {{an}}.",
+    "Er wollte einen Termin für die Reparatur seines {{Autos}}.",
+    "Die Frau am Telefon sagte: „Kommen Sie am {{Mittwoch}} um acht.“",
+    "Herr Bauer notierte den Termin schnell auf einem {{Umschlag}}.",
+    "Er fragte nicht nach, ob acht Uhr morgens oder {{abends}} gemeint war."
+   ],
+   "enS": [
+    "On Monday Mr Bauer called a garage.",
+    "He wanted an appointment for the repair of his car.",
+    "The woman on the phone said: \"Come on Wednesday at eight.\"",
+    "Mr Bauer quickly noted the appointment on an envelope.",
+    "He did not ask whether eight in the morning or in the evening was meant."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "8": 1
+    },
+    {
+     "1": 2
+    },
+    {
+     "4": 3,
+     "5": 4
+    },
+    {
+     "2": 5
+    },
+    {
+     "1": 6,
+     "3": 7,
+     "10": 8,
+     "11": 9
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     2,
+     5,
+     -7,
+     2
+    ],
+    [
+     7,
+     8,
+     9,
+     -11,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     12,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     17,
+     22,
+     23,
+     24
+    ],
+    [
+     3,
+     4,
+     25,
+     26,
+     10,
+     27,
+     28,
+     29,
+     -31
+    ],
+    [
+     7,
+     31,
+     32,
+     31,
+     33,
+     24,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Herr Bauer hatte in dieser Woche viel zu {{tun}}.",
+    "Sein Auto machte seit Tagen ein Geräusch, das ihm Sorgen {{machte}}.",
+    "Er telefonierte zwischen zwei Terminen und suchte gleichzeitig einen {{Parkplatz}}.",
+    "Auf dem Umschlag notierte er nur zwei Wörter und eine {{Zahl}}.",
+    "Später konnte er seine eigene Schrift kaum noch {{lesen}}.",
+    "Am Dienstag hatte er außerdem zwei {{Besprechungen}} und einen Arzttermin.",
+    "Solche Tage sind genau die Situation, in der Fehler {{entstehen}}.",
+    "Man hört zu, versteht scheinbar alles und fragt gerade deshalb nicht {{nach}}."
+   ],
+   "enS": [
+    "Mr Bauer had a lot to do that week.",
+    "For days his car had been making a noise that worried him.",
+    "He was phoning between two appointments and looking for a parking space at the same time.",
+    "On the envelope he noted just two words and a number.",
+    "Later he could hardly read his own handwriting.",
+    "On Tuesday he also had two meetings and a doctor’s appointment.",
+    "Such days are precisely the situation in which mistakes arise.",
+    "You listen, seem to understand everything and for that very reason do not ask."
+   ],
+   "f": [
+    {
+     "2": 10,
+     "8": 11
+    },
+    {
+     "2": 12,
+     "10": 12
+    },
+    {
+     "1": 13,
+     "6": 14
+    },
+    {
+     "3": 5
+    },
+    {
+     "1": 15,
+     "8": 16
+    },
+    {
+     "2": 10
+    },
+    {
+     "2": 17,
+     "9": 18
+    },
+    {
+     "1": 19,
+     "2": 20,
+     "3": 21,
+     "7": 22,
+     "11": 7
+    }
+   ],
+   "w": [
+    [
+     3,
+     4,
+     40,
+     41,
+     42,
+     43,
+     40,
+     40,
+     40
+    ],
+    [
+     44,
+     15,
+     45,
+     46,
+     47,
+     48,
+     -50,
+     50,
+     51,
+     52,
+     52
+    ],
+    [
+     7,
+     53,
+     54,
+     55,
+     10,
+     56,
+     57,
+     58,
+     9,
+     59
+    ],
+    [
+     28,
+     60,
+     30,
+     25,
+     7,
+     61,
+     55,
+     62,
+     56,
+     63,
+     64
+    ],
+    [
+     65,
+     66,
+     7,
+     44,
+     67,
+     68,
+     69,
+     69,
+     70
+    ],
+    [
+     0,
+     71,
+     72,
+     7,
+     73,
+     55,
+     -75,
+     56,
+     9,
+     75
+    ],
+    [
+     76,
+     47,
+     77,
+     78,
+     12,
+     79,
+     41,
+     80,
+     81,
+     -83
+    ],
+    [
+     83,
+     84,
+     84,
+     85,
+     -87,
+     87,
+     56,
+     31,
+     88,
+     88,
+     32,
+     31
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Mittwochmorgen stand er um acht vor einer geschlossenen {{Tür}}.",
+    "Die Werkstatt öffnete an diesem Tag erst um {{halb}} zehn.",
+    "Er wartete zwanzig Minuten und wurde langsam {{wütend}}.",
+    "Dann rief er noch einmal an und beschwerte sich ziemlich {{laut}}.",
+    "Die Frau am anderen Ende verstand zuerst gar nicht, worum es {{ging}}."
+   ],
+   "enS": [
+    "On Wednesday morning he stood at eight in front of a closed door.",
+    "That day the garage only opened at half past nine.",
+    "He waited twenty minutes and slowly became angry.",
+    "Then he called again and complained rather loudly.",
+    "At first the woman at the other end did not understand at all what it was about."
+   ],
+   "f": [
+    {
+     "2": 23,
+     "8": 24
+    },
+    {
+     "2": 25
+    },
+    {
+     "1": 26,
+     "5": 27
+    },
+    {
+     "1": 0,
+     "5": 1,
+     "7": 28
+    },
+    {
+     "5": 29
+    }
+   ],
+   "w": [
+    [
+     0,
+     89,
+     90,
+     7,
+     23,
+     24,
+     91,
+     5,
+     92,
+     93
+    ],
+    [
+     12,
+     6,
+     94,
+     95,
+     42,
+     47,
+     96,
+     23,
+     97,
+     98
+    ],
+    [
+     7,
+     99,
+     100,
+     101,
+     56,
+     102,
+     103,
+     -105
+    ],
+    [
+     105,
+     106,
+     7,
+     107,
+     107,
+     106,
+     56,
+     -109,
+     108,
+     109,
+     110
+    ],
+    [
+     12,
+     16,
+     17,
+     111,
+     112,
+     85,
+     113,
+     114,
+     114,
+     115,
+     115,
+     115
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach einer Minute wurde der Fehler {{klar}}.",
+    "Sie hatte „acht“ gesagt und dabei den {{Abend}} gemeint, weil die Werkstatt mittwochs länger arbeitet.",
+    "Herr Bauer hatte automatisch an den {{Morgen}} gedacht.",
+    "Beide hatten etwas {{angenommen}}, ohne es zu prüfen.",
+    "Am Ende entschuldigten sich {{beide}}."
+   ],
+   "enS": [
+    "After a minute the mistake became clear.",
+    "She had said \"eight\" and meant the evening, because on Wednesdays the garage works longer.",
+    "Mr Bauer had automatically thought of the morning.",
+    "Both had assumed something without checking it.",
+    "In the end both apologised."
+   ],
+   "f": [
+    {
+     "3": 27
+    },
+    {
+     "1": 30,
+     "3": 31,
+     "8": 32,
+     "14": 33
+    },
+    {
+     "2": 34,
+     "7": 35
+    },
+    {
+     "1": 36,
+     "3": 37,
+     "7": 38
+    },
+    {
+     "2": 39
+    }
+   ],
+   "w": [
+    [
+     116,
+     5,
+     101,
+     117,
+     118,
+     81,
+     117
+    ],
+    [
+     119,
+     120,
+     24,
+     19,
+     56,
+     121,
+     26,
+     122,
+     38,
+     123,
+     12,
+     6,
+     124,
+     125,
+     126
+    ],
+    [
+     3,
+     4,
+     127,
+     128,
+     129,
+     26,
+     130,
+     129
+    ],
+    [
+     131,
+     132,
+     133,
+     -135,
+     135,
+     136,
+     135,
+     137
+    ],
+    [
+     0,
+     112,
+     138,
+     138,
+     131
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Telefon fehlen viele {{Informationen}}, die ein Gespräch normalerweise leichter machen.",
+    "Man sieht kein Gesicht, keine Hände und keine {{Reaktion}}.",
+    "Deshalb entstehen dort mehr Missverständnisse als bei einem persönlichen {{Treffen}}.",
+    "Fachleute empfehlen, wichtige Angaben immer kurz zu {{wiederholen}}.",
+    "Das gilt für Uhrzeiten, Zahlen und {{Namen}}."
+   ],
+   "enS": [
+    "On the phone a lot of information is missing that normally makes a conversation easier.",
+    "You see no face, no hands and no reaction.",
+    "That is why more misunderstandings arise there than in a personal meeting.",
+    "Experts recommend always briefly repeating important details.",
+    "This applies to times, numbers and names."
+   ],
+   "f": [
+    {
+     "2": 40,
+     "10": 41
+    },
+    {
+     "1": 42
+    },
+    {
+     "1": 18
+    },
+    {
+     "1": 43,
+     "7": 44
+    },
+    {
+     "1": 45
+    }
+   ],
+   "w": [
+    [
+     0,
+     18,
+     139,
+     140,
+     141,
+     142,
+     48,
+     143,
+     144,
+     145,
+     146
+    ],
+    [
+     83,
+     147,
+     148,
+     149,
+     150,
+     151,
+     56,
+     150,
+     152
+    ],
+    [
+     153,
+     82,
+     154,
+     155,
+     -157,
+     157,
+     158,
+     29,
+     159,
+     160
+    ],
+    [
+     -162,
+     162,
+     163,
+     -165,
+     165,
+     166,
+     167,
+     168
+    ],
+    [
+     169,
+     170,
+     170,
+     171,
+     64,
+     56,
+     172
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Seitdem wiederholt Herr Bauer jeden Termin am Telefon {{laut}}.",
+    "Er sagt zum Beispiel: „Also Mittwoch, der vierte, um acht Uhr {{abends}}.“",
+    "Das dauert fünf Sekunden und spart oft eine ganze {{Stunde}}.",
+    "Auch die Werkstatt schickt heute eine kurze {{Bestätigung}} per SMS.",
+    "Kleine Regeln verhindern die meisten {{Missverständnisse}}."
+   ],
+   "enS": [
+    "Since then Mr Bauer repeats every appointment aloud on the phone.",
+    "He says, for example: \"So Wednesday the fourth, at eight in the evening.\"",
+    "That takes five seconds and often saves a whole hour.",
+    "The garage, too, now sends a short confirmation by text message.",
+    "Small rules prevent most misunderstandings."
+   ],
+   "f": [
+    {
+     "1": 46
+    },
+    {
+     "1": 47
+    },
+    {
+     "1": 48,
+     "5": 49
+    },
+    {
+     "3": 50
+    },
+    {
+     "2": 51
+    }
+   ],
+   "w": [
+    [
+     173,
+     168,
+     3,
+     4,
+     174,
+     10,
+     17,
+     18,
+     110
+    ],
+    [
+     7,
+     19,
+     175,
+     175,
+     176,
+     22,
+     177,
+     178,
+     23,
+     24,
+     34,
+     37
+    ],
+    [
+     169,
+     179,
+     180,
+     181,
+     56,
+     182,
+     183,
+     63,
+     184,
+     185
+    ],
+    [
+     186,
+     12,
+     6,
+     187,
+     188,
+     63,
+     189,
+     -191,
+     191,
+     192
+    ],
+    [
+     193,
+     194,
+     -196,
+     196,
+     197,
+     156
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Rechnung",
+  "Freitag",
+  "ruhig",
+  "Werkstatt",
+  "Nachricht",
+  "früh"
+ ],
+ "glossary": [
+  [
+   "die Werkstatt, ¨-en",
+   "garage, workshop"
+  ],
+  [
+   "der Termin, -e",
+   "appointment"
+  ],
+  [
+   "das Missverständnis, -se",
+   "misunderstanding"
+  ],
+  [
+   "annehmen",
+   "to assume"
+  ],
+  [
+   "sich beschweren",
+   "to complain"
+  ],
+  [
+   "sich entschuldigen",
+   "to apologise"
+  ],
+  [
+   "die Bestätigung, -en",
+   "confirmation"
+  ],
+  [
+   "verhindern",
+   "to prevent"
+  ],
+  [
+   "nachfragen",
+   "to ask (for clarification)"
+  ],
+  [
+   "wütend",
+   "furious"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum kam Herr Bauer zur falschen Zeit?",
+   "o": [
+    "Er hatte nicht nachgefragt, ob acht Uhr morgens oder abends gemeint war.",
+    "Er hatte den Zettel mit dem Termin zu Hause vergessen und nur geraten.",
+    "Die Werkstatt hatte seinen Termin vergessen und deshalb nicht geöffnet.",
+    "Er hatte die Tage verwechselt und kam am Dienstag statt am Mittwoch."
+   ],
+   "a": 0,
+   "e": "Er notierte den Termin schnell und fragte nicht nach."
+  },
+  {
+   "q": "Warum meinte die Mitarbeiterin den Abend?",
+   "o": [
+    "Morgens ist die Werkstatt nie geöffnet.",
+    "Sie hatte sich am Telefon versprochen.",
+    "Mittwochs arbeitet die Werkstatt länger.",
+    "Herr Bauer wollte einen späten Termin."
+   ],
+   "a": 2,
+   "e": "Deshalb war abends um acht noch ein Termin möglich."
+  },
+  {
+   "q": "Wie reagierte Herr Bauer zuerst?",
+   "o": [
+    "Er lachte und ging nach Hause.",
+    "Er beschwerte sich laut am Telefon.",
+    "Er schrieb eine kurze E-Mail.",
+    "Er entschuldigte sich sofort höflich."
+   ],
+   "a": 1,
+   "e": "Er wurde wütend und beschwerte sich ziemlich laut."
+  },
+  {
+   "q": "Wer hatte den Fehler gemacht?",
+   "o": [
+    "Nur Herr Bauer, denn er hat den Tag falsch notiert.",
+    "Nur die Mitarbeiterin, denn sie hat sich versprochen.",
+    "Niemand, denn es gab ein technisches Problem.",
+    "Beide haben etwas angenommen, ohne zu prüfen."
+   ],
+   "a": 3,
+   "e": "Beide gingen von einer Annahme aus – deshalb entschuldigten sich beide."
+  },
+  {
+   "q": "Welche Regel hat Herr Bauer daraus gelernt?",
+   "o": [
+    "Immer zu früh kommen.",
+    "Nur noch E-Mails schreiben.",
+    "Nie mehr telefonieren.",
+    "Termine laut wiederholen."
+   ],
+   "a": 3,
+   "e": "Er wiederholt Tag, Datum und Uhrzeit – das dauert fünf Sekunden."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, wie das Missverständnis entstanden ist.",
+   "model": "Die Mitarbeiterin hat „acht Uhr“ gesagt und den Abend gemeint. Herr Bauer hat automatisch an den Morgen gedacht und nicht nachgefragt.",
+   "kw": [
+    "gemeint",
+    "Abend",
+    "gedacht",
+    "Morgen",
+    "nachgefragt"
+   ]
+  },
+  {
+   "q": "Wie vermeiden Sie Missverständnisse bei Terminen? 1–2 Sätze.",
+   "model": "Ich wiederhole am Telefon immer Datum und Uhrzeit und schreibe den Termin sofort in den Kalender. Bei wichtigen Terminen bitte ich zusätzlich um eine kurze Bestätigung per Mail.",
+   "kw": [
+    "wiederhole",
+    "Uhrzeit",
+    "Kalender",
+    "Bestätigung",
+    "Mail"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Trennbares Verb: nachfragen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „fragte … nach“.",
+     "en": [
+      "Separable verb: nachfragen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “fragte … nach”."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „ob“",
+     "d": "Nach „ob“ wandert das konjugierte Verb ans Ende: „war“.",
+     "en": [
+      "Subordinate clause with “ob”",
+      "After “ob” the conjugated verb moves to the end: “war”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er fragte",
+    "nicht nach,",
+    "ob acht Uhr",
+    "morgens oder abends",
+    "gemeint war."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Später“ und nicht das Subjekt. Das Verb „konnte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Später” stands first, not the subject. The verb “konnte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „konnte“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „konnte“ und „lesen“.",
+     "en": [
+      "Sentence frame with “konnte”",
+      "The modal verb is in second position, the infinitive right at the end: “konnte” and “lesen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Später",
+    "konnte er",
+    "seine eigene Schrift",
+    "kaum noch",
+    "lesen."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Am Mittwochmorgen“ und nicht das Subjekt. Das Verb „stand“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Am Mittwochmorgen” stands first, not the subject. The verb “stand” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Am Mittwochmorgen",
+    "stand er",
+    "um acht",
+    "vor einer geschlossenen Tür."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „gesagt … gemeint“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “gesagt … gemeint”: this had already happened before the other events."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „weil“",
+     "d": "Nach „weil“ wandert das konjugierte Verb ans Ende: „arbeitet“.",
+     "en": [
+      "Subordinate clause with “weil”",
+      "After “weil” the conjugated verb moves to the end: “arbeitet”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie hatte",
+    "„acht“ gesagt",
+    "und dabei",
+    "den Abend gemeint,",
+    "weil die Werkstatt",
+    "mittwochs",
+    "länger arbeitet."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Am Telefon“ und nicht das Subjekt. Das Verb „fehlen“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Am Telefon” stands first, not the subject. The verb “fehlen” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „viele Informationen“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “viele Informationen”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Am Telefon",
+    "fehlen",
+    "viele Informationen,",
+    "die ein Gespräch",
+    "normalerweise",
+    "leichter machen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Gezählt werden Satzteile, nicht Wörter. Alles vor „sagt“ ist ein einziger Satzteil.",
+     "en": [
+      "Verb in position two",
+      "Count the parts of the sentence, not the words. Everything before “sagt” is one single part."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er sagt",
+    "zum Beispiel:",
+    "„Also Mittwoch,",
+    "der vierte,",
+    "um acht Uhr",
+    "abends.“"
+   ]
+  }
+ ],
+ "core": [
+  [
+   "gelten",
+   "to be valid, apply · gelten für: to hold true for",
+   "gilt"
+  ],
+  [
+   "ziemlich",
+   "fairly, quite · before an adjective: rather",
+   "ziemlich"
+  ],
+  [
+   "per",
+   "by, via (per Post, per Mail)",
+   "per"
+  ],
+  [
+   "das Geräusch, -e",
+   "noise, sound",
+   "Geräusch"
+  ],
+  [
+   "normalerweise",
+   "normally, usually",
+   "normalerweise"
+  ],
+  [
+   "die Schrift, -en",
+   "script, writing · here: handwriting",
+   "Schrift"
+  ],
+  [
+   "scheinbar",
+   "seemingly, apparently — implies it is not so in fact",
+   "scheinbar"
+  ]
+ ],
+ "words": [
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "anrufen bei",
+   "to call, to phone · rief … an"
+  ],
+  [
+   "der Herr, -en",
+   "Mr; gentleman"
+  ],
+  [
+   "Bauer",
+   "a surname (the word means: farmer)"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Werkstatt, ¨-en",
+   "garage, workshop"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Termin, -e",
+   "appointment"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Reparatur, -en",
+   "repair"
+  ],
+  [
+   "sein",
+   "his · genitive"
+  ],
+  [
+   "das Auto, -s",
+   "car"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "kommen",
+   "to come · Kommen Sie!: come! (polite)"
+  ],
+  [
+   "Sie",
+   "you · formal"
+  ],
+  [
+   "der Mittwoch, -e",
+   "Wednesday"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "notieren",
+   "to note down"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Umschlag, ¨-e",
+   "envelope"
+  ],
+  [
+   "nachfragen",
+   "to check by asking · fragt … nach"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "die Uhr, -en",
+   "o'clock; clock"
+  ],
+  [
+   "morgens",
+   "in the morning"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "meinen",
+   "to mean"
+  ],
+  [
+   "sein",
+   "was (meant) · passive"
+  ],
+  [
+   "viel zu tun haben",
+   "to have a lot to do"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "seit",
+   "for · with dative"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Geräusch, -e",
+   "noise, sound"
+  ],
+  [
+   "das",
+   "which, that · relative pronoun"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "jemandem Sorgen machen",
+   "to worry somebody"
+  ],
+  [
+   "telefonieren",
+   "to be on the phone"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search"
+  ],
+  [
+   "gleichzeitig",
+   "at the same time"
+  ],
+  [
+   "der Parkplatz, ¨-e",
+   "car park; parking space"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "die Schrift, -en",
+   "handwriting, writing"
+  ],
+  [
+   "kaum noch",
+   "hardly any more"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "der Dienstag, -e",
+   "Tuesday"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "die Besprechung, -en",
+   "meeting"
+  ],
+  [
+   "der Arzttermin, -e",
+   "doctor's appointment"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "die Situation, -en",
+   "situation"
+  ],
+  [
+   "die",
+   "which · relative pronoun, dative"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "zuhören",
+   "to listen · hört … zu"
+  ],
+  [
+   "verstehen",
+   "to understand"
+  ],
+  [
+   "scheinbar",
+   "apparently, seemingly"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "gerade deshalb",
+   "for that very reason"
+  ],
+  [
+   "der Mittwochmorgen, -",
+   "Wednesday morning"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "geschlossen",
+   "closed · participle of schließen"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "an",
+   "on"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "halb",
+   "half · halb drei: half past two"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "warten",
+   "to wait"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "werden",
+   "to become, to get"
+  ],
+  [
+   "langsam",
+   "slowly"
+  ],
+  [
+   "wütend",
+   "furious, angry"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "anrufen",
+   "to call, to phone · rief … an"
+  ],
+  [
+   "noch einmal",
+   "once more, again"
+  ],
+  [
+   "sich beschweren",
+   "to complain"
+  ],
+  [
+   "ziemlich",
+   "quite, rather"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "gar nicht",
+   "not at all"
+  ],
+  [
+   "es geht um",
+   "it is about · worum es ging: what it was about"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "klar werden",
+   "to become clear"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "haben",
+   "had (said, meant) · helper verb"
+  ],
+  [
+   "dabei",
+   "in doing so, with it"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "mittwochs",
+   "on Wednesdays"
+  ],
+  [
+   "lang",
+   "long · länger: longer"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "haben",
+   "had (thought) · helper verb"
+  ],
+  [
+   "automatisch",
+   "automatically"
+  ],
+  [
+   "denken an",
+   "to think of"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "beide",
+   "both"
+  ],
+  [
+   "haben",
+   "had (assumed) · helper verb"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "annehmen",
+   "to assume"
+  ],
+  [
+   "ohne … zu",
+   "without (doing)"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "sich entschuldigen",
+   "to apologise"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "die Information, -en",
+   "information"
+  ],
+  [
+   "die",
+   "which, that · relative pronoun"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "normalerweise",
+   "normally"
+  ],
+  [
+   "leicht",
+   "easy · leichter: easier"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Gesicht, -er",
+   "face"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "die Reaktion, -en",
+   "reaction"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "das Missverständnis, -se",
+   "misunderstanding"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "persönlich",
+   "in person, personal"
+  ],
+  [
+   "das Treffen, -",
+   "meeting"
+  ],
+  [
+   "die Fachleute",
+   "experts · plural of der Fachmann"
+  ],
+  [
+   "empfehlen",
+   "to recommend"
+  ],
+  [
+   "wichtig",
+   "important"
+  ],
+  [
+   "die Angabe, -n",
+   "detail, piece of information"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "wiederholen",
+   "to repeat"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "gelten für",
+   "to apply to"
+  ],
+  [
+   "die Uhrzeit, -en",
+   "time (of day)"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "seitdem",
+   "since then"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "zum Beispiel",
+   "for example"
+  ],
+  [
+   "also",
+   "so, well then"
+  ],
+  [
+   "der",
+   "the fourth (day of the month)"
+  ],
+  [
+   "vierte",
+   "fourth"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "die Sekunde, -n",
+   "second"
+  ],
+  [
+   "sparen",
+   "to save"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "schicken",
+   "to send"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "kurz",
+   "short"
+  ],
+  [
+   "die Bestätigung, -en",
+   "confirmation"
+  ],
+  [
+   "per",
+   "by (means of)"
+  ],
+  [
+   "die SMS, -",
+   "text message"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "verhindern",
+   "to prevent"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die meisten",
+   "most"
+  ]
+ ],
+ "forms": [
+  [
+   "anrufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Imperativ",
+   "polite command, to Sie",
+   0
+  ],
+  [
+   "notieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachfragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachfragen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "meinen",
+   "Partizip II",
+   "past participle",
+   [
+    "gemeint war",
+    "Zustandspassiv",
+    "passive, a state",
+    "was meant"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "gemeint war",
+    "Zustandspassiv",
+    "passive, a state",
+    "was meant"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "tun",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "telefonieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "suchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "lesen konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could read"
+   ]
+  ],
+  [
+   "lesen",
+   "Infinitiv",
+   "base form",
+   [
+    "lesen konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could read"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "zuhören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zuhören",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "nachfragen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schließen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "öffnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "warten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beschweren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "gesagt gemeint hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said and meant"
+   ]
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "gesagt gemeint hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said and meant"
+   ]
+  ],
+  [
+   "meinen",
+   "Partizip II",
+   "past participle",
+   [
+    "gesagt gemeint hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said and meant"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "gedacht hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had thought"
+   ]
+  ],
+  [
+   "denken",
+   "Partizip II",
+   "past participle",
+   [
+    "gedacht hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had thought"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "angenommen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had assumed"
+   ]
+  ],
+  [
+   "annehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "angenommen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had assumed"
+   ]
+  ],
+  [
+   "prüfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "entschuldigen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "empfehlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wiederholen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wiederholen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dauern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sparen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schicken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verhindern",
+   "Präsens",
+   "present, plural",
+   0
+  ]
+ ]
+}

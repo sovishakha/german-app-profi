@@ -1,0 +1,2131 @@
+{
+ "id": "w07",
+ "title": "Dienstags im Büro",
+ "level": "B2",
+ "theme": "Arbeit & Homeoffice",
+ "blurb": "Fünf Leute, fünf Städte und ein Tag, an dem alle da sein sollen.",
+ "paragraphs": [
+  {
+   "de": [
+    "Seit einem Jahr arbeitete das fünfköpfige Team von Anouk fast nur noch von zu {{Hause}}.",
+    "Die Zahlen stimmten, die Kunden waren zufrieden, und niemand {{klagte}}.",
+    "Trotzdem hatte Anouk das Gefühl, dass etwas {{verloren}} ging.",
+    "Von der Geburt eines Kindes hatte sie zuletzt aus einer {{Abwesenheitsnotiz}} erfahren."
+   ],
+   "enS": [
+    "For a year Anouk’s team of five had been working almost entirely from home.",
+    "The figures were right, the customers were satisfied, and nobody complained.",
+    "Nevertheless Anouk had the feeling that something was getting lost.",
+    "She had recently learned of the birth of a child from an out-of-office reply."
+   ],
+   "f": [
+    {
+     "3": 0
+    },
+    {
+     "2": 1,
+     "5": 2,
+     "9": 3
+    },
+    {
+     "1": 4,
+     "8": 5
+    },
+    {
+     "5": 6,
+     "11": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     -6,
+     6,
+     7,
+     8,
+     9,
+     10,
+     10,
+     7,
+     11,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     12,
+     15,
+     16,
+     17,
+     18,
+     19,
+     -21
+    ],
+    [
+     21,
+     22,
+     8,
+     4,
+     23,
+     24,
+     25,
+     26,
+     26
+    ],
+    [
+     27,
+     28,
+     29,
+     30,
+     31,
+     22,
+     32,
+     33,
+     34,
+     35,
+     -37,
+     27
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Januar führte sie deshalb den festen {{Dienstag}} ein.",
+    "Jeden Dienstag sollten alle gemeinsam im Büro {{arbeiten}}.",
+    "Am ersten Dienstag saßen fünf Menschen mit Kopfhörern nebeneinander und {{schwiegen}}.",
+    "Jeder hatte Videotermine mit Leuten, die woanders {{saßen}}.",
+    "Gregor war dafür vier Stunden mit dem Zug {{unterwegs}} gewesen.",
+    "„Das hätte ich auch in meiner Küche {{haben}} können“, schrieb er in den Chat."
+   ],
+   "enS": [
+    "In January she therefore introduced the fixed Tuesday.",
+    "Every Tuesday everybody was to work together in the office.",
+    "On the first Tuesday five people sat next to each other with headphones and said nothing.",
+    "Everybody had video meetings with people who were somewhere else.",
+    "Gregor had spent four hours on the train for that.",
+    "“I could have had that in my kitchen too,” he wrote in the chat."
+   ],
+   "f": [
+    {
+     "2": 8,
+     "8": 9
+    },
+    {
+     "2": 10,
+     "7": 11
+    },
+    {
+     "3": 12,
+     "10": 13
+    },
+    {
+     "1": 4,
+     "7": 12
+    },
+    {
+     "1": 14,
+     "9": 15
+    },
+    {
+     "1": 16,
+     "7": 17,
+     "8": 18,
+     "9": 19
+    }
+   ],
+   "w": [
+    [
+     37,
+     38,
+     -40,
+     32,
+     40,
+     41,
+     42,
+     43,
+     39
+    ],
+    [
+     44,
+     43,
+     45,
+     46,
+     47,
+     37,
+     48,
+     3
+    ],
+    [
+     49,
+     50,
+     43,
+     51,
+     52,
+     53,
+     54,
+     -56,
+     56,
+     18,
+     -58
+    ],
+    [
+     58,
+     22,
+     -60,
+     54,
+     60,
+     61,
+     62,
+     51
+    ],
+    [
+     63,
+     64,
+     65,
+     66,
+     67,
+     54,
+     68,
+     69,
+     70,
+     71
+    ],
+    [
+     4,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     75,
+     41,
+     82
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Anouk wollte die Regel schon wieder {{abschaffen}}.",
+    "Vorher bat sie aber jeden um eine ehrliche {{Rückmeldung}}.",
+    "Zwei fanden den Tag überflüssig, zwei fanden ihn {{schön}}.",
+    "Nur Pauline, die Jüngste, hatte eine ganze Seite {{geschrieben}}.",
+    "Sie habe in einem Jahr niemanden kennengelernt, den sie einfach etwas fragen {{könne}}."
+   ],
+   "enS": [
+    "Anouk was already about to abolish the rule.",
+    "But first she asked everybody for honest feedback.",
+    "Two found the day unnecessary, two found it nice.",
+    "Only Pauline, the youngest, had written a whole page.",
+    "In a year, she wrote, she hadn’t got to know anybody she could simply ask something."
+   ],
+   "f": [
+    {
+     "1": 20,
+     "6": 21
+    },
+    {
+     "1": 22
+    },
+    {
+     "1": 23,
+     "6": 23
+    },
+    {
+     "4": 24,
+     "8": 25
+    },
+    {
+     "1": 26,
+     "6": 27,
+     "11": 28,
+     "12": 29
+    }
+   ],
+   "w": [
+    [
+     8,
+     83,
+     84,
+     85,
+     86,
+     87,
+     -89
+    ],
+    [
+     89,
+     90,
+     32,
+     91,
+     44,
+     90,
+     92,
+     93,
+     -95
+    ],
+    [
+     95,
+     96,
+     41,
+     97,
+     -99,
+     95,
+     96,
+     99,
+     100
+    ],
+    [
+     101,
+     102,
+     84,
+     103,
+     22,
+     92,
+     104,
+     105,
+     80
+    ],
+    [
+     32,
+     78,
+     75,
+     1,
+     2,
+     106,
+     107,
+     108,
+     32,
+     109,
+     25,
+     110,
+     111
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Daraufhin drehte Anouk die Sache {{um}}.",
+    "Dienstags sind seitdem alle Videotermine {{verboten}}.",
+    "Vormittags arbeitet man zu zweit an etwas, das allein zu lange {{dauert}}.",
+    "Mittags kocht einer für alle, und zwar abwechselnd und ohne {{Ausrede}}.",
+    "Wer weiter als zwei Stunden fahren muss, kommt nur jeden zweiten {{Dienstag}}."
+   ],
+   "enS": [
+    "Thereupon Anouk turned the matter round.",
+    "Since then all video meetings have been forbidden on Tuesdays.",
+    "In the mornings people work in pairs on something that takes too long alone.",
+    "At midday one person cooks for everybody, taking turns and with no excuses.",
+    "Anyone who has to travel more than two hours only comes every other Tuesday."
+   ],
+   "f": [
+    {
+     "1": 30,
+     "5": 31
+    },
+    {
+     "1": 32,
+     "5": 33
+    },
+    {
+     "1": 34,
+     "11": 35
+    },
+    {
+     "1": 36
+    },
+    {
+     "5": 37,
+     "6": 38,
+     "7": 39
+    }
+   ],
+   "w": [
+    [
+     -113,
+     113,
+     8,
+     84,
+     114,
+     113
+    ],
+    [
+     115,
+     116,
+     117,
+     118,
+     59,
+     119
+    ],
+    [
+     120,
+     121,
+     122,
+     123,
+     123,
+     121,
+     25,
+     124,
+     125,
+     126,
+     127,
+     128
+    ],
+    [
+     129,
+     130,
+     131,
+     132,
+     46,
+     18,
+     -134,
+     -135,
+     18,
+     135,
+     -137
+    ],
+    [
+     137,
+     138,
+     139,
+     95,
+     67,
+     140,
+     141,
+     142,
+     101,
+     44,
+     143,
+     43
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im März verbrannte Gregor den Reis und erzählte dabei von seinem {{Vater}}.",
+    "Im April löste Pauline in zehn Minuten ein Problem, das alle seit Wochen {{störte}}.",
+    "Sie hatte nur gefragt, warum man das eigentlich so {{mache}}.",
+    "Niemand wusste darauf eine {{Antwort}}."
+   ],
+   "enS": [
+    "In March Gregor burnt the rice and talked about his father while he did so.",
+    "In April Pauline solved a problem in ten minutes that had been bothering everybody for weeks.",
+    "She had only asked why it was actually done that way.",
+    "Nobody had an answer to that."
+   ],
+   "f": [
+    {
+     "2": 40,
+     "7": 41
+    },
+    {
+     "2": 42,
+     "13": 43
+    },
+    {
+     "1": 44,
+     "3": 45,
+     "9": 46
+    },
+    {
+     "1": 47
+    }
+   ],
+   "w": [
+    [
+     37,
+     144,
+     145,
+     63,
+     41,
+     146,
+     18,
+     147,
+     148,
+     7,
+     149,
+     150
+    ],
+    [
+     37,
+     151,
+     152,
+     102,
+     75,
+     153,
+     154,
+     155,
+     156,
+     124,
+     157,
+     0,
+     158,
+     159
+    ],
+    [
+     32,
+     22,
+     101,
+     110,
+     160,
+     122,
+     4,
+     161,
+     162,
+     163
+    ],
+    [
+     19,
+     164,
+     165,
+     166,
+     166
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Produktiver ist das Team dadurch nicht {{geworden}}, jedenfalls nicht messbar.",
+    "In der Statistik ist der Dienstag sogar der {{schwächste}} Tag.",
+    "Anouk zeigt diese Zahl ihrem Chef ohne schlechtes {{Gewissen}}.",
+    "An den anderen vier Tagen, sagt sie, rufe man sich nämlich endlich wieder {{an}}."
+   ],
+   "enS": [
+    "The team has not become more productive through this, at least not measurably.",
+    "In the statistics Tuesday is even the weakest day.",
+    "Anouk shows this figure to her boss with a clear conscience.",
+    "On the other four days, she says, people have finally started calling each other again."
+   ],
+   "f": [
+    {
+     "1": 48,
+     "6": 49
+    },
+    {
+     "3": 50
+    },
+    {
+     "1": 51
+    },
+    {
+     "5": 52,
+     "7": 53,
+     "13": 54
+    }
+   ],
+   "w": [
+    [
+     -168,
+     168,
+     4,
+     6,
+     169,
+     170,
+     171,
+     172,
+     170,
+     173
+    ],
+    [
+     75,
+     28,
+     174,
+     168,
+     175,
+     43,
+     176,
+     175,
+     177,
+     97
+    ],
+    [
+     8,
+     178,
+     179,
+     13,
+     180,
+     181,
+     135,
+     182,
+     -184
+    ],
+    [
+     184,
+     185,
+     186,
+     66,
+     97,
+     187,
+     32,
+     188,
+     122,
+     188,
+     189,
+     190,
+     87,
+     188
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Kantine",
+  "pendeln",
+  "Kamera",
+  "Bildschirm",
+  "Vorgesetzte",
+  "Schreibtisch"
+ ],
+ "glossary": [
+  [
+   "fünfköpfig",
+   "consisting of five people"
+  ],
+  [
+   "die Abwesenheitsnotiz, -en",
+   "out-of-office reply"
+  ],
+  [
+   "einführen",
+   "to introduce"
+  ],
+  [
+   "der Kopfhörer, -",
+   "headphones"
+  ],
+  [
+   "abschaffen",
+   "to abolish"
+  ],
+  [
+   "die Rückmeldung, -en",
+   "feedback"
+  ],
+  [
+   "überflüssig",
+   "unnecessary, superfluous"
+  ],
+  [
+   "abwechselnd",
+   "taking turns"
+  ],
+  [
+   "die Ausrede, -n",
+   "excuse"
+  ],
+  [
+   "das Gewissen",
+   "conscience"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum führte Anouk den festen Dienstag ein?",
+   "o": [
+    "Die Zahlen waren im letzten Jahr schlechter geworden.",
+    "Mehrere Kunden hatten sich bei ihr beschwert.",
+    "Gregor wollte öfter im Büro arbeiten.",
+    "Sie hatte das Gefühl, dass etwas verloren ging."
+   ],
+   "a": 3,
+   "e": "Die Zahlen stimmten, aber man erfuhr kaum noch etwas voneinander."
+  },
+  {
+   "q": "Was war am ersten Dienstag das Problem?",
+   "o": [
+    "Außer Anouk kam an diesem Tag niemand ins Büro.",
+    "Alle saßen in Videoterminen mit anderen Leuten.",
+    "Es gab nicht genug Stühle und Tische für alle.",
+    "Alle redeten so laut, dass keiner arbeiten konnte."
+   ],
+   "a": 1,
+   "e": "Sie saßen mit Kopfhörern nebeneinander und schwiegen."
+  },
+  {
+   "q": "Was stand in Paulines Rückmeldung?",
+   "o": [
+    "Sie kenne niemanden, den sie einfach etwas fragen könne.",
+    "Sie finde den festen Tag im Büro völlig überflüssig.",
+    "Sie wolle wegen der langen Fahrt bald kündigen.",
+    "Sie arbeite zu Hause viel lieber als im Büro."
+   ],
+   "a": 0,
+   "e": "Sie hatte als Einzige eine ganze Seite geschrieben."
+  },
+  {
+   "q": "Welche Regel gilt jetzt dienstags?",
+   "o": [
+    "Alle tragen Kopfhörer.",
+    "Jeder arbeitet für sich allein.",
+    "Es gibt keine Videotermine.",
+    "Alle essen getrennt."
+   ],
+   "a": 2,
+   "e": "Dafür arbeitet man zu zweit, und einer kocht für alle."
+  },
+  {
+   "q": "Was hat der Dienstag bewirkt?",
+   "o": [
+    "Das Team arbeitet messbar schneller.",
+    "Gregor wohnt jetzt in der Nähe.",
+    "Die Kollegen rufen sich wieder an.",
+    "Das Büro ist jeden Tag voll."
+   ],
+   "a": 2,
+   "e": "In der Statistik ist der Dienstag sogar der schwächste Tag."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Vergleichen Sie in 1–2 Sätzen den ersten Dienstag mit den Dienstagen danach.",
+   "model": "Am ersten Dienstag saßen alle in Videoterminen und sprachen nicht miteinander. Seitdem sind diese Termine dienstags verboten, und man arbeitet zu zweit und isst gemeinsam.",
+   "kw": [
+    "Am ersten Dienstag",
+    "Seitdem",
+    "verboten",
+    "zu zweit",
+    "gemeinsam"
+   ]
+  },
+  {
+   "q": "Homeoffice oder Büro? Nennen Sie einen Vorteil, einen Nachteil und Ihre Meinung.",
+   "model": "Einerseits spare ich zu Hause viel Zeit, weil ich nicht fahren muss. Andererseits fehlen mir die kurzen Gespräche mit den Kollegen. Meiner Meinung nach sind zwei gemeinsame Tage pro Woche ideal.",
+   "kw": [
+    "Einerseits",
+    "Andererseits",
+    "Meiner Meinung nach",
+    "Vorteil",
+    "Nachteil"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "das Gefühl, dass …",
+     "d": "Der dass-Satz erklärt, welches Gefühl es war. Das Verb steht am Ende.",
+     "en": [
+      "das Gefühl, dass … (the feeling that)",
+      "The dass-clause explains which feeling it was. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Trotzdem",
+    "hatte Anouk",
+    "das Gefühl,",
+    "dass",
+    "etwas",
+    "verloren",
+    "ging."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 5,
+   "notes": [
+    {
+     "t": "hätte + Infinitiv + können",
+     "d": "So sagt man, was möglich war, aber nicht passiert ist. „können“ bleibt im Infinitiv.",
+     "en": [
+      "hätte + infinitive + können",
+      "This is how you say what was possible but did not happen. “können” stays in the infinitive."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Das",
+    "hätte ich",
+    "auch in meiner Küche",
+    "haben",
+    "können“,",
+    "schrieb er",
+    "in den Chat."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Relativsatz nach „niemand“",
+     "d": "jemanden fragen: Akkusativ, deshalb „den“.",
+     "en": [
+      "Relative clause after “niemand”",
+      "jemanden fragen takes the accusative, so it is “den”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie habe",
+    "in einem Jahr",
+    "niemanden kennengelernt,",
+    "den",
+    "sie einfach",
+    "etwas fragen",
+    "könne."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "etwas, das …",
+     "d": "Der Relativsatz beschreibt „etwas“ genauer. Hier geht es um etwas Bestimmtes, deshalb „das“.",
+     "en": [
+      "etwas, das … (something that)",
+      "The relative clause describes “etwas” more closely. Something specific is meant here, so it is “das”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Vormittags",
+    "arbeitet man",
+    "zu zweit",
+    "an etwas,",
+    "das",
+    "allein",
+    "zu lange",
+    "dauert."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Indirekte Frage mit „warum“",
+     "d": "Fragewort vorn, Verb am Ende. „mache“ ist Konjunktiv I.",
+     "en": [
+      "Indirect question with “warum”",
+      "Question word first, verb last. “mache” is Konjunktiv I."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie hatte",
+    "nur gefragt,",
+    "warum",
+    "man das",
+    "eigentlich so",
+    "mache."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "rufe … an",
+     "d": "„anrufen“ ist trennbar. „rufe“ ist Konjunktiv I, denn Anouk wird zitiert.",
+     "en": [
+      "rufe … an",
+      "“anrufen” is separable. “rufe” is Konjunktiv I, because Anouk is being quoted."
+     ]
+    }
+   ],
+   "chunks": [
+    "An den anderen vier Tagen,",
+    "sagt sie,",
+    "rufe man",
+    "sich",
+    "nämlich",
+    "endlich wieder",
+    "an."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "stimmen",
+   "to be right",
+   "stimmten"
+  ],
+  [
+   "klagen",
+   "to complain",
+   "klagte"
+  ],
+  [
+   "nebeneinander",
+   "next to each other",
+   "nebeneinander"
+  ],
+  [
+   "daraufhin",
+   "thereupon, as a result",
+   "Daraufhin"
+  ],
+  [
+   "umdrehen",
+   "to turn round",
+   "drehte"
+  ],
+  [
+   "dabei",
+   "while doing so",
+   "dabei"
+  ],
+  [
+   "messbar",
+   "measurable",
+   "messbar"
+  ],
+  [
+   "jedenfalls",
+   "at any rate",
+   "jedenfalls"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "E-Mail an das Team",
+  "head": "Betreff: Neue Regeln für den Dienstag",
+  "text": [
+   "Liebes {{Team;Teams;Teamer}},",
+   "vielen Dank {{für;um;auf}} eure ehrlichen Rückmeldungen.",
+   "Ab nächster Woche {{finden;nehmen;stellen}} dienstags keine Videotermine mehr statt.",
+   "Vormittags arbeiten wir zu zweit, mittags kocht {{abwechselnd;wechselbar;ausgewechselt}} einer für alle.",
+   "Wer eine lange {{Anreise;Ausreise;Einreise}} hat, kommt nur jeden zweiten Dienstag.",
+   "Bitte {{tragt;tragen;trägt}} eure Tage bis Freitag in den Kalender ein.",
+   "Über weitere Vorschläge {{freue;freust;freute}} ich mich jederzeit.",
+   "Viele Grüße",
+   "Anouk"
+  ]
+ },
+ "words": [
+  [
+   "seit",
+   "for (a period up to now)"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "fünfköpfig",
+   "of five people"
+  ],
+  [
+   "das Team, -s",
+   "team"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "Anouk",
+   "a first name"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "nur noch",
+   "only"
+  ],
+  [
+   "zu Hause",
+   "at home"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Zahl, -en",
+   "figure, number"
+  ],
+  [
+   "stimmen",
+   "to be right"
+  ],
+  [
+   "der Kunde, -n",
+   "customer"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "zufrieden",
+   "satisfied, content"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "klagen",
+   "to complain"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "das Gefühl, -e",
+   "feeling"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "verloren gehen",
+   "to get lost"
+  ],
+  [
+   "erfahren von",
+   "to learn of, to hear about"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Geburt, -en",
+   "birth"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "das Kind, -er",
+   "child · genitive"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "zuletzt",
+   "most recently, last"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Abwesenheitsnotiz, -en",
+   "out-of-office reply"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Januar",
+   "January"
+  ],
+  [
+   "einführen",
+   "to introduce"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "fest",
+   "fixed, regular"
+  ],
+  [
+   "der Dienstag, -e",
+   "Tuesday"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "sollen",
+   "should, were supposed to"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "gemeinsam",
+   "together"
+  ],
+  [
+   "das Büro, -s",
+   "office"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Kopfhörer, -",
+   "headphones"
+  ],
+  [
+   "nebeneinander",
+   "side by side"
+  ],
+  [
+   "schweigen",
+   "to say nothing, to be silent"
+  ],
+  [
+   "jeder",
+   "everyone, everybody"
+  ],
+  [
+   "der Videotermin, -e",
+   "video meeting"
+  ],
+  [
+   "die Leute (plural)",
+   "people"
+  ],
+  [
+   "die",
+   "who (plural)"
+  ],
+  [
+   "woanders",
+   "somewhere else"
+  ],
+  [
+   "Gregor",
+   "a first name"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "dafür",
+   "for that"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Zug, ¨-e",
+   "train"
+  ],
+  [
+   "unterwegs",
+   "on the way, travelling"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "die Küche, -n",
+   "kitchen"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "der Chat, -s",
+   "chat"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "abschaffen",
+   "to abolish, to do away with"
+  ],
+  [
+   "vorher",
+   "before that"
+  ],
+  [
+   "bitten um",
+   "to ask for"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "ehrlich",
+   "honest"
+  ],
+  [
+   "die Rückmeldung, -en",
+   "feedback"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "überflüssig",
+   "superfluous, unnecessary"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "schön",
+   "nice, beautiful"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "Pauline",
+   "a first name"
+  ],
+  [
+   "die Jüngste",
+   "the youngest (f.)"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "niemand",
+   "nobody · accusative"
+  ],
+  [
+   "kennenlernen",
+   "to get to know"
+  ],
+  [
+   "den",
+   "whom (masculine)"
+  ],
+  [
+   "einfach",
+   "simple, simply"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "können",
+   "can, could · reported speech"
+  ],
+  [
+   "daraufhin",
+   "thereupon, as a result"
+  ],
+  [
+   "umdrehen",
+   "to turn round"
+  ],
+  [
+   "die Sache, -n",
+   "thing, matter"
+  ],
+  [
+   "dienstags",
+   "on Tuesdays"
+  ],
+  [
+   "sein",
+   "are · present of sein"
+  ],
+  [
+   "seitdem",
+   "since then"
+  ],
+  [
+   "alle",
+   "all"
+  ],
+  [
+   "verbieten",
+   "to forbid"
+  ],
+  [
+   "vormittags",
+   "in the mornings"
+  ],
+  [
+   "arbeiten an",
+   "to work on"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "zu zweit",
+   "in pairs, the two of us"
+  ],
+  [
+   "das",
+   "which, that"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "lange",
+   "a long time"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "mittags",
+   "at midday"
+  ],
+  [
+   "kochen",
+   "to cook"
+  ],
+  [
+   "einer",
+   "one person"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "zwar … aber",
+   "admittedly … but"
+  ],
+  [
+   "abwechselnd",
+   "taking turns"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "die Ausrede, -n",
+   "excuse"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "weit",
+   "far (comparative: further)"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "fahren",
+   "to go (by vehicle), to drive, to ride"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "verbrennen",
+   "to burn"
+  ],
+  [
+   "der Reis",
+   "rice"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "dabei",
+   "while doing so"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Vater, ¨-",
+   "father"
+  ],
+  [
+   "der April",
+   "April"
+  ],
+  [
+   "lösen",
+   "to solve"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Problem, -e",
+   "problem"
+  ],
+  [
+   "alle",
+   "everybody"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "stören",
+   "to bother, to disturb"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "darauf",
+   "to that · da + auf"
+  ],
+  [
+   "eine Antwort auf",
+   "an answer to"
+  ],
+  [
+   "produktiv",
+   "productive (comparative: more productive)"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "dadurch",
+   "as a result, through that"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "werden",
+   "to become"
+  ],
+  [
+   "jedenfalls",
+   "at any rate"
+  ],
+  [
+   "messbar",
+   "measurable, measurably"
+  ],
+  [
+   "die Statistik, -en",
+   "statistics"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "schwach",
+   "weak (superlative: weakest)"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "diese",
+   "this"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "das Gewissen",
+   "conscience"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "sich anrufen",
+   "to call each other"
+  ],
+  [
+   "nämlich",
+   "you see, for"
+  ],
+  [
+   "endlich",
+   "finally, at last"
+  ]
+ ],
+ "forms": [
+  [
+   "arbeiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stimmen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "klagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte erfahren",
+    "Plusquamperfekt",
+    "past perfect",
+    "had learned"
+   ]
+  ],
+  [
+   "erfahren",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte erfahren",
+    "Plusquamperfekt",
+    "past perfect",
+    "had learned"
+   ]
+  ],
+  [
+   "einführen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einführen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sollen",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "sollten arbeiten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "were to work"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Infinitiv",
+   "base form",
+   [
+    "sollten arbeiten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "were to work"
+   ]
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "schweigen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte haben können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have had"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte haben können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have had"
+   ]
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte haben können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have had"
+   ]
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte abschaffen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to abolish"
+   ]
+  ],
+  [
+   "abschaffen",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte abschaffen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to abolish"
+   ]
+  ],
+  [
+   "bitten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte geschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had written"
+   ]
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte geschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had written"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe kennengelernt",
+    "Perfekt",
+    "perfect, reported speech",
+    "had got to know"
+   ]
+  ],
+  [
+   "kennenlernen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe kennengelernt",
+    "Perfekt",
+    "perfect, reported speech",
+    "had got to know"
+   ]
+  ],
+  [
+   "fragen",
+   "Infinitiv",
+   "base form",
+   [
+    "fragen könne",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "could ask"
+   ]
+  ],
+  [
+   "können",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "fragen könne",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "could ask"
+   ]
+  ],
+  [
+   "umdrehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "umdrehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind verboten",
+    "Zustandspassiv",
+    "passive, a state",
+    "are forbidden"
+   ]
+  ],
+  [
+   "verbieten",
+   "Partizip II",
+   "past participle",
+   [
+    "sind verboten",
+    "Zustandspassiv",
+    "passive, a state",
+    "are forbidden"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dauern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kochen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fahren",
+   "Infinitiv",
+   "base form",
+   [
+    "fahren muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to travel"
+   ]
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "fahren muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to travel"
+   ]
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verbrennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lösen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gefragt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had asked"
+   ]
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gefragt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had asked"
+   ]
+  ],
+  [
+   "machen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "wissen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist geworden",
+    "Perfekt",
+    "perfect",
+    "has become"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle",
+   [
+    "ist geworden",
+    "Perfekt",
+    "perfect",
+    "has become"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zeigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anrufen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "anrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

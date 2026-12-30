@@ -1,0 +1,15 @@
+// The voice choice in the profile, in the Android app (bridge) and in a browser (speechSynthesis). Usage: voice.js [folder for screenshots]
+const {chromium}=require('/opt/node22/lib/node_modules/playwright');const {spawn}=require('child_process'),path=require('path');const out=process.argv[2];
+let bad=0;const ok=(n,c,x='')=>{if(!c)bad++;console.log(c?'ok  ':'FAIL',n,c?'':JSON.stringify(x))};
+(async()=>{const sv=spawn('python3',['-m','http.server','8178','-d',path.join(__dirname,'../../site')],{stdio:'ignore'});await new Promise(r=>setTimeout(r,700));const b=await chromium.launch({executablePath:'/usr/bin/google-chrome'}),U='http://localhost:8178/#profil';
+const page=async f=>{const p=await b.newPage({viewport:{width:360,height:740},colorScheme:'dark'});p.setDefaultTimeout(5000);p.on('pageerror',e=>ok('no script error',0,e.message));await p.addInitScript(f);await p.goto(U);await p.waitForSelector('.recs');return p},press=p=>p.locator('.vo [aria-pressed=true]').allTextContents();
+let p=await page(()=>{window.LOG=[];window.VO=[];window.ON='b';window.WortApp={say(t,r,i){LOG.push(t);return true},hush(){},bar(){},voices(){return JSON.stringify(VO.map(n=>({n,on:n===ON})))},voice(n){ON=n},moreVoices(){LOG.push('more')}}});
+ok('no numbers before the voices are known',!await p.locator('.vo').count());ok('more voices can be loaded',await p.locator('[data-a=mvoice]').count()===1);
+await p.evaluate(()=>{VO=['a','b','c','d','e','f','g','h'];wortVoices()});ok('eight voices, the one in use is marked',(await press(p)).join()==='2',await press(p));
+await p.locator('.vo').scrollIntoViewIfNeeded();if(out)await p.screenshot({path:out+'/voice1.png'});ok('fits the width',await p.evaluate(()=>document.querySelector('#main').scrollWidth<=innerWidth));
+await p.click('.vo button:nth-child(3)');ok('a tap chooses and speaks',await p.evaluate(()=>ON==='c'&&/Guten Tag/.test(LOG.at(-1)))&&(await press(p)).join()==='3');await p.click('[data-a=mvoice]');ok('opens the settings',await p.evaluate(()=>LOG.at(-1)==='more'));
+const web=l=>{const v=l.map(([name,lang])=>({name,lang,voiceURI:name}));window.SAID=[];Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>v,speak(u){SAID.push([u.text,u.V?.name])},cancel(){},addEventListener(){}}});window.SpeechSynthesisUtterance=class{constructor(t){this.text=t}set voice(x){this.V=x}}};
+p=await b.newPage({viewport:{width:360,height:740}});await p.addInitScript(web,[['Hedda','de-DE'],['Katja Natural','de-DE'],['Jonas','de-AT'],['Zira','en-US']]);await p.goto(U);await p.waitForSelector('.vo');
+ok('browser: only German ones, the natural voice is the default',await p.locator('.vo button').count()===2&&await p.locator('[aria-pressed=true][data-a=voice]').getAttribute('data-n')==='Katja Natural');
+await p.click('.vo button:nth-child(2)');ok('browser: speaks with the chosen voice',(await p.evaluate(()=>SAID.at(-1)[1]))==='Hedda');await p.reload();await p.waitForSelector('.vo');ok('browser: choice is remembered',(await press(p)).join()==='2');
+await b.close();sv.kill();console.log(bad?bad+' FAILED':'all ok')})().catch(e=>{console.log('FAIL',e.message.slice(0,500));process.exit(1)});

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "k01",
+  "title": "Der leere Schreibtisch",
+  "level": "B1",
+  "theme": "Krimi",
+  "blurb": "Samiras erster Tag, und an ihrem Platz hängt noch eine fremde Jacke.",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k02",
+  "title": "Der warme Kaffee",
+  "level": "B1",
+  "theme": "Krimi",
+  "blurb": "Im Keller arbeitet seit Jahren niemand mehr. Wer hat dann angerufen?",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k03",
+  "title": "Nie gehört",
+  "level": "B1",
+  "theme": "Krimi",
+  "blurb": "Eine Firma schickt jeden Monat eine Rechnung. Aber was macht sie eigentlich?",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k04",
+  "title": "Der alte Wilhelm",
+  "level": "B1+",
+  "theme": "Krimi",
+  "blurb": "Die Firma feiert Geburtstag, und um neun Uhr geht das Licht aus.",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k05",
+  "title": "Einer nach dem anderen",
+  "level": "B1+",
+  "theme": "Krimi",
+  "blurb": "Kommissarin Demir stellt kurze Fragen und bekommt eine sehr genaue Antwort.",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k06",
+  "title": "Unter vier Augen",
+  "level": "B2",
+  "theme": "Krimi",
+  "blurb": "Ines ist nicht am Strand. Sie sitzt im Café und hat etwas zu erzählen.",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k07",
+  "title": "Zu Protokoll",
+  "level": "B2",
+  "theme": "Krimi",
+  "blurb": "Die Firma soll verkauft werden, und Renate schreibt mit.",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k08",
+  "title": "Mit großem Interesse",
+  "level": "C1",
+  "theme": "Krimi",
+  "blurb": "Ein Arbeitszeugnis klingt freundlich, und genau das ist das Problem.",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k09",
+  "title": "Drei Gerüchte",
+  "level": "C1",
+  "theme": "Krimi",
+  "blurb": "Renate darf endlich tun, was sie am besten kann: tratschen.",
+  "color": "#f0503c",
+  "cover": 1
+ },
+ {
+  "id": "k10",
+  "title": "Mich hat niemand gefragt",
+  "level": "C1",
+  "theme": "Krimi",
+  "blurb": "Der Dieb ist gefasst. Nur der Plan ist immer noch weg.",
+  "color": "#f0503c",
+  "cover": 1
+ }
+]

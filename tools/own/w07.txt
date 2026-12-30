@@ -1,0 +1,61 @@
+# w07 | Dienstags im Büro | B2 | Arbeit & Homeoffice | Fünf Leute, fünf Städte und ein Tag, an dem alle da sein sollen.
+==
+Seit einem Jahr arbeitete das fünfköpfige Team von Anouk fast nur noch von zu {{Hause}}. = For a year Anouk’s team of five had been working almost entirely from home.
+Die Zahlen stimmten, die Kunden waren zufrieden, und niemand {{klagte}}. = The figures were right, the customers were satisfied, and nobody complained.
+Trotzdem hatte Anouk das Gefühl, dass etwas {{verloren}} ging. = Nevertheless Anouk had the feeling that something was getting lost.
+Von der Geburt eines Kindes hatte sie zuletzt aus einer {{Abwesenheitsnotiz}} erfahren. = She had recently learned of the birth of a child from an out-of-office reply.
+==
+Im Januar führte sie deshalb den festen {{Dienstag}} ein. = In January she therefore introduced the fixed Tuesday.
+Jeden Dienstag sollten alle gemeinsam im Büro {{arbeiten}}. = Every Tuesday everybody was to work together in the office.
+Am ersten Dienstag saßen fünf Menschen mit Kopfhörern nebeneinander und {{schwiegen}}. = On the first Tuesday five people sat next to each other with headphones and said nothing.
+Jeder hatte Videotermine mit Leuten, die woanders {{saßen}}. = Everybody had video meetings with people who were somewhere else.
+Gregor war dafür vier Stunden mit dem Zug {{unterwegs}} gewesen. = Gregor had spent four hours on the train for that.
+„Das hätte ich auch in meiner Küche {{haben}} können“, schrieb er in den Chat. = “I could have had that in my kitchen too,” he wrote in the chat.
+==
+Anouk wollte die Regel schon wieder {{abschaffen}}. = Anouk was already about to abolish the rule.
+Vorher bat sie aber jeden um eine ehrliche {{Rückmeldung}}. = But first she asked everybody for honest feedback.
+Zwei fanden den Tag überflüssig, zwei fanden ihn {{schön}}. = Two found the day unnecessary, two found it nice.
+Nur Pauline, die Jüngste, hatte eine ganze Seite {{geschrieben}}. = Only Pauline, the youngest, had written a whole page.
+Sie habe in einem Jahr niemanden kennengelernt, den sie einfach etwas fragen {{könne}}. = In a year, she wrote, she hadn’t got to know anybody she could simply ask something.
+==
+Daraufhin drehte Anouk die Sache {{um}}. = Thereupon Anouk turned the matter round.
+Dienstags sind seitdem alle Videotermine {{verboten}}. = Since then all video meetings have been forbidden on Tuesdays.
+Vormittags arbeitet man zu zweit an etwas, das allein zu lange {{dauert}}. = In the mornings people work in pairs on something that takes too long alone.
+Mittags kocht einer für alle, und zwar abwechselnd und ohne {{Ausrede}}. = At midday one person cooks for everybody, taking turns and with no excuses.
+Wer weiter als zwei Stunden fahren muss, kommt nur jeden zweiten {{Dienstag}}. = Anyone who has to travel more than two hours only comes every other Tuesday.
+==
+Im März verbrannte Gregor den Reis und erzählte dabei von seinem {{Vater}}. = In March Gregor burnt the rice and talked about his father while he did so.
+Im April löste Pauline in zehn Minuten ein Problem, das alle seit Wochen {{störte}}. = In April Pauline solved a problem in ten minutes that had been bothering everybody for weeks.
+Sie hatte nur gefragt, warum man das eigentlich so {{mache}}. = She had only asked why it was actually done that way.
+Niemand wusste darauf eine {{Antwort}}. = Nobody had an answer to that.
+==
+Produktiver ist das Team dadurch nicht {{geworden}}, jedenfalls nicht messbar. = The team has not become more productive through this, at least not measurably.
+In der Statistik ist der Dienstag sogar der {{schwächste}} Tag. = In the statistics Tuesday is even the weakest day.
+Anouk zeigt diese Zahl ihrem Chef ohne schlechtes {{Gewissen}}. = Anouk shows this figure to her boss with a clear conscience.
+An den anderen vier Tagen, sagt sie, rufe man sich nämlich endlich wieder {{an}}. = On the other four days, she says, people have finally started calling each other again.
+X Kantine, pendeln, Kamera, Bildschirm, Vorgesetzte, Schreibtisch
+G fünfköpfig=consisting of five people ; die Abwesenheitsnotiz, -en=out-of-office reply ; einführen=to introduce ; der Kopfhörer, -=headphones ; abschaffen=to abolish ; die Rückmeldung, -en=feedback ; überflüssig=unnecessary, superfluous ; abwechselnd=taking turns ; die Ausrede, -n=excuse ; das Gewissen=conscience
+Q Warum führte Anouk den festen Dienstag ein? | Die Zahlen waren schlecht. ; Sie hatte das Gefühl, dass etwas verloren ging. ; Die Kunden hatten sich beschwert. ; Ihr Chef verlangte es. | 2 | Die Zahlen stimmten, aber man erfuhr kaum noch etwas voneinander.
+Q Was war am ersten Dienstag das Problem? | Niemand kam. ; Es gab zu wenige Stühle. ; Alle saßen in Videoterminen mit anderen Leuten. ; Der Zug fiel aus. | 3 | Sie saßen mit Kopfhörern nebeneinander und schwiegen.
+Q Was stand in Paulines Rückmeldung? | Sie kenne niemanden, den sie einfach etwas fragen könne. ; Der Dienstag sei überflüssig. ; Sie wolle kündigen. ; Das Essen sei schlecht. | 1 | Sie hatte als Einzige eine ganze Seite geschrieben.
+Q Welche Regel gilt jetzt dienstags? | Alle müssen Kopfhörer tragen. ; Jeder arbeitet allein. ; Man darf nicht zusammen essen. ; Es gibt keine Videotermine. | 4 | Dafür arbeitet man zu zweit, und einer kocht für alle.
+Q Was hat der Dienstag bewirkt? | Das Team ist messbar produktiver. ; Die Kollegen rufen sich wieder an. ; Gregor hat gekündigt. ; Das Büro wurde größer. | 2 | In der Statistik ist der Dienstag sogar der schwächste Tag.
+W Vergleichen Sie in 1–2 Sätzen den ersten Dienstag mit den Dienstagen danach. | Am ersten Dienstag saßen alle in Videoterminen und sprachen nicht miteinander. Seitdem sind diese Termine dienstags verboten, und man arbeitet zu zweit und isst gemeinsam. | Am ersten Dienstag ; Seitdem ; verboten ; zu zweit ; gemeinsam
+W Homeoffice oder Büro? Nennen Sie einen Vorteil, einen Nachteil und Ihre Meinung. | Einerseits spare ich zu Hause viel Zeit, weil ich nicht fahren muss. Andererseits fehlen mir die kurzen Gespräche mit den Kollegen. Meiner Meinung nach sind zwei gemeinsame Tage pro Woche ideal. | Einerseits ; Andererseits ; Meiner Meinung nach ; Vorteil ; Nachteil
+B 0 2 Trotzdem / hatte Anouk / das Gefühl, / dass / etwas / verloren / ging. | neben | das Gefühl, dass … | Der dass-Satz erklärt, welches Gefühl es war. Das Verb steht am Ende.
+B 1 5 „Das / hätte ich / auch in meiner Küche / haben / können“, / schrieb er / in den Chat. | kii | hätte + Infinitiv + können | So sagt man, was möglich war, aber nicht passiert ist. „können“ bleibt im Infinitiv.
+B 2 4 Sie habe / in einem Jahr / niemanden kennengelernt, / den / sie einfach / etwas fragen / könne. | rel | Relativsatz nach „niemand“ | jemanden fragen: Akkusativ, deshalb „den“.
+B 3 2 Vormittags / arbeitet man / zu zweit / an etwas, / das / allein / zu lange / dauert. | rel | etwas, das … | Der Relativsatz beschreibt „etwas“ genauer. Hier geht es um etwas Bestimmtes, deshalb „das“.
+B 4 2 Sie hatte / nur gefragt, / warum / man das / eigentlich so / mache. | neben | Indirekte Frage mit „warum“ | Fragewort vorn, Verb am Ende. „mache“ ist Konjunktiv I.
+B 5 3 An den anderen vier Tagen, / sagt sie, / rufe man / sich / nämlich / endlich wieder / an. | ki | rufe … an | „anrufen“ ist trennbar. „rufe“ ist Konjunktiv I, denn Anouk wird zitiert.
+C stimmen=to be right=stimmten ; klagen=to complain=klagte ; nebeneinander=next to each other=nebeneinander ; daraufhin=thereupon, as a result=Daraufhin ; umdrehen=to turn round=drehte ; dabei=while doing so=dabei ; messbar=measurable=messbar ; jedenfalls=at any rate=jedenfalls
+T mail | E-Mail an das Team | Betreff: Neue Regeln für den Dienstag
+Liebes {{Team;Teams;Teamer}},
+vielen Dank {{für;um;auf}} eure ehrlichen Rückmeldungen.
+Ab nächster Woche {{finden;nehmen;stellen}} dienstags keine Videotermine mehr statt.
+Vormittags arbeiten wir zu zweit, mittags kocht {{abwechselnd;wechselbar;ausgewechselt}} einer für alle.
+Wer eine lange {{Anreise;Ausreise;Einreise}} hat, kommt nur jeden zweiten Dienstag.
+Bitte {{tragt;tragen;trägt}} eure Tage bis Freitag in den Kalender ein.
+Über weitere Vorschläge {{freue;freust;freute}} ich mich jederzeit.
+Viele Grüße
+Anouk

@@ -1,0 +1,2299 @@
+{
+ "id": "w14",
+ "title": "Der offene Bildschirm",
+ "level": "C1",
+ "theme": "Beruf & Datenschutz",
+ "blurb": "Nichts wurde gestohlen, niemand war böse, und trotzdem muss jemand die Meldung schreiben.",
+ "paragraphs": [
+  {
+   "de": [
+    "Passiert war es zwischen zwei {{Schlucken}} Tee.",
+    "Jana Milić arbeitete am Empfang einer orthopädischen {{Praxis}} mit sechs Ärztinnen und Ärzten.",
+    "Sie war nur kurz in der Küche gewesen, den Bildschirm hatte sie nicht {{gesperrt}}.",
+    "Als sie zurückkam, stand ein Mann vor der Theke und {{fotografierte}} etwas.",
+    "„Nur das {{Plakat}}“, sagte er freundlich, bevor sie fragen konnte."
+   ],
+   "enS": [
+    "It had happened between two sips of tea.",
+    "Jana Milić worked at the reception of an orthopaedic practice with six doctors.",
+    "She had only been in the kitchen briefly; she had not locked the screen.",
+    "When she came back, a man was standing in front of the counter photographing something.",
+    "“Only the poster,” he said kindly before she could ask."
+   ],
+   "f": [
+    {
+     "0": 0,
+     "1": 1
+    },
+    {
+     "2": 2
+    },
+    {
+     "1": 3,
+     "7": 4,
+     "10": 5,
+     "13": 6
+    },
+    {
+     "2": 7,
+     "3": 8,
+     "10": 9
+    },
+    {
+     "3": 10,
+     "8": 11,
+     "9": 12
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     -6,
+     6
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     20,
+     1,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     20,
+     30,
+     -32
+    ],
+    [
+     32,
+     20,
+     33,
+     34,
+     35,
+     36,
+     37,
+     24,
+     -39,
+     18,
+     39,
+     40
+    ],
+    [
+     21,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     20,
+     47,
+     48
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das Plakat hing {{links}}, das Handy hatte nach rechts gezeigt.",
+    "Auf dem Bildschirm stand die Tagesliste, dreißig Namen mit Geburtsdatum und {{Diagnose}}.",
+    "Jana hätte nun schweigen können, und vermutlich hätte es niemand {{erfahren}}.",
+    "Zumal sie überhaupt nicht sicher war, ob auf dem Foto etwas zu erkennen {{sei}}.",
+    "Eine halbe Stunde lang tippte sie weiter und las dabei keine einzige {{Zeile}}."
+   ],
+   "enS": [
+    "The poster hung on the left; the phone had been pointing to the right.",
+    "On the screen was the list for the day, thirty names with date of birth and diagnosis.",
+    "Jana could have kept quiet now, and presumably nobody would have found out.",
+    "Especially as she was not at all sure whether anything could be made out in the photo.",
+    "For half an hour she went on typing and did not read a single line of it."
+   ],
+   "f": [
+    {
+     "2": 13,
+     "6": 14,
+     "9": 15
+    },
+    {
+     "3": 8
+    },
+    {
+     "1": 16,
+     "3": 17,
+     "4": 18,
+     "7": 19,
+     "10": 20
+    },
+    {
+     "5": 21,
+     "12": 22,
+     "13": 23
+    },
+    {
+     "4": 24,
+     "6": 25,
+     "8": 26
+    }
+   ],
+   "w": [
+    [
+     41,
+     42,
+     49,
+     50,
+     41,
+     51,
+     29,
+     52,
+     52,
+     53
+    ],
+    [
+     54,
+     55,
+     28,
+     56,
+     57,
+     58,
+     59,
+     60,
+     15,
+     61,
+     18,
+     62
+    ],
+    [
+     7,
+     63,
+     64,
+     65,
+     66,
+     18,
+     67,
+     63,
+     2,
+     68,
+     69
+    ],
+    [
+     -71,
+     20,
+     71,
+     30,
+     72,
+     1,
+     73,
+     54,
+     55,
+     74,
+     40,
+     75,
+     75,
+     75
+    ],
+    [
+     76,
+     77,
+     78,
+     79,
+     80,
+     20,
+     80,
+     18,
+     81,
+     82,
+     83,
+     84,
+     85
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann klopfte sie bei Dr. Behrend, die für den {{Datenschutz}} zuständig war.",
+    "„Ich muss etwas {{melden}}“, sagte sie, „und zwar gegen mich selbst.“",
+    "Behrend schimpfte nicht, sondern sah auf die {{Uhr}}.",
+    "Von jetzt an, erklärte sie, blieben ihnen höchstens zweiundsiebzig {{Stunden}}.",
+    "In dieser Zeit müsse eine solche Panne der Aufsichtsbehörde gemeldet {{werden}}."
+   ],
+   "enS": [
+    "Then she knocked at the door of Dr Behrend, who was responsible for data protection.",
+    "“I have to report something,” she said, “and it is against myself.”",
+    "Behrend did not scold her but looked at the clock.",
+    "From now on, she explained, they had seventy-two hours at most.",
+    "Within this time a breach like this had to be reported to the supervisory authority."
+   ],
+   "f": [
+    {
+     "1": 27,
+     "11": 21
+    },
+    {
+     "1": 28,
+     "3": 29,
+     "4": 10
+    },
+    {
+     "1": 30,
+     "4": 31
+    },
+    {
+     "3": 32,
+     "5": 33
+    },
+    {
+     "3": 34,
+     "9": 35,
+     "10": 36
+    }
+   ],
+   "w": [
+    [
+     86,
+     87,
+     20,
+     88,
+     89,
+     90,
+     91,
+     92,
+     27,
+     93,
+     94,
+     1
+    ],
+    [
+     95,
+     96,
+     40,
+     97,
+     43,
+     20,
+     98,
+     98,
+     99,
+     100,
+     101
+    ],
+    [
+     90,
+     102,
+     30,
+     103,
+     104,
+     104,
+     105,
+     104
+    ],
+    [
+     106,
+     106,
+     106,
+     107,
+     20,
+     108,
+     109,
+     110,
+     111,
+     78
+    ],
+    [
+     23,
+     112,
+     113,
+     114,
+     76,
+     115,
+     116,
+     24,
+     -118,
+     97,
+     118
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Gemeinsam schrieben sie auf, was geschehen war, ohne etwas zu {{beschönigen}}.",
+    "Wann, wie lange, welche {{Daten}}, wie viele Betroffene?",
+    "Bei der Frage nach den Ursachen wollte Jana ihren eigenen {{Namen}} eintragen.",
+    "„Nein“, sagte Behrend, „die Ursache ist, dass sich der Bildschirm nicht von {{allein}} sperrt.“",
+    "Menschen holten sich nun einmal {{Tee}}, das sei seit Jahren bekannt."
+   ],
+   "enS": [
+    "Together they wrote down what had happened without glossing over anything.",
+    "When, how long, which data, how many people affected?",
+    "At the question about the causes Jana wanted to enter her own name.",
+    "“No,” said Behrend, “the cause is that the screen does not lock by itself.”",
+    "People simply did fetch tea, she said; that had been known for years."
+   ],
+   "f": [
+    {
+     "1": 37,
+     "3": 38,
+     "5": 39,
+     "6": 40,
+     "10": 41
+    },
+    {},
+    {
+     "6": 42,
+     "11": 43
+    },
+    {
+     "1": 10,
+     "5": 44,
+     "13": 45
+    },
+    {
+     "1": 46,
+     "7": 47
+    }
+   ],
+   "w": [
+    [
+     119,
+     120,
+     121,
+     120,
+     122,
+     -124,
+     1,
+     124,
+     40,
+     125,
+     -127
+    ],
+    [
+     127,
+     128,
+     129,
+     130,
+     131,
+     128,
+     132,
+     133
+    ],
+    [
+     134,
+     24,
+     135,
+     135,
+     136,
+     137,
+     138,
+     7,
+     139,
+     140,
+     60,
+     141
+    ],
+    [
+     142,
+     43,
+     90,
+     57,
+     137,
+     143,
+     144,
+     -146,
+     146,
+     28,
+     30,
+     147,
+     147,
+     145
+    ],
+    [
+     148,
+     149,
+     150,
+     151,
+     151,
+     6,
+     41,
+     152,
+     153,
+     154,
+     155
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dreißig Briefe mussten geschrieben {{werden}}, einer unangenehmer als der andere.",
+    "Zwei Patienten beschwerten sich, einer lobte die {{Offenheit}}, die übrigen antworteten nicht.",
+    "Der Mann mit dem Handy meldete sich {{ebenfalls}}.",
+    "Er schickte das Foto, und zu sehen waren das Plakat und eine sehr unscharfe {{Teetasse}}."
+   ],
+   "enS": [
+    "Thirty letters had to be written, each more unpleasant than the last.",
+    "Two patients complained, one praised the openness, the rest did not reply.",
+    "The man with the phone got in touch as well.",
+    "He sent the photo, and what could be seen were the poster and a very blurred teacup."
+   ],
+   "f": [
+    {
+     "2": 48,
+     "3": 49,
+     "4": 50
+    },
+    {
+     "2": 51,
+     "5": 52,
+     "10": 53
+    },
+    {
+     "5": 54
+    },
+    {
+     "1": 55,
+     "6": 56,
+     "7": 57
+    }
+   ],
+   "w": [
+    [
+     59,
+     156,
+     157,
+     158,
+     118,
+     12,
+     159,
+     160,
+     146,
+     161
+    ],
+    [
+     4,
+     162,
+     163,
+     164,
+     12,
+     165,
+     57,
+     166,
+     105,
+     167,
+     168,
+     30
+    ],
+    [
+     146,
+     36,
+     15,
+     55,
+     51,
+     169,
+     164,
+     170
+    ],
+    [
+     44,
+     171,
+     41,
+     74,
+     18,
+     172,
+     172,
+     172,
+     41,
+     42,
+     18,
+     76,
+     173,
+     174,
+     175
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Dann war ja alles {{umsonst}}“, sagte Jana.",
+    "Behrend schüttelte den Kopf und drehte den Bildschirm zur {{Wand}}.",
+    "Seit jenem Tag wird er nach dreißig Sekunden {{schwarz}}.",
+    "Und an der Tür zur Küche hängt ein {{Zettel}} in Janas Schrift: „Gesperrt?“"
+   ],
+   "enS": [
+    "“So it was all for nothing,” said Jana.",
+    "Behrend shook her head and turned the screen towards the wall.",
+    "Since that day it has gone black after thirty seconds.",
+    "And on the kitchen door there is a note in Jana’s handwriting: “Locked?”"
+   ],
+   "f": [
+    {
+     "1": 21,
+     "5": 10
+    },
+    {
+     "1": 58,
+     "5": 59
+    },
+    {
+     "3": 60
+    },
+    {
+     "6": 61,
+     "12": 62
+    }
+   ],
+   "w": [
+    [
+     86,
+     1,
+     176,
+     177,
+     178,
+     43,
+     7
+    ],
+    [
+     90,
+     179,
+     27,
+     180,
+     18,
+     181,
+     27,
+     28,
+     182,
+     183
+    ],
+    [
+     153,
+     184,
+     185,
+     186,
+     44,
+     187,
+     59,
+     188,
+     189
+    ],
+    [
+     18,
+     190,
+     24,
+     191,
+     182,
+     25,
+     49,
+     35,
+     192,
+     23,
+     193,
+     194,
+     31
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Passwort",
+  "Computer",
+  "Akte",
+  "Polizei",
+  "Diebstahl",
+  "Kamera"
+ ],
+ "glossary": [
+  [
+   "der Datenschutz",
+   "data protection"
+  ],
+  [
+   "die Panne, -n",
+   "breakdown, mishap; here: data breach"
+  ],
+  [
+   "die Aufsichtsbehörde, -n",
+   "supervisory authority"
+  ],
+  [
+   "der/die Betroffene, -n",
+   "person affected"
+  ],
+  [
+   "die Theke, -n",
+   "counter"
+  ],
+  [
+   "sperren",
+   "to lock"
+  ],
+  [
+   "beschönigen",
+   "to gloss over"
+  ],
+  [
+   "zuständig",
+   "responsible, in charge"
+  ],
+  [
+   "die Offenheit",
+   "openness"
+  ],
+  [
+   "unscharf",
+   "blurred"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Welchen Fehler hat Jana gemacht?",
+   "o": [
+    "Sie hat Daten an einen Patienten verschickt.",
+    "Sie hat die Tagesliste ausgedruckt.",
+    "Sie hat Tee auf das Gerät verschüttet.",
+    "Sie hat den Bildschirm nicht gesperrt."
+   ],
+   "a": 3,
+   "e": "Sie war nur kurz in der Küche."
+  },
+  {
+   "q": "Warum glaubt sie dem Mann nicht ganz?",
+   "o": [
+    "Er wollte seinen Namen nicht sagen.",
+    "Das Handy zeigte zum Bildschirm, nicht zum Plakat.",
+    "Er war zu ihr sofort sehr unfreundlich.",
+    "Er lief mit dem Handy schnell hinaus."
+   ],
+   "a": 1,
+   "e": "Das Plakat hing links, das Handy zeigte nach rechts."
+  },
+  {
+   "q": "Warum schaut Dr. Behrend auf die Uhr?",
+   "o": [
+    "Für die Meldung gibt es eine Frist.",
+    "Sie hat gleich Feierabend.",
+    "Ein Patient wartet schon lange.",
+    "Jana kommt oft zu spät."
+   ],
+   "a": 0,
+   "e": "Höchstens zweiundsiebzig Stunden."
+  },
+  {
+   "q": "Was ist für Behrend die eigentliche Ursache?",
+   "o": [
+    "Dass Jana während der Arbeit Tee trinkt.",
+    "Dass Patienten in der Praxis Handys haben.",
+    "Dass sich der Bildschirm nicht selbst sperrt.",
+    "Dass das Plakat an der falschen Stelle hängt."
+   ],
+   "a": 2,
+   "e": "Sie sucht den Fehler im System, nicht bei der Person."
+  },
+  {
+   "q": "Was zeigt das Foto am Ende?",
+   "o": [
+    "Die ganze Liste mit dreißig Namen.",
+    "Jana am Empfang vor dem Bildschirm.",
+    "Das Plakat und eine unscharfe Teetasse.",
+    "Einen schwarzen, gesperrten Bildschirm."
+   ],
+   "a": 2,
+   "e": "Der Mann hatte die Wahrheit gesagt."
+  }
+ ],
+ "writing": [
+  {
+   "q": "War die Meldung „umsonst“? Antworten Sie in 1–2 Sätzen und begründen Sie.",
+   "model": "Nein, denn obwohl das Foto harmlos war, hat die Praxis dadurch eine echte Lücke entdeckt. Hätte Jana geschwiegen, wäre der Bildschirm heute noch offen.",
+   "kw": [
+    "obwohl",
+    "Lücke",
+    "Hätte",
+    "wäre"
+   ]
+  },
+  {
+   "q": "In Ihrer Firma ging eine E-Mail mit Kundendaten an den falschen Empfänger. Schreiben Sie den betroffenen Kunden: Was ist passiert, welche Daten, was haben Sie getan, was können die Kunden tun?",
+   "model": "Sehr geehrte Damen und Herren, wir müssen Sie leider über einen Fehler informieren. Am 3. März wurde eine E-Mail mit Kundendaten versehentlich an einen falschen Empfänger geschickt. Betroffen sind Ihr Name, Ihre Adresse und Ihre Kundennummer, nicht jedoch Ihre Bankdaten. Der Empfänger hat uns schriftlich bestätigt, dass er die Nachricht gelöscht hat. Darüber hinaus haben wir den Vorfall der zuständigen Behörde gemeldet. Sollten Sie in den nächsten Wochen verdächtige Nachrichten erhalten, öffnen Sie diese bitte nicht. Für den Vorfall bitten wir Sie aufrichtig um Entschuldigung. Mit freundlichen Grüßen",
+   "kw": [
+    "versehentlich",
+    "Betroffen sind",
+    "Darüber hinaus",
+    "Sollten Sie",
+    "aufrichtig"
+   ],
+   "ph": [
+    "Leider müssen wir Sie darüber informieren, dass …",
+    "Betroffen sind …, nicht jedoch …",
+    "Umgehend haben wir …",
+    "Vorsorglich empfehlen wir Ihnen, …",
+    "Wir bitten Sie aufrichtig um Entschuldigung."
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "als …",
+     "d": "Ein einmaliges Ereignis in der Vergangenheit: als, nicht wenn.",
+     "en": [
+      "als … (when)",
+      "A single event in the past takes “als”, not “wenn”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Als",
+    "sie zurückkam,",
+    "stand",
+    "ein Mann",
+    "vor der Theke",
+    "und fotografierte",
+    "etwas."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "hätte … können",
+     "d": "Im Konjunktiv II der Vergangenheit steht das Modalverb als Infinitiv am Ende: schweigen können.",
+     "en": [
+      "hätte … können (could have)",
+      "In the Konjunktiv II of the past the modal verb is an infinitive at the end: schweigen können."
+     ]
+    }
+   ],
+   "chunks": [
+    "Jana",
+    "hätte",
+    "nun",
+    "schweigen können,",
+    "und vermutlich",
+    "hätte es niemand",
+    "erfahren."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "zumal",
+     "d": "„zumal“ nennt einen zusätzlichen, besonders starken Grund. Das Verb steht am Ende.",
+     "en": [
+      "zumal (especially as)",
+      "“zumal” gives an additional, especially strong reason. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Zumal",
+    "sie überhaupt nicht",
+    "sicher war,",
+    "ob",
+    "auf dem Foto",
+    "etwas",
+    "zu erkennen sei."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Passiv mit Modalverb",
+     "d": "müsse … gemeldet werden, hier in indirekter Rede.",
+     "en": [
+      "Passive with a modal verb",
+      "müsse … gemeldet werden, here in reported speech."
+     ]
+    }
+   ],
+   "chunks": [
+    "In dieser Zeit",
+    "müsse",
+    "eine solche Panne",
+    "der Aufsichtsbehörde",
+    "gemeldet",
+    "werden."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "ohne … zu",
+     "d": "Etwas beschönigen: etwas besser darstellen, als es ist.",
+     "en": [
+      "ohne … zu (without)",
+      "Etwas beschönigen means to describe something as better than it is."
+     ]
+    }
+   ],
+   "chunks": [
+    "Gemeinsam",
+    "schrieben",
+    "sie auf,",
+    "was",
+    "geschehen war,",
+    "ohne",
+    "etwas zu beschönigen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "sein + zu am Satzanfang",
+     "d": "„zu sehen“ steht vorn, das Subjekt kommt am Ende als Überraschung.",
+     "en": [
+      "sein + zu in first position",
+      "“zu sehen” comes first; the subject comes at the end as a surprise."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er",
+    "schickte das Foto,",
+    "und zu sehen",
+    "waren",
+    "das Plakat",
+    "und eine sehr unscharfe",
+    "Teetasse."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "vermutlich",
+   "presumably",
+   "vermutlich"
+  ],
+  [
+   "erkennen",
+   "to recognise, to make out",
+   "erkennen"
+  ],
+  [
+   "melden",
+   "to report",
+   "melden"
+  ],
+  [
+   "höchstens",
+   "at most",
+   "höchstens"
+  ],
+  [
+   "geschehen",
+   "to happen",
+   "geschehen"
+  ],
+  [
+   "die Ursache, -n",
+   "cause",
+   "Ursachen"
+  ],
+  [
+   "eintragen",
+   "to enter (in a form)",
+   "eintragen"
+  ],
+  [
+   "umsonst",
+   "for nothing, in vain",
+   "umsonst"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "Meldung an die Aufsichtsbehörde",
+  "head": "Vorfall vom 9. September, Praxis Behrend",
+  "text": [
+   "Am 9. September gegen 10 Uhr war am Empfang ein Bildschirm etwa vier Minuten lang nicht {{gesperrt;gespart;gespürt}}.",
+   "Zu sehen waren Namen, Geburtsdaten und {{Diagnosen;Dialoge;Dienste}} von dreißig Personen.",
+   "Es ist nicht {{auszuschließen;abzuschließen;einzuschließen}}, dass ein Besucher den Bildschirm fotografiert hat.",
+   "Der Vorfall wurde {{noch am selben Tag;am nächsten Tag noch;am selben noch Tag}} intern gemeldet.",
+   "Alle {{Betroffenen;Betreffenden;Getroffenen}} werden schriftlich informiert.",
+   "Als Maßnahme wird der Bildschirm {{künftig;kürzlich;zukünftige}} nach dreißig Sekunden automatisch gesperrt.",
+   "Für {{Rückfragen;Rückgaben;Rückwege}} stehen wir Ihnen zur Verfügung."
+  ]
+ },
+ "talk": {
+  "ask": [
+   {
+    "q": "Wer nichts zu verbergen hat, muss doch keine Angst haben, oder?",
+    "a": "Dem würde ich widersprechen. Auch wer nichts Falsches tut, verhält sich anders, wenn er beobachtet wird. Außerdem weiß niemand, was später mit den Daten geschieht."
+   },
+   {
+    "q": "Darf der Chef private Seiten im Internet kontrollieren?",
+    "a": "Es kommt darauf an, was vereinbart wurde. Ist die private Nutzung verboten, sind Kontrollen in engen Grenzen denkbar. Fair ist es nur, wenn alle die Regeln kennen."
+   }
+  ],
+  "topic": "Wie viel sollte ein Arbeitgeber über seine Beschäftigten wissen dürfen?",
+  "points": [
+   "Welche Daten wirklich nötig sind",
+   "Beispiele für Kontrolle am Arbeitsplatz",
+   "Vorteile und Gefahren",
+   "Ihre persönliche Grenze"
+  ],
+  "phrases": [
+   "Die Frage, ob …, beschäftigt viele.",
+   "Notwendig sind sicherlich …",
+   "Problematisch wird es, sobald …",
+   "Die Grenze ist für mich erreicht, wenn …"
+  ],
+  "model": "Die Frage, was ein Arbeitgeber wissen darf, beschäftigt viele. Notwendig sind sicherlich Name, Adresse, Bankverbindung und die Ausbildung. Problematisch wird es, sobald jemand wissen will, warum man krank ist oder wie oft man eine Pause macht. Manche Firmen messen, wie schnell jemand tippt. Das mag helfen, Abläufe zu verbessern, es zerstört aber Vertrauen. Die Grenze ist für mich erreicht, wenn ich nicht weiß, welche Daten gesammelt werden. Offenheit ist wichtiger als jede Zahl. Haben Sie dazu Fragen?",
+  "solve": {
+   "q": "In Ihrem Büro teilen sich alle ein Passwort, weil es praktisch ist. Eine Kollegin findet das nicht schlimm.",
+   "say": "Bisher ist doch nie etwas passiert. Und wenn jemand krank ist, kommen wir trotzdem an alles heran.",
+   "phrases": [
+    "Das ist zwar praktisch, …",
+    "Das Risiko besteht darin, dass …",
+    "Eine Möglichkeit wäre, …",
+    "Wärst du damit einverstanden?"
+   ],
+   "model": "Das ist zwar praktisch, aber am Ende weiß niemand, wer was geändert hat. Das Risiko besteht darin, dass auch frühere Kollegen das Passwort noch kennen. Eine Möglichkeit wäre, dass jeder ein eigenes bekommt und wir für Krankheitsfälle einen gemeinsamen Ordner anlegen. Dann bleibt es praktisch und ist trotzdem sicher. Wärst du damit einverstanden?"
+  }
+ },
+ "words": [
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Schluck, -e",
+   "sip"
+  ],
+  [
+   "der Tee, -s",
+   "tea"
+  ],
+  [
+   "Jana",
+   "a first name"
+  ],
+  [
+   "Milić",
+   "a surname"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Empfang, ¨-e",
+   "reception"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "orthopädisch",
+   "orthopaedic"
+  ],
+  [
+   "die Praxis, Praxen",
+   "doctor’s practice"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "die Ärztin, -nen",
+   "doctor (f.)"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "der Arzt, ¨-e",
+   "doctor"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Küche, -n",
+   "kitchen"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Bildschirm, -e",
+   "screen"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "sperren",
+   "to lock"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "zurückkommen",
+   "to come back"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Mann, ¨-er",
+   "man"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "die Theke, -n",
+   "counter"
+  ],
+  [
+   "fotografieren",
+   "to photograph"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Plakat, -e",
+   "poster"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "freundlich",
+   "friendly, in a friendly way"
+  ],
+  [
+   "bevor",
+   "before"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "links",
+   "on the left"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "nach rechts",
+   "towards the right"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Tagesliste, -n",
+   "list for the day"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "das Geburtsdatum, -daten",
+   "date of birth"
+  ],
+  [
+   "die Diagnose, -n",
+   "diagnosis"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "nun",
+   "now"
+  ],
+  [
+   "schweigen",
+   "to say nothing, to be silent"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "vermutlich",
+   "probably"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "erfahren",
+   "to find out"
+  ],
+  [
+   "zumal",
+   "especially as"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "sicher",
+   "certain, sure"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "zu erkennen sein",
+   "to be recognisable"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "weitertippen",
+   "to go on typing"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "dabei",
+   "while doing so"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "einzig",
+   "only"
+  ],
+  [
+   "die Zeile, -n",
+   "line (of text)"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "klopfen",
+   "to knock"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "Dr.",
+   "doctor (title)"
+  ],
+  [
+   "Behrend",
+   "a surname"
+  ],
+  [
+   "die",
+   "who (feminine)"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "der Datenschutz",
+   "data protection"
+  ],
+  [
+   "zuständig (für)",
+   "responsible (for)"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "melden",
+   "to report"
+  ],
+  [
+   "und zwar",
+   "and … at that, namely"
+  ],
+  [
+   "gegen",
+   "against"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "schimpfen",
+   "to scold, to tell off"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "auf die Uhr sehen",
+   "to look at the clock"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "von jetzt an",
+   "from now on"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "sie",
+   "them · dative of sie (plural)"
+  ],
+  [
+   "höchstens",
+   "at most"
+  ],
+  [
+   "zweiundsiebzig",
+   "seventy-two"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "müssen",
+   "must, has to · reported speech"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Panne, -n",
+   "breakdown, mishap; here: data breach"
+  ],
+  [
+   "die Aufsichtsbehörde, -n",
+   "supervisory authority"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "gemeinsam",
+   "together"
+  ],
+  [
+   "aufschreiben",
+   "to write down"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "geschehen",
+   "to happen"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "beschönigen",
+   "to gloss over"
+  ],
+  [
+   "wann",
+   "when"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "die Daten (plural)",
+   "data"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "der / die Betroffene, -n",
+   "person affected"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "die Frage nach",
+   "the question about"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Ursache, -n",
+   "cause"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "eintragen",
+   "to enter (in a form)"
+  ],
+  [
+   "nein",
+   "no"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sich sperren",
+   "to lock (itself)"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "von allein",
+   "by itself"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "holen",
+   "to fetch"
+  ],
+  [
+   "sich holen",
+   "to fetch (for oneself)"
+  ],
+  [
+   "nun einmal",
+   "simply, that is how it is · particle"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "bekannt",
+   "known"
+  ],
+  [
+   "der Brief, -e",
+   "letter"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "unangenehm",
+   "unpleasant · unangenehmer: more unpleasant"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "der Patient, -en",
+   "patient"
+  ],
+  [
+   "sich beschweren",
+   "to complain"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "loben",
+   "to praise"
+  ],
+  [
+   "die Offenheit",
+   "openness"
+  ],
+  [
+   "übrig",
+   "other, remaining"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "sich melden",
+   "to get in touch"
+  ],
+  [
+   "ebenfalls",
+   "also, likewise"
+  ],
+  [
+   "schicken",
+   "to send"
+  ],
+  [
+   "zu sehen sein",
+   "to be visible"
+  ],
+  [
+   "sehr",
+   "very"
+  ],
+  [
+   "unscharf",
+   "blurred"
+  ],
+  [
+   "die Teetasse, -n",
+   "teacup"
+  ],
+  [
+   "ja",
+   "well, after all · particle"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "umsonst",
+   "for nothing, in vain"
+  ],
+  [
+   "schütteln",
+   "to shake"
+  ],
+  [
+   "der Kopf, ¨-e",
+   "head"
+  ],
+  [
+   "drehen",
+   "to turn"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Wand, ¨-e",
+   "wall"
+  ],
+  [
+   "jener",
+   "that · dative"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "die Sekunde, -n",
+   "second"
+  ],
+  [
+   "schwarz",
+   "black"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "Jana",
+   "Jana’s"
+  ],
+  [
+   "die Schrift, -en",
+   "handwriting, writing"
+  ]
+ ],
+ "forms": [
+  [
+   "passieren",
+   "Partizip II",
+   "past participle",
+   [
+    "Passiert war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had happened"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "Passiert war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had happened"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gesperrt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had locked"
+   ]
+  ],
+  [
+   "sperren",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gesperrt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had locked"
+   ]
+  ],
+  [
+   "zurückkommen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fotografieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Infinitiv",
+   "base form",
+   [
+    "fragen konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could ask"
+   ]
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "fragen konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could ask"
+   ]
+  ],
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gezeigt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had pointed"
+   ]
+  ],
+  [
+   "zeigen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gezeigt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had pointed"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte schweigen können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have kept quiet"
+   ]
+  ],
+  [
+   "schweigen",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte schweigen können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have kept quiet"
+   ]
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte schweigen können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have kept quiet"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte erfahren",
+    "Konjunktiv II der Vergangenheit",
+    "did not happen",
+    "would have found out"
+   ]
+  ],
+  [
+   "erfahren",
+   "Partizip II",
+   "past participle",
+   [
+    "hätte erfahren",
+    "Konjunktiv II der Vergangenheit",
+    "did not happen",
+    "would have found out"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erkennen",
+   "Infinitiv",
+   "base form",
+   [
+    "erkennen sei",
+    "sein + zu + Infinitiv",
+    "can be done, reported speech",
+    "could be made out"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "erkennen sei",
+    "sein + zu + Infinitiv",
+    "can be done, reported speech",
+    "could be made out"
+   ]
+  ],
+  [
+   "weitertippen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "weitertippen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klopfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "muss melden",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "have to report"
+   ]
+  ],
+  [
+   "melden",
+   "Infinitiv",
+   "base form",
+   [
+    "muss melden",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "have to report"
+   ]
+  ],
+  [
+   "schimpfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "müssen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "müsse gemeldet werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb, reported speech",
+    "had to be reported"
+   ]
+  ],
+  [
+   "melden",
+   "Partizip II",
+   "past participle",
+   [
+    "müsse gemeldet werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb, reported speech",
+    "had to be reported"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "müsse gemeldet werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb, reported speech",
+    "had to be reported"
+   ]
+  ],
+  [
+   "aufschreiben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "geschehen",
+   "Partizip II",
+   "past participle",
+   [
+    "geschehen war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had happened"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "geschehen war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had happened"
+   ]
+  ],
+  [
+   "beschönigen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte eintragen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to enter"
+   ]
+  ],
+  [
+   "eintragen",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte eintragen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to enter"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sperren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "holen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "mussten geschrieben werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be written"
+   ]
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "mussten geschrieben werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be written"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "mussten geschrieben werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "had to be written"
+   ]
+  ],
+  [
+   "beschweren",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "loben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "melden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Infinitiv",
+   "base form",
+   [
+    "sehen waren",
+    "sein + zu + Infinitiv",
+    "can be done",
+    "could be seen"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "sehen waren",
+    "sein + zu + Infinitiv",
+    "can be done",
+    "could be seen"
+   ]
+  ],
+  [
+   "schütteln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "drehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sperren",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

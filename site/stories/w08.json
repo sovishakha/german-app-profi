@@ -1,0 +1,2064 @@
+{
+ "id": "w08",
+ "title": "Noch einmal lernen",
+ "level": "B2",
+ "theme": "Beruf & Neuanfang",
+ "blurb": "Mit sechsundvierzig sitzt Goran wieder in einer Schulbank, die für ihn zu klein ist.",
+ "paragraphs": [
+  {
+   "de": [
+    "Einundzwanzig Jahre lang war Goran Petrović Lkw {{gefahren}}, meistens nachts.",
+    "Dann sagte ihm eine Ärztin, dass sein Rücken das nicht mehr lange {{mitmache}}.",
+    "Er war sechsundvierzig, hatte zwei Kinder und keinen anderen {{Beruf}}.",
+    "„Und was machst du {{jetzt}}?“, fragte seine jüngere Tochter."
+   ],
+   "enS": [
+    "For twenty-one years Goran Petrović had driven lorries, mostly at night.",
+    "Then a doctor told him that his back would not put up with it much longer.",
+    "He was forty-six, had two children and no other profession.",
+    "“And what are you going to do now?” asked his younger daughter."
+   ],
+   "f": [
+    {
+     "3": 0,
+     "7": 1
+    },
+    {
+     "1": 2,
+     "12": 3
+    },
+    {
+     "1": 4,
+     "3": 5
+    },
+    {
+     "5": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     19,
+     20,
+     21
+    ],
+    [
+     22,
+     3,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    [
+     27,
+     31,
+     32,
+     33,
+     34,
+     35,
+     16,
+     36,
+     37
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Bei der Agentur für Arbeit bekam er einen Termin zur {{Beratung}}.",
+    "Goran rechnete mit einem Formular und einem schnellen {{Abschied}}.",
+    "Die Beraterin fragte jedoch, was ihm an seiner Arbeit immer gefallen {{habe}}.",
+    "Er musste lange {{überlegen}}.",
+    "Am liebsten habe er unterwegs Dinge repariert, sagte er, vor allem alles mit {{Strom}}.",
+    "Zwei Wochen später lag ein Antrag auf {{Umschulung}} auf seinem Küchentisch."
+   ],
+   "enS": [
+    "At the employment agency he got an appointment for advice.",
+    "Goran expected a form and a quick goodbye.",
+    "The adviser, however, asked what he had always liked about his work.",
+    "He had to think for a long time.",
+    "Best of all he had liked repairing things on the road, he said, especially anything electrical.",
+    "Two weeks later an application for retraining was lying on his kitchen table."
+   ],
+   "f": [
+    {
+     "5": 7
+    },
+    {
+     "1": 8
+    },
+    {
+     "2": 6,
+     "10": 9,
+     "11": 10
+    },
+    {
+     "1": 11,
+     "3": 12
+    },
+    {
+     "2": 13,
+     "6": 14,
+     "7": 2
+    },
+    {
+     "3": 15
+    }
+   ],
+   "w": [
+    [
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     22,
+     44,
+     -46,
+     46,
+     47
+    ],
+    [
+     4,
+     48,
+     48,
+     49,
+     50,
+     27,
+     49,
+     51,
+     52
+    ],
+    [
+     53,
+     54,
+     35,
+     55,
+     31,
+     12,
+     56,
+     57,
+     42,
+     58,
+     59,
+     60
+    ],
+    [
+     22,
+     61,
+     20,
+     62
+    ],
+    [
+     63,
+     64,
+     60,
+     22,
+     65,
+     66,
+     67,
+     11,
+     22,
+     68,
+     68,
+     69,
+     70,
+     71
+    ],
+    [
+     25,
+     72,
+     73,
+     74,
+     75,
+     76,
+     76,
+     -78,
+     76,
+     78,
+     79
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im August begann die Umschulung zum Elektroniker für {{Gebäudetechnik}}.",
+    "In der Klasse saßen vierundzwanzig Schüler, und Goran war älter als der {{Lehrer}}.",
+    "Die anderen tippten Formeln in ihr {{Handy}}, er schrieb sie auf Papier.",
+    "In der ersten Prüfung bekam er eine {{Fünf}}.",
+    "Auf der Heimfahrt überlegte er ernsthaft, alles {{hinzuwerfen}}."
+   ],
+   "enS": [
+    "In August the retraining as an electronics technician for building services began.",
+    "There were twenty-four pupils in the class, and Goran was older than the teacher.",
+    "The others typed formulas into their phones, he wrote them on paper.",
+    "In the first exam he got a five, a fail.",
+    "On the way home he seriously considered giving it all up."
+   ],
+   "f": [
+    {
+     "2": 16
+    },
+    {
+     "3": 17,
+     "8": 4
+    },
+    {
+     "2": 18,
+     "8": 19
+    },
+    {
+     "4": 7
+    },
+    {
+     "3": 20,
+     "7": 21
+    }
+   ],
+   "w": [
+    [
+     80,
+     81,
+     82,
+     53,
+     77,
+     83,
+     -85,
+     41,
+     -86
+    ],
+    [
+     86,
+     39,
+     87,
+     88,
+     89,
+     90,
+     27,
+     4,
+     3,
+     91,
+     92,
+     93,
+     94
+    ],
+    [
+     95,
+     29,
+     96,
+     -98,
+     86,
+     98,
+     99,
+     22,
+     100,
+     101,
+     102,
+     103
+    ],
+    [
+     86,
+     39,
+     104,
+     105,
+     43,
+     22,
+     13,
+     106
+    ],
+    [
+     102,
+     107,
+     -109,
+     62,
+     22,
+     109,
+     69,
+     -111
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zu Hause legte er die Prüfung wortlos neben den {{Herd}}.",
+    "Seine Tochter Mila las sie und holte ihr eigenes {{Mathebuch}}.",
+    "Von da an lernten sie jeden Abend zusammen, sie für die Schule und er für die {{Zukunft}}.",
+    "Mila erklärte ihm Brüche, und er zeigte ihr, wie man eine Lampe {{anschließt}}.",
+    "Manchmal schlief einer von beiden über dem Heft {{ein}}."
+   ],
+   "enS": [
+    "At home he put the exam next to the cooker without a word.",
+    "His daughter Mila read it and fetched her own maths book.",
+    "From then on they studied together every evening, she for school and he for the future.",
+    "Mila explained fractions to him, and he showed her how to connect a lamp.",
+    "Sometimes one of the two fell asleep over the exercise book."
+   ],
+   "f": [
+    {
+     "2": 22
+    },
+    {
+     "3": 23,
+     "6": 24
+    },
+    {
+     "3": 25
+    },
+    {
+     "1": 26,
+     "6": 27,
+     "12": 28
+    },
+    {
+     "1": 29,
+     "8": 30
+    }
+   ],
+   "w": [
+    [
+     111,
+     111,
+     112,
+     22,
+     53,
+     105,
+     -114,
+     114,
+     115,
+     116
+    ],
+    [
+     16,
+     37,
+     117,
+     118,
+     119,
+     27,
+     120,
+     121,
+     122,
+     123
+    ],
+    [
+     124,
+     124,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     126,
+     41,
+     53,
+     130,
+     27,
+     22,
+     41,
+     53,
+     131
+    ],
+    [
+     117,
+     132,
+     12,
+     -134,
+     27,
+     22,
+     134,
+     135,
+     136,
+     137,
+     13,
+     138,
+     -140
+    ],
+    [
+     140,
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     141
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Praktikum merkte Goran, dass er etwas konnte, was in keinem Buch {{stand}}.",
+    "Er redete mit den Kunden so ruhig wie früher mit müden {{Kollegen}} auf dem Rastplatz.",
+    "Wenn eine Sicherung heraussprang, erklärte er zuerst und reparierte {{danach}}.",
+    "Nach drei Wochen verlangten die ersten Kunden ausdrücklich nach {{ihm}}."
+   ],
+   "enS": [
+    "In his work placement Goran noticed that he could do something that was in no book.",
+    "He talked to customers as calmly as he used to with tired colleagues at the rest area.",
+    "When a fuse blew, he explained first and repaired afterwards.",
+    "After three weeks the first customers were asking for him specifically."
+   ],
+   "f": [
+    {
+     "2": 31,
+     "7": 32,
+     "12": 33
+    },
+    {
+     "1": 34
+    },
+    {
+     "3": 35,
+     "4": 26,
+     "8": 36
+    },
+    {
+     "3": 37
+    }
+   ],
+   "w": [
+    [
+     80,
+     148,
+     149,
+     4,
+     15,
+     22,
+     150,
+     151,
+     152,
+     86,
+     153,
+     154,
+     155
+    ],
+    [
+     22,
+     156,
+     70,
+     157,
+     158,
+     159,
+     160,
+     159,
+     161,
+     70,
+     162,
+     163,
+     102,
+     146,
+     -165
+    ],
+    [
+     165,
+     13,
+     -167,
+     -168,
+     132,
+     22,
+     168,
+     27,
+     67,
+     169
+    ],
+    [
+     170,
+     171,
+     72,
+     -173,
+     95,
+     104,
+     158,
+     -174,
+     172,
+     12
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Abschlussprüfung bestand er mit einer {{Drei}}.",
+    "Mila fand, das sei zu wenig {{Kuchen}} für so viel Arbeit, und backte einen zweiten.",
+    "Heute repariert Goran Heizungen, Klingeln und manchmal auch {{Laune}}.",
+    "Sein alter Lkw fährt noch, inzwischen mit einer jüngeren {{Fahrerin}}.",
+    "Wenn sie eine Panne hat, ruft sie ihn {{an}}."
+   ],
+   "enS": [
+    "He passed the final exam with a three, a satisfactory grade.",
+    "Mila thought that was too little cake for so much work, and baked a second one.",
+    "Today Goran repairs heating systems, doorbells and sometimes moods too.",
+    "His old lorry is still running, now with a younger driver.",
+    "When she has a breakdown, she calls him."
+   ],
+   "f": [
+    {
+     "2": 38
+    },
+    {
+     "1": 39,
+     "3": 40,
+     "12": 41
+    },
+    {
+     "1": 42
+    },
+    {
+     "3": 43
+    },
+    {
+     "4": 44,
+     "5": 45,
+     "8": 46
+    }
+   ],
+   "w": [
+    [
+     53,
+     -175,
+     175,
+     22,
+     70,
+     176,
+     177
+    ],
+    [
+     117,
+     178,
+     18,
+     179,
+     180,
+     181,
+     182,
+     41,
+     183,
+     184,
+     42,
+     27,
+     185,
+     44,
+     186
+    ],
+    [
+     187,
+     67,
+     4,
+     188,
+     189,
+     27,
+     140,
+     190,
+     -192
+    ],
+    [
+     16,
+     192,
+     6,
+     193,
+     194,
+     195,
+     70,
+     176,
+     36,
+     196
+    ],
+    [
+     165,
+     197,
+     13,
+     -199,
+     199,
+     200,
+     197,
+     201,
+     200
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Ausbildung",
+  "Zeugnis",
+  "Hausaufgaben",
+  "Betrieb",
+  "Noten",
+  "Pause"
+ ],
+ "glossary": [
+  [
+   "die Umschulung, -en",
+   "retraining"
+  ],
+  [
+   "die Beratung, -en",
+   "advice, consultation"
+  ],
+  [
+   "der Antrag, ¨-e",
+   "application"
+  ],
+  [
+   "der Elektroniker, -",
+   "electronics technician"
+  ],
+  [
+   "der Bruch, ¨-e",
+   "fraction"
+  ],
+  [
+   "anschließen",
+   "to connect"
+  ],
+  [
+   "das Praktikum, Praktika",
+   "work placement"
+  ],
+  [
+   "die Sicherung, -en",
+   "fuse"
+  ],
+  [
+   "die Abschlussprüfung, -en",
+   "final exam"
+  ],
+  [
+   "die Panne, -n",
+   "breakdown"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum musste Goran seinen Beruf aufgeben?",
+   "o": [
+    "Sein Rücken machte nicht mehr mit.",
+    "Seine Firma hatte keine Arbeit mehr.",
+    "Er hatte seinen Führerschein verloren.",
+    "Er wollte nachts bei den Kindern sein."
+   ],
+   "a": 0,
+   "e": "Das hatte ihm eine Ärztin gesagt."
+  },
+  {
+   "q": "Was fragte die Beraterin?",
+   "o": [
+    "Warum er sich so spät gemeldet habe.",
+    "Wie viel er als Fahrer verdient habe.",
+    "Was ihm an seiner Arbeit gefallen habe.",
+    "Ob er für eine Stelle umziehen könne."
+   ],
+   "a": 2,
+   "e": "So kam heraus, dass er gern elektrische Dinge repariert."
+  },
+  {
+   "q": "Wie verlief der Anfang der Umschulung?",
+   "o": [
+    "Er war vom ersten Tag an der Beste.",
+    "Er bekam in der ersten Prüfung eine Fünf.",
+    "Er stritt oft mit dem jungen Lehrer.",
+    "Er kam mit den anderen nicht zurecht."
+   ],
+   "a": 1,
+   "e": "Danach überlegte er, alles hinzuwerfen."
+  },
+  {
+   "q": "Wie half ihm seine Tochter?",
+   "o": [
+    "Sie sprach mit seinem Lehrer.",
+    "Sie schrieb seine Formeln ab.",
+    "Sie suchte ihm ein Praktikum.",
+    "Sie lernte jeden Abend mit ihm."
+   ],
+   "a": 3,
+   "e": "Sie erklärte ihm Brüche, er zeigte ihr, wie man eine Lampe anschließt."
+  },
+  {
+   "q": "Was war im Praktikum seine Stärke?",
+   "o": [
+    "Er kannte alle Formeln auswendig.",
+    "Er arbeitete schneller als andere.",
+    "Er verlangte weniger Geld.",
+    "Er redete ruhig mit den Kunden."
+   ],
+   "a": 3,
+   "e": "Bald verlangten Kunden ausdrücklich nach ihm."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie Gorans Weg in 1–2 Sätzen zusammen.",
+   "model": "Goran war lange Lkw-Fahrer, bis sein Rücken nicht mehr mitmachte. Mit sechsundvierzig begann er eine Umschulung und arbeitet heute als Elektroniker.",
+   "kw": [
+    "bis",
+    "Umschulung",
+    "begann",
+    "arbeitet heute als"
+   ]
+  },
+  {
+   "q": "Möchten Sie noch einmal einen neuen Beruf lernen? Welchen und warum? 1–2 Sätze.",
+   "model": "Ich würde gern Tischlerin werden, weil ich abends sehen möchte, was ich geschafft habe. Allerdings müsste ich dafür eine Ausbildung machen, die drei Jahre dauert.",
+   "kw": [
+    "würde gern",
+    "weil",
+    "Allerdings",
+    "müsste",
+    "Ausbildung"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Konjunktiv I im dass-Satz",
+     "d": "„mitmache“ gibt wieder, was die Ärztin gesagt hat.",
+     "en": [
+      "Konjunktiv I in a dass-clause",
+      "“mitmache” reports what the doctor said."
+     ]
+    }
+   ],
+   "chunks": [
+    "Dann",
+    "sagte ihm",
+    "eine Ärztin,",
+    "dass",
+    "sein Rücken",
+    "das nicht mehr lange",
+    "mitmache."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Indirekte Frage in der Vergangenheit",
+     "d": "gefallen habe: So fragt man indirekt nach etwas, das schon vorbei ist.",
+     "en": [
+      "Indirect question about the past",
+      "gefallen habe: this is how you ask indirectly about something that is already over."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Beraterin",
+    "fragte jedoch,",
+    "was",
+    "ihm",
+    "an seiner Arbeit",
+    "immer gefallen",
+    "habe."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "überlegen + zu",
+     "d": "„hinwerfen“ ist trennbar. „zu“ steht in der Mitte.",
+     "en": [
+      "überlegen + zu (to consider)",
+      "“hinwerfen” is separable. “zu” goes in the middle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Auf der Heimfahrt",
+    "überlegte",
+    "er",
+    "ernsthaft,",
+    "alles",
+    "hinzuwerfen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Indirekte Frage mit „wie“",
+     "d": "Im Nebensatz bleibt das trennbare Verb zusammen: anschließt.",
+     "en": [
+      "Indirect question with “wie”",
+      "In a subordinate clause a separable verb stays together: anschließt."
+     ]
+    }
+   ],
+   "chunks": [
+    "Mila",
+    "erklärte ihm",
+    "Brüche,",
+    "und er zeigte ihr,",
+    "wie",
+    "man eine Lampe",
+    "anschließt."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "etwas, was …",
+     "d": "Nach „etwas“ kann der Relativsatz mit „was“ beginnen.",
+     "en": [
+      "etwas, was … (something that)",
+      "After “etwas” the relative clause can start with “was”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Im Praktikum",
+    "merkte Goran,",
+    "dass er",
+    "etwas konnte,",
+    "was",
+    "in keinem Buch",
+    "stand."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "„wenn“ steht für etwas, das immer wieder passiert.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "“wenn” is used for something that happens again and again."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wenn",
+    "sie",
+    "eine Panne",
+    "hat,",
+    "ruft",
+    "sie ihn",
+    "an."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Abschied, -e",
+   "goodbye, parting",
+   "Abschied"
+  ],
+  [
+   "ernsthaft",
+   "serious(ly)",
+   "ernsthaft"
+  ],
+  [
+   "vor allem",
+   "above all, especially",
+   "vor allem"
+  ],
+  [
+   "verlangen nach",
+   "to ask for",
+   "verlangten"
+  ],
+  [
+   "ausdrücklich",
+   "expressly, specifically",
+   "ausdrücklich"
+  ],
+  [
+   "inzwischen",
+   "in the meantime, by now",
+   "inzwischen"
+  ],
+  [
+   "der Strom",
+   "electricity",
+   "Strom"
+  ],
+  [
+   "einschlafen",
+   "to fall asleep",
+   "schlief"
+  ]
+ ],
+ "task": {
+  "kind": "call",
+  "title": "Nachricht der Beraterin",
+  "say": "Guten Tag, Herr Petrović, hier ist Claudia Seifert von der Agentur für Arbeit. Ihr Antrag auf Umschulung ist genehmigt worden, herzlichen Glückwunsch! Der Kurs beginnt am 18. August um acht Uhr im Haus B. Bringen Sie bitte Ihren Ausweis und zwei Passfotos mit. Die Fahrkarte wird Ihnen bezahlt, dafür brauchen wir noch ein Formular. Das schicke ich Ihnen heute per Post. Wenn Sie Fragen haben, erreichen Sie mich dienstags und donnerstags vormittags. Auf Wiederhören.",
+  "text": [
+   "Anruf von: Frau {{Seifert;Seiffen;Siebert}}, Agentur für Arbeit",
+   "Grund: Der Antrag ist {{genehmigt;abgelehnt;verschwunden}}",
+   "Beginn: {{18. August;8. August;18. Juli}}, 8 Uhr",
+   "Ort: Haus {{B;D;P}}",
+   "Mitbringen: Ausweis und zwei {{Passfotos;Formulare;Zeugnisse}}",
+   "Bezahlt wird: die {{Fahrkarte;Prüfung;Kleidung}}, Formular kommt per Post",
+   "Erreichbar: dienstags und {{donnerstags;mittwochs;samstags}} vormittags"
+  ]
+ },
+ "words": [
+  [
+   "einundzwanzig",
+   "twenty-one"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "Goran",
+   "a first name"
+  ],
+  [
+   "Petrović",
+   "a surname"
+  ],
+  [
+   "der Lkw, -s",
+   "lorry, truck"
+  ],
+  [
+   "fahren",
+   "to drive"
+  ],
+  [
+   "meistens",
+   "mostly, usually"
+  ],
+  [
+   "nachts",
+   "at night"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Ärztin, -nen",
+   "doctor (f.)"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "der Rücken, -",
+   "back (part of the body)"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "nicht mehr",
+   "not … any more"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "mitmachen",
+   "to join in, here: to put up with"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sechsundvierzig",
+   "forty-six"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "der Beruf, -e",
+   "job, profession"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "jung",
+   "young (comparative: younger)"
+  ],
+  [
+   "die Tochter, ¨-",
+   "daughter"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Agentur, -en",
+   "agency"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Arbeit, -en",
+   "work"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Termin, -e",
+   "appointment"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Beratung, -en",
+   "advice, consultation"
+  ],
+  [
+   "rechnen mit",
+   "to expect, to reckon with"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "das Formular, -e",
+   "form"
+  ],
+  [
+   "schnell",
+   "quick, fast"
+  ],
+  [
+   "der Abschied, -e",
+   "goodbye"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Beraterin, -nen",
+   "consultant (f.)"
+  ],
+  [
+   "jedoch",
+   "however"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "sein",
+   "his · dative feminine"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "gefallen",
+   "to please · es gefällt mir: I like it"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "überlegen",
+   "to think about, to consider"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "am liebsten",
+   "most of all, best of all"
+  ],
+  [
+   "unterwegs",
+   "on the road"
+  ],
+  [
+   "das Ding, -e",
+   "thing"
+  ],
+  [
+   "reparieren",
+   "to repair"
+  ],
+  [
+   "vor allem",
+   "above all, especially"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Strom",
+   "electricity"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "liegen",
+   "to lie"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "ein Antrag auf",
+   "an application for"
+  ],
+  [
+   "die Umschulung, -en",
+   "retraining"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Küchentisch, -e",
+   "kitchen table"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der August",
+   "August"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "der Elektroniker, -",
+   "electronics technician"
+  ],
+  [
+   "die Gebäudetechnik",
+   "building services"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Klasse, -n",
+   "class"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "vierundzwanzig",
+   "twenty-four"
+  ],
+  [
+   "der Schüler, -",
+   "pupil (m.)"
+  ],
+  [
+   "alt",
+   "old (comparative: older)"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Lehrer, -",
+   "teacher (m.)"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "tippen",
+   "to type"
+  ],
+  [
+   "die Formel, -n",
+   "formula"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "das Papier",
+   "paper"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "die Prüfung, -en",
+   "exam, test"
+  ],
+  [
+   "die Fünf, -en",
+   "a five (a fail; German grades run from 1 to 6)"
+  ],
+  [
+   "die",
+   "the · feminine, dative"
+  ],
+  [
+   "die Heimfahrt, -en",
+   "journey home"
+  ],
+  [
+   "ernsthaft",
+   "seriously"
+  ],
+  [
+   "hinwerfen",
+   "to throw down, here: to give up"
+  ],
+  [
+   "zu Hause",
+   "at home"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "wortlos",
+   "without a word"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Herd, -e",
+   "cooker"
+  ],
+  [
+   "Mila",
+   "a first name"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "sie",
+   "it (die Prüfung)"
+  ],
+  [
+   "holen",
+   "to fetch"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "das Mathebuch, ¨-er",
+   "maths book"
+  ],
+  [
+   "von da an",
+   "from then on"
+  ],
+  [
+   "lernen",
+   "to learn, to study"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "zusammen",
+   "together"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "die Zukunft",
+   "future"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "der Bruch, ¨-e",
+   "fraction (in maths)"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "die Lampe, -n",
+   "lamp"
+  ],
+  [
+   "anschließen",
+   "to connect"
+  ],
+  [
+   "manchmal",
+   "sometimes"
+  ],
+  [
+   "einschlafen",
+   "to fall asleep"
+  ],
+  [
+   "einer",
+   "one (of them)"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Heft, -e",
+   "notebook, exercise book"
+  ],
+  [
+   "das Praktikum, Praktika",
+   "work placement, internship"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "was",
+   "which, that"
+  ],
+  [
+   "kein",
+   "no, not a · dative"
+  ],
+  [
+   "das Buch, ¨-er",
+   "book"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Kunde, -n",
+   "customer"
+  ],
+  [
+   "so … wie",
+   "as … as"
+  ],
+  [
+   "ruhig",
+   "quiet, calm"
+  ],
+  [
+   "früher",
+   "in the past"
+  ],
+  [
+   "müde",
+   "tired"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "der Rastplatz, ¨-e",
+   "rest area"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "die Sicherung, -en",
+   "fuse"
+  ],
+  [
+   "herausspringen",
+   "to jump out, here: to blow (a fuse)"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "verlangen nach",
+   "to ask for"
+  ],
+  [
+   "ausdrücklich",
+   "explicitly, expressly"
+  ],
+  [
+   "die Abschlussprüfung, -en",
+   "final exam"
+  ],
+  [
+   "bestehen",
+   "to pass (an exam)"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Drei, -en",
+   "a three (satisfactory)"
+  ],
+  [
+   "finden",
+   "to find, to think"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "der Kuchen, -",
+   "cake"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "backen",
+   "to bake"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "die Heizung, -en",
+   "heating"
+  ],
+  [
+   "die Klingel, -n",
+   "doorbell"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "die Laune, -n",
+   "mood"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "fahren",
+   "to go (by vehicle)"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "die Fahrerin, -nen",
+   "driver (f.)"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "die Panne, -n",
+   "breakdown"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "anrufen",
+   "to call, to phone"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ]
+ ],
+ "forms": [
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gefahren",
+    "Plusquamperfekt",
+    "past perfect",
+    "had driven"
+   ]
+  ],
+  [
+   "fahren",
+   "Partizip II",
+   "past participle",
+   [
+    "war gefahren",
+    "Plusquamperfekt",
+    "past perfect",
+    "had driven"
+   ]
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitmachen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rechnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gefallen",
+   "Partizip II",
+   "past participle",
+   [
+    "gefallen habe",
+    "Perfekt",
+    "perfect, reported speech",
+    "had liked"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "gefallen habe",
+    "Perfekt",
+    "perfect, reported speech",
+    "had liked"
+   ]
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   [
+    "musste überlegen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to think"
+   ]
+  ],
+  [
+   "überlegen",
+   "Infinitiv",
+   "base form",
+   [
+    "musste überlegen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to think"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe repariert",
+    "Perfekt",
+    "perfect, reported speech",
+    "had repaired"
+   ]
+  ],
+  [
+   "reparieren",
+   "Partizip II",
+   "past participle",
+   [
+    "habe repariert",
+    "Perfekt",
+    "perfect, reported speech",
+    "had repaired"
+   ]
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "tippen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überlegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinwerfen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "holen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lernen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anschließen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "einschlafen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einschlafen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "merken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "reden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "herausspringen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "reparieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verlangen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "bestehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "backen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "reparieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fahren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anrufen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

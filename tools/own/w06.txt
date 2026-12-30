@@ -1,0 +1,60 @@
+# w06 | Der Helm | B2 | Arbeit & Sicherheit | Am heißesten Tag des Jahres legt der erfahrenste Mann auf der Baustelle seinen Helm ab.
+==
+Auf der Baustelle am Hafen waren es an diesem Tag sechsunddreißig {{Grad}}. = On the building site by the harbour it was thirty-six degrees that day.
+Der Auszubildende Jannis trug seinen Helm, obwohl ihm der Schweiß in die Augen {{lief}}. = The apprentice Jannis was wearing his helmet although sweat was running into his eyes.
+Werner, der seit dreißig Jahren Gerüste baute, hatte seinen {{abgenommen}}. = Werner, who had been building scaffolding for thirty years, had taken his off.
+„Hier oben ist über mir nur noch der {{Himmel}}“, sagte er. = “Up here there is only the sky above me,” he said.
+==
+Jannis kannte die Vorschrift, denn die Unterweisung war erst drei Wochen {{her}}. = Jannis knew the rule, because the safety briefing had only been three weeks ago.
+Auf der Baustelle gilt für alle {{Helmpflicht}}, auch für Besucher. = Everybody on the building site has to wear a helmet, visitors too.
+Wer eine Gefahr sieht, muss sie sofort {{melden}}. = Anyone who sees a danger must report it at once.
+Davon, wie man das bei einem Kollegen macht, der einem alles beigebracht hat, war nicht die {{Rede}}. = Nobody had mentioned how to do that with a colleague who has taught you everything.
+Also sagte Jannis {{nichts}}. = So Jannis said nothing.
+==
+Kurz nach zwei rutschte einem Kollegen auf dem Kran eine Schraube aus der {{Hand}}. = Shortly after two a screw slipped out of a colleague’s hand on the crane.
+Sie wog kaum hundert Gramm, fiel aber achtzehn {{Meter}} tief. = It weighed barely a hundred grams but fell eighteen metres.
+Mit einem hellen Schlag traf sie ein {{Rohr}}, einen halben Meter neben Werner. = With a bright bang it hit a pipe, half a metre from Werner.
+Einen Augenblick lang bewegte sich niemand auf dem {{Gerüst}}. = For a moment nobody on the scaffolding moved.
+Dann hob Jannis den Helm auf und hielt ihn Werner {{hin}}. = Then Jannis picked up the helmet and held it out to Werner.
+==
+Die Bauleiterin ließ die Arbeit für eine Stunde {{unterbrechen}}. = The site manager had work interrupted for an hour.
+Sie schimpfte nicht, sondern legte die {{Schraube}} auf den Tisch. = She did not scold but put the screw on the table.
+„Das ist ein Beinaheunfall“, sagte sie, „und der kommt ins {{Protokoll}}.“ = “This is a near miss,” she said, “and it goes into the record.”
+Werner murmelte, es sei doch gar nichts {{passiert}}. = Werner muttered that nothing had happened after all.
+Genau deshalb, antwortete sie, könne man noch etwas daraus {{lernen}}. = That was exactly why, she replied, one could still learn something from it.
+==
+Am Nachmittag ging Werner zu Jannis und setzte sich neben ihn in den {{Schatten}}. = In the afternoon Werner went to Jannis and sat down next to him in the shade.
+„Du hast es {{gesehen}}“, sagte er, „warum hast du nichts gesagt?“ = “You saw it,” he said, “why didn’t you say anything?”
+Jannis antwortete, er habe sich nicht {{getraut}}. = Jannis answered that he hadn’t dared to.
+Werner schwieg lange und trank seine Flasche {{leer}}. = Werner was silent for a long time and drank his bottle empty.
+„Dann habe ich dir das Wichtigste noch nicht {{beigebracht}}“, meinte er schließlich. = “Then I haven’t taught you the most important thing yet,” he said finally.
+==
+Am nächsten Morgen hing die Schraube an einem Faden im {{Bauwagen}}. = The next morning the screw was hanging on a thread in the site trailer.
+Wegen der Hitze beginnt die Arbeit nun schon um {{sechs}}. = Because of the heat work now starts at six.
+Außerdem gibt es leichtere Helme und jede Stunde eine {{Pause}}. = There are also lighter helmets and a break every hour.
+Als Werner nach dem Frühstück ohne Helm hinausging, rief Jannis laut seinen {{Namen}}. = When Werner went out without a helmet after breakfast, Jannis called his name loudly.
+Werner drehte sich um, griff sich an den Kopf und {{lachte}}. = Werner turned round, touched his head and laughed.
+X Handschuhe, Leiter, Verletzung, vorsichtig, Werkzeug, Krankenwagen
+G die Baustelle, -n=building site ; der Auszubildende, -n=apprentice ; das Gerüst, -e=scaffolding ; die Unterweisung, -en=safety briefing ; die Vorschrift, -en=rule, regulation ; die Schraube, -n=screw ; der Beinaheunfall, ¨-e=near miss ; die Bauleiterin, -nen=site manager (f.) ; jemandem etwas beibringen=to teach somebody something ; sich trauen=to dare
+Q Warum trug Werner keinen Helm? | Er hatte ihn vergessen. ; Es war heiß, und er sah oben keine Gefahr. ; Sein Helm war kaputt. ; Für ihn galt die Pflicht nicht. | 2 | Über ihm sei nur noch der Himmel, sagte er.
+Q Was steht in der Vorschrift? | Nur Auszubildende tragen einen Helm. ; Bei Hitze ist kein Helm nötig. ; Besucher dürfen nicht auf die Baustelle. ; Wer eine Gefahr sieht, muss sie melden. | 4 | Außerdem gilt die Helmpflicht für alle.
+Q Was passierte kurz nach zwei? | Eine Schraube fiel vom Kran. ; Werner fiel vom Gerüst. ; Der Kran ging kaputt. ; Jannis verlor seinen Helm. | 1 | Sie traf ein Rohr, einen halben Meter neben Werner.
+Q Warum schrieb die Bauleiterin den Vorfall auf? | Weil jemand verletzt war. ; Weil Werner gekündigt hatte. ; Weil man aus einem Beinaheunfall lernen kann. ; Weil Jannis es verlangt hatte. | 3 | Gerade weil nichts passiert war, konnte man noch etwas lernen.
+Q Was änderte sich danach? | Werner arbeitete nicht mehr dort. ; Die Arbeit beginnt früher, und es gibt mehr Pausen. ; Alle tragen Handschuhe. ; Im Sommer wird nicht gearbeitet. | 2 | Dazu kommen leichtere Helme.
+W Erklären Sie in 1–2 Sätzen, warum Jannis zuerst nichts gesagt hat. | Jannis hatte zwar gesehen, dass Werner keinen Helm trug. Er traute sich aber nicht, einen so erfahrenen Kollegen auf den Fehler hinzuweisen. | zwar ; aber ; traute sich nicht ; erfahrenen Kollegen ; hinweisen
+W Schreiben Sie eine kurze Meldung: Was ist wann und wo passiert, wurde jemand verletzt, was muss sich ändern? | Am 8. Juli um 14.05 Uhr ist auf dem Gerüst eine Schraube aus 18 Metern Höhe gefallen. Verletzt wurde niemand. Ab sofort müssen Werkzeuge und Schrauben auf dem Kran gesichert werden. | Am ; um ; ist gefallen ; Verletzt wurde ; Ab sofort ; müssen gesichert werden
+B 0 1 Der Auszubildende Jannis / trug seinen Helm, / obwohl / ihm / der Schweiß / in die Augen / lief. | neben | Nebensatz mit „obwohl“ | „obwohl“ zeigt einen Gegensatz. Das Pronomen „ihm“ steht vor dem Subjekt „der Schweiß“.
+B 1 2 Wer / eine Gefahr / sieht, / muss / sie / sofort / melden. | frei | Satz mit „wer“ | Der Satz mit „wer“ steht vorn, danach folgt sofort das Verb „muss“.
+B 2 4 Dann / hob Jannis / den Helm / auf / und hielt / ihn / Werner / hin. | klammer | Zwei trennbare Verben | „aufheben“ und „hinhalten“ sind trennbar. Jeder Teil hat seine eigene Klammer.
+B 3 4 Genau deshalb, / antwortete sie, / könne man / noch etwas / daraus / lernen. | ki | Konjunktiv I: könne | Direkt sagte sie: Genau deshalb kann man etwas lernen.
+B 4 2 Jannis / antwortete, / er habe / sich / nicht / getraut. | ki | Vergangenheit in indirekter Rede | habe + Partizip II: Er habe sich nicht getraut.
+B 5 3 Als / Werner nach dem Frühstück / ohne Helm / hinausging, / rief / Jannis / laut / seinen Namen. | neben | Nebensatz mit „als“ | „als“ steht bei einem einmaligen Moment in der Vergangenheit.
+C der Schweiß=sweat=Schweiß ; die Gefahr, -en=danger=Gefahr ; der Augenblick, -e=moment=Augenblick ; unterbrechen=to interrupt=unterbrechen ; der Schatten, -=shade, shadow=Schatten ; die Hitze=heat=Hitze ; der Kran, ¨-e=crane=Kran ; schließlich=finally=schließlich
+T mail | Meldung eines Beinaheunfalls | Baustelle: Hafen Nord, 8. Juli
+Um 14.05 Uhr ist eine Schraube vom Kran {{gefallen;gefällt;fallen}}.
+Sie traf ein Rohr und {{verfehlte;fehlte;befehlte}} einen Kollegen um 50 Zentimeter.
+Verletzt {{wurde;würde;worden}} niemand.
+Der Kollege trug zu diesem {{Zeitpunkt;Uhrzeit;Zeitraum}} keinen Helm.
+Ab {{sofort;gleich;bald}} werden alle Schrauben auf dem Kran gesichert.
+Die Helmpflicht gilt {{ausnahmslos;ausgenommen;ausnahmsweise}} für alle Personen auf der Baustelle.
+Die nächste {{Unterweisung;Überweisung;Unterbrechung}} findet am Montag um 6 Uhr statt.

@@ -1,0 +1,138 @@
+e03 0.2 Wer sich einschreibt, / wählt / zuerst einen Studiengang / und danach / die einzelnen Kurse. | F Wer=wählt ; S sich einschreiben
+e03 1.2 Meist / gibt es dazu / ein Skript, / das den Stoff / Kapitel für Kapitel / ordnet. | V Meist=gibt ; R das=ein Skript=N
+e03 2.1 Dort / sitzen / zwanzig bis dreißig Personen, / und alle sollen / sich beteiligen. | V Dort=sitzen ; K sollen=beteiligen
+e03 3.3 Über diese Gewohnheit / wird / an jeder Universität / regelmäßig / gestritten. | V Über diese Gewohnheit=wird ; PU wird=gestritten
+e03 4.0 Wer eine Klausur / nicht besteht, / darf sie / normalerweise / zweimal wiederholen. | F Wer=darf ; K darf=wiederholen
+e03 5.4 Wer sich früh / eine Lerngruppe sucht, / kommt erfahrungsgemäß / deutlich besser / durch. | F Wer=kommt ; X kommt … durch=durchkommen
+e07 0.3 Wer nicht spielt, / trainiert / trotzdem / jeden Tag / mit. | F Wer=trainiert ; X trainiert … mit=mittrainieren
+e07 1.1 Wer ein Tor mehr / schießt / als der Gegner, / gewinnt / – so einfach / ist die Regel. | F Wer=gewinnt
+e07 2.2 In der Presse / wurde / die Entlassung / des Trainers / offen gefordert. | V In der Presse=wurde ; P wurde=gefordert
+e07 3.2 Vor allem aber / gelang es / dem Trainer, / die Abwehr / neu zu ordnen. | V Vor allem aber=gelang ; Z die Abwehr neu zu ordnen
+e07 4.1 Ein Unentschieden / hätte gereicht, / doch / in der achtzigsten Minute / stand es / null zu eins. | C hätte gereicht ; V in der achtzigsten Minute=stand
+e07 5.0 Sportlich / war die Saison / damit gerettet, / wirtschaftlich / blieb sie / schwierig. | DA damit ; V wirtschaftlich=blieb
+e13 0.3 Diese Norm / hat sich / in fast ganz Europa / durchgesetzt, / weil Umladen / zu teuer wäre. | H hat=durchgesetzt ; C wäre
+e13 1.1 Küste / bedeutet dort / Wattenmeer, / also einen Boden, / der zweimal täglich / verschwindet. | R der=einen Boden=N
+e13 2.2 Deshalb / wachsen / an einem Südhang / Reben, / während im Tal daneben / nur Wiese / steht. | V Deshalb=wachsen ; N während=steht
+e13 3.1 In Südtirol / spricht / die Mehrheit Deutsch, / obwohl der Staat / Italien heißt. | V In Südtirol=spricht ; N obwohl=heißt
+e13 4.5 Dort / stehen Mauern, / die / aus römischer Zeit / stammen. | V Dort=stehen ; R die=Mauern=N
+e13 5.2 Wer den Zug nimmt, / versteht am Ende / besser, / warum Europa / so klein / und zugleich so verschieden / ist. | F Wer=versteht ; W warum=ist
+s17 0.0 Als Jonas / die Zusage für die Stelle in Hamburg / bekam, / glaubte er, / das Schwierigste / sei geschafft. | E Als=glaubte ; I sei
+s17 1.6 Jonas / rechnete später zusammen, / dass ihn die Suche / neun halbe Tage / gekostet hatte. | X rechnete … zusammen=zusammenrechnen ; Q hatte=gekostet
+s17 2.0 Nach sieben Absagen / bekam er / eine Zweizimmerwohnung / im Stadtteil Barmbek / zugesagt. | V Nach sieben Absagen=bekam
+s17 3.1 Ohne diese Anmeldung / ließ sich / weder ein Bankkonto ändern / noch der Rundfunkbeitrag / ummelden. | B weder … noch ; SL ließ=ändern … ummelden
+s17 4.1 Die Kündigung / des alten Vertrags, / die Anmeldung des Internets / und der Nachsendeauftrag / hatten / unterschiedliche Vorlaufzeiten. | G des alten Vertrags ; T hatten
+s17 5.0 Rückblickend / sagt Jonas, / der Umzug habe ihn / weniger Geld / als Nerven / gekostet. | V Rückblickend=sagt ; I habe … gekostet
+d02 0.2 Neben ihr / saß ein Kollege / aus der Fachabteilung, / der bisher / noch nichts / gesagt hatte. | V Neben ihr=saß ; R der=ein Kollege=N
+d02 1.1 „Deshalb / habe ich mir / zuerst / Ihre letzten drei Projekte / angesehen.“ | V Deshalb=habe ; SD sich etwas ansehen
+d02 2.0 Nadim / nannte zwei Punkte, / die ihm / gefallen hatten, / und einen, / der ihn / irritierte. | R die=zwei Punkte=N ; R der=einen=N
+d02 3.3 Später / erfuhr er, / dass Schweigen / an dieser Stelle / zur Methode / gehört. | V Später=erfuhr ; N dass=gehört
+d02 4.1 Er erkundigte sich / nicht nach Urlaub, / sondern danach, / woran das letzte Projekt / gescheitert sei. | B nicht … sondern ; W woran=sei
+d02 5.2 „Sie haben / als Einziger / eine Frage gestellt, / die wir uns / selbst stellen.“ | H haben=gestellt ; R die=eine Frage=A
+s27 0.3 Beim Verkauf jedoch / kehrte sich / das Verhältnis / vollständig / um. | V Beim Verkauf jedoch=kehrte ; S sich umkehren
+s27 1.0 Von denen, / die an der kleinen Auswahl / stehen blieben, / kaufte / fast jeder dritte / etwas. | V Von denen, die …,=kaufte ; R die=denen=N
+s27 2.2 Das bedeutet nicht, / dass der Befund / falsch war, / sondern / dass er von Bedingungen / abhängt. | N dass=war, abhängt ; B nicht … sondern
+s27 3.2 Problematisch / wird Auswahl / vor allem dann, / wenn die Unterschiede / schwer zu beurteilen / sind. | V Problematisch=wird ; SZ zu beurteilen sind
+s27 4.3 Entscheidend / ist damit / nicht der Bestand, / sondern / wie viele Optionen / gleichzeitig / sichtbar sind. | B nicht … sondern ; W wie viele=sind
+s27 5.3 Wer Entscheidungen / erleichtern will, / muss / weniger wegnehmen / als besser ordnen. | F Wer=muss ; KE erleichtern will
+s30 0.2 Der Widerspruch / löst sich auf, / wenn man versteht, / worauf Werbung / überhaupt / zielt. | S sich auflösen ; W worauf=zielt
+s30 1.3 Wo sich Waren / kaum unterscheiden, / muss / die Werbung / einen Unterschied / erst herstellen. | E Wo=muss ; K muss=herstellen
+s30 2.2 Vertrautheit / entsteht / allein durch Wiederholung, / unabhängig davon, / ob man die Werbung / mochte oder ablehnte. | DB unabhängig davon, ob ; N ob=ablehnte
+s30 3.1 Ein Produkt / wird konsequent / mit einem Gefühl, / einer Farbe / oder einer Situation / verknüpft. | P wird=verknüpft
+s30 4.2 Diese Genauigkeit / führt / allerdings dazu, / dass optimiert wird, / was leicht zählbar / ist. | DB dazu führen, dass ; PU wird=optimiert
+s30 5.1 Hilfreicher / sind Regeln, / die vor der Situation / festgelegt werden: / Einkaufszettel, Budget, / Wartezeit vor größeren Käufen. | R die=Regeln=N ; P werden=festgelegt
+e15 0.3 Über den Aufwand / hatte vorher / niemand / mit der Abteilung / gesprochen. | V Über den Aufwand=hatte ; Q hatte=gesprochen
+e15 1.2 Erst als / die Leiterin fragte, / wer den Termin / verteidigen wolle, / wurde es / still. | E Erst als=wurde ; W wer=wolle
+e15 2.3 Wer schon einmal / ein solches Projekt / geleitet hat, / erkennt / das Muster / sofort. | F Wer=erkennt ; H hat=geleitet
+e15 3.0 In Woche sechs / stellte sich heraus, / dass ein Teil / der Daten / nicht übertragbar / war. | V In Woche sechs=stellte ; S sich herausstellen
+e15 4.2 Nicht das Scheitern / ist / das eigentliche Problem, / sondern der Zeitpunkt, / an dem es / zugegeben wird. | B nicht … sondern ; R an dem=der Zeitpunkt=D
+e15 5.2 „Wir haben / nicht zu spät / gemerkt, / sondern / zu spät / gesagt.“ | B nicht … sondern ; H haben=gemerkt … gesagt
+s37 0.3 Rückblickend, / sagt Mitgründerin Lea Sommer, / sei der Fehler / früh / und deutlich sichtbar / gewesen. | I sei … gewesen
+s37 1.3 Gerade dieser leichte Anfang / verhinderte / die unbequemen Fragen, / die ein schwieriger / erzwungen hätte. | R die=die unbequemen Fragen=A ; C erzwungen hätte
+s37 2.3 Die App / löste damit / ein Problem, / das nur / eine Seite des Marktes / hatte. | DA damit ; R das=ein Problem=A
+s37 3.0 Statt / die Annahme / zu überprüfen, / investierte / das Team / in Wachstum. | Y statt … zu überprüfen ; E Statt … zu überprüfen,=investierte
+s37 4.1 Verträge / mussten gekündigt, / Daten gelöscht / und Investoren / informiert werden. | PM mussten=gekündigt … gelöscht … informiert
+s37 5.1 Sie lautet nicht / „Wer würde / das nutzen?“, / sondern „Wer / verliert etwas, / wenn es das / nicht gibt?“ | B nicht … sondern ; C würde … nutzen
+s34 0.3 Wer kommt, / schraubt selbst / – das ist ausdrücklich / Teil / des Konzepts. | F Wer=schraubt ; G des Konzepts
+s34 1.2 Inzwischen / existieren / weltweit / mehr als zweitausend / vergleichbare Initiativen. | V Inzwischen=existieren
+s34 2.2 Bei anderen Geräten / scheitert die Reparatur / nicht / am Können, / sondern / an der Bauweise. | V Bei anderen Geräten=scheitert ; B nicht … sondern
+s34 3.3 Zudem / entscheidet oft / der Preis: / Eine Reparatur / lohnt sich selten, / wenn ein Neugerät / nur wenig mehr kostet. | V Zudem=entscheidet ; N wenn=kostet
+s34 4.2 Außerdem / haftet niemand, / wenn / ein selbst geöffnetes Gerät / später / einen Schaden verursacht. | V Außerdem=haftet ; A selbst geöffnetes Gerät
+s34 5.1 Wer einmal gesehen hat, / wie einfach / ein Wasserkocher / aufgebaut ist, / verliert / einen Teil seiner Scheu. | F Wer=verliert ; W wie einfach=ist
+s22 0.2 Um Energie / zu sparen, / greift es / auf Muster zurück, / die in den meisten Fällen / funktionieren. | U Um … zu sparen ; X greift … zurück=zurückgreifen
+s22 1.0 Unterschieden / wird / in der Forschung / zwischen zwei Arten / von Verarbeitung. | PV Unterschieden=wird
+s22 2.2 Das gilt / selbst dann, / wenn allen klar ist, / dass die Zahl / zufällig / gewählt wurde. | N dass=wurde ; P wurde=gewählt
+s22 3.3 Die Statistik / hat sich / nicht geändert, / wohl aber / die Verfügbarkeit / des Bildes. | H hat=geändert ; G des Bildes
+s22 4.2 Die Rechnung / erscheint plausibel, / ist aber / mathematisch falsch, / weil sie den Anfangswert / ignoriert. | N weil=ignoriert
+s22 5.0 Gegen solche Muster / hilft / weder Willenskraft / noch der Vorsatz, / künftig genauer / zu sein. | B weder … noch ; Z künftig genauer zu sein
+s25 0.2 Angeschafft / wurde er, / um Pflegekräfte / von Wegen / zu entlasten, / die täglich Stunden / kosten. | PV Angeschafft=wurde ; U um … zu entlasten
+s25 1.2 Wo Pflegekräfte / erst nach der Anschaffung / informiert wurden, / blieb das Gerät / häufig / im Lager. | E Wo=blieb ; P wurden=informiert
+s25 2.1 Zugleich / zeigte sich, / dass Bewohner / den Roboter ansprachen, / ihm Namen gaben / und auf ihn / warteten. | V Zugleich=zeigte ; N dass=ansprachen, gaben, warteten
+s25 3.2 Ohne eine bewusste Entscheidung / darüber, / wofür Zeit / verwendet wird, / verpufft / der Gewinn schnell. | W wofür=wird ; V Ohne eine bewusste Entscheidung …=verpufft
+s25 4.1 Einige / empfanden den Roboter / als Zeichen dafür, / dass Personal / eingespart / werde. | DB Zeichen dafür, dass ; I werde
+s25 5.0 Die ethische Debatte / dreht sich / weniger um den Roboter / als um die Erwartung, / die man / an ihn knüpft. | B weniger … als ; R die=die Erwartung=A
+e14 0.5 Geprüft / wird eine Zahl / meistens erst, / wenn sie / jemandem / schadet. | PV Geprüft=wird ; N wenn=schadet
+e14 1.1 Bei jedem Schritt / fiel / ein Teil / des Zusammenhangs / weg. | V Bei jedem Schritt=fiel ; X fiel … weg=wegfallen
+e14 2.3 Erst / eine Nachfrage / über die Presse / führte / zu einer Antwort. | T führte
+e14 3.4 Die Verantwortung / verteilt sich dabei / auf so viele Personen, / dass sie / praktisch / verschwindet. | SO so … dass ; S sich verteilen
+e14 4.1 Man teilt / die genannte Zahl / durch die Bevölkerung / und fragt, / ob das Ergebnis / plausibel klingt. | A die genannte Zahl ; N ob=klingt
+e14 5.1 Korrigiert / wurde sie dort, / wo jemand / ausdrücklich / darauf hingewiesen / hat. | PV Korrigiert=wurde ; N wo=hat
+s20 0.0 In Schulbüchern / steht oft, / vor dem Geld / habe man / Waren direkt / getauscht. | V In Schulbüchern=steht ; I habe … getauscht
+s20 1.3 Erst wenn / solche Ketten / zu lang wurden, / entstand Bedarf / an einer allgemeinen Recheneinheit. | E Erst wenn=entstand ; L zu lang wurden
+s20 2.2 Entscheidend / war / nicht der Materialwert, / sondern die Garantie, / dass jeder / die Münze / annehmen würde. | B nicht … sondern ; D annehmen würde
+s20 3.1 Es setzte sich / erst durch, / als Staaten / glaubwürdig / zusagen konnten, / es jederzeit / einzulösen. | S sich durchsetzen ; Z es jederzeit einzulösen
+s20 4.1 Ein Institut / kann / rechnerisch gesund sein / und dennoch scheitern, / wenn genügend Kunden / gleichzeitig / Geld abheben. | K kann=sein … scheitern ; N wenn=abheben
+s20 5.3 Die alte Frage / bleibt dieselbe: / Wem glaubt man, / wenn er sagt, / die Schuld / sei beglichen? | I sei
+e08 0.2 Der Rest / wird / über Kredite finanziert, / deren Höhe / das Grundgesetz / begrenzt. | P wird=finanziert ; RG deren Höhe=Kredite
+e08 1.2 Eine Brücke, / die nicht / saniert wird, / verschwindet / schließlich nicht / von selbst. | R die=eine Brücke=N ; P wird=saniert
+e08 2.0 Wie viel / ein Staat / ausgeben kann, / hängt / am Wachstum / der Volkswirtschaft. | E Wie viel=hängt ; G der Volkswirtschaft
+e08 3.1 Steigen / die Preise / schneller als die Löhne, / sinkt / der reale Wohlstand. | OW Steigen=sinkt
+e08 4.5 Diese Summe / zu senken, / würde / entweder Beiträge erhöhen / oder Leistungen / kürzen. | B entweder … oder ; C würde … erhöhen
+e08 5.4 Wer den Anhang liest, / findet dort / auch, / was still / gestrichen wurde. | F Wer=findet ; P wurde=gestrichen
+e10 0.2 In dieser Zeit / darf man / den zugewiesenen Landkreis / oft nicht / verlassen. | V In dieser Zeit=darf ; K darf=verlassen
+e10 1.3 Wer schneller / vorankommen will, / benötigt / zusätzlichen Unterricht, / den kaum jemand / bezahlt. | F Wer=benötigt ; R den=zusätzlichen Unterricht=A
+e10 2.5 Diese Vielzahl / an Stellen / führt dazu, / dass niemand / den Überblick / behält. | DB dazu führen, dass ; N dass=behält
+e10 3.1 Nach etwa acht Jahren / haben / rund zwei Drittel / der Geflüchteten / eine bezahlte Arbeit. | V Nach etwa acht Jahren=haben ; G der Geflüchteten
+e10 4.1 Gemeinden, / die früh / Wohnungen und Praktikumsplätze / vermitteln, / melden / deutlich bessere Ergebnisse. | R die=Gemeinden=N
+e10 5.5 Betriebe, / die früh ausbilden, / lösen damit / gleich zwei Probleme / auf einmal. | R die=Betriebe=N ; DA damit
+s16 0.1 Meistens / steht am Anfang / eine Beobachtung, / die richtig ist, / aber / falsch gedeutet / wird. | V Meistens=steht ; P wird=gedeutet
+s16 1.3 Am Ende / stand ein Satz / ohne Zweifel, / obwohl niemand / etwas / hinzugefügt hatte. | V Am Ende=stand ; Q hatte=hinzugefügt
+s16 2.0 Tatsächlich / hatte die Polizei / lediglich eine Übung / durchgeführt, / die lange / angekündigt war. | V Tatsächlich=hatte ; ZP war=angekündigt
+s16 3.2 Hinzu kommt, / dass wir / Informationen bevorzugen, / die zu unserem bisherigen Weltbild / passen. | N dass=bevorzugen ; R die=Informationen=N
+s16 4.0 Verstärkt / wird / dieser Vorgang / durch die Art, / wie wir Quellen / einschätzen. | PV Verstärkt=wird ; N wie=einschätzen
+s16 5.1 Wer eine Falschmeldung / wiederholt, / um sie zu korrigieren, / kann sie / ungewollt / verstärken. | F Wer=kann ; U um … zu korrigieren
+e06 0.2 Was insgesamt durchkommt, / hängt / von Kriterien ab, / die in keiner Ausbildung / vollständig / gelehrt werden. | F Was=hängt ; X hängt … ab=abhängen
+e06 1.2 Deswegen / dauern / manche Krisen / jahrelang an, / ohne je erwähnt / zu werden. | V Deswegen=dauern ; Y ohne … erwähnt zu werden
+e06 2.0 Nach der Auswahl / folgt / die Formulierung, / und hier / entsteht / der zweite Filter. | V Nach der Auswahl=folgt
+e06 3.1 Wer schnell schreibt, / greift / auf fertige Wendungen zurück, / die den Eindruck / von Klarheit / vermitteln. | F Wer=greift ; X greift … zurück=zurückgreifen
+e06 4.2 Das / erhöht den Druck, / führt aber / auch dazu, / dass Redaktionen / Korrekturen zügiger / umsetzen. | DB dazu führen, dass ; N dass=umsetzen
+e06 5.0 Wer Nachrichten liest, / sollte / deshalb / zwei Fragen / stets mitdenken. | F Wer=sollte ; K sollte=mitdenken
+s33 0.0 Saal 114 / des Amtsgerichts / ist kleiner, / als die meisten Besucher / erwarten. | G des Amtsgerichts ; N als=erwarten
+s33 1.0 Wer / als Zuschauer kommt, / muss / sich nicht / anmelden. | F Wer=muss ; K muss=anmelden
+s33 2.2 Die Richterin / weist ihn darauf hin, / dass sein Anspruch / bestehen mag, / die Form / aber fehlt. | DB darauf hinweisen, dass ; N dass=mag, fehlt
+s33 3.3 Die Kosten / werden geteilt, / was beide Seiten / sichtbar / unzufrieden lässt. | P werden=geteilt ; WS was=lässt
+s33 4.1 Hier / ging es / weniger um Beweise / als um Fristen, / die nicht / eingehalten worden / waren. | B weniger … als ; P waren=eingehalten worden
+s33 5.2 Entscheidend / ist selten, / wer im moralischen Sinn / recht hat, / sondern / was sich / beweisen lässt. | W wer=hat ; SL lässt=beweisen
+e04 0.3 Über die Größe / der Fraktionen / entscheidet / fast ausschließlich / die zweite Stimme. | V Über die Größe der Fraktionen=entscheidet ; G der Fraktionen
+e04 1.5 Wo Kandidaten / nur intern / bestimmt werden, / sinkt die Beteiligung / fast immer / deutlich. | E Wo=sinkt ; P werden=bestimmt
+e04 2.1 Da eine einzelne Partei / selten / die Mehrheit erreicht, / muss / eine Koalition / gebildet werden. | E Da=muss ; PM muss=gebildet
+e04 3.2 Wer / nicht zur Regierung / gehört, / bildet / die Opposition. | F Wer=bildet
+e04 4.5 Über den Bundesrat / wirken die Länder / zusätzlich / an Gesetzen des Bundes / mit. | V Über den Bundesrat=wirken ; X wirken … mit=mitwirken
+e04 5.1 Kritiker / halten ihn / für langsam, / weil zu viele Ebenen / zustimmen müssen. | N weil=müssen ; KE zustimmen müssen
+e05 0.2 Diese / entscheidet allein / darüber, / ob überhaupt / ermittelt / wird. | DB darüber entscheiden, ob ; PU wird=ermittelt
+e05 1.0 Wird ermittelt, / sammelt / die Staatsanwaltschaft / Beweise / für und gegen / die beschuldigte Person. | OW Wird=sammelt ; A die beschuldigte Person
+e05 2.0 Im Prozess selbst / gilt / ein Grundsatz, / der oft / missverstanden / wird. | V Im Prozess selbst=gilt ; R der=ein Grundsatz=N
+e05 3.1 Sie soll / dafür sorgen, / dass / die Rechte der beschuldigten Person / gewahrt / bleiben. | DB dafür sorgen, dass ; N dass=bleiben
+e05 4.2 Häufiger / sind Geldstrafen / oder Strafen, / die zur Bewährung / ausgesetzt / werden. | V Häufiger=sind ; R die=Strafen=N
+e05 5.5 Wichtiger sei, / dass ein Verfahren / überhaupt stattfindet / und die Betroffenen / Respekt / erfahren. | I sei ; N dass=stattfindet, erfahren
+s13 0.0 Wolfgang Beltracchi / malte / keine Kopien, / sondern Bilder, / die es / nie gegeben hatte. | B kein … sondern ; R die=Bilder=A
+s13 1.5 Katalogtexte / übernahmen / diese Bezeichnung, / ohne sie / jemals / zu prüfen. | Y ohne … zu prüfen
+s13 2.3 Über Jahre hinweg / brachte ihm / dieses System / mehrere Millionen Euro / ein. | V Über Jahre hinweg=brachte ; X brachte … ein=einbringen
+s13 3.1 In einer weißen Farbe / fand ein Labor / Titanweiß, / ein Pigment, / das 1914 / noch gar nicht verfügbar / war. | V In einer weißen Farbe=fand ; R das=ein Pigment=N
+s13 4.1 Einige Sammler / weigerten sich, / die Fälschungen abzugeben, / weil sie ihnen / weiterhin / gefielen. | S sich weigern ; Z die Fälschungen abzugeben
+s13 5.2 Erst der Name / auf der Leinwand, / nicht / die Leinwand selbst, / entschied / über Millionenbeträge. | T entschied
+s11 0.2 Ihre Kundschaft / besteht / vor allem aus Bauarbeitern, / die den Wiederaufbau / der Stadt / vorantreiben. | R die=Bauarbeitern=N ; G der Stadt
+s11 1.2 Heuwer / verkaufte ihre Soße / deshalb / nicht als indisches, / sondern / als neues Berliner Produkt. | B nicht … sondern
+s11 2.2 Über eine gebratene Wurst / gegossen, / ergibt das / eine Mahlzeit, / die sättigt / und trotzdem wenig kostet. | A eine gebratene Wurst ; R die=eine Mahlzeit=N
+s11 3.3 Damit / war sie / das erste Gericht, / das den Rhythmus / der neuen Arbeitswelt / abbildete. | V Damit=war ; R das=das erste Gericht=N
+s11 4.3 Ein Gericht, / das / kaum dreißig Jahre alt war, / besaß damit / bereits / Traditionen. | R das=ein Gericht=N ; DA damit
+s11 5.0 Heute / werden / in Deutschland / jedes Jahr / rund achthundert Millionen Currywürste / verzehrt. | V Heute=werden ; P werden=verzehrt

@@ -1,0 +1,2290 @@
+{
+ "id": "s13",
+ "title": "Der Fälscher",
+ "level": "B2",
+ "theme": "Kunst & Kriminalität",
+ "blurb": "Ein Maler verkauft jahrelang fremde Meisterwerke – bis ihn ein Detail von 1922 verrät.",
+ "paragraphs": [
+  {
+   "de": [
+    "Wolfgang Beltracchi malte keine Kopien, sondern Bilder, die es nie gegeben {{hatte}}.",
+    "Er suchte Künstler aus, deren Werkverzeichnis Lücken {{aufwies}}, und füllte diese Lücken selbst.",
+    "Dazu erfand er eine Sammlung, die angeblich von seinem Großvater {{stammte}}.",
+    "Ein erfundenes Foto aus den zwanziger Jahren diente als angeblicher {{Beweis}}."
+   ],
+   "enS": [
+    "Wolfgang Beltracchi did not paint copies but pictures that had never existed.",
+    "He picked out artists whose catalogue of works showed gaps, and filled those gaps himself.",
+    "For this he invented a collection that supposedly came from his grandfather.",
+    "A fabricated photograph from the twenties served as supposed proof."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "10": 1,
+     "11": 2
+    },
+    {
+     "1": 3,
+     "3": 4,
+     "7": 5,
+     "9": 6
+    },
+    {
+     "1": 7,
+     "10": 8
+    },
+    {
+     "1": 9,
+     "7": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     13,
+     15,
+     16,
+     17,
+     -19,
+     19,
+     20,
+     21,
+     17,
+     22
+    ],
+    [
+     23,
+     24,
+     12,
+     25,
+     26,
+     27,
+     -29,
+     29,
+     30,
+     31,
+     32
+    ],
+    [
+     33,
+     24,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Beltracchi arbeitete nie {{allein}}.",
+    "Seine Frau übernahm den Verkauf und erklärte die Herkunft der Bilder mit ruhiger {{Selbstverständlichkeit}}.",
+    "Gerade diese Erzählung, nicht die Malerei, überzeugte die {{Käufer}}.",
+    "Ein Bild ohne Geschichte ist im Kunsthandel praktisch nicht {{verkäuflich}}.",
+    "Die Sammlung erhielt sogar einen {{Namen}}, der seriös und unauffällig klang.",
+    "Katalogtexte übernahmen diese Bezeichnung, ohne sie jemals zu {{prüfen}}.",
+    "Mit jeder Veröffentlichung wurde die Erfindung dadurch ein Stück {{glaubwürdiger}}."
+   ],
+   "enS": [
+    "Beltracchi never worked alone.",
+    "His wife took over the selling and explained the origin of the pictures with calm matter-of-factness.",
+    "It was precisely this narrative, not the painting, that convinced the buyers.",
+    "In the art trade a picture without a story is practically unsellable.",
+    "The collection was even given a name that sounded respectable and inconspicuous.",
+    "Catalogue texts adopted this designation without ever checking it.",
+    "With every publication the invention thereby became a little more credible."
+   ],
+   "f": [
+    {
+     "1": 11
+    },
+    {
+     "2": 12,
+     "6": 13
+    },
+    {
+     "6": 14
+    },
+    {
+     "4": 15
+    },
+    {
+     "2": 16,
+     "10": 17
+    },
+    {
+     "1": 18,
+     "8": 19
+    },
+    {
+     "3": 20
+    }
+   ],
+   "w": [
+    [
+     1,
+     43,
+     9,
+     44
+    ],
+    [
+     45,
+     46,
+     47,
+     48,
+     49,
+     19,
+     50,
+     51,
+     52,
+     53,
+     6,
+     54,
+     55,
+     -57
+    ],
+    [
+     57,
+     21,
+     58,
+     59,
+     51,
+     60,
+     61,
+     27,
+     62
+    ],
+    [
+     33,
+     6,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     59,
+     69
+    ],
+    [
+     51,
+     26,
+     70,
+     71,
+     72,
+     73,
+     7,
+     74,
+     19,
+     -76,
+     76
+    ],
+    [
+     77,
+     78,
+     21,
+     -80,
+     63,
+     80,
+     81,
+     82,
+     83
+    ],
+    [
+     54,
+     84,
+     85,
+     86,
+     51,
+     87,
+     88,
+     33,
+     89,
+     -91
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Seine Fälschungen überzeugten Gutachter, Museen und internationale {{Auktionshäuser}}.",
+    "Er kaufte alte Leinwände, um das richtige Alter des Materials {{vorzutäuschen}}.",
+    "Farben mischte er nach historischen Rezepten, und Rahmen suchte er auf {{Flohmärkten}}.",
+    "Über Jahre hinweg brachte ihm dieses System mehrere Millionen {{Euro}} ein."
+   ],
+   "enS": [
+    "His forgeries convinced experts, museums and international auction houses.",
+    "He bought old canvases in order to simulate the right age of the material.",
+    "He mixed colours according to historical recipes, and looked for frames at flea markets.",
+    "Over the years this system brought him several million euros."
+   ],
+   "f": [
+    {
+     "2": 21
+    },
+    {
+     "1": 22,
+     "10": 23
+    },
+    {
+     "1": 24,
+     "8": 25
+    },
+    {
+     "3": 26,
+     "10": 27
+    }
+   ],
+   "w": [
+    [
+     45,
+     -92,
+     61,
+     -93,
+     93,
+     19,
+     94,
+     -96
+    ],
+    [
+     12,
+     96,
+     97,
+     -99,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     -106
+    ],
+    [
+     106,
+     107,
+     12,
+     108,
+     109,
+     110,
+     19,
+     111,
+     112,
+     12,
+     113,
+     114
+    ],
+    [
+     115,
+     116,
+     115,
+     -118,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     117
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Aufgeflogen ist er wegen eines einzigen chemischen {{Details}}.",
+    "In einer weißen Farbe fand ein Labor Titanweiß, ein Pigment, das 1914 noch gar nicht {{verfügbar}} war.",
+    "Beltracchi hatte eine Tube gekauft, deren Inhalt nicht exakt der {{Deklaration}} entsprach.",
+    "Ein Fehler, den er nicht kontrolliert hatte, {{beendete}} eine ganze Karriere."
+   ],
+   "enS": [
+    "He was exposed because of a single chemical detail.",
+    "In a white paint a laboratory found titanium white, a pigment that was not yet available in 1914.",
+    "Beltracchi had bought a tube whose contents did not exactly match the declaration.",
+    "A mistake he had not checked ended an entire career."
+   ],
+   "f": [
+    {
+     "0": 28,
+     "1": 29
+    },
+    {
+     "4": 30,
+     "16": 31
+    },
+    {
+     "1": 32,
+     "4": 33,
+     "11": 34
+    },
+    {
+     "5": 35,
+     "6": 36,
+     "7": 37
+    }
+   ],
+   "w": [
+    [
+     -125,
+     65,
+     12,
+     125,
+     126,
+     127,
+     128,
+     129
+    ],
+    [
+     130,
+     131,
+     132,
+     133,
+     134,
+     33,
+     135,
+     136,
+     33,
+     137,
+     138,
+     139,
+     140,
+     141,
+     59,
+     -143,
+     143
+    ],
+    [
+     1,
+     11,
+     25,
+     144,
+     96,
+     15,
+     145,
+     59,
+     146,
+     147,
+     -149,
+     149
+    ],
+    [
+     33,
+     150,
+     151,
+     12,
+     59,
+     152,
+     11,
+     153,
+     25,
+     154,
+     155
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach der Verurteilung entstand ein merkwürdiger {{Nebeneffekt}}.",
+    "Einige Sammler weigerten sich, die Fälschungen abzugeben, weil sie ihnen weiterhin {{gefielen}}.",
+    "Andere klagten und mussten feststellen, dass ihre Gutachten nur begrenzt {{verwertbar}} waren.",
+    "Der Markt reagierte schließlich mit strengeren {{Materialprüfungen}} statt mit mehr Kennerblick."
+   ],
+   "enS": [
+    "After the conviction a curious side effect arose.",
+    "Some collectors refused to hand over the forgeries because they still liked them.",
+    "Others sued and had to discover that their expert reports were of only limited use.",
+    "The market finally responded with stricter material tests instead of more connoisseurship."
+   ],
+   "f": [
+    {
+     "3": 38
+    },
+    {
+     "2": 39,
+     "6": 40,
+     "11": 41
+    },
+    {
+     "1": 42,
+     "3": 43,
+     "4": 44,
+     "11": 45
+    },
+    {
+     "2": 46
+    }
+   ],
+   "w": [
+    [
+     156,
+     147,
+     -158,
+     158,
+     33,
+     159,
+     160
+    ],
+    [
+     161,
+     162,
+     163,
+     164,
+     27,
+     91,
+     165,
+     166,
+     167,
+     168,
+     169,
+     170
+    ],
+    [
+     171,
+     172,
+     19,
+     173,
+     174,
+     175,
+     176,
+     -178,
+     178,
+     -180,
+     -181,
+     181
+    ],
+    [
+     182,
+     183,
+     184,
+     185,
+     54,
+     186,
+     187,
+     188,
+     54,
+     189,
+     190
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Fall wirft eine unbequeme Frage {{auf}}: Was genau macht den Wert eines Bildes aus?",
+    "Solange niemand die Fälschung erkannte, hingen die Werke unbeanstandet in {{Sammlungen}}.",
+    "Erst der Name auf der Leinwand, nicht die Leinwand selbst, entschied über Millionen{{beträge}}.",
+    "Beltracchi sitzt heute nicht mehr im Gefängnis und malt weiter – unter eigenem {{Namen}}.",
+    "Beltracchi selbst sagt, er habe nie ein Bild gefälscht, sondern nur eine Lücke {{geschlossen}}."
+   ],
+   "enS": [
+    "The case raises an uncomfortable question: what exactly makes up the value of a picture?",
+    "As long as nobody recognised the forgery, the works hung unchallenged in collections.",
+    "It was the name on the canvas, not the canvas itself, that decided about sums in the millions.",
+    "Beltracchi is no longer in prison today and continues to paint – under his own name.",
+    "Beltracchi himself says he never forged a picture but merely closed a gap."
+   ],
+   "f": [
+    {
+     "2": 47,
+     "6": 48,
+     "9": 49,
+     "14": 50
+    },
+    {
+     "4": 51,
+     "5": 52
+    },
+    {
+     "10": 53
+    },
+    {
+     "1": 54,
+     "8": 55,
+     "9": 56
+    },
+    {
+     "2": 57,
+     "4": 58,
+     "8": 59,
+     "13": 60
+    }
+   ],
+   "w": [
+    [
+     182,
+     191,
+     -193,
+     25,
+     193,
+     194,
+     192,
+     195,
+     196,
+     -198,
+     48,
+     198,
+     126,
+     6,
+     197
+    ],
+    [
+     199,
+     200,
+     51,
+     91,
+     201,
+     202,
+     27,
+     203,
+     204,
+     130,
+     26
+    ],
+    [
+     205,
+     182,
+     73,
+     113,
+     147,
+     98,
+     59,
+     51,
+     98,
+     206,
+     207,
+     208,
+     209
+    ],
+    [
+     1,
+     210,
+     211,
+     59,
+     189,
+     66,
+     210,
+     19,
+     212,
+     212,
+     213,
+     214,
+     73
+    ],
+    [
+     1,
+     22,
+     215,
+     12,
+     216,
+     9,
+     33,
+     6,
+     -218,
+     5,
+     178,
+     25,
+     17,
+     218
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Ausstellung",
+  "Rahmen",
+  "erkennen",
+  "Skandal",
+  "Fotografie",
+  "Nachfrage"
+ ],
+ "glossary": [
+  [
+   "die Fälschung, -en",
+   "forgery"
+  ],
+  [
+   "das Werkverzeichnis, -se",
+   "catalogue raisonné"
+  ],
+  [
+   "der Gutachter, -",
+   "expert assessor"
+  ],
+  [
+   "vortäuschen",
+   "to simulate, feign"
+  ],
+  [
+   "die Leinwand, ¨-e",
+   "canvas"
+  ],
+  [
+   "das Pigment, -e",
+   "pigment"
+  ],
+  [
+   "auffliegen",
+   "to be exposed (of a scheme)"
+  ],
+  [
+   "unbeanstandet",
+   "unchallenged"
+  ],
+  [
+   "der Beweis, -e",
+   "proof"
+  ],
+  [
+   "eine Frage aufwerfen",
+   "to raise a question"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was unterscheidet Beltracchis Arbeit von einer normalen Kopie?",
+   "o": [
+    "Er kopierte nur Bilder von lebenden Künstlern.",
+    "Er verkaufte alles unter seinem eigenen Namen.",
+    "Er malte Bilder, die es nie gegeben hatte.",
+    "Er malte viel schneller als andere Fälscher."
+   ],
+   "a": 2,
+   "e": "Er füllte Lücken in Werkverzeichnissen mit erfundenen Werken."
+  },
+  {
+   "q": "Wozu diente das erfundene Foto?",
+   "o": [
+    "Als angeblicher Beweis für die Herkunft der Sammlung.",
+    "Als Werbung für eine Ausstellung über die zwanziger Jahre.",
+    "Als Vorlage für ein besonders teures Gemälde.",
+    "Als persönliches Geschenk für die wichtigsten Käufer."
+   ],
+   "a": 0,
+   "e": "Es sollte die Existenz der Großvater-Sammlung belegen."
+  },
+  {
+   "q": "Wodurch wurde die Fälschung entdeckt?",
+   "o": [
+    "Durch eine Signatur, die falsch geschrieben war.",
+    "Durch einen Zeugen, der ihn beim Malen sah.",
+    "Durch einen Rahmen, der zu neu aussah.",
+    "Durch ein Pigment, das es 1914 noch nicht gab."
+   ],
+   "a": 3,
+   "e": "Titanweiß in einer gekauften Farbtube verriet ihn."
+  },
+  {
+   "q": "Warum konnte er alte Leinwände gebrauchen?",
+   "o": [
+    "Weil neue Leinwände nach dem Krieg fehlten.",
+    "Um das richtige Alter des Materials vorzutäuschen.",
+    "Um beim Material möglichst viel Geld zu sparen.",
+    "Weil Farbe auf alten Stoffen besser hält."
+   ],
+   "a": 1,
+   "e": "Materialalter war ein wichtiges Echtheitskriterium."
+  },
+  {
+   "q": "Welche Frage wirft der Fall laut Text auf?",
+   "o": [
+    "Ob Museen genug Geld für Kunst haben.",
+    "Was den Wert eines Bildes ausmacht.",
+    "Wie man historische Farben herstellt.",
+    "Warum Fälscher so selten bestraft werden."
+   ],
+   "a": 1,
+   "e": "Der Name entschied über den Preis, nicht das Bild selbst."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, wie Beltracchi entdeckt wurde.",
+   "model": "Ein Labor fand in einer weißen Farbe das Pigment Titanweiß, das 1914 noch nicht verfügbar war. Er hatte eine Farbtube benutzt, deren Inhalt nicht der Deklaration entsprach.",
+   "kw": [
+    "Labor",
+    "Pigment",
+    "verfügbar",
+    "Farbtube",
+    "Deklaration"
+   ]
+  },
+  {
+   "q": "Was macht Ihrer Meinung nach den Wert eines Kunstwerks aus? 1–2 Sätze.",
+   "model": "Meiner Meinung nach entsteht der Wert vor allem durch die Geschichte, die ein Werk erzählt, und durch den Namen des Künstlers. Die handwerkliche Qualität allein erklärt die hohen Preise jedenfalls nicht.",
+   "kw": [
+    "meiner Meinung nach",
+    "Wert",
+    "Geschichte",
+    "Namen",
+    "Qualität"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "kein …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „kein“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "kein …, sondern … (not a … but …)",
+      "“sondern” corrects what comes after “kein”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Bilder“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Bilder”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wolfgang Beltracchi",
+    "malte",
+    "keine Kopien,",
+    "sondern Bilder,",
+    "die es",
+    "nie gegeben hatte."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 5,
+   "notes": [
+    {
+     "t": "ohne … zu",
+     "d": "„ohne … zu prüfen“: Es passiert nicht, was man erwarten könnte. Der Infinitiv steht am Ende.",
+     "en": [
+      "ohne … zu (without)",
+      "“ohne … zu prüfen”: something you might expect does not happen. The infinitive goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Katalogtexte",
+    "übernahmen",
+    "diese Bezeichnung,",
+    "ohne sie",
+    "jemals",
+    "zu prüfen."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Über Jahre hinweg“ und nicht das Subjekt. Das Verb „brachte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Über Jahre hinweg” stands first, not the subject. The verb “brachte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Trennbares Verb: einbringen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „brachte … ein“.",
+     "en": [
+      "Separable verb: einbringen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “brachte … ein”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Über Jahre hinweg",
+    "brachte ihm",
+    "dieses System",
+    "mehrere Millionen Euro",
+    "ein."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „In einer weißen Farbe“ und nicht das Subjekt. Das Verb „fand“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“In einer weißen Farbe” stands first, not the subject. The verb “fand” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „das“",
+     "d": "„das“ gehört zu „ein Pigment“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “das”",
+      "“das” refers to “ein Pigment”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "In einer weißen Farbe",
+    "fand ein Labor",
+    "Titanweiß,",
+    "ein Pigment,",
+    "das 1914",
+    "noch gar nicht verfügbar",
+    "war."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb mit „sich“: sich weigern",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich weigern",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    },
+    {
+     "t": "Infinitiv mit „zu“",
+     "d": "„die Fälschungen abzugeben“ hängt von einem Wort im anderen Satzteil ab. „zu“ steht direkt vor dem Infinitiv, bei trennbaren Verben in der Mitte.",
+     "en": [
+      "Infinitive with “zu”",
+      "“die Fälschungen abzugeben” depends on a word in the other part of the sentence. “zu” comes right before the infinitive; with separable verbs it goes in the middle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Einige Sammler",
+    "weigerten sich,",
+    "die Fälschungen abzugeben,",
+    "weil sie ihnen",
+    "weiterhin",
+    "gefielen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Gezählt werden Satzteile, nicht Wörter. Alles vor „entschied“ ist ein einziger Satzteil.",
+     "en": [
+      "Verb in position two",
+      "Count the parts of the sentence, not the words. Everything before “entschied” is one single part."
+     ]
+    }
+   ],
+   "chunks": [
+    "Erst der Name",
+    "auf der Leinwand,",
+    "nicht",
+    "die Leinwand selbst,",
+    "entschied",
+    "über Millionenbeträge."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "erhalten",
+   "to receive, get · also: to preserve, maintain",
+   "erhielt"
+  ],
+  [
+   "schließlich",
+   "finally, in the end · also: after all",
+   "schließlich"
+  ],
+  [
+   "erkennen",
+   "to recognise, identify · also: to realise",
+   "erkannte"
+  ],
+  [
+   "dadurch",
+   "through it, by that means · as a result",
+   "dadurch"
+  ],
+  [
+   "das Werk, -e",
+   "work (of art) · also: factory, plant",
+   "Werke"
+  ],
+  [
+   "dienen",
+   "to serve · dienen als: to serve as",
+   "diente"
+  ],
+  [
+   "feststellen",
+   "to establish, determine · also: to notice, find",
+   "feststellen"
+  ],
+  [
+   "das Material, -ien",
+   "material",
+   "Materials"
+  ],
+  [
+   "das Detail, -s",
+   "detail",
+   "Details"
+  ],
+  [
+   "exakt",
+   "exact, precise",
+   "exakt"
+  ],
+  [
+   "der Käufer, -",
+   "buyer, purchaser",
+   "Käufer"
+  ],
+  [
+   "das Gefängnis, -se",
+   "prison",
+   "Gefängnis"
+  ],
+  [
+   "jemals",
+   "ever (at any time)",
+   "jemals"
+  ],
+  [
+   "klagen",
+   "to complain · in law: to sue, bring an action",
+   "klagten"
+  ],
+  [
+   "merkwürdig",
+   "strange, odd, curious",
+   "merkwürdiger"
+  ],
+  [
+   "das Labor, -e/-s",
+   "laboratory",
+   "Labor"
+  ]
+ ],
+ "words": [
+  [
+   "Wolfgang",
+   "first name"
+  ],
+  [
+   "Beltracchi",
+   "surname"
+  ],
+  [
+   "malen",
+   "to paint"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Kopie, -n",
+   "copy"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "das Bild, -er",
+   "picture, image"
+  ],
+  [
+   "die, der",
+   "which, that · relative pronoun"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "aussuchen",
+   "to pick, to choose"
+  ],
+  [
+   "der Künstler, -",
+   "artist"
+  ],
+  [
+   "deren",
+   "whose"
+  ],
+  [
+   "das Werkverzeichnis, -se",
+   "list of an artist’s works"
+  ],
+  [
+   "die Lücke, -n",
+   "gap"
+  ],
+  [
+   "aufweisen",
+   "to show, to have"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "füllen",
+   "to fill"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "dazu",
+   "for this"
+  ],
+  [
+   "erfinden",
+   "to invent"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Sammlung, -en",
+   "collection"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "angeblich",
+   "allegedly"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Großvater, ¨-",
+   "grandfather"
+  ],
+  [
+   "stammen aus",
+   "to come from"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die zwanziger Jahre",
+   "the twenties"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "dienen",
+   "to serve"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "angeblich",
+   "supposed, alleged"
+  ],
+  [
+   "der Beweis, -e",
+   "proof, piece of evidence"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "übernehmen",
+   "to take over"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Verkauf, ¨-e",
+   "sale"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Herkunft",
+   "origin"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "ruhig",
+   "calm · ruhiger: more calmly"
+  ],
+  [
+   "die Selbstverständlichkeit, -en",
+   "matter-of-factness"
+  ],
+  [
+   "gerade",
+   "precisely, just"
+  ],
+  [
+   "die Erzählung, -en",
+   "story, account"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "die Malerei",
+   "painting (the art)"
+  ],
+  [
+   "überzeugen",
+   "to convince"
+  ],
+  [
+   "der Käufer, -",
+   "buyer"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "die Geschichte, -n",
+   "story"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Kunsthandel",
+   "art trade"
+  ],
+  [
+   "praktisch",
+   "practically, in practice"
+  ],
+  [
+   "verkäuflich",
+   "sellable"
+  ],
+  [
+   "erhalten",
+   "to receive"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "seriös",
+   "respectable, trustworthy"
+  ],
+  [
+   "unauffällig",
+   "inconspicuous"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "der Katalogtext, -e",
+   "text in a catalogue"
+  ],
+  [
+   "übernehmen",
+   "to take over, to adopt"
+  ],
+  [
+   "die Bezeichnung, -en",
+   "name, term"
+  ],
+  [
+   "sie",
+   "it: the name"
+  ],
+  [
+   "jemals",
+   "ever"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "die Veröffentlichung, -en",
+   "publication"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "die Erfindung, -en",
+   "invention"
+  ],
+  [
+   "dadurch",
+   "as a result, through that"
+  ],
+  [
+   "ein Stück",
+   "a little bit"
+  ],
+  [
+   "glaubwürdig",
+   "credible (comparative: more credible)"
+  ],
+  [
+   "die Fälschung, -en",
+   "forgery, fake"
+  ],
+  [
+   "der Gutachter, -",
+   "expert who writes reports"
+  ],
+  [
+   "das Museum, die Museen",
+   "museum"
+  ],
+  [
+   "international",
+   "international"
+  ],
+  [
+   "das Auktionshaus, ¨-er",
+   "auction house"
+  ],
+  [
+   "kaufen",
+   "to buy"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "die Leinwand, ¨-e",
+   "canvas"
+  ],
+  [
+   "um … zu",
+   "in order to"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "richtig",
+   "right, correct"
+  ],
+  [
+   "das Alter",
+   "age"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "das Material, -ien",
+   "material"
+  ],
+  [
+   "vortäuschen",
+   "to fake, to simulate"
+  ],
+  [
+   "die Farbe, -n",
+   "paint, colour"
+  ],
+  [
+   "mischen",
+   "to mix"
+  ],
+  [
+   "nach",
+   "according to"
+  ],
+  [
+   "historisch",
+   "historical"
+  ],
+  [
+   "das Rezept, -e",
+   "recipe"
+  ],
+  [
+   "der Rahmen, -",
+   "frame"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der Flohmarkt, ¨-e",
+   "flea market"
+  ],
+  [
+   "über … hinweg",
+   "over, throughout"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "einbringen",
+   "to bring in, to earn"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "das System, -e",
+   "system"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "auffliegen",
+   "to be found out, to be exposed"
+  ],
+  [
+   "wegen",
+   "because of · with genitive"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "einzig",
+   "single, only"
+  ],
+  [
+   "chemisch",
+   "chemical"
+  ],
+  [
+   "das Detail, -s",
+   "detail"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "weiß",
+   "white"
+  ],
+  [
+   "die Farbe, -n",
+   "paint"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "das Labor, -s",
+   "laboratory"
+  ],
+  [
+   "das Titanweiß",
+   "titanium white, a paint"
+  ],
+  [
+   "das Pigment, -e",
+   "pigment, colouring"
+  ],
+  [
+   "das",
+   "which · relative pronoun"
+  ],
+  [
+   "neunzehnhundertvierzehn",
+   "1914"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "gar nicht",
+   "not at all"
+  ],
+  [
+   "verfügbar",
+   "available"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die Tube, -n",
+   "tube"
+  ],
+  [
+   "der Inhalt, -e",
+   "contents"
+  ],
+  [
+   "exakt",
+   "exact(ly)"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Deklaration, -en",
+   "declaration, label"
+  ],
+  [
+   "entsprechen",
+   "to match, to correspond to"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "den",
+   "which · relative pronoun"
+  ],
+  [
+   "kontrollieren",
+   "to check"
+  ],
+  [
+   "beenden",
+   "to end something"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Karriere, -n",
+   "career"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "die Verurteilung, -en",
+   "conviction"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "merkwürdig",
+   "strange, odd"
+  ],
+  [
+   "der Nebeneffekt, -e",
+   "side effect"
+  ],
+  [
+   "einige",
+   "some"
+  ],
+  [
+   "der Sammler, -",
+   "collector"
+  ],
+  [
+   "sich weigern",
+   "to refuse"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "abgeben",
+   "to hand over"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "sie",
+   "they: the forgeries"
+  ],
+  [
+   "sie",
+   "them · dative of sie (plural)"
+  ],
+  [
+   "weiterhin",
+   "still, as before"
+  ],
+  [
+   "gefallen",
+   "to please; sie gefielen ihnen: they liked them"
+  ],
+  [
+   "andere",
+   "others, other people"
+  ],
+  [
+   "klagen",
+   "to go to court, to sue"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "feststellen",
+   "to find, to realise"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "das Gutachten, -",
+   "expert report"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "begrenzt",
+   "only to a limited extent"
+  ],
+  [
+   "verwertbar",
+   "usable"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Markt, ¨-e",
+   "market"
+  ],
+  [
+   "reagieren",
+   "to react"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "streng",
+   "strict (comparative: stricter)"
+  ],
+  [
+   "die Materialprüfung, -en",
+   "test of the material"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "der Kennerblick",
+   "an expert’s eye"
+  ],
+  [
+   "der Fall, ¨-e",
+   "case"
+  ],
+  [
+   "eine Frage aufwerfen",
+   "to raise a question"
+  ],
+  [
+   "unbequem",
+   "uncomfortable"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "ausmachen",
+   "to make up, to constitute"
+  ],
+  [
+   "der Wert, -e",
+   "value"
+  ],
+  [
+   "solange",
+   "as long as"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "erkennen",
+   "to recognise"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "das Werk, -e",
+   "work (of art)"
+  ],
+  [
+   "unbeanstandet",
+   "without any objection"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "selbst",
+   "itself"
+  ],
+  [
+   "sich entscheiden",
+   "to decide"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "der Millionenbetrag, ¨-e",
+   "sum in the millions"
+  ],
+  [
+   "im Gefängnis sitzen",
+   "to be in prison"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "weitermalen",
+   "to go on painting"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "fälschen",
+   "to forge, to fake"
+  ],
+  [
+   "schließen",
+   "to close"
+  ]
+ ],
+ "forms": [
+  [
+   "malen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Partizip II",
+   "past participle",
+   [
+    "gegeben hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had existed"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "gegeben hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had existed"
+   ]
+  ],
+  [
+   "aussuchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aussuchen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "aufweisen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "füllen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erfinden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stammen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erfinden",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "dienen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "übernehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überzeugen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klingen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "übernehmen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "prüfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überzeugen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kaufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vortäuschen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "mischen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "suchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einbringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einbringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "auffliegen",
+   "Partizip II",
+   "past participle",
+   [
+    "Aufgeflogen ist",
+    "Perfekt",
+    "perfect",
+    "was found out"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "Aufgeflogen ist",
+    "Perfekt",
+    "perfect",
+    "was found out"
+   ]
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gekauft",
+    "Plusquamperfekt",
+    "past perfect",
+    "had bought"
+   ]
+  ],
+  [
+   "kaufen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gekauft",
+    "Plusquamperfekt",
+    "past perfect",
+    "had bought"
+   ]
+  ],
+  [
+   "entsprechen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kontrollieren",
+   "Partizip II",
+   "past participle",
+   [
+    "kontrolliert hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had checked"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "kontrolliert hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had checked"
+   ]
+  ],
+  [
+   "beenden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "weigern",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "abgeben",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "gefallen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "klagen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "feststellen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "reagieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufwerfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufwerfen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "ausmachen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausmachen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erkennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hängen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "weitermalen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "weitermalen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gefälscht geschlossen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had forged, had closed"
+   ]
+  ],
+  [
+   "fälschen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gefälscht geschlossen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had forged, had closed"
+   ]
+  ],
+  [
+   "schließen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gefälscht geschlossen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had forged, had closed"
+   ]
+  ]
+ ]
+}

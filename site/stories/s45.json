@@ -1,0 +1,2306 @@
+{
+ "id": "s45",
+ "title": "Die Stadt als Organismus",
+ "level": "C1",
+ "theme": "Urbanistik & Systeme",
+ "blurb": "Städte wachsen nach erstaunlich stabilen Skalengesetzen. Was daraus folgt, ist umstritten.",
+ "paragraphs": [
+  {
+   "de": [
+    "Vergleichende Untersuchungen haben gezeigt, dass zahlreiche städtische Größen mit der Einwohnerzahl nicht proportional {{wachsen}}.",
+    "Verdoppelt sich die Bevölkerung, steigen Wirtschaftsleistung und Patentzahlen um mehr als das {{Doppelte}}.",
+    "Infrastrukturen wie Straßenlänge oder Leitungsnetze nehmen dagegen unterproportional {{zu}}.",
+    "Diese Regelmäßigkeit gilt über Kontinente und Zeitalter hinweg mit bemerkenswerter {{Beständigkeit}}."
+   ],
+   "enS": [
+    "Comparative studies have shown that numerous urban quantities do not grow proportionally with the number of inhabitants.",
+    "If the population doubles, economic output and patent numbers rise by more than double.",
+    "Infrastructures such as road length or utility networks, by contrast, increase less than proportionally.",
+    "This regularity holds across continents and eras with remarkable consistency."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "3": 1,
+     "13": 2
+    },
+    {
+     "0": 3,
+     "4": 4
+    },
+    {
+     "5": 5,
+     "8": 6
+    },
+    {
+     "2": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     17,
+     21,
+     22,
+     23,
+     24
+    ],
+    [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     -33,
+     30
+    ],
+    [
+     33,
+     34,
+     35,
+     36,
+     37,
+     19,
+     38,
+     36,
+     8,
+     39,
+     -41
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die zugrunde liegenden Daten stammen aus Volkszählungen und {{Katastern}}.",
+    "Verglichen wurden Tausende Städte über Zeiträume von mehr als hundert {{Jahren}}.",
+    "Kritisch angemerkt wird, dass Stadtgrenzen administrativ und nicht funktional {{gezogen}} sind.",
+    "Je nachdem, wo man die Grenze zieht, verändern sich die Kennzahlen {{erheblich}}.",
+    "Erhoben werden solche Daten in unterschiedlicher {{Qualität}}.",
+    "Für viele Städte des globalen Südens fehlen belastbare Reihen über längere {{Zeiträume}}.",
+    "Die behauptete Allgemeingültigkeit stützt sich daher auf eine ungleiche {{Datenlage}}."
+   ],
+   "enS": [
+    "The underlying data come from censuses and land registers.",
+    "Thousands of cities were compared over periods of more than a hundred years.",
+    "It is critically noted that city boundaries are drawn administratively and not functionally.",
+    "Depending on where one draws the boundary, the key figures change considerably.",
+    "Such data are collected in differing quality.",
+    "For many cities of the global South robust series over longer periods are missing.",
+    "The claimed universal validity therefore rests on an unequal data situation."
+   ],
+   "f": [
+    {
+     "4": 8
+    },
+    {
+     "0": 9,
+     "1": 10
+    },
+    {
+     "1": 11,
+     "2": 12,
+     "9": 13,
+     "10": 14
+    },
+    {
+     "6": 15,
+     "7": 16
+    },
+    {
+     "0": 17,
+     "1": 18
+    },
+    {
+     "6": 19
+    },
+    {
+     "3": 20
+    }
+   ],
+   "w": [
+    [
+     15,
+     -42,
+     41,
+     42,
+     43,
+     43,
+     44,
+     19,
+     45
+    ],
+    [
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     21,
+     22,
+     53,
+     54
+    ],
+    [
+     55,
+     56,
+     57,
+     4,
+     58,
+     59,
+     19,
+     11,
+     60,
+     61,
+     62
+    ],
+    [
+     63,
+     63,
+     63,
+     64,
+     15,
+     65,
+     66,
+     67,
+     67,
+     68,
+     69,
+     70
+    ],
+    [
+     71,
+     72,
+     73,
+     42,
+     74,
+     75,
+     76
+    ],
+    [
+     77,
+     78,
+     49,
+     79,
+     80,
+     81,
+     82,
+     -84,
+     84,
+     50,
+     85,
+     51
+    ],
+    [
+     15,
+     86,
+     87,
+     -89,
+     88,
+     89,
+     88,
+     90,
+     91,
+     92
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die naheliegende Deutung lautet, Dichte begünstige Austausch und damit {{Innovation}}.",
+    "Weniger häufig erwähnt wird, dass dieselbe Skalierung auch für Kriminalität und Infektionsgeschehen {{gilt}}.",
+    "Was eine Stadt produktiv macht, macht sie mit vergleichbarer Verlässlichkeit {{anfällig}}.",
+    "Der Vorteil und das Risiko entstammen mithin derselben {{Ursache}}."
+   ],
+   "enS": [
+    "The obvious reading is that density favours exchange and hence innovation.",
+    "Less often mentioned is that the same scaling also holds for crime and infection dynamics.",
+    "What makes a city productive makes it, with comparable reliability, vulnerable.",
+    "Advantage and risk thus stem from the same cause."
+   ],
+   "f": [
+    {
+     "3": 21,
+     "5": 22
+    },
+    {
+     "2": 23,
+     "3": 24,
+     "12": 7
+    },
+    {
+     "4": 25,
+     "5": 25
+    },
+    {
+     "5": 26
+    }
+   ],
+   "w": [
+    [
+     15,
+     -94,
+     94,
+     95,
+     -97,
+     -98,
+     98,
+     19,
+     99,
+     100
+    ],
+    [
+     101,
+     102,
+     103,
+     57,
+     4,
+     104,
+     105,
+     106,
+     107,
+     108,
+     19,
+     109,
+     107
+    ],
+    [
+     110,
+     90,
+     49,
+     111,
+     112,
+     112,
+     113,
+     8,
+     114,
+     115,
+     116
+    ],
+    [
+     117,
+     118,
+     19,
+     23,
+     119,
+     -121,
+     -122,
+     104,
+     122
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Metapher des Organismus ist deshalb nur begrenzt {{tragfähig}}.",
+    "Ein Organismus verfügt über eine festgelegte Bauform, eine Stadt hingegen über {{Eigentumsrechte}}, Verwaltungen und widerstreitende Interessen.",
+    "Wo Planungen dies übersehen, entstehen technisch schlüssige Entwürfe, die {{politisch}} nicht umsetzbar sind.",
+    "Die Geschichte des modernen Städtebaus liefert dafür {{reichlich}} Anschauungsmaterial."
+   ],
+   "enS": [
+    "The metaphor of the organism is therefore only of limited viability.",
+    "An organism has a fixed body plan; a city, by contrast, has property rights, administrations and conflicting interests.",
+    "Where planning overlooks this, technically coherent designs arise that are politically unimplementable.",
+    "The history of modern urban planning provides ample illustrative material for this."
+   ],
+   "f": [
+    {
+     "4": 27
+    },
+    {
+     "2": 28
+    },
+    {
+     "3": 29,
+     "4": 30,
+     "12": 31
+    },
+    {
+     "5": 32
+    }
+   ],
+   "w": [
+    [
+     15,
+     123,
+     79,
+     124,
+     125,
+     126,
+     127,
+     128,
+     -130
+    ],
+    [
+     130,
+     124,
+     131,
+     131,
+     90,
+     132,
+     133,
+     90,
+     49,
+     -135,
+     131,
+     135,
+     136,
+     19,
+     -138,
+     138
+    ],
+    [
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     -146,
+     146,
+     147,
+     148,
+     11,
+     149,
+     62
+    ],
+    [
+     15,
+     150,
+     79,
+     151,
+     152,
+     153,
+     154,
+     155,
+     156
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Politisch werden solche Modelle gelegentlich zur {{Legitimation}} verwendet.",
+    "Wer Wachstum als Naturgesetz darstellt, entzieht Verteilungsfragen der {{Debatte}}.",
+    "Tatsächlich sagen Skalengesetze nichts darüber, wem der zusätzliche Ertrag {{zufällt}}.",
+    "Genau diese Frage entscheidet jedoch, ob Verdichtung als Gewinn oder als Belastung {{erlebt}} wird."
+   ],
+   "enS": [
+    "Politically such models are occasionally used for legitimation.",
+    "Anyone who presents growth as a law of nature removes questions of distribution from debate.",
+    "In fact scaling laws say nothing about who the additional yield accrues to.",
+    "Yet it is precisely this question that decides whether densification is experienced as a gain or as a burden."
+   ],
+   "f": [
+    {
+     "1": 33,
+     "7": 34
+    },
+    {
+     "4": 35,
+     "5": 36
+    },
+    {
+     "1": 37,
+     "9": 38
+    },
+    {
+     "3": 39,
+     "12": 40,
+     "13": 41
+    }
+   ],
+   "w": [
+    [
+     157,
+     72,
+     73,
+     158,
+     159,
+     160,
+     161,
+     162
+    ],
+    [
+     163,
+     164,
+     165,
+     166,
+     165,
+     -168,
+     168,
+     9,
+     169
+    ],
+    [
+     170,
+     171,
+     172,
+     173,
+     174,
+     175,
+     117,
+     176,
+     177,
+     -179
+    ],
+    [
+     179,
+     33,
+     180,
+     181,
+     182,
+     183,
+     184,
+     185,
+     186,
+     28,
+     185,
+     187,
+     188,
+     57
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Praktisch brauchbar sind die Befunde dennoch, sofern man sie als Rahmen und nicht als Rezept {{versteht}}.",
+    "Wer weiß, dass Infrastruktur unterproportional wächst, kann Verdichtung gezielt dort {{zulassen}}, wo Netze bereits vorhanden sind.",
+    "Umgekehrt lässt sich abschätzen, welche Folgekosten eine Erweiterung an den {{Rändern}} verursacht.",
+    "Nicht die Prognose macht solche Modelle wertvoll, sondern die Präzision, mit der sie falsche Erwartungen {{ausschließen}}."
+   ],
+   "enS": [
+    "The findings are nevertheless practically usable, provided one understands them as a framework and not as a recipe.",
+    "Anyone who knows that infrastructure grows less than proportionally can permit densification specifically where networks already exist.",
+    "Conversely one can estimate what follow-up costs an extension at the edges causes.",
+    "It is not the forecast that makes such models valuable, but the precision with which they rule out false expectations."
+   ],
+   "f": [
+    {
+     "2": 31,
+     "15": 42
+    },
+    {
+     "1": 43,
+     "5": 44,
+     "6": 45,
+     "10": 46,
+     "15": 31
+    },
+    {
+     "1": 47,
+     "3": 48,
+     "11": 49
+    },
+    {
+     "3": 25,
+     "15": 50
+    }
+   ],
+   "w": [
+    [
+     189,
+     190,
+     62,
+     68,
+     191,
+     192,
+     193,
+     64,
+     194,
+     195,
+     196,
+     19,
+     11,
+     185,
+     197,
+     195
+    ],
+    [
+     163,
+     198,
+     4,
+     25,
+     32,
+     13,
+     199,
+     184,
+     200,
+     201,
+     202,
+     139,
+     203,
+     204,
+     205,
+     62
+    ],
+    [
+     206,
+     207,
+     207,
+     -209,
+     209,
+     210,
+     90,
+     211,
+     212,
+     213,
+     214,
+     215
+    ],
+    [
+     11,
+     15,
+     216,
+     112,
+     73,
+     158,
+     217,
+     218,
+     15,
+     219,
+     8,
+     220,
+     221,
+     222,
+     223,
+     224
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Verkehr",
+  "Wohnraum",
+  "planen",
+  "Bevölkerung",
+  "Gebäude",
+  "Bezirk",
+  "Kosten"
+ ],
+ "glossary": [
+  [
+   "proportional",
+   "proportional"
+  ],
+  [
+   "unterproportional",
+   "less than proportional"
+  ],
+  [
+   "die Beständigkeit",
+   "consistency, constancy"
+  ],
+  [
+   "die Dichte",
+   "density"
+  ],
+  [
+   "anfällig",
+   "vulnerable, susceptible"
+  ],
+  [
+   "entstammen (+Dat.)",
+   "to stem from"
+  ],
+  [
+   "tragfähig",
+   "viable, sound"
+  ],
+  [
+   "widerstreitend",
+   "conflicting"
+  ],
+  [
+   "die Verdichtung",
+   "densification"
+  ],
+  [
+   "die Folgekosten (Pl.)",
+   "follow-up costs"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was geschieht bei Verdoppelung der Einwohnerzahl?",
+   "o": [
+    "Wirtschaftsleistung und Infrastruktur steigen beide genau um das Doppelte.",
+    "Wirtschaftsleistung steigt mehr als doppelt, Infrastruktur weniger.",
+    "Infrastruktur steigt mehr als doppelt, Wirtschaftsleistung weniger.",
+    "Beides wächst langsamer, sobald eine Stadt eine Million Einwohner hat."
+   ],
+   "a": 1,
+   "e": "Genau diese unterschiedliche Skalierung ist der Befund."
+  },
+  {
+   "q": "Was gilt laut Text ebenfalls für dieselbe Skalierung?",
+   "o": [
+    "Nur die Zahl der Patente.",
+    "Auch die Fläche der Parks.",
+    "Nur erwünschte Größen.",
+    "Auch Kriminalität und Infektionsgeschehen."
+   ],
+   "a": 3,
+   "e": "Vorteil und Risiko haben dieselbe Ursache."
+  },
+  {
+   "q": "Warum ist die Organismus-Metapher nur begrenzt tragfähig?",
+   "o": [
+    "Städte wachsen schneller, als ein Organismus wachsen kann.",
+    "Städte lassen sich anders als Körper genau messen.",
+    "Städte haben Eigentumsrechte und widerstreitende Interessen.",
+    "Städte haben im Gegensatz zu Organismen eine feste Form."
+   ],
+   "a": 2,
+   "e": "Ein Organismus hat eine festgelegte Bauform."
+  },
+  {
+   "q": "Welche praktische Folgerung nennt der Text?",
+   "o": [
+    "Verdichtung dort zulassen, wo Netze vorhanden sind.",
+    "Neue Viertel vor allem an den Rändern bauen.",
+    "Auf jede Planung in großen Städten verzichten.",
+    "Das Wachstum aller Städte gesetzlich begrenzen."
+   ],
+   "a": 0,
+   "e": "Weil Infrastruktur unterproportional wächst."
+  },
+  {
+   "q": "Was macht solche Modelle laut Text wertvoll?",
+   "o": [
+    "Die Präzision, mit der sie falsche Erwartungen ausschließen.",
+    "Die Genauigkeit, mit der sie das Wachstum jeder Stadt vorhersagen.",
+    "Die Klarheit, mit der sie Verteilungsfragen beantworten.",
+    "Die Einfachheit, mit der sie sich als Rezept anwenden lassen."
+   ],
+   "a": 0,
+   "e": "Sie sind Rahmen, nicht Rezept."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erläutern Sie in 1–2 Sätzen, warum Vorteil und Risiko einer Stadt dieselbe Ursache haben.",
+   "model": "Beides folgt aus der Dichte und der Häufigkeit von Kontakten: Sie begünstigt Austausch und Innovation, ebenso aber die Ausbreitung von Krankheiten und Kriminalität. Wer das eine will, kann das andere nicht vollständig ausschließen.",
+   "kw": [
+    "Dichte",
+    "Kontakte",
+    "Austausch",
+    "Ausbreitung",
+    "ausschließen"
+   ]
+  },
+  {
+   "q": "Sollte Ihre Stadt dichter bauen oder in die Fläche wachsen? Begründen Sie in 1–2 Sätzen.",
+   "model": "Ich würde für Verdichtung dort plädieren, wo Netze und Nahverkehr bereits bestehen, weil die Folgekosten dann erheblich niedriger ausfallen. Eine Erweiterung an den Rändern verlagert die Kosten lediglich in die Zukunft.",
+   "kw": [
+    "plädieren",
+    "Verdichtung",
+    "Netze",
+    "Folgekosten",
+    "verlagert"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Partizip als Adjektiv",
+     "d": "In „vergleichende Untersuchungen“ steht ein Partizip vor dem Nomen und bekommt eine Adjektivendung. Es ersetzt einen Relativsatz.",
+     "en": [
+      "Participle as an adjective",
+      "In “vergleichende Untersuchungen” a participle stands before the noun and takes an adjective ending. It replaces a relative clause."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „wachsen“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “wachsen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Vergleichende Untersuchungen",
+    "haben gezeigt,",
+    "dass",
+    "zahlreiche städtische Größen",
+    "mit der Einwohnerzahl",
+    "nicht proportional",
+    "wachsen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „angemerkt“ steht vorn, weil es betont ist. „wird“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “angemerkt” stands first because it is stressed. “wird” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Zustand mit „sein“",
+     "d": "„gezogen“ mit „sind“ beschreibt einen Zustand, also das Ergebnis. Für den Vorgang nimmt man „werden“.",
+     "en": [
+      "A state with “sein”",
+      "“gezogen” with “sind” describes a state, the result. For the action itself German uses “werden”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Kritisch angemerkt",
+    "wird,",
+    "dass Stadtgrenzen",
+    "administrativ",
+    "und nicht funktional",
+    "gezogen sind."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „erwähnt“ steht vorn, weil es betont ist. „wird“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “erwähnt” stands first because it is stressed. “wird” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „gilt“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “gilt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Weniger häufig erwähnt",
+    "wird,",
+    "dass dieselbe Skalierung",
+    "auch",
+    "für Kriminalität und Infektionsgeschehen",
+    "gilt."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Wo“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „entstehen“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Wo” fills position one. So the verb of the main clause follows at once: “entstehen”."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Entwürfe“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Entwürfe”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wo Planungen",
+    "dies übersehen,",
+    "entstehen",
+    "technisch schlüssige Entwürfe,",
+    "die politisch",
+    "nicht umsetzbar",
+    "sind."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz mit „ob“",
+     "d": "Nach „ob“ wandert das konjugierte Verb ans Ende: „wird“.",
+     "en": [
+      "Subordinate clause with “ob”",
+      "After “ob” the conjugated verb moves to the end: “wird”."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „erlebt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “erlebt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Genau diese Frage",
+    "entscheidet jedoch,",
+    "ob Verdichtung",
+    "als Gewinn",
+    "oder als Belastung",
+    "erlebt wird."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „kann“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “kann”."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „kann“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „kann“ und „zulassen“.",
+     "en": [
+      "Sentence frame with “kann”",
+      "The modal verb is in second position, the infinitive right at the end: “kann” and “zulassen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer weiß,",
+    "dass Infrastruktur",
+    "unterproportional wächst,",
+    "kann Verdichtung",
+    "gezielt dort zulassen,",
+    "wo Netze",
+    "bereits vorhanden sind."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "nachdem",
+   "after (conjunction) · je nachdem: depending on",
+   "nachdem"
+  ],
+  [
+   "hingegen",
+   "by contrast, on the other hand",
+   "hingegen"
+  ],
+  [
+   "die Bevölkerung",
+   "population",
+   "Bevölkerung"
+  ],
+  [
+   "hundert",
+   "hundred",
+   "hundert"
+  ],
+  [
+   "das Netz, -e",
+   "network, grid · also: net",
+   "Netze"
+  ],
+  [
+   "global",
+   "global",
+   "globalen"
+  ],
+  [
+   "verfügen",
+   "to have at one's disposal · verfügen über: to possess",
+   "verfügt"
+  ],
+  [
+   "begrenzen",
+   "to limit, restrict · begrenzt: limited",
+   "begrenzt"
+  ],
+  [
+   "die Planung, -en",
+   "planning",
+   "Planungen"
+  ],
+  [
+   "die Verwaltung, -en",
+   "administration, authorities",
+   "Verwaltungen"
+  ],
+  [
+   "der Organismus, Organismen",
+   "organism",
+   "Organismus"
+  ],
+  [
+   "der Zeitraum, ¨-e",
+   "period of time, timespan",
+   "Zeiträume"
+  ],
+  [
+   "die Innovation, -en",
+   "innovation",
+   "Innovation"
+  ],
+  [
+   "der Kontinent, -e",
+   "continent",
+   "Kontinente"
+  ],
+  [
+   "die Infrastruktur, -en",
+   "infrastructure",
+   "Infrastrukturen"
+  ],
+  [
+   "der Entwurf, ¨-e",
+   "design, draft, plan",
+   "Entwürfe"
+  ]
+ ],
+ "words": [
+  [
+   "vergleichend",
+   "comparative"
+  ],
+  [
+   "die Untersuchung, -en",
+   "study, investigation"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "zahlreich",
+   "numerous"
+  ],
+  [
+   "städtisch",
+   "urban"
+  ],
+  [
+   "die Größe, -n",
+   "size, here: quantity"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Einwohnerzahl, -en",
+   "number of inhabitants"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "proportional",
+   "proportional, proportionally"
+  ],
+  [
+   "wachsen",
+   "to grow"
+  ],
+  [
+   "sich verdoppeln",
+   "to double"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Bevölkerung, -en",
+   "population"
+  ],
+  [
+   "steigen um",
+   "to rise by"
+  ],
+  [
+   "die Wirtschaftsleistung",
+   "economic output"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "die Patentzahl, -en",
+   "number of patents"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Doppelte",
+   "double"
+  ],
+  [
+   "die Infrastruktur, -en",
+   "infrastructure"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "die Straßenlänge",
+   "length of roads"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "das Leitungsnetz, -e",
+   "supply network (pipes, cables)"
+  ],
+  [
+   "zunehmen",
+   "to increase"
+  ],
+  [
+   "dagegen",
+   "by contrast"
+  ],
+  [
+   "unterproportional",
+   "less than proportionally"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Regelmäßigkeit",
+   "regularity"
+  ],
+  [
+   "gelten",
+   "to apply, to be valid"
+  ],
+  [
+   "über … hinweg",
+   "across"
+  ],
+  [
+   "der Kontinent, -e",
+   "continent"
+  ],
+  [
+   "das Zeitalter, -",
+   "age, era"
+  ],
+  [
+   "bemerkenswert",
+   "remarkable"
+  ],
+  [
+   "die Beständigkeit",
+   "consistency, constancy"
+  ],
+  [
+   "zugrunde liegend",
+   "underlying"
+  ],
+  [
+   "die Daten (plural)",
+   "data"
+  ],
+  [
+   "stammen aus",
+   "to come from"
+  ],
+  [
+   "die Volkszählung, -en",
+   "census"
+  ],
+  [
+   "das Kataster, -",
+   "land register"
+  ],
+  [
+   "vergleichen",
+   "to compare"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "Tausende",
+   "thousands"
+  ],
+  [
+   "die Stadt, ¨-e",
+   "town, city"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "der Zeitraum, ¨-e",
+   "period of time"
+  ],
+  [
+   "von",
+   "of"
+  ],
+  [
+   "hundert",
+   "hundred"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "kritisch",
+   "critical, critically"
+  ],
+  [
+   "anmerken",
+   "to note, to remark"
+  ],
+  [
+   "werden",
+   "is · forms the passive"
+  ],
+  [
+   "die Stadtgrenze, -n",
+   "city boundary"
+  ],
+  [
+   "administrativ",
+   "administrative, administratively"
+  ],
+  [
+   "funktional",
+   "functional, functionally"
+  ],
+  [
+   "ziehen",
+   "to draw (a line)"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "je nachdem, wo",
+   "depending on where"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "die Grenze, -n",
+   "border, boundary"
+  ],
+  [
+   "eine Grenze ziehen",
+   "to draw a line"
+  ],
+  [
+   "sich verändern",
+   "to change"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Kennzahl, -en",
+   "key figure"
+  ],
+  [
+   "erheblich",
+   "considerably"
+  ],
+  [
+   "erheben",
+   "to collect (data)"
+  ],
+  [
+   "werden",
+   "are · forms the passive"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "unterschiedlich",
+   "different, varying"
+  ],
+  [
+   "die Qualität, -en",
+   "quality"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "global",
+   "global"
+  ],
+  [
+   "der Süden",
+   "south · genitive"
+  ],
+  [
+   "fehlen",
+   "to be missing, to be lacking"
+  ],
+  [
+   "belastbar",
+   "robust, reliable"
+  ],
+  [
+   "die Reihe, -n",
+   "series, row"
+  ],
+  [
+   "lang",
+   "long (comparative: longer)"
+  ],
+  [
+   "behauptet",
+   "claimed, alleged"
+  ],
+  [
+   "die Allgemeingültigkeit",
+   "universal validity"
+  ],
+  [
+   "sich stützen auf",
+   "to rest on, to be based on"
+  ],
+  [
+   "daher",
+   "therefore, that is why"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "ungleich",
+   "unequal"
+  ],
+  [
+   "die Datenlage",
+   "data situation, available data"
+  ],
+  [
+   "naheliegend",
+   "obvious"
+  ],
+  [
+   "die Deutung, -en",
+   "interpretation"
+  ],
+  [
+   "lauten",
+   "to be, to say"
+  ],
+  [
+   "die Dichte",
+   "density"
+  ],
+  [
+   "begünstigen",
+   "to favour"
+  ],
+  [
+   "der Austausch",
+   "exchange"
+  ],
+  [
+   "damit",
+   "thus"
+  ],
+  [
+   "die Innovation, -en",
+   "innovation"
+  ],
+  [
+   "weniger",
+   "less"
+  ],
+  [
+   "häufig",
+   "often, frequently"
+  ],
+  [
+   "erwähnen",
+   "to mention"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Skalierung",
+   "scaling"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "gelten für",
+   "to apply to"
+  ],
+  [
+   "die Kriminalität",
+   "crime"
+  ],
+  [
+   "das Infektionsgeschehen",
+   "spread of infections"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "produktiv",
+   "productive"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "sie",
+   "it (die Stadt)"
+  ],
+  [
+   "vergleichbar",
+   "comparable"
+  ],
+  [
+   "die Verlässlichkeit",
+   "reliability"
+  ],
+  [
+   "anfällig",
+   "susceptible, vulnerable"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Vorteil, -e",
+   "advantage"
+  ],
+  [
+   "das Risiko, die Risiken",
+   "risk"
+  ],
+  [
+   "entstammen",
+   "to stem from"
+  ],
+  [
+   "mithin",
+   "thus, consequently"
+  ],
+  [
+   "die Ursache, -n",
+   "cause"
+  ],
+  [
+   "die Metapher, -n",
+   "metaphor"
+  ],
+  [
+   "der Organismus, die Organismen",
+   "organism"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "begrenzt",
+   "limited, to a limited extent"
+  ],
+  [
+   "tragfähig",
+   "sound, able to bear weight"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "verfügen über",
+   "to have (at one's disposal)"
+  ],
+  [
+   "festgelegt",
+   "fixed"
+  ],
+  [
+   "die Bauform, -en",
+   "design, body plan"
+  ],
+  [
+   "hingegen",
+   "by contrast, on the other hand"
+  ],
+  [
+   "das Eigentumsrecht, -e",
+   "property right"
+  ],
+  [
+   "die Verwaltung, -en",
+   "administration"
+  ],
+  [
+   "widerstreitend",
+   "conflicting"
+  ],
+  [
+   "das Interesse, -n",
+   "interest"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "die Planung, -en",
+   "planning, plan"
+  ],
+  [
+   "dies",
+   "this"
+  ],
+  [
+   "übersehen",
+   "to overlook"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "technisch",
+   "technical(ly)"
+  ],
+  [
+   "schlüssig",
+   "coherent, logical"
+  ],
+  [
+   "der Entwurf, ¨-e",
+   "design, draft"
+  ],
+  [
+   "die",
+   "which, that (plural)"
+  ],
+  [
+   "politisch",
+   "political(ly)"
+  ],
+  [
+   "umsetzbar",
+   "that can be put into practice"
+  ],
+  [
+   "die Geschichte",
+   "history"
+  ],
+  [
+   "modern",
+   "modern"
+  ],
+  [
+   "der Städtebau",
+   "urban planning · genitive"
+  ],
+  [
+   "liefern",
+   "to supply, to provide"
+  ],
+  [
+   "dafür",
+   "for this"
+  ],
+  [
+   "reichlich",
+   "plenty of, ample"
+  ],
+  [
+   "das Anschauungsmaterial",
+   "illustrative material"
+  ],
+  [
+   "politisch",
+   "politically"
+  ],
+  [
+   "das Modell, -e",
+   "model"
+  ],
+  [
+   "gelegentlich",
+   "occasionally"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Legitimation",
+   "legitimation, justification"
+  ],
+  [
+   "verwenden",
+   "to use"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "das Wachstum",
+   "growth"
+  ],
+  [
+   "darstellen als",
+   "to present as"
+  ],
+  [
+   "das Naturgesetz, -e",
+   "law of nature"
+  ],
+  [
+   "entziehen",
+   "to withdraw, to take away"
+  ],
+  [
+   "die Verteilungsfrage, -n",
+   "question of distribution"
+  ],
+  [
+   "die Debatte, -n",
+   "debate"
+  ],
+  [
+   "tatsächlich",
+   "in fact, actually"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "das Skalengesetz, -e",
+   "scaling law"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "darüber",
+   "about this · da + über"
+  ],
+  [
+   "wem",
+   "(to) whom"
+  ],
+  [
+   "zusätzlich",
+   "additional, extra"
+  ],
+  [
+   "der Ertrag, ¨-e",
+   "yield, return"
+  ],
+  [
+   "zufallen",
+   "to go to, to fall to"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "jedoch",
+   "however"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "die Verdichtung, -en",
+   "denser building"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "der Gewinn, -e",
+   "gain, profit"
+  ],
+  [
+   "die Belastung, -en",
+   "strain, burden"
+  ],
+  [
+   "erleben",
+   "to experience"
+  ],
+  [
+   "praktisch",
+   "practically, in practice"
+  ],
+  [
+   "brauchbar",
+   "usable, useful"
+  ],
+  [
+   "der Befund, -e",
+   "finding"
+  ],
+  [
+   "dennoch",
+   "nevertheless"
+  ],
+  [
+   "sofern",
+   "provided that"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "verstehen als",
+   "to understand as"
+  ],
+  [
+   "der Rahmen, -",
+   "frame, framework"
+  ],
+  [
+   "das Rezept, -e",
+   "recipe"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "gezielt",
+   "deliberately, in a targeted way"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "zulassen",
+   "to allow, to permit"
+  ],
+  [
+   "das Netz, -e",
+   "network"
+  ],
+  [
+   "bereits",
+   "already"
+  ],
+  [
+   "vorhanden",
+   "available, there"
+  ],
+  [
+   "umgekehrt",
+   "conversely, the other way round"
+  ],
+  [
+   "sich lassen + Infinitiv",
+   "can be done"
+  ],
+  [
+   "abschätzen",
+   "to estimate"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "die Folgekosten (plural)",
+   "follow-up costs"
+  ],
+  [
+   "die Erweiterung, -en",
+   "extension, expansion"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Rand, ¨-er",
+   "edge"
+  ],
+  [
+   "verursachen",
+   "to cause"
+  ],
+  [
+   "die Prognose, -n",
+   "forecast"
+  ],
+  [
+   "wertvoll",
+   "valuable"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "die Präzision",
+   "precision"
+  ],
+  [
+   "die",
+   "which · feminine, dative"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "falsch",
+   "wrong, false"
+  ],
+  [
+   "die Erwartung, -en",
+   "expectation"
+  ],
+  [
+   "ausschließen",
+   "to exclude, to rule out"
+  ]
+ ],
+ "forms": [
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "haben gezeigt",
+    "Perfekt",
+    "perfect",
+    "have shown"
+   ]
+  ],
+  [
+   "zeigen",
+   "Partizip II",
+   "past participle",
+   [
+    "haben gezeigt",
+    "Perfekt",
+    "perfect",
+    "have shown"
+   ]
+  ],
+  [
+   "wachsen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verdoppeln",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "steigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "zunehmen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "zunehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stammen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "vergleichen",
+   "Partizip II",
+   "past participle",
+   [
+    "Verglichen wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were compared"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "Verglichen wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were compared"
+   ]
+  ],
+  [
+   "anmerken",
+   "Partizip II",
+   "past participle",
+   [
+    "angemerkt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is noted"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "angemerkt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is noted"
+   ]
+  ],
+  [
+   "ziehen",
+   "Partizip II",
+   "past participle",
+   [
+    "gezogen sind",
+    "Zustandspassiv",
+    "passive, a state",
+    "are drawn"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "gezogen sind",
+    "Zustandspassiv",
+    "passive, a state",
+    "are drawn"
+   ]
+  ],
+  [
+   "ziehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verändern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "erheben",
+   "Partizip II",
+   "past participle",
+   [
+    "Erhoben werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are collected"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "Erhoben werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are collected"
+   ]
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "stützen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lauten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "begünstigen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "erwähnen",
+   "Partizip II",
+   "past participle",
+   [
+    "erwähnt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is mentioned"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "erwähnt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is mentioned"
+   ]
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entstammen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verfügen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "übersehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "liefern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "werden verwendet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are used"
+   ]
+  ],
+  [
+   "verwenden",
+   "Partizip II",
+   "past participle",
+   [
+    "werden verwendet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are used"
+   ]
+  ],
+  [
+   "darstellen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "entziehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "zufallen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erleben",
+   "Partizip II",
+   "past participle",
+   [
+    "erlebt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is experienced"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "erlebt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is experienced"
+   ]
+  ],
+  [
+   "verstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wachsen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann zulassen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can allow"
+   ]
+  ],
+  [
+   "zulassen",
+   "Infinitiv",
+   "base form",
+   [
+    "kann zulassen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can allow"
+   ]
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   [
+    "lässt abschätzen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be estimated"
+   ]
+  ],
+  [
+   "abschätzen",
+   "Infinitiv",
+   "base form",
+   [
+    "lässt abschätzen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be estimated"
+   ]
+  ],
+  [
+   "verursachen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausschließen",
+   "Präsens",
+   "present, plural",
+   0
+  ]
+ ]
+}

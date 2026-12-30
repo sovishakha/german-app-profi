@@ -1,0 +1,1506 @@
+{
+ "id": "k07",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Donnerstag wurden alle Abteilungen in den großen Sitzungssaal bestellt.",
+    "Ein Herr von der Nordstern AG verteilte Mappen mit der Aufschrift „Zukunft gestalten“.",
+    "Wer schon länger im Berufsleben steht, weiß, dass damit selten etwas Gutes gemeint ist."
+   ],
+   "enS": [
+    "On Thursday all departments were called to the big conference room.",
+    "A gentleman from Nordstern AG handed out folders with the words “Shaping the future”.",
+    "Anyone who has been in working life for a while knows that this rarely means anything good."
+   ],
+   "en": "On Thursday all departments were called to the big conference room. A gentleman from Nordstern AG handed out folders with the words “Shaping the future”. Anyone who has been in working life for a while knows that this rarely means anything good.",
+   "f": [
+    {
+     "2": 0,
+     "9": 1
+    },
+    {
+     "6": 2,
+     "12": 3
+    },
+    {
+     "5": 4,
+     "6": 5,
+     "12": 6,
+     "13": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     -10
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     13,
+     -20,
+     20,
+     21
+    ],
+    [
+     22,
+     23,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     31,
+     32,
+     33
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Nordstern möchte uns kaufen“, erklärte Herr Brandt.",
+    "„Ohne den Plan für das neue Schloss zahlen sie allerdings höchstens die Hälfte.“",
+    "Dabei drehte er seinen alten Füller zwischen den Fingern.",
+    "Frau Voss starrte auf ihre Mappe, als stünde dort ein Urteil."
+   ],
+   "enS": [
+    "“Nordstern would like to buy us,” explained Mr Brandt.",
+    "“Without the plan for the new lock, however, they will pay half at most.”",
+    "As he spoke, he turned his old fountain pen between his fingers.",
+    "Ms Voss stared at her folder as if there were a verdict in it."
+   ],
+   "en": "“Nordstern would like to buy us,” explained Mr Brandt. “Without the plan for the new lock, however, they will pay half at most.” As he spoke, he turned his old fountain pen between his fingers. Ms Voss stared at her folder as if there were a verdict in it.",
+   "f": [
+    {
+     "3": 8,
+     "4": 9
+    },
+    {
+     "7": 10
+    },
+    {
+     "1": 11
+    },
+    {
+     "2": 12,
+     "7": 13
+    }
+   ],
+   "w": [
+    [
+     14,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    [
+     40,
+     6,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51
+    ],
+    [
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    [
+     61,
+     62,
+     -64,
+     64,
+     65,
+     17,
+     66,
+     67,
+     68,
+     10,
+     69
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Renate führte wie immer das Protokoll.",
+    "Am Nachmittag legte sie Samira eine Kopie auf den Tisch.",
+    "„Lies genau“, sagte sie, denn inzwischen duzten sich die beiden.",
+    "„Ich unterscheide immer zwischen dem, was ich gesehen habe, und dem, was mir erzählt wurde.“"
+   ],
+   "enS": [
+    "As always, Renate took the minutes.",
+    "In the afternoon she put a copy on Samira’s desk.",
+    "“Read carefully,” she said, for by now the two of them were on first-name terms.",
+    "“I always distinguish between what I have seen and what I was told.”"
+   ],
+   "en": "As always, Renate took the minutes. In the afternoon she put a copy on Samira’s desk. “Read carefully,” she said, for by now the two of them were on first-name terms. “I always distinguish between what I have seen and what I was told.”",
+   "f": [
+    {
+     "1": 14
+    },
+    {
+     "2": 15
+    },
+    {
+     "0": 16,
+     "2": 17,
+     "6": 18
+    },
+    {
+     "1": 19,
+     "7": 20,
+     "8": 21,
+     "13": 22,
+     "14": 23
+    }
+   ],
+   "w": [
+    [
+     70,
+     -72,
+     72,
+     73,
+     71,
+     71
+    ],
+    [
+     0,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     64,
+     6,
+     80
+    ],
+    [
+     81,
+     82,
+     83,
+     76,
+     84,
+     85,
+     86,
+     86,
+     87,
+     88
+    ],
+    [
+     89,
+     -91,
+     73,
+     58,
+     91,
+     92,
+     89,
+     93,
+     94,
+     95,
+     91,
+     92,
+     96,
+     97,
+     2
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Frau Dr. Voss erklärte, sie habe von den Verkaufsplänen nichts gewusst“, stand auf der ersten Seite.",
+    "„Herr Kühn verließ die Sitzung um 15.10 Uhr.“",
+    "„Herr Brandt teilte mit, der Plan sei gut versichert.“"
+   ],
+   "enS": [
+    "“Dr Voss stated that she had known nothing of the plans to sell,” it said on the first page.",
+    "“Mr Kühn left the meeting at 3.10 p.m.”",
+    "“Mr Brandt informed those present that the plan was well insured.”"
+   ],
+   "en": "“Dr Voss stated that she had known nothing of the plans to sell,” it said on the first page. “Mr Kühn left the meeting at 3.10 p.m.” “Mr Brandt informed those present that the plan was well insured.”",
+   "f": [
+    {
+     "3": 9,
+     "5": 24,
+     "10": 25,
+     "11": 26
+    },
+    {
+     "2": 27
+    },
+    {
+     "2": 28,
+     "3": 29,
+     "6": 30,
+     "8": 31
+    }
+   ],
+   "w": [
+    [
+     61,
+     98,
+     62,
+     37,
+     76,
+     94,
+     99,
+     59,
+     100,
+     101,
+     99,
+     67,
+     64,
+     13,
+     102,
+     103
+    ],
+    [
+     38,
+     104,
+     105,
+     50,
+     106,
+     107,
+     108,
+     109
+    ],
+    [
+     38,
+     39,
+     110,
+     110,
+     111,
+     41,
+     112,
+     113,
+     -115
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Wie gut?“, fragte Samira.",
+    "„Zwei Millionen“, antwortete Renate und goss ihren Kaktus.",
+    "„Aber das wollte er lieber nicht im Protokoll haben.“",
+    "Samira fragte sich, warum man einen Kaktus so oft gießt."
+   ],
+   "enS": [
+    "“How well?” asked Samira.",
+    "“Two million,” answered Renate and watered her cactus.",
+    "“But he preferred not to have that in the minutes.”",
+    "Samira wondered why anybody waters a cactus so often."
+   ],
+   "en": "“How well?” asked Samira. “Two million,” answered Renate and watered her cactus. “But he preferred not to have that in the minutes.” Samira wondered why anybody waters a cactus so often.",
+   "f": [
+    {
+     "2": 32
+    },
+    {
+     "2": 33,
+     "5": 34
+    },
+    {
+     "2": 35,
+     "8": 36
+    },
+    {
+     "1": 32,
+     "9": 37
+    }
+   ],
+   "w": [
+    [
+     115,
+     113,
+     116,
+     77
+    ],
+    [
+     117,
+     118,
+     119,
+     70,
+     95,
+     120,
+     65,
+     121
+    ],
+    [
+     122,
+     123,
+     124,
+     54,
+     125,
+     126,
+     24,
+     -128,
+     94
+    ],
+    [
+     77,
+     128,
+     128,
+     129,
+     130,
+     131,
+     121,
+     132,
+     133,
+     120
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um halb fünf wurde Samira zu Frau Voss gerufen.",
+    "„Gestern um 22.14 Uhr wurden wieder 9.800 Euro an die Elster GmbH überwiesen.“",
+    "„Und zwar mit Ihrem Passwort, Frau Haddad.“",
+    "„Bis das geklärt ist, sind Sie freigestellt.“"
+   ],
+   "enS": [
+    "At half past four Samira was called to Ms Voss.",
+    "“Yesterday at 10.14 p.m. another 9,800 euros were transferred to Elster GmbH.”",
+    "“And with your password, Ms Haddad.”",
+    "“Until this has been cleared up, you are suspended.”"
+   ],
+   "en": "At half past four Samira was called to Ms Voss. “Yesterday at 10.14 p.m. another 9,800 euros were transferred to Elster GmbH.” “And with your password, Ms Haddad.” “Until this has been cleared up, you are suspended.”",
+   "f": [
+    {
+     "3": 38,
+     "8": 39
+    },
+    {
+     "4": 40,
+     "12": 41
+    },
+    {},
+    {
+     "2": 42,
+     "3": 43,
+     "4": 44,
+     "6": 45
+    }
+   ],
+   "w": [
+    [
+     107,
+     134,
+     134,
+     2,
+     77,
+     135,
+     61,
+     62,
+     136
+    ],
+    [
+     137,
+     107,
+     138,
+     109,
+     2,
+     139,
+     140,
+     141,
+     142,
+     50,
+     143,
+     144,
+     -146
+    ],
+    [
+     95,
+     146,
+     18,
+     147,
+     148,
+     61,
+     149
+    ],
+    [
+     150,
+     123,
+     151,
+     33,
+     152,
+     153,
+     -155
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Zu Protokoll",
+ "level": "B2",
+ "blurb": "Die Firma soll verkauft werden, und Renate schreibt mit.",
+ "clue": {
+  "at": [
+   3,
+   1
+  ],
+  "q": "Was hat Renate selbst gesehen und nicht nur gehört?",
+  "o": [
+   "Dass Herr Kühn um 15.10 Uhr gegangen ist.",
+   "Dass Frau Voss nichts vom Verkauf wusste.",
+   "Dass der Plan gut versichert ist."
+  ],
+  "x": "„verließ“ steht im Indikativ, das ist eine Tatsache. „sie habe gewusst“ und „der Plan sei versichert“ stehen im Konjunktiv I: Das haben andere nur behauptet."
+ },
+ "words": [
+  [
+   "am",
+   "on (a day), in (the afternoon)"
+  ],
+  [
+   "der Donnerstag, -e",
+   "Thursday"
+  ],
+  [
+   "werden",
+   "here: was, were (passive)"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "die Abteilung, -en",
+   "department"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "der Sitzungssaal, -säle",
+   "conference room"
+  ],
+  [
+   "bestellen",
+   "to order, here: to summon"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Herr, -en",
+   "gentleman"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "Nordstern",
+   "North Star, here: the name of a company"
+  ],
+  [
+   "die AG, -s",
+   "public limited company (Aktiengesellschaft)"
+  ],
+  [
+   "verteilen",
+   "to distribute, to allocate"
+  ],
+  [
+   "die Mappe, -n",
+   "folder"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die Aufschrift, -en",
+   "words written on something"
+  ],
+  [
+   "die Zukunft",
+   "future"
+  ],
+  [
+   "gestalten",
+   "to shape, to design"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "schon länger",
+   "for some time"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Berufsleben",
+   "working life"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "damit",
+   "by that"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "etwas Gutes",
+   "something good"
+  ],
+  [
+   "meinen",
+   "to mean"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "möchten",
+   "would like (to)"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "kaufen",
+   "to buy"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "Herr (title)",
+   "Mr"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der Plan, ¨-e",
+   "plan"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "das Schloss, ¨-er",
+   "lock"
+  ],
+  [
+   "zahlen",
+   "to pay"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "höchstens",
+   "at most"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Hälfte, -n",
+   "half"
+  ],
+  [
+   "dabei",
+   "while doing so"
+  ],
+  [
+   "drehen",
+   "to turn"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "der Füller, -",
+   "fountain pen"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Finger, -",
+   "finger"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Voss",
+   "a surname"
+  ],
+  [
+   "starren auf",
+   "to stare at"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "als",
+   "as if"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "das Urteil, -e",
+   "verdict, judgement"
+  ],
+  [
+   "Renate",
+   "a first name"
+  ],
+  [
+   "das Protokoll führen",
+   "to take the minutes"
+  ],
+  [
+   "wie immer",
+   "as always"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "der Nachmittag, -e",
+   "afternoon"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Kopie, -n",
+   "copy"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "sich duzen",
+   "to say “du” to each other"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "unterscheiden",
+   "to distinguish"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "Dr. (Doktor)",
+   "doctor, Dr"
+  ],
+  [
+   "von etwas wissen",
+   "to know about something"
+  ],
+  [
+   "der Verkaufsplan, ¨-e",
+   "plan to sell"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "Kühn",
+   "a surname"
+  ],
+  [
+   "verlassen",
+   "to leave"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "15.10 Uhr",
+   "fünfzehn Uhr zehn: 3.10 p.m."
+  ],
+  [
+   "Uhr",
+   "o’clock"
+  ],
+  [
+   "mitteilen",
+   "to inform, to announce"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "gut",
+   "good, well"
+  ],
+  [
+   "versichern",
+   "to insure"
+  ],
+  [
+   "wie",
+   "how"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "gießen",
+   "to water (plants)"
+  ],
+  [
+   "der Kaktus, Kakteen",
+   "cactus"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "lieber",
+   "rather, preferably"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "das Protokoll, -e",
+   "minutes (of a meeting)"
+  ],
+  [
+   "sich fragen",
+   "to wonder"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "halb fünf",
+   "half past four"
+  ],
+  [
+   "zu",
+   "to · with dative"
+  ],
+  [
+   "rufen",
+   "to call"
+  ],
+  [
+   "gestern",
+   "yesterday"
+  ],
+  [
+   "22.14 Uhr",
+   "zweiundzwanzig Uhr vierzehn: 10.14 p.m."
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "9.800",
+   "neuntausendachthundert: 9,800"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "an",
+   "to"
+  ],
+  [
+   "die Elster, -n",
+   "magpie, here: the name of a company"
+  ],
+  [
+   "die GmbH, -s",
+   "limited company (Gesellschaft mit beschränkter Haftung)"
+  ],
+  [
+   "überweisen",
+   "to transfer (money)"
+  ],
+  [
+   "und zwar",
+   "namely, and to be exact"
+  ],
+  [
+   "Ihr",
+   "your (formal)"
+  ],
+  [
+   "das Passwort, ¨-er",
+   "password"
+  ],
+  [
+   "Haddad",
+   "a surname"
+  ],
+  [
+   "bis",
+   "until"
+  ],
+  [
+   "klären",
+   "to clarify, to settle"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "freistellen",
+   "to release from work, to suspend"
+  ]
+ ],
+ "forms": [
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "wurden bestellt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were called to"
+   ]
+  ],
+  [
+   "bestellen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurden bestellt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were called to"
+   ]
+  ],
+  [
+   "verteilen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gestalten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "meinen",
+   "Partizip II",
+   "past participle",
+   [
+    "gemeint ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is meant"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "gemeint ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is meant"
+   ]
+  ],
+  [
+   "kaufen",
+   "Infinitiv",
+   "base form",
+   [
+    "kaufen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "would like to buy"
+   ]
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zahlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "drehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "starren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Konjunktiv II",
+   "as if there were",
+   0
+  ],
+  [
+   "führen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "duzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "unterscheiden",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   [
+    "gesehen habe",
+    "Perfekt",
+    "perfect",
+    "have seen"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "gesehen habe",
+    "Perfekt",
+    "perfect",
+    "have seen"
+   ]
+  ],
+  [
+   "erzählen",
+   "Partizip II",
+   "past participle",
+   [
+    "erzählt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was told"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "erzählt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was told"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gewusst",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had known (she says)"
+   ]
+  ],
+  [
+   "wissen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gewusst",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had known (she says)"
+   ]
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verlassen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitteilen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitteilen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei versichert",
+    "Zustandspassiv im Konjunktiv I",
+    "passive state, reported speech",
+    "is insured (he says)"
+   ]
+  ],
+  [
+   "versichern",
+   "Partizip II",
+   "past participle",
+   [
+    "sei versichert",
+    "Zustandspassiv im Konjunktiv I",
+    "passive state, reported speech",
+    "is insured (he says)"
+   ]
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gießen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte haben",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to have"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte haben",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to have"
+   ]
+  ],
+  [
+   "gießen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde gerufen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was called"
+   ]
+  ],
+  [
+   "rufen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde gerufen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was called"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "wurden überwiesen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were transferred"
+   ]
+  ],
+  [
+   "überweisen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurden überwiesen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were transferred"
+   ]
+  ],
+  [
+   "klären",
+   "Partizip II",
+   "past participle",
+   [
+    "geklärt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "has been cleared up"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "geklärt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "has been cleared up"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind freigestellt",
+    "Zustandspassiv",
+    "passive, a state",
+    "are suspended"
+   ]
+  ],
+  [
+   "freistellen",
+   "Partizip II",
+   "past participle",
+   [
+    "sind freigestellt",
+    "Zustandspassiv",
+    "passive, a state",
+    "are suspended"
+   ]
+  ]
+ ]
+}

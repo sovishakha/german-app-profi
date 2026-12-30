@@ -1,0 +1,2342 @@
+{
+ "id": "w13",
+ "title": "Die Betriebsvereinbarung",
+ "level": "C1",
+ "theme": "Beruf & Mitbestimmung",
+ "blurb": "Ein Satz über Handys am Abend kostet neun Sitzungen und spart einen ganzen Streit.",
+ "paragraphs": [
+  {
+   "de": [
+    "In der neunten Sitzung ging es immer noch um denselben {{Satz}}.",
+    "„Beschäftigte sollen nach Feierabend nach Möglichkeit nicht {{kontaktiert}} werden“, las Sibylle Kranz vor.",
+    "„Nach Möglichkeit“, wiederholte Emre Tunç vom {{Betriebsrat}}, „heißt übersetzt: gar nicht.“",
+    "Die Personalleiterin legte den Stift hin und {{seufzte}}."
+   ],
+   "enS": [
+    "In the ninth meeting it was still about the same sentence.",
+    "“Where possible, employees should not be contacted after work,” Sibylle Kranz read out.",
+    "“Where possible,” repeated Emre Tunç from the works council, “means, translated: not at all.”",
+    "The head of human resources put down her pen and sighed."
+   ],
+   "f": [
+    {},
+    {
+     "1": 0,
+     "7": 1,
+     "8": 2,
+     "9": 3,
+     "12": 4
+    },
+    {
+     "2": 5,
+     "7": 6,
+     "8": 7
+    },
+    {
+     "2": 8,
+     "5": 9,
+     "7": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4,
+     5,
+     5,
+     4,
+     6,
+     7
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     -13,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     16
+    ],
+    [
+     12,
+     12,
+     19,
+     20,
+     21,
+     22,
+     -24,
+     24,
+     25,
+     26,
+     13
+    ],
+    [
+     27,
+     28,
+     29,
+     30,
+     31,
+     29,
+     32,
+     -34
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Anlass lag ein halbes Jahr {{zurück}}.",
+    "Ein Mechaniker war sonntags um halb sieben angerufen worden, weil eine Maschine {{stillstand}}.",
+    "Er hatte abgenommen, geholfen und am Montag {{gefragt}}, ob das nun Arbeitszeit gewesen sei.",
+    "Darauf hatte im ganzen Haus niemand eine {{Antwort}} gewusst.",
+    "Seither hatte der Betriebsrat eine schriftliche {{Regelung}} verlangt."
+   ],
+   "enS": [
+    "The cause lay half a year back.",
+    "A mechanic had been called at half past six on a Sunday because a machine had stopped.",
+    "He had answered, helped and asked on Monday whether that had now been working time.",
+    "Nobody in the whole company had known an answer to that.",
+    "Since then the works council had demanded a written rule."
+   ],
+   "f": [
+    {
+     "2": 11,
+     "6": 12
+    },
+    {
+     "2": 13,
+     "7": 14,
+     "8": 15,
+     "12": 16
+    },
+    {
+     "1": 17,
+     "2": 18,
+     "3": 19,
+     "7": 20,
+     "12": 21,
+     "13": 22
+    },
+    {
+     "1": 23,
+     "8": 24
+    },
+    {
+     "1": 25,
+     "7": 26
+    }
+   ],
+   "w": [
+    [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     36
+    ],
+    [
+     37,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     -52
+    ],
+    [
+     52,
+     53,
+     54,
+     55,
+     32,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64
+    ],
+    [
+     65,
+     53,
+     66,
+     67,
+     68,
+     69,
+     49,
+     70,
+     71
+    ],
+    [
+     72,
+     53,
+     34,
+     23,
+     49,
+     73,
+     74,
+     75
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Kranz warnte davor, alles bis ins {{Kleinste}} festzulegen.",
+    "Im Notfall müsse man handeln können, ohne vorher Paragrafen zu {{lesen}}.",
+    "Tunç hielt dagegen, dass bisher jeder Anruf ein Notfall gewesen {{sei}}.",
+    "Einmal habe jemand abends um zehn nach dem {{Schlüssel}} für die Kaffeeküche gefragt.",
+    "Kranz musste {{lachen}}, denn dieser Jemand war sie selbst gewesen."
+   ],
+   "enS": [
+    "Kranz warned against laying everything down in the smallest detail.",
+    "In an emergency one had to be able to act without reading clauses first.",
+    "Tunç countered that so far every call had been an emergency.",
+    "Once somebody had asked for the key to the coffee kitchen at ten in the evening.",
+    "Kranz had to laugh, because that somebody had been she herself."
+   ],
+   "f": [
+    {
+     "1": 27,
+     "7": 28
+    },
+    {
+     "2": 29,
+     "4": 30,
+     "5": 31,
+     "10": 32
+    },
+    {
+     "1": 33,
+     "2": 34,
+     "9": 21,
+     "10": 22
+    },
+    {
+     "1": 35,
+     "12": 36
+    },
+    {
+     "1": 37,
+     "2": 38,
+     "6": 39,
+     "9": 40
+    }
+   ],
+   "w": [
+    [
+     18,
+     76,
+     76,
+     77,
+     78,
+     78,
+     78,
+     79
+    ],
+    [
+     66,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89
+    ],
+    [
+     21,
+     90,
+     90,
+     91,
+     92,
+     93,
+     94,
+     37,
+     80,
+     63,
+     64
+    ],
+    [
+     95,
+     96,
+     97,
+     98,
+     43,
+     99,
+     100,
+     101,
+     102,
+     103,
+     27,
+     104,
+     100
+    ],
+    [
+     18,
+     105,
+     106,
+     107,
+     108,
+     97,
+     41,
+     109,
+     110,
+     63
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Von da an kam Bewegung in die {{Sache}}.",
+    "Statt über Vertrauen zu streiten, legten sie eine {{Liste}} an.",
+    "Links stand, was wirklich nicht warten konnte, und dort standen am Ende nur drei {{Punkte}}.",
+    "Rechts stand alles {{Übrige}}, und die Spalte reichte bis auf die Rückseite."
+   ],
+   "enS": [
+    "From then on things started to move.",
+    "Instead of arguing about trust they drew up a list.",
+    "On the left was what really could not wait, and in the end there were only three points there.",
+    "On the right was everything else, and the column went over onto the back."
+   ],
+   "f": [
+    {
+     "3": 41
+    },
+    {
+     "4": 42,
+     "5": 43,
+     "9": 44
+    },
+    {
+     "1": 45,
+     "5": 46,
+     "6": 47,
+     "9": 48
+    },
+    {
+     "1": 45,
+     "7": 49
+    }
+   ],
+   "w": [
+    [
+     111,
+     111,
+     111,
+     112,
+     113,
+     0,
+     27,
+     114
+    ],
+    [
+     115,
+     116,
+     117,
+     88,
+     118,
+     119,
+     120,
+     49,
+     121,
+     119
+    ],
+    [
+     122,
+     123,
+     124,
+     125,
+     13,
+     126,
+     127,
+     32,
+     128,
+     123,
+     129,
+     129,
+     130,
+     131,
+     132
+    ],
+    [
+     133,
+     123,
+     77,
+     134,
+     32,
+     27,
+     135,
+     136,
+     137,
+     138,
+     27,
+     139
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Für die drei Punkte wurde ein Bereitschaftsdienst {{eingerichtet}}, bezahlt und mit festem Plan.",
+    "Wer keinen Dienst hat, braucht nicht {{abzunehmen}}, und niemand darf ihm das vorwerfen.",
+    "Wird trotzdem angerufen, zählt jede angefangene Viertelstunde als {{Arbeitszeit}}.",
+    "Die Regelung gilt zunächst für ein Jahr und wird danach {{überprüft}}."
+   ],
+   "enS": [
+    "For the three points an on-call service was set up, paid and with a fixed schedule.",
+    "Anyone who is not on duty does not need to answer, and nobody may hold it against them.",
+    "If someone is called anyway, every quarter of an hour begun counts as working time.",
+    "The rule applies for one year to begin with and will be reviewed after that."
+   ],
+   "f": [
+    {
+     "4": 50,
+     "7": 51,
+     "8": 52
+    },
+    {
+     "3": 53,
+     "4": 54,
+     "6": 55,
+     "9": 56,
+     "12": 57
+    },
+    {
+     "0": 58,
+     "2": 59,
+     "3": 60,
+     "5": 61
+    },
+    {
+     "2": 62,
+     "8": 63,
+     "10": 64
+    }
+   ],
+   "w": [
+    [
+     103,
+     140,
+     131,
+     132,
+     141,
+     37,
+     -143,
+     143,
+     144,
+     32,
+     145,
+     146,
+     147
+    ],
+    [
+     148,
+     149,
+     150,
+     151,
+     152,
+     152,
+     54,
+     32,
+     69,
+     153,
+     154,
+     60,
+     155
+    ],
+    [
+     156,
+     157,
+     46,
+     158,
+     159,
+     160,
+     161,
+     162,
+     62
+    ],
+    [
+     27,
+     74,
+     163,
+     164,
+     103,
+     37,
+     39,
+     32,
+     165,
+     166,
+     167
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um kurz nach fünf unterschrieben beide auf Seite {{vier}}.",
+    "„Neun Sitzungen für zwei {{Wörter}}“, sagte Kranz und strich „nach Möglichkeit“ endgültig durch.",
+    "In diesem Moment klingelte ihr {{Diensthandy}}.",
+    "Sie sah auf die Uhr, dann zu Tunç, und ließ es {{klingeln}}."
+   ],
+   "enS": [
+    "Shortly after five both signed on page four.",
+    "“Nine meetings for two words,” said Kranz and finally crossed out “where possible”.",
+    "At that moment her work phone rang.",
+    "She looked at the clock, then at Tunç, and let it ring."
+   ],
+   "f": [
+    {
+     "4": 65
+    },
+    {
+     "5": 66,
+     "8": 67,
+     "12": 68
+    },
+    {
+     "3": 69
+    },
+    {
+     "1": 70,
+     "9": 71,
+     "11": 72
+    }
+   ],
+   "w": [
+    [
+     43,
+     168,
+     10,
+     169,
+     170,
+     171,
+     138,
+     172,
+     173
+    ],
+    [
+     174,
+     175,
+     103,
+     176,
+     177,
+     178,
+     18,
+     32,
+     179,
+     12,
+     12,
+     -181,
+     179
+    ],
+    [
+     0,
+     108,
+     181,
+     182,
+     183,
+     184
+    ],
+    [
+     109,
+     185,
+     185,
+     186,
+     185,
+     187,
+     188,
+     21,
+     32,
+     189,
+     190,
+     182
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Vertrag",
+  "Kündigung",
+  "Urlaub",
+  "Pause",
+  "Protest",
+  "Gewerkschaft"
+ ],
+ "glossary": [
+  [
+   "die Betriebsvereinbarung, -en",
+   "agreement between employer and works council"
+  ],
+  [
+   "der Betriebsrat, ¨-e",
+   "works council"
+  ],
+  [
+   "die Personalleiterin, -nen",
+   "head of human resources (female)"
+  ],
+  [
+   "der Feierabend, -e",
+   "end of the working day"
+  ],
+  [
+   "der Bereitschaftsdienst, -e",
+   "on-call duty"
+  ],
+  [
+   "die Regelung, -en",
+   "rule, arrangement"
+  ],
+  [
+   "der Notfall, ¨-e",
+   "emergency"
+  ],
+  [
+   "festlegen",
+   "to lay down, to fix"
+  ],
+  [
+   "vorwerfen",
+   "to reproach, to hold against"
+  ],
+  [
+   "das Diensthandy, -s",
+   "work mobile phone"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was stört Emre Tunç an dem Satz?",
+   "o": [
+    "Er ist viel zu lang.",
+    "Er gilt nur sonntags.",
+    "Er verspricht nichts Verbindliches.",
+    "Er enthält einen Fehler."
+   ],
+   "a": 2,
+   "e": "„Nach Möglichkeit“ lässt jede Ausnahme zu."
+  },
+  {
+   "q": "Womit begann der Streit?",
+   "o": [
+    "Mit einem Anruf am Sonntag.",
+    "Mit einem verlorenen Schlüssel.",
+    "Mit einer Kündigung.",
+    "Mit einer defekten Kaffeemaschine."
+   ],
+   "a": 0,
+   "e": "Niemand wusste, ob das Telefonat Arbeitszeit war."
+  },
+  {
+   "q": "Warum muss Kranz lachen?",
+   "o": [
+    "Der Mechaniker hat ihr einen Witz erzählt.",
+    "Tunç hat den Satz falsch vorgelesen.",
+    "Es war wirklich jedes Mal ein Notfall.",
+    "Sie selbst hat wegen der Kaffeeküche angerufen."
+   ],
+   "a": 3,
+   "e": "Auch ihr Anruf war kein Notfall."
+  },
+  {
+   "q": "Was bringt die Verhandlung voran?",
+   "o": [
+    "Eine Drohung des Betriebsrats.",
+    "Eine Liste mit wirklichen Notfällen.",
+    "Ein Gespräch über Vertrauen.",
+    "Ein Angebot mit mehr Geld."
+   ],
+   "a": 1,
+   "e": "Links stehen am Ende nur drei Punkte."
+  },
+  {
+   "q": "Was gilt für Beschäftigte ohne Dienst?",
+   "o": [
+    "Sie müssen später zurückrufen.",
+    "Sie brauchen nicht abzunehmen.",
+    "Sie geben ihr Handy ab.",
+    "Sie arbeiten dafür samstags."
+   ],
+   "a": 1,
+   "e": "Niemand darf ihnen das vorwerfen."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum die Wörter „nach Möglichkeit“ so wichtig waren.",
+   "model": "Solange der Satz „nach Möglichkeit“ enthielt, konnte der Arbeitgeber jede Ausnahme begründen. Erst ohne diese Wörter war die Regel verbindlich.",
+   "kw": [
+    "Solange",
+    "Ausnahme",
+    "Erst",
+    "verbindlich"
+   ]
+  },
+  {
+   "q": "Sollten Beschäftigte ein Recht darauf haben, nach Feierabend nicht erreichbar zu sein? Nehmen Sie Stellung und gehen Sie auch auf ein Gegenargument ein.",
+   "model": "Dank des Smartphones sind viele Menschen auch abends erreichbar. Meiner Ansicht nach sollte es ein klares Recht geben, das Diensthandy auszuschalten. Zum einen braucht jeder Mensch Erholung, um dauerhaft gut arbeiten zu können. Zum anderen verschwimmen sonst Beruf und Privatleben, was besonders Familien belastet. Zwar wird häufig eingewandt, dass Betriebe in Notfällen schnell handeln müssen. Dafür gibt es jedoch Bereitschaftsdienste, die geplant und bezahlt werden. Zusammenfassend lässt sich sagen, dass eine klare Regel beiden Seiten hilft, sofern echte Notfälle genau beschrieben sind.",
+   "kw": [
+    "Meiner Ansicht nach",
+    "Zum einen",
+    "Zum anderen",
+    "Zwar",
+    "jedoch",
+    "sofern"
+   ],
+   "ph": [
+    "Meiner Ansicht nach sollte …",
+    "Zum einen …, zum anderen …",
+    "Zwar wird häufig eingewandt, dass …",
+    "Dem ist entgegenzuhalten, dass …",
+    "Zusammenfassend lässt sich sagen, dass …"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Passiv im Plusquamperfekt",
+     "d": "war … angerufen worden: Das war lange vor der neunten Sitzung.",
+     "en": [
+      "Passive in the past perfect",
+      "war … angerufen worden: that was long before the ninth meeting."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein Mechaniker",
+    "war",
+    "sonntags",
+    "um halb sieben",
+    "angerufen worden,",
+    "weil",
+    "eine Maschine stillstand."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "warnen vor + zu",
+     "d": "„davor“ kündigt an, wovor sie warnt.",
+     "en": [
+      "warnen vor + zu (to warn against)",
+      "“davor” announces what she warns against."
+     ]
+    }
+   ],
+   "chunks": [
+    "Kranz",
+    "warnte",
+    "davor,",
+    "alles",
+    "bis ins Kleinste",
+    "festzulegen."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Indirekte Rede",
+     "d": "gewesen sei: Tunç berichtet spöttisch, was die anderen immer gesagt haben.",
+     "en": [
+      "Reported speech",
+      "gewesen sei: Tunç reports mockingly what the others always said."
+     ]
+    }
+   ],
+   "chunks": [
+    "Tunç",
+    "hielt dagegen,",
+    "dass",
+    "bisher",
+    "jeder Anruf",
+    "ein Notfall",
+    "gewesen sei."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "statt … zu",
+     "d": "Eine Sache wird durch eine andere ersetzt. Nach dem Komma kommt sofort das Verb.",
+     "en": [
+      "statt … zu (instead of)",
+      "One thing is replaced by another. After the comma the verb follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Statt",
+    "über Vertrauen",
+    "zu streiten,",
+    "legten sie",
+    "eine Liste",
+    "an."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "wer …",
+     "d": "„Wer“ heißt: jeder, der. „nicht brauchen“ hat „zu“: abzunehmen.",
+     "en": [
+      "wer … (anyone who)",
+      "“Wer” means: anyone who. “nicht brauchen” takes “zu”: abzunehmen."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer",
+    "keinen Dienst hat,",
+    "braucht",
+    "nicht",
+    "abzunehmen,",
+    "und niemand",
+    "darf ihm das",
+    "vorwerfen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Bedingung ohne „wenn“",
+     "d": "Das Verb steht ganz vorn: Wird angerufen = Wenn angerufen wird.",
+     "en": [
+      "Condition without “wenn”",
+      "The verb stands right at the front: Wird angerufen = Wenn angerufen wird."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wird",
+    "trotzdem",
+    "angerufen,",
+    "zählt",
+    "jede angefangene Viertelstunde",
+    "als Arbeitszeit."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Anlass, ¨-e",
+   "cause, occasion",
+   "Anlass"
+  ],
+  [
+   "stillstehen",
+   "to stand still, to be stopped",
+   "stillstand"
+  ],
+  [
+   "schriftlich",
+   "in writing",
+   "schriftliche"
+  ],
+  [
+   "dagegenhalten",
+   "to counter, to argue back",
+   "hielt"
+  ],
+  [
+   "anlegen",
+   "here: to draw up",
+   "legten"
+  ],
+  [
+   "einrichten",
+   "to set up",
+   "eingerichtet"
+  ],
+  [
+   "überprüfen",
+   "to check, to review",
+   "überprüft"
+  ],
+  [
+   "endgültig",
+   "final(ly)",
+   "endgültig"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "Aushang am Schwarzen Brett",
+  "head": "Neue Regelung zur Erreichbarkeit",
+  "text": [
+   "Liebe Kolleginnen und Kollegen,",
+   "ab dem 1. April {{gilt;geltet;gibt}} eine neue Betriebsvereinbarung. {{Sie;Es;Man}} regelt, wann Sie außerhalb der Arbeitszeit angerufen werden dürfen.",
+   "Wer keinen Bereitschaftsdienst hat, {{braucht;muss;darf}} nicht abzunehmen. Daraus {{entstehen;bestehen;verstehen}} Ihnen keine Nachteile.",
+   "Werden Sie {{dennoch;demnach;deshalb}} angerufen, tragen Sie die Zeit bitte in die Liste ein. Jede angefangene Viertelstunde wird {{vergütet;vergeben;verbraucht}}.",
+   "Den vollständigen Text finden Sie im Intranet. Bei Fragen {{wenden;melden;drehen}} Sie sich an den Betriebsrat.",
+   "Sibylle Kranz und Emre Tunç"
+  ]
+ },
+ "talk": {
+  "ask": [
+   {
+    "q": "Wer sollte die Weiterbildung bezahlen?",
+    "a": "Meiner Meinung nach zum größten Teil der Betrieb, denn er hat den Nutzen davon. Wer sich aber für einen ganz neuen Beruf entscheidet, sollte Hilfe vom Staat bekommen."
+   },
+   {
+    "q": "Haben Sie selbst Sorge um Ihren Arbeitsplatz?",
+    "a": "Ehrlich gesagt mache ich mir weniger Sorgen um meinen Beruf als um das Tempo. Ich hoffe, dass wir genug Zeit bekommen, uns umzustellen."
+   }
+  ],
+  "topic": "Wie sieht die Arbeitswelt in zwanzig Jahren aus?",
+  "points": [
+   "Wie Sie heute arbeiten",
+   "Welche Berufe sich verändern",
+   "Was besser und was schlechter wird",
+   "Was man heute dafür lernen sollte"
+  ],
+  "phrases": [
+   "Zunächst möchte ich kurz schildern, …",
+   "Es ist davon auszugehen, dass …",
+   "Dem steht allerdings gegenüber, dass …",
+   "Abschließend möchte ich betonen, dass …"
+  ],
+  "model": "Zunächst möchte ich kurz schildern, wie ich heute arbeite: drei Tage im Büro, zwei Tage zu Hause. Es ist davon auszugehen, dass viele einfache Aufgaben künftig von Programmen erledigt werden. In der Pflege oder im Handwerk werden Menschen dagegen noch wichtiger sein. Besser wird vielleicht, dass man freier über seine Zeit bestimmt. Dem steht allerdings gegenüber, dass Beruf und Privatleben sich vermischen. Abschließend möchte ich betonen, dass man vor allem lernen sollte, immer wieder Neues zu lernen. Vielen Dank.",
+  "solve": {
+   "q": "Ihr Betrieb will weniger Papier verbrauchen. Sie sollen mit einem Kollegen eine Regel vorschlagen.",
+   "say": "Ganz einfach: Wir stellen alle Drucker ab. Dann ist das Problem gelöst.",
+   "phrases": [
+    "Ganz so einfach ist es leider nicht, denn …",
+    "Was wäre, wenn … ?",
+    "Wir könnten es zunächst … lang ausprobieren.",
+    "Halten wir also fest: …"
+   ],
+   "model": "Ganz so einfach ist es leider nicht, denn die Werkstatt braucht Pläne auf Papier. Was wäre, wenn es pro Etage nur noch einen Drucker gäbe? Dann überlegt sich jeder, ob der Weg sich lohnt. Wir könnten es zunächst drei Monate lang ausprobieren und die Zahlen vergleichen. Halten wir also fest: ein Drucker pro Etage, die Werkstatt ausgenommen."
+  }
+ },
+ "words": [
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "neunte",
+   "ninth"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting"
+  ],
+  [
+   "es geht um",
+   "it is about"
+  ],
+  [
+   "immer noch",
+   "still"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "der / die Beschäftigte, -n",
+   "employee"
+  ],
+  [
+   "sollen",
+   "should, to be supposed to"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "der Feierabend, -e",
+   "end of the working day"
+  ],
+  [
+   "nach Möglichkeit",
+   "if possible, where possible"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "kontaktieren",
+   "to contact"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "vorlesen",
+   "to read out"
+  ],
+  [
+   "Sibylle",
+   "a first name"
+  ],
+  [
+   "Kranz",
+   "a surname"
+  ],
+  [
+   "wiederholen",
+   "to repeat"
+  ],
+  [
+   "Emre",
+   "a first name"
+  ],
+  [
+   "Tunç",
+   "a surname"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "der Betriebsrat, ¨-e",
+   "works council"
+  ],
+  [
+   "heißen",
+   "to mean"
+  ],
+  [
+   "übersetzen",
+   "to translate"
+  ],
+  [
+   "gar nicht",
+   "not at all"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Personalleiterin, -nen",
+   "head of human resources (f.)"
+  ],
+  [
+   "hinlegen",
+   "to put down"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Stift, -e",
+   "pen"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "seufzen",
+   "to sigh"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Anlass, ¨-e",
+   "occasion, reason"
+  ],
+  [
+   "zurückliegen",
+   "to be in the past"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "der Mechaniker, -",
+   "mechanic"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "sonntags",
+   "on Sundays, on a Sunday"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "halb",
+   "half · halb drei: half past two"
+  ],
+  [
+   "sieben",
+   "seven"
+  ],
+  [
+   "anrufen",
+   "to call, to phone"
+  ],
+  [
+   "werden",
+   "been · forms the passive perfect"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Maschine, -n",
+   "machine"
+  ],
+  [
+   "stillstehen",
+   "to stand still, to be stopped"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "abnehmen",
+   "to answer (the phone)"
+  ],
+  [
+   "helfen",
+   "to help"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "nun",
+   "now"
+  ],
+  [
+   "die Arbeitszeit, -en",
+   "working time"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "darauf",
+   "to that · da + auf"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "die Antwort, -en",
+   "answer, reply"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "seither",
+   "since then"
+  ],
+  [
+   "schriftlich",
+   "written"
+  ],
+  [
+   "die Regelung, -en",
+   "rule, arrangement"
+  ],
+  [
+   "verlangen",
+   "to demand, to require"
+  ],
+  [
+   "warnen vor",
+   "to warn against"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "bis ins Kleinste",
+   "down to the smallest detail"
+  ],
+  [
+   "festlegen",
+   "to lay down, to fix"
+  ],
+  [
+   "der Notfall, ¨-e",
+   "emergency"
+  ],
+  [
+   "müssen",
+   "must, has to · reported speech"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "handeln",
+   "to act"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "der Paragraf, -en",
+   "clause, section (of a law)"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "dagegenhalten",
+   "to counter, to argue back"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "bisher",
+   "so far, until now"
+  ],
+  [
+   "jeder",
+   "every, each"
+  ],
+  [
+   "der Anruf, -e",
+   "phone call"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "fragen nach",
+   "to ask for"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Schlüssel, -",
+   "key"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Kaffeeküche, -n",
+   "office kitchen"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "von da an",
+   "from then on"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "die Bewegung, -en",
+   "movement, exercise"
+  ],
+  [
+   "die Sache, -n",
+   "thing, matter"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "das Vertrauen",
+   "trust"
+  ],
+  [
+   "streiten über",
+   "to argue about"
+  ],
+  [
+   "anlegen",
+   "to draw up (a list)"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "links",
+   "on the left"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "wirklich",
+   "really"
+  ],
+  [
+   "warten",
+   "to wait"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "am Ende",
+   "in the end"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "der Punkt, -e",
+   "point"
+  ],
+  [
+   "rechts",
+   "on the right"
+  ],
+  [
+   "das Übrige",
+   "the rest"
+  ],
+  [
+   "die Spalte, -n",
+   "column"
+  ],
+  [
+   "reichen",
+   "to reach, to go as far as"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die Rückseite, -n",
+   "back, reverse side"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "der Bereitschaftsdienst, -e",
+   "on-call duty"
+  ],
+  [
+   "einrichten",
+   "to set up"
+  ],
+  [
+   "bezahlen",
+   "to pay (for)"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "fest",
+   "fixed"
+  ],
+  [
+   "der Plan, ¨-e",
+   "plan"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Dienst, -e",
+   "duty, service"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "nicht brauchen zu",
+   "not to need to"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "vorwerfen",
+   "to reproach, to hold against"
+  ],
+  [
+   "werden",
+   "is; to become"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "zählen",
+   "to count, to matter"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "die Viertelstunde, -n",
+   "quarter of an hour"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "gelten",
+   "to apply, to be valid"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "überprüfen",
+   "to check"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "unterschreiben",
+   "to sign"
+  ],
+  [
+   "beide",
+   "both"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting, session"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "durchstreichen",
+   "to cross out"
+  ],
+  [
+   "endgültig",
+   "final(ly), for good"
+  ],
+  [
+   "der Moment, -e",
+   "moment"
+  ],
+  [
+   "klingeln",
+   "to ring"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "das Diensthandy, -s",
+   "work mobile"
+  ],
+  [
+   "auf die Uhr sehen",
+   "to look at the clock"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "zu",
+   "to, at"
+  ],
+  [
+   "lassen",
+   "to let, to leave"
+  ],
+  [
+   "es",
+   "it"
+  ]
+ ],
+ "forms": [
+  [
+   "sollen",
+   "Infinitiv",
+   "base form",
+   [
+    "sollen kontaktiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "should be contacted"
+   ]
+  ],
+  [
+   "kontaktieren",
+   "Partizip II",
+   "past participle",
+   [
+    "sollen kontaktiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "should be contacted"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "sollen kontaktiert werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "should be contacted"
+   ]
+  ],
+  [
+   "vorlesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "wiederholen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "heißen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "übersetzen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "hinlegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinlegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "seufzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückliegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückliegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war angerufen worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been called"
+   ]
+  ],
+  [
+   "anrufen",
+   "Partizip II",
+   "past participle",
+   [
+    "war angerufen worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been called"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle in the passive",
+   [
+    "war angerufen worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been called"
+   ]
+  ],
+  [
+   "stillstehen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte abgenommen geholfen gefragt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had answered, helped, asked"
+   ]
+  ],
+  [
+   "abnehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte abgenommen geholfen gefragt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had answered, helped, asked"
+   ]
+  ],
+  [
+   "helfen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte abgenommen geholfen gefragt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had answered, helped, asked"
+   ]
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte abgenommen geholfen gefragt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had answered, helped, asked"
+   ]
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "gewesen sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "gewesen sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gewusst",
+    "Plusquamperfekt",
+    "past perfect",
+    "had known"
+   ]
+  ],
+  [
+   "wissen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gewusst",
+    "Plusquamperfekt",
+    "past perfect",
+    "had known"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte verlangt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had demanded"
+   ]
+  ],
+  [
+   "verlangen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte verlangt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had demanded"
+   ]
+  ],
+  [
+   "warnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "festlegen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "müssen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "müsse handeln können",
+    "Modalverb + Infinitiv",
+    "two modal verbs, reported speech",
+    "had to be able to act"
+   ]
+  ],
+  [
+   "handeln",
+   "Infinitiv",
+   "base form",
+   [
+    "müsse handeln können",
+    "Modalverb + Infinitiv",
+    "two modal verbs, reported speech",
+    "had to be able to act"
+   ]
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   [
+    "müsse handeln können",
+    "Modalverb + Infinitiv",
+    "two modal verbs, reported speech",
+    "had to be able to act"
+   ]
+  ],
+  [
+   "lesen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "dagegenhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dagegenhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gefragt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had asked"
+   ]
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gefragt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had asked"
+   ]
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   [
+    "musste lachen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to laugh"
+   ]
+  ],
+  [
+   "lachen",
+   "Infinitiv",
+   "base form",
+   [
+    "musste lachen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to laugh"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "streiten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "anlegen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "anlegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "warten",
+   "Infinitiv",
+   "base form",
+   [
+    "warten konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could wait"
+   ]
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "warten konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could wait"
+   ]
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "reichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde eingerichtet bezahlt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was set up, paid"
+   ]
+  ],
+  [
+   "einrichten",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde eingerichtet bezahlt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was set up, paid"
+   ]
+  ],
+  [
+   "bezahlen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde eingerichtet bezahlt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was set up, paid"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abnehmen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   [
+    "darf vorwerfen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may hold against"
+   ]
+  ],
+  [
+   "vorwerfen",
+   "Infinitiv",
+   "base form",
+   [
+    "darf vorwerfen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may hold against"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Wird angerufen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "if someone is called"
+   ]
+  ],
+  [
+   "anrufen",
+   "Partizip II",
+   "past participle",
+   [
+    "Wird angerufen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "if someone is called"
+   ]
+  ],
+  [
+   "zählen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anfangen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird überprüft",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is reviewed"
+   ]
+  ],
+  [
+   "überprüfen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird überprüft",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is reviewed"
+   ]
+  ],
+  [
+   "unterschreiben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchstreichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchstreichen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "klingeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   [
+    "ließ klingeln",
+    "lassen + Infinitiv",
+    "to let something happen",
+    "let ring"
+   ]
+  ],
+  [
+   "klingeln",
+   "Infinitiv",
+   "base form",
+   [
+    "ließ klingeln",
+    "lassen + Infinitiv",
+    "to let something happen",
+    "let ring"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,2375 @@
+{
+ "id": "s30",
+ "title": "Warum Werbung wirkt",
+ "level": "B2",
+ "theme": "Marketing & Psychologie",
+ "blurb": "Die meisten Menschen halten sich für immun. Genau darauf ist das System gebaut.",
+ "paragraphs": [
+  {
+   "de": [
+    "Fast alle Menschen sagen von sich, Werbung habe auf sie persönlich kaum {{Einfluss}}.",
+    "Dieselben Personen erkennen Marken innerhalb von Millisekunden und bevorzugen sie beim {{Einkauf}}.",
+    "Der Widerspruch löst sich auf, wenn man versteht, worauf Werbung überhaupt {{zielt}}.",
+    "Sie will selten überzeugen, sondern meist nur eine Marke leicht {{verfügbar}} halten."
+   ],
+   "enS": [
+    "Almost all people say of themselves that advertising has hardly any influence on them personally.",
+    "The same people recognise brands within milliseconds and prefer them when shopping.",
+    "The contradiction dissolves when one understands what advertising is actually aiming at.",
+    "It rarely wants to convince, but mostly only to keep a brand easily available in the mind."
+   ],
+   "f": [
+    {
+     "3": 0,
+     "7": 1
+    },
+    {
+     "2": 2,
+     "8": 3
+    },
+    {
+     "2": 4,
+     "4": 5,
+     "7": 6,
+     "11": 7
+    },
+    {
+     "1": 8,
+     "3": 9,
+     "11": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     -21,
+     8,
+     21,
+     22
+    ],
+    [
+     23,
+     -25,
+     -26,
+     25,
+     25,
+     26,
+     27,
+     28,
+     29,
+     5,
+     30,
+     -32
+    ],
+    [
+     8,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     15,
+     39,
+     -41,
+     41
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Historisch war Werbung deutlich {{argumentativer}}.",
+    "Anzeigen des 19. Jahrhunderts bestanden aus langen Texten, die Eigenschaften und Preise {{aufzählten}}.",
+    "Erst mit steigender Konkurrenz vergleichbarer Produkte verlor diese Form ihre {{Wirkung}}.",
+    "Wo sich Waren kaum unterscheiden, muss die Werbung einen Unterschied erst {{herstellen}}.",
+    "Zusätzlich wurden Produkte damals seltener {{ausgetauscht}}.",
+    "Wer eine Nähmaschine kaufte, entschied sich für Jahrzehnte und las den Text {{gründlich}}.",
+    "Erst kurze Nutzungszeiten machten das schnelle Wiedererkennen so {{wertvoll}}."
+   ],
+   "enS": [
+    "Historically advertising was considerably more argumentative.",
+    "Advertisements of the 19th century consisted of long texts that listed properties and prices.",
+    "Only with rising competition between comparable products did this form lose its effect.",
+    "Where goods hardly differ, advertising first has to create a difference.",
+    "In addition, products were replaced less often back then.",
+    "Anyone who bought a sewing machine was deciding for decades and read the text thoroughly.",
+    "Only short periods of use made quick recognition so valuable."
+   ],
+   "f": [
+    {
+     "1": 11
+    },
+    {
+     "4": 12,
+     "12": 13
+    },
+    {
+     "6": 14
+    },
+    {
+     "4": 15,
+     "5": 16,
+     "11": 17
+    },
+    {
+     "1": 18,
+     "5": 19
+    },
+    {
+     "3": 20,
+     "4": 21,
+     "9": 22
+    },
+    {
+     "3": 23
+    }
+   ],
+   "w": [
+    [
+     42,
+     43,
+     5,
+     44,
+     45
+    ],
+    [
+     46,
+     47,
+     48,
+     49,
+     50,
+     50,
+     51,
+     52,
+     53,
+     -55,
+     19,
+     55,
+     -57
+    ],
+    [
+     57,
+     58,
+     59,
+     -61,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67
+    ],
+    [
+     68,
+     69,
+     -71,
+     10,
+     69,
+     71,
+     72,
+     5,
+     73,
+     74,
+     75,
+     76
+    ],
+    [
+     77,
+     78,
+     62,
+     79,
+     80,
+     81
+    ],
+    [
+     82,
+     38,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     19,
+     89,
+     90,
+     52,
+     91
+    ],
+    [
+     57,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Entscheidungen im Supermarkt fallen in wenigen {{Sekunden}}.",
+    "In dieser Zeit prüft niemand Inhaltsstoffe, sondern greift zu dem, was vertraut {{wirkt}}.",
+    "Vertrautheit entsteht allein durch Wiederholung, unabhängig davon, ob man die Werbung mochte oder {{ablehnte}}.",
+    "Forscher nennen das den {{Mere-Exposure-Effekt}}."
+   ],
+   "enS": [
+    "Decisions in the supermarket are made within a few seconds.",
+    "In that time nobody checks ingredients but reaches for what seems familiar.",
+    "Familiarity arises purely through repetition, regardless of whether one liked or rejected the advertisement.",
+    "Researchers call this the mere exposure effect."
+   ],
+   "f": [
+    {
+     "3": 24
+    },
+    {
+     "3": 25,
+     "7": 26,
+     "12": 27
+    },
+    {
+     "1": 28,
+     "11": 29,
+     "13": 30
+    },
+    {
+     "1": 31
+    }
+   ],
+   "w": [
+    [
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106
+    ],
+    [
+     104,
+     107,
+     108,
+     109,
+     110,
+     -112,
+     35,
+     112,
+     113,
+     114,
+     115,
+     -117,
+     117
+    ],
+    [
+     -119,
+     -120,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     27,
+     72,
+     5,
+     126,
+     127,
+     128
+    ],
+    [
+     129,
+     130,
+     95,
+     131,
+     132
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wirksame Kampagnen arbeiten deshalb weniger mit Argumenten als mit {{Assoziationen}}.",
+    "Ein Produkt wird konsequent mit einem Gefühl, einer Farbe oder einer Situation {{verknüpft}}.",
+    "Ob diese Verbindung sachlich begründet ist, spielt für die Wirkung kaum eine {{Rolle}}.",
+    "Deshalb funktioniert dieselbe Methode für Limonade, Versicherungen und politische {{Kampagnen}}."
+   ],
+   "enS": [
+    "Effective campaigns therefore work less with arguments than with associations.",
+    "A product is consistently linked with a feeling, a colour or a situation.",
+    "Whether this connection is factually justified hardly matters for the effect.",
+    "That is why the same method works for soft drinks, insurance policies and political campaigns."
+   ],
+   "f": [
+    {
+     "2": 32
+    },
+    {
+     "2": 33,
+     "12": 34
+    },
+    {
+     "4": 35,
+     "5": 36,
+     "6": 37
+    },
+    {
+     "1": 38
+    }
+   ],
+   "w": [
+    [
+     -134,
+     134,
+     135,
+     136,
+     137,
+     58,
+     138,
+     139,
+     58,
+     140
+    ],
+    [
+     141,
+     62,
+     142,
+     -144,
+     144,
+     145,
+     146,
+     147,
+     148,
+     127,
+     147,
+     149,
+     -151
+    ],
+    [
+     151,
+     64,
+     152,
+     -154,
+     -155,
+     155,
+     156,
+     87,
+     72,
+     67,
+     10,
+     156,
+     156
+    ],
+    [
+     136,
+     157,
+     158,
+     159,
+     87,
+     160,
+     161,
+     19,
+     162,
+     134
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Deutlich verschoben hat sich in den letzten Jahren die {{Messbarkeit}}.",
+    "Digitale Kampagnen erfassen, wer wie lange auf welche Anzeige {{reagiert}}.",
+    "Diese Genauigkeit führt allerdings dazu, dass optimiert wird, was leicht zählbar {{ist}}.",
+    "Langfristiger Markenaufbau lässt sich schlecht messen und wird deshalb systematisch {{unterschätzt}}."
+   ],
+   "enS": [
+    "What has shifted markedly in recent years is measurability.",
+    "Digital campaigns record who reacts to which advertisement and for how long.",
+    "This precision leads, however, to what is easily countable being optimised.",
+    "Long-term brand building is hard to measure and is therefore systematically underestimated."
+   ],
+   "f": [
+    {
+     "1": 39,
+     "2": 40
+    },
+    {
+     "2": 41,
+     "9": 42
+    },
+    {
+     "2": 43,
+     "6": 44,
+     "7": 45,
+     "11": 46
+    },
+    {
+     "2": 47,
+     "5": 48,
+     "7": 49,
+     "10": 50
+    }
+   ],
+   "w": [
+    [
+     163,
+     -165,
+     165,
+     164,
+     104,
+     131,
+     166,
+     167,
+     72,
+     168
+    ],
+    [
+     169,
+     134,
+     -171,
+     171,
+     172,
+     173,
+     174,
+     175,
+     46,
+     174
+    ],
+    [
+     64,
+     176,
+     177,
+     178,
+     177,
+     179,
+     180,
+     142,
+     181,
+     39,
+     182,
+     155
+    ],
+    [
+     -184,
+     184,
+     185,
+     185,
+     186,
+     187,
+     19,
+     142,
+     136,
+     188,
+     -190
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wer sich schützen will, kommt mit Misstrauen allein nicht {{weit}}.",
+    "Hilfreicher sind Regeln, die vor der Situation {{festgelegt}} werden: Einkaufszettel, Budget, Wartezeit vor größeren Käufen.",
+    "Solche Regeln verschieben die Entscheidung aus dem Moment heraus, in dem Werbung am stärksten {{wirkt}}.",
+    "Man widersteht der Werbung also nicht im Laden, sondern {{vorher}}.",
+    "Wirksam ist Werbung also nicht, weil wir ihr {{glauben}}.",
+    "Wirksam ist sie, weil wir sie im entscheidenden Moment {{wiedererkennen}}."
+   ],
+   "enS": [
+    "Anyone who wants to protect themselves does not get far with suspicion alone.",
+    "More helpful are rules laid down before the situation: a shopping list, a budget, a waiting period before larger purchases.",
+    "Such rules move the decision out of the moment in which advertising works most strongly.",
+    "So one resists advertising not in the shop, but beforehand.",
+    "So advertising is effective not because we believe it.",
+    "It is effective because we recognise it again at the decisive moment."
+   ],
+   "f": [
+    {
+     "2": 51,
+     "3": 52,
+     "4": 53
+    },
+    {
+     "1": 54,
+     "7": 55,
+     "8": 56
+    },
+    {
+     "2": 57,
+     "14": 27
+    },
+    {
+     "1": 58
+    },
+    {
+     "1": 46,
+     "8": 59
+    },
+    {
+     "1": 46,
+     "7": 60,
+     "9": 61
+    }
+   ],
+   "w": [
+    [
+     82,
+     190,
+     191,
+     32,
+     192,
+     58,
+     -194,
+     120,
+     194,
+     192
+    ],
+    [
+     195,
+     196,
+     197,
+     53,
+     198,
+     199,
+     149,
+     -201,
+     201,
+     202,
+     203,
+     204,
+     198,
+     205,
+     206
+    ],
+    [
+     207,
+     197,
+     -209,
+     72,
+     100,
+     209,
+     210,
+     211,
+     209,
+     104,
+     212,
+     5,
+     213,
+     214,
+     215
+    ],
+    [
+     27,
+     -217,
+     199,
+     5,
+     217,
+     194,
+     101,
+     218,
+     35,
+     219
+    ],
+    [
+     133,
+     155,
+     5,
+     217,
+     194,
+     220,
+     221,
+     222,
+     223
+    ],
+    [
+     133,
+     155,
+     8,
+     220,
+     221,
+     8,
+     101,
+     224,
+     211,
+     225
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Preis",
+  "Verpackung",
+  "kaufen",
+  "Konsum",
+  "Rabatt",
+  "Markt"
+ ],
+ "glossary": [
+  [
+   "der Einfluss, ¨-e",
+   "influence"
+  ],
+  [
+   "die Marke, -n",
+   "brand"
+  ],
+  [
+   "die Vertrautheit",
+   "familiarity"
+  ],
+  [
+   "die Wiederholung, -en",
+   "repetition"
+  ],
+  [
+   "die Assoziation, -en",
+   "association"
+  ],
+  [
+   "verknüpfen mit",
+   "to link with"
+  ],
+  [
+   "widerstehen",
+   "to resist"
+  ],
+  [
+   "festlegen",
+   "to lay down, fix"
+  ],
+  [
+   "der Widerspruch, ¨-e",
+   "contradiction"
+  ],
+  [
+   "verfügbar",
+   "available"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Worin besteht der im Text genannte Widerspruch?",
+   "o": [
+    "Menschen mögen Werbung, kaufen die Produkte aber fast nie.",
+    "Menschen halten sich für immun, erkennen aber Marken sofort.",
+    "Werbung wird immer teurer, wirkt aber immer schwächer.",
+    "Marken sind zwar bekannt, werden aber im Laden übersehen."
+   ],
+   "a": 1,
+   "e": "Selbsteinschätzung und Verhalten stimmen nicht überein."
+  },
+  {
+   "q": "Worauf zielt Werbung laut Text meistens?",
+   "o": [
+    "Darauf, mit guten Argumenten zu überzeugen.",
+    "Darauf, über Inhaltsstoffe zu informieren.",
+    "Darauf, die Preise der Konkurrenz zu senken.",
+    "Darauf, eine Marke leicht verfügbar zu halten."
+   ],
+   "a": 3,
+   "e": "Verfügbarkeit im Kopf entscheidet in der Kaufsituation."
+  },
+  {
+   "q": "Was besagt der Mere-Exposure-Effekt?",
+   "o": [
+    "Werbung wirkt nur, wenn man sie mag.",
+    "Lustige Werbung bleibt am längsten im Kopf.",
+    "Vertrautheit entsteht durch bloße Wiederholung.",
+    "Zu viel Werbung macht jede Marke unbeliebt."
+   ],
+   "a": 2,
+   "e": "Auch abgelehnte Werbung erzeugt Vertrautheit."
+  },
+  {
+   "q": "Womit arbeiten wirksame Kampagnen vor allem?",
+   "o": [
+    "Mit Assoziationen.",
+    "Mit Argumenten.",
+    "Mit langen Texten.",
+    "Mit Preisvergleichen."
+   ],
+   "a": 0,
+   "e": "Gefühl, Farbe oder Situation werden mit dem Produkt verknüpft."
+  },
+  {
+   "q": "Welchen Schutz empfiehlt der Text?",
+   "o": [
+    "Regeln, die vor der Kaufsituation festgelegt werden.",
+    "Misstrauen gegenüber jeder einzelnen Anzeige.",
+    "Einkäufe, die man nur noch im Internet macht.",
+    "Marken, die man schon seit langem kennt."
+   ],
+   "a": 0,
+   "e": "Einkaufszettel, Budget und Wartezeit verschieben die Entscheidung."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum Wiederholung in der Werbung wichtig ist.",
+   "model": "Durch Wiederholung wird eine Marke vertraut, und im Laden greift man zu dem, was vertraut wirkt. Ob man die Werbung mochte, spielt dabei fast keine Rolle.",
+   "kw": [
+    "Wiederholung",
+    "vertraut",
+    "greift",
+    "wirkt",
+    "Rolle"
+   ]
+  },
+  {
+   "q": "Welche Regel würden Sie sich für größere Käufe setzen? 1–2 Sätze.",
+   "model": "Ich würde mir vornehmen, bei Anschaffungen über hundert Euro erst nach drei Tagen zu entscheiden. In dieser Zeit merke ich meistens, ob ich das Produkt wirklich brauche.",
+   "kw": [
+    "würde",
+    "vornehmen",
+    "erst",
+    "entscheiden",
+    "wirklich"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb mit „sich“: sich auflösen",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich auflösen",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    },
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („worauf“) leitet den Nebensatz ein, das Verb steht am Ende: „zielt“.",
+     "en": [
+      "Indirect question",
+      "The question word (“worauf”) opens the clause and the verb goes to the end: “zielt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Der Widerspruch",
+    "löst sich auf,",
+    "wenn man versteht,",
+    "worauf Werbung",
+    "überhaupt",
+    "zielt."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Wo“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „muss“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Wo” fills position one. So the verb of the main clause follows at once: “muss”."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „muss“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „muss“ und „herstellen“.",
+     "en": [
+      "Sentence frame with “muss”",
+      "The modal verb is in second position, the infinitive right at the end: “muss” and “herstellen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wo sich Waren",
+    "kaum unterscheiden,",
+    "muss",
+    "die Werbung",
+    "einen Unterschied",
+    "erst herstellen."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "unabhängig davon, ob",
+     "d": "Das Wort mit „da-“ kündigt den Nebensatz an, der danach kommt. Lernen Sie beides zusammen.",
+     "en": [
+      "unabhängig davon, ob",
+      "The word with “da-” announces the clause that follows. Learn the two together."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „ob“",
+     "d": "Nach „ob“ wandert das konjugierte Verb ans Ende: „ablehnte“.",
+     "en": [
+      "Subordinate clause with “ob”",
+      "After “ob” the conjugated verb moves to the end: “ablehnte”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Vertrautheit",
+    "entsteht",
+    "allein durch Wiederholung,",
+    "unabhängig davon,",
+    "ob man die Werbung",
+    "mochte oder ablehnte."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „verknüpft“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “verknüpft”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein Produkt",
+    "wird konsequent",
+    "mit einem Gefühl,",
+    "einer Farbe",
+    "oder einer Situation",
+    "verknüpft."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "dazu führen, dass",
+     "d": "Das Wort mit „da-“ kündigt den Nebensatz an, der danach kommt. Lernen Sie beides zusammen.",
+     "en": [
+      "dazu führen, dass",
+      "The word with “da-” announces the clause that follows. Learn the two together."
+     ]
+    },
+    {
+     "t": "Passiv ohne Subjekt",
+     "d": "„wird“ und „optimiert“: Der Satz sagt nur, was man tut, und hat kein Subjekt. Das Verb steht dann in der 3. Person Singular.",
+     "en": [
+      "Passive without a subject",
+      "“wird” and “optimiert”: the sentence only says what is done and has no subject. The verb is then third person singular."
+     ]
+    }
+   ],
+   "chunks": [
+    "Diese Genauigkeit",
+    "führt",
+    "allerdings dazu,",
+    "dass optimiert wird,",
+    "was leicht zählbar",
+    "ist."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Regeln“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Regeln”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „werden“ und „festgelegt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “werden” and “festgelegt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Hilfreicher",
+    "sind Regeln,",
+    "die vor der Situation",
+    "festgelegt werden:",
+    "Einkaufszettel, Budget,",
+    "Wartezeit vor größeren Käufen."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "unterscheiden",
+   "to distinguish · sich unterscheiden: to differ",
+   "unterscheiden"
+  ],
+  [
+   "lösen",
+   "to solve · sich auflösen: to dissolve, resolve itself",
+   "löst"
+  ],
+  [
+   "die Eigenschaft, -en",
+   "quality, property, characteristic",
+   "Eigenschaften"
+  ],
+  [
+   "die Methode, -n",
+   "method",
+   "Methode"
+  ],
+  [
+   "überzeugen",
+   "to convince, persuade",
+   "überzeugen"
+  ],
+  [
+   "langfristig",
+   "long-term",
+   "Langfristiger"
+  ],
+  [
+   "die Konkurrenz",
+   "competition · also: the competitors",
+   "Konkurrenz"
+  ],
+  [
+   "bevorzugen",
+   "to prefer, favour",
+   "bevorzugen"
+  ],
+  [
+   "die Werbung",
+   "advertising · eine Werbung: an advertisement",
+   "Werbung"
+  ],
+  [
+   "worauf",
+   "on what, at what · worauf zielt: what it aims at",
+   "worauf"
+  ]
+ ],
+ "words": [
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "von sich",
+   "about themselves"
+  ],
+  [
+   "die Werbung, -en",
+   "advertising"
+  ],
+  [
+   "haben",
+   "has · reported speech"
+  ],
+  [
+   "Einfluss auf",
+   "influence on"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "persönlich",
+   "personally, in person"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "der Einfluss, ¨-e",
+   "influence"
+  ],
+  [
+   "derselbe",
+   "the same (plural)"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "erkennen",
+   "to recognise"
+  ],
+  [
+   "die Marke, -n",
+   "brand"
+  ],
+  [
+   "innerhalb (von)",
+   "within"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Millisekunde, -n",
+   "millisecond"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "bevorzugen",
+   "to prefer"
+  ],
+  [
+   "bei",
+   "when, at the · bei + dem"
+  ],
+  [
+   "der Einkauf, ¨-e",
+   "shopping"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Widerspruch, ¨-e",
+   "objection, contradiction"
+  ],
+  [
+   "sich auflösen",
+   "to dissolve, to disappear"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "verstehen",
+   "to understand"
+  ],
+  [
+   "zielen auf",
+   "what … is aimed at"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "zielen auf",
+   "to aim at"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "überzeugen",
+   "to convince"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "meist",
+   "usually, mostly"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "leicht",
+   "slightly; easy"
+  ],
+  [
+   "verfügbar",
+   "available"
+  ],
+  [
+   "halten",
+   "to keep, to meet"
+  ],
+  [
+   "historisch",
+   "historically"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "argumentativ",
+   "based on arguments"
+  ],
+  [
+   "die Anzeige, -n",
+   "advertisement"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "neunzehnte",
+   "19th"
+  ],
+  [
+   "das Jahrhundert, -e",
+   "century"
+  ],
+  [
+   "bestehen aus",
+   "to consist of"
+  ],
+  [
+   "lang",
+   "long"
+  ],
+  [
+   "der Text, -e",
+   "text"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "die Eigenschaft, -en",
+   "quality, feature"
+  ],
+  [
+   "der Preis, -e",
+   "price"
+  ],
+  [
+   "aufzählen",
+   "to list"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "steigend",
+   "rising"
+  ],
+  [
+   "die Konkurrenz",
+   "competition"
+  ],
+  [
+   "vergleichbar",
+   "comparable"
+  ],
+  [
+   "das Produkt, -e",
+   "product"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Form, -en",
+   "form"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Wirkung, -en",
+   "effect"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "sich unterscheiden",
+   "to differ"
+  ],
+  [
+   "die Ware, -n",
+   "goods, product"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Unterschied, -e",
+   "difference"
+  ],
+  [
+   "erst",
+   "first"
+  ],
+  [
+   "herstellen",
+   "to produce, to create"
+  ],
+  [
+   "zusätzlich",
+   "in addition"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "damals",
+   "back then, at the time"
+  ],
+  [
+   "selten",
+   "rare, rarely · seltener: less often"
+  ],
+  [
+   "austauschen",
+   "to replace, to exchange"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "die Nähmaschine, -n",
+   "sewing machine"
+  ],
+  [
+   "kaufen",
+   "to buy"
+  ],
+  [
+   "sich entscheiden",
+   "to decide"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "das Jahrzehnt, -e",
+   "decade"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "gründlich",
+   "thoroughly"
+  ],
+  [
+   "kurz",
+   "short"
+  ],
+  [
+   "die Nutzungszeit, -en",
+   "time that something is used"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "schnell",
+   "quick"
+  ],
+  [
+   "das Wiedererkennen",
+   "recognition"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "wertvoll",
+   "valuable"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Supermarkt, ¨-e",
+   "supermarket"
+  ],
+  [
+   "fallen",
+   "to fall; a decision: to be made"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "wenige",
+   "a few, only a few"
+  ],
+  [
+   "die Sekunde, -n",
+   "second"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "der Inhaltsstoff, -e",
+   "ingredient"
+  ],
+  [
+   "greifen",
+   "to reach for, to grab"
+  ],
+  [
+   "greifen zu",
+   "to reach for"
+  ],
+  [
+   "das",
+   "that · dative"
+  ],
+  [
+   "was",
+   "which, what"
+  ],
+  [
+   "vertraut",
+   "familiar"
+  ],
+  [
+   "wirken",
+   "to seem"
+  ],
+  [
+   "die Vertrautheit",
+   "familiarity"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "die Wiederholung, -en",
+   "repetition"
+  ],
+  [
+   "unabhängig",
+   "independent, regardless"
+  ],
+  [
+   "unabhängig davon, ob",
+   "regardless of whether"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "mögen",
+   "to like"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "ablehnen",
+   "to reject"
+  ],
+  [
+   "der Forscher, -",
+   "researcher"
+  ],
+  [
+   "nennen",
+   "to call, to name"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Mere-Exposure-Effekt",
+   "mere exposure effect: we like what we see often"
+  ],
+  [
+   "wirksam",
+   "effective"
+  ],
+  [
+   "die Kampagne, -n",
+   "campaign"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "das Argument, -e",
+   "argument, reason"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "die Assoziation, -en",
+   "association"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "konsequent",
+   "consistently"
+  ],
+  [
+   "verknüpfen mit",
+   "to link with"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "das Gefühl, -e",
+   "feeling"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Farbe, -n",
+   "colour"
+  ],
+  [
+   "die Situation, -en",
+   "situation"
+  ],
+  [
+   "verknüpfen",
+   "to link"
+  ],
+  [
+   "ob",
+   "whether"
+  ],
+  [
+   "die Verbindung, -en",
+   "connection"
+  ],
+  [
+   "sachlich",
+   "factual, objective"
+  ],
+  [
+   "begründen",
+   "to justify, to give reasons for"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "eine Rolle spielen",
+   "to matter, to play a part"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Methode, -n",
+   "method"
+  ],
+  [
+   "die Limonade, -n",
+   "soft drink"
+  ],
+  [
+   "die Versicherung, -en",
+   "insurance"
+  ],
+  [
+   "politisch",
+   "political"
+  ],
+  [
+   "deutlich",
+   "clearly, considerably"
+  ],
+  [
+   "sich verschieben",
+   "to shift"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "die Messbarkeit",
+   "measurability"
+  ],
+  [
+   "digital",
+   "digital"
+  ],
+  [
+   "erfassen",
+   "to record, to register"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "reagieren auf",
+   "to react to"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "die Genauigkeit",
+   "precision"
+  ],
+  [
+   "dazu führen, dass",
+   "to lead to, to result in"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "optimieren",
+   "to optimise"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "zählbar",
+   "countable"
+  ],
+  [
+   "langfristig",
+   "long-term"
+  ],
+  [
+   "der Markenaufbau",
+   "building a brand"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "messen",
+   "to measure"
+  ],
+  [
+   "systematisch",
+   "systematically"
+  ],
+  [
+   "unterschätzen",
+   "to underestimate"
+  ],
+  [
+   "sich schützen",
+   "to protect oneself"
+  ],
+  [
+   "schützen",
+   "to protect"
+  ],
+  [
+   "weit kommen",
+   "to get far"
+  ],
+  [
+   "das Misstrauen",
+   "distrust"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "hilfreich",
+   "helpful"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "festlegen",
+   "to fix, to lay down"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "der Einkaufszettel, -",
+   "shopping list"
+  ],
+  [
+   "das Budget, -s",
+   "budget"
+  ],
+  [
+   "die Wartezeit, -en",
+   "waiting time"
+  ],
+  [
+   "groß",
+   "big · größer: bigger"
+  ],
+  [
+   "der Kauf, ¨-e",
+   "purchase"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "verschieben",
+   "to move, to shift"
+  ],
+  [
+   "aus … heraus",
+   "out of"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Moment, -e",
+   "moment"
+  ],
+  [
+   "der",
+   "which · dative, relative pronoun"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "stark",
+   "strong · stärkste: strongest"
+  ],
+  [
+   "wirken",
+   "to have an effect"
+  ],
+  [
+   "widerstehen",
+   "to resist · with dative"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "der Laden, ¨-",
+   "shop"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "glauben",
+   "to believe, to think"
+  ],
+  [
+   "entscheidend",
+   "decisive"
+  ],
+  [
+   "wiedererkennen",
+   "to recognise"
+  ]
+ ],
+ "forms": [
+  [
+   "sagen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "erkennen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bevorzugen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "auflösen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "auflösen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zielen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present",
+   [
+    "will überzeugen halten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wants to convince, to keep"
+   ]
+  ],
+  [
+   "überzeugen",
+   "Infinitiv",
+   "base form",
+   [
+    "will überzeugen halten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wants to convince, to keep"
+   ]
+  ],
+  [
+   "halten",
+   "Infinitiv",
+   "base form",
+   [
+    "will überzeugen halten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wants to convince, to keep"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bestehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "aufzählen",
+   "Präteritum",
+   "simple past, plural, joined at the end of the clause",
+   0
+  ],
+  [
+   "verlieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "unterscheiden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "muss herstellen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to create"
+   ]
+  ],
+  [
+   "herstellen",
+   "Infinitiv",
+   "base form",
+   [
+    "muss herstellen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to create"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "wurden ausgetauscht",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were replaced"
+   ]
+  ],
+  [
+   "austauschen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurden ausgetauscht",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were replaced"
+   ]
+  ],
+  [
+   "kaufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "fallen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "prüfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "greifen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wirken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "mögen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ablehnen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "nennen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird verknüpft",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is linked"
+   ]
+  ],
+  [
+   "verknüpfen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird verknüpft",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is linked"
+   ]
+  ],
+  [
+   "begründen",
+   "Partizip II",
+   "past participle",
+   [
+    "begründet ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is justified"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "begründet ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is justified"
+   ]
+  ],
+  [
+   "spielen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "funktionieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verschieben",
+   "Partizip II",
+   "past participle",
+   [
+    "verschoben hat",
+    "Perfekt",
+    "perfect",
+    "has shifted"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "verschoben hat",
+    "Perfekt",
+    "perfect",
+    "has shifted"
+   ]
+  ],
+  [
+   "erfassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "reagieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "führen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "optimieren",
+   "Partizip II",
+   "past participle",
+   [
+    "optimiert wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is optimised"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "optimiert wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is optimised"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   [
+    "lässt messen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be measured"
+   ]
+  ],
+  [
+   "messen",
+   "Infinitiv",
+   "base form",
+   [
+    "lässt messen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be measured"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird unterschätzt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is underestimated"
+   ]
+  ],
+  [
+   "unterschätzen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird unterschätzt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is underestimated"
+   ]
+  ],
+  [
+   "schützen",
+   "Infinitiv",
+   "base form",
+   [
+    "schützen will",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wants to protect"
+   ]
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present",
+   [
+    "schützen will",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wants to protect"
+   ]
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "festlegen",
+   "Partizip II",
+   "past participle",
+   [
+    "festgelegt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are laid down"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "festgelegt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are laid down"
+   ]
+  ],
+  [
+   "verschieben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "widerstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "glauben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entscheiden",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "wiedererkennen",
+   "Präsens",
+   "present, plural",
+   0
+  ]
+ ]
+}

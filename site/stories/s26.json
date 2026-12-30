@@ -1,0 +1,2140 @@
+{
+ "id": "s26",
+ "title": "Wenn eine Sprache verschwindet",
+ "level": "B2",
+ "theme": "Sprache & Gesellschaft",
+ "blurb": "Alle zwei Wochen stirbt eine Sprache. Was dabei verloren geht, lässt sich nicht übersetzen.",
+ "paragraphs": [
+  {
+   "de": [
+    "Von den rund siebentausend Sprachen der Welt gelten etwa vierzig Prozent als {{bedroht}}.",
+    "Statistisch verschwindet etwa alle zwei Wochen eine Sprache mit ihrem letzten {{Sprecher}}.",
+    "Bedroht ist eine Sprache nicht, wenn wenige sie sprechen, sondern wenn Kinder sie nicht mehr {{lernen}}.",
+    "Genau an diesem Punkt bricht die Weitergabe innerhalb einer einzigen Generation {{ab}}."
+   ],
+   "enS": [
+    "Of the roughly seven thousand languages in the world, about forty per cent are considered endangered.",
+    "Statistically a language disappears with its last speaker about every two weeks.",
+    "A language is not endangered when few people speak it, but when children no longer learn it.",
+    "It is at precisely this point that transmission breaks off within a single generation."
+   ],
+   "f": [
+    {
+     "7": 0,
+     "12": 1
+    },
+    {
+     "1": 2
+    },
+    {
+     "0": 3,
+     "1": 4,
+     "8": 5,
+     "15": 6
+    },
+    {
+     "4": 7,
+     "11": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     13,
+     14,
+     8,
+     15,
+     16,
+     17,
+     18,
+     4,
+     19,
+     20,
+     21,
+     22
+    ],
+    [
+     12,
+     23,
+     18,
+     4,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     25,
+     30,
+     27,
+     24,
+     31,
+     32
+    ],
+    [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     37
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nicht jede kleine Sprache ist {{gefährdet}}.",
+    "Entscheidend ist das Verhältnis zwischen Prestige und alltäglicher {{Nützlichkeit}}.",
+    "Eine Sprache mit zweitausend Sprechern kann stabil sein, wenn sie in Schule und Verwaltung {{vorkommt}}.",
+    "Umgekehrt schwindet eine Sprache mit Millionen Sprechern, sobald sie als rückständig {{gilt}}.",
+    "Prestige entsteht dabei weniger durch Sprecherzahlen als durch {{Verwendung}}.",
+    "Eine Sprache, in der Verträge und Zeugnisse ausgestellt werden, wirkt {{nützlich}}.",
+    "Fehlt sie in solchen Zusammenhängen, gilt sie schnell als bloße {{Haussprache}}."
+   ],
+   "enS": [
+    "Not every small language is endangered.",
+    "What is decisive is the relationship between prestige and everyday usefulness.",
+    "A language with two thousand speakers can be stable if it occurs in school and administration.",
+    "Conversely a language with millions of speakers dwindles as soon as it is regarded as backward.",
+    "Prestige arises here less through speaker numbers than through use.",
+    "A language in which contracts and certificates are issued seems useful.",
+    "If it is absent from such contexts, it is quickly regarded as a mere household language."
+   ],
+   "f": [
+    {
+     "4": 9
+    },
+    {
+     "0": 10,
+     "1": 9
+    },
+    {
+     "5": 11,
+     "7": 12,
+     "14": 13
+    },
+    {
+     "1": 14,
+     "11": 15
+    },
+    {
+     "1": 16
+    },
+    {
+     "7": 17,
+     "8": 18,
+     "9": 19
+    },
+    {
+     "0": 20,
+     "5": 15
+    }
+   ],
+   "w": [
+    [
+     24,
+     44,
+     45,
+     4,
+     23,
+     46
+    ],
+    [
+     47,
+     23,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54
+    ],
+    [
+     18,
+     4,
+     19,
+     55,
+     22,
+     56,
+     57,
+     58,
+     25,
+     27,
+     59,
+     60,
+     52,
+     61,
+     62
+    ],
+    [
+     -64,
+     -65,
+     18,
+     4,
+     19,
+     65,
+     22,
+     66,
+     27,
+     11,
+     -68,
+     7
+    ],
+    [
+     51,
+     -69,
+     69,
+     70,
+     71,
+     72,
+     11,
+     71,
+     73
+    ],
+    [
+     18,
+     4,
+     59,
+     74,
+     75,
+     52,
+     76,
+     77,
+     78,
+     79,
+     80
+    ],
+    [
+     81,
+     27,
+     59,
+     82,
+     83,
+     7,
+     27,
+     84,
+     11,
+     -86,
+     86
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Verlust betrifft mehr als {{Vokabeln}}.",
+    "Viele Sprachen kodieren Wissen über Pflanzen, Jahreszeiten oder Verwandtschaft in ihrer {{Grammatik}}.",
+    "Im Guugu Yimithirr, einer australischen Sprache, gibt es kein „links“ und „rechts“, sondern nur {{Himmelsrichtungen}}.",
+    "Wer so aufwächst, entwickelt einen dauerhaft anderen Sinn für {{Orientierung}}."
+   ],
+   "enS": [
+    "The loss concerns more than vocabulary.",
+    "Many languages encode knowledge about plants, seasons or kinship in their grammar.",
+    "In Guugu Yimithirr, an Australian language, there is no \"left\" and \"right\" but only compass directions.",
+    "Anyone who grows up like that develops a permanently different sense of orientation."
+   ],
+   "f": [
+    {
+     "2": 21
+    },
+    {
+     "2": 22
+    },
+    {
+     "6": 23
+    },
+    {
+     "2": 24,
+     "3": 25
+    }
+   ],
+   "w": [
+    [
+     87,
+     88,
+     -90,
+     31,
+     11,
+     90
+    ],
+    [
+     91,
+     4,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     59,
+     99,
+     100
+    ],
+    [
+     101,
+     102,
+     102,
+     41,
+     103,
+     4,
+     104,
+     105,
+     106,
+     107,
+     52,
+     108,
+     29,
+     109,
+     110
+    ],
+    [
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sprachen sterben selten, weil ihre Sprecher sie plötzlich {{ablehnen}}.",
+    "Meist ist es eine Kette kleiner Entscheidungen, die für den Einzelnen vernünftig {{erscheinen}}.",
+    "Eltern sprechen mit ihren Kindern die Sprache, die Zugang zu Schule, Arbeit und Behörden {{verschafft}}.",
+    "Was individuell sinnvoll ist, führt kollektiv zum {{Verschwinden}}."
+   ],
+   "enS": [
+    "Languages rarely die because their speakers suddenly reject them.",
+    "Usually it is a chain of small decisions that seem reasonable for the individual.",
+    "Parents speak to their children in the language that provides access to school, work and authorities.",
+    "What is sensible individually leads collectively to disappearance."
+   ],
+   "f": [
+    {
+     "1": 26,
+     "8": 27
+    },
+    {
+     "1": 9,
+     "12": 28
+    },
+    {
+     "1": 5,
+     "14": 29
+    },
+    {
+     "3": 9,
+     "4": 30
+    }
+   ],
+   "w": [
+    [
+     4,
+     121,
+     122,
+     123,
+     124,
+     22,
+     27,
+     125,
+     126
+    ],
+    [
+     127,
+     23,
+     105,
+     18,
+     128,
+     45,
+     129,
+     130,
+     119,
+     131,
+     132,
+     133,
+     134
+    ],
+    [
+     135,
+     28,
+     19,
+     136,
+     30,
+     38,
+     4,
+     137,
+     138,
+     139,
+     60,
+     140,
+     52,
+     141,
+     -143
+    ],
+    [
+     143,
+     144,
+     145,
+     23,
+     146,
+     147,
+     148,
+     149
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dokumentation folgt heute anderen Standards als vor fünfzig {{Jahren}}.",
+    "Aufgenommen werden nicht mehr nur Wortlisten, sondern Gespräche, Erzählungen und {{Streitfälle}}.",
+    "Entscheidend beteiligt sind Sprecher selbst, die Auswahl und Verwendung mit{{bestimmen}}.",
+    "Denn wer über eine Sprache verfügt, verfügt zwangsläufig auch über ihre {{Darstellung}}."
+   ],
+   "enS": [
+    "Documentation today follows different standards from fifty years ago.",
+    "What is recorded is no longer just word lists but conversations, narratives and disputes.",
+    "Speakers themselves are decisively involved and have a say in selection and use.",
+    "For whoever controls a language inevitably also controls its representation."
+   ],
+   "f": [
+    {
+     "1": 31
+    },
+    {
+     "0": 32,
+     "1": 33
+    },
+    {
+     "0": 10,
+     "2": 34,
+     "9": 35
+    },
+    {
+     "5": 36,
+     "6": 36
+    }
+   ],
+   "w": [
+    [
+     150,
+     151,
+     152,
+     117,
+     153,
+     11,
+     154,
+     155,
+     156
+    ],
+    [
+     157,
+     78,
+     24,
+     31,
+     109,
+     158,
+     29,
+     159,
+     160,
+     52,
+     161
+    ],
+    [
+     162,
+     163,
+     164,
+     22,
+     165,
+     38,
+     166,
+     52,
+     73,
+     167
+    ],
+    [
+     168,
+     111,
+     94,
+     18,
+     4,
+     -170,
+     169,
+     -171,
+     171,
+     94,
+     172,
+     -174
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wiederbelebung ist möglich, aber aufwendig und selten vollständig {{erfolgreich}}.",
+    "Das Hebräische gilt als Ausnahme, weil es über religiöse Texte durchgehend präsent {{blieb}}.",
+    "Erfolgreiche Programme setzen früh an: Kindergärten, Medien und Alltagssituationen statt reiner {{Dokumentation}}.",
+    "Eine Sprache im Archiv ist bewahrt, aber sie wird nicht mehr {{gesprochen}}.",
+    "Erhalten bleibt eine Sprache letztlich nur dort, wo sie jemand {{braucht}}."
+   ],
+   "enS": [
+    "Revival is possible, but laborious and rarely completely successful.",
+    "Hebrew counts as an exception, because it remained continuously present through religious texts.",
+    "Successful programmes start early: kindergartens, media and everyday situations instead of mere documentation.",
+    "A language in the archive is preserved, but it is no longer spoken.",
+    "In the end a language survives only where somebody needs it."
+   ],
+   "f": [
+    {
+     "1": 9
+    },
+    {
+     "2": 15,
+     "12": 37
+    },
+    {
+     "2": 38,
+     "4": 39
+    },
+    {
+     "4": 40,
+     "5": 41,
+     "8": 42,
+     "11": 43
+    },
+    {
+     "0": 44,
+     "1": 45,
+     "10": 46
+    }
+   ],
+   "w": [
+    [
+     -175,
+     23,
+     175,
+     176,
+     -178,
+     52,
+     122,
+     178,
+     179
+    ],
+    [
+     48,
+     180,
+     7,
+     11,
+     181,
+     123,
+     105,
+     182,
+     183,
+     184,
+     185,
+     186,
+     187
+    ],
+    [
+     179,
+     188,
+     189,
+     190,
+     189,
+     191,
+     192,
+     52,
+     193,
+     194,
+     195,
+     150
+    ],
+    [
+     18,
+     4,
+     101,
+     196,
+     23,
+     197,
+     176,
+     27,
+     198,
+     24,
+     31,
+     28
+    ],
+    [
+     -200,
+     199,
+     18,
+     4,
+     -201,
+     109,
+     201,
+     202,
+     27,
+     203,
+     204
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Dialekt",
+  "Übersetzung",
+  "fördern",
+  "Schrift",
+  "Minderheit",
+  "Wörterbuch"
+ ],
+ "glossary": [
+  [
+   "bedroht",
+   "endangered"
+  ],
+  [
+   "der Sprecher, -",
+   "speaker"
+  ],
+  [
+   "die Weitergabe",
+   "transmission"
+  ],
+  [
+   "die Verwandtschaft",
+   "kinship"
+  ],
+  [
+   "die Himmelsrichtung, -en",
+   "compass direction"
+  ],
+  [
+   "ablehnen",
+   "to reject"
+  ],
+  [
+   "verschaffen",
+   "to provide, give access to"
+  ],
+  [
+   "die Wiederbelebung",
+   "revival"
+  ],
+  [
+   "bewahren",
+   "to preserve"
+  ],
+  [
+   "aufwendig",
+   "laborious, costly"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wann gilt eine Sprache als bedroht?",
+   "o": [
+    "Wenn Kinder sie nicht mehr lernen.",
+    "Wenn sie nur wenige tausend Sprecher hat.",
+    "Wenn es kein Wörterbuch von ihr gibt.",
+    "Wenn sie nicht geschrieben wird."
+   ],
+   "a": 0,
+   "e": "Der Abbruch der Weitergabe ist entscheidend, nicht die Sprecherzahl."
+  },
+  {
+   "q": "Was zeigt das Beispiel Guugu Yimithirr?",
+   "o": [
+    "Dass manche Sprachen kaum Wörter für Pflanzen haben.",
+    "Dass kleine Sprachen besonders leicht zu lernen sind.",
+    "Dass Grammatik die Wahrnehmung prägen kann.",
+    "Dass eine Sprache ohne Schrift schnell verschwindet."
+   ],
+   "a": 2,
+   "e": "Ohne „links/rechts“ entsteht ein anderer Orientierungssinn."
+  },
+  {
+   "q": "Warum sterben Sprachen laut Text meistens?",
+   "o": [
+    "Durch Verbote, die ein Staat plötzlich beschließt.",
+    "Durch eine Kette individuell vernünftiger Entscheidungen.",
+    "Durch Sprecher, die ihre Sprache auf einmal ablehnen.",
+    "Durch Wörterbücher, die viel zu spät erscheinen."
+   ],
+   "a": 1,
+   "e": "Eltern wählen die Sprache, die Zugang eröffnet."
+  },
+  {
+   "q": "Warum gilt Hebräisch als Ausnahme?",
+   "o": [
+    "Es hatte immer sehr viele Sprecher.",
+    "Es war nie im Alltag verschwunden.",
+    "Es wurde nur in Archiven bewahrt.",
+    "Es blieb über religiöse Texte präsent."
+   ],
+   "a": 3,
+   "e": "Diese durchgehende Präsenz machte die Wiederbelebung möglich."
+  },
+  {
+   "q": "Was kritisiert der Text an reiner Dokumentation?",
+   "o": [
+    "Wortlisten sind meistens ungenau und zu kurz.",
+    "Sprecher dürfen bei der Aufnahme nie mitreden.",
+    "Aufnahmen in Archiven kosten zu viel Geld.",
+    "Eine archivierte Sprache wird nicht mehr gesprochen."
+   ],
+   "a": 3,
+   "e": "Erfolgreiche Programme setzen bei Kindern und im Alltag an."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum mit einer Sprache mehr verloren geht als Wörter.",
+   "model": "Viele Sprachen kodieren in ihrer Grammatik Wissen über Natur, Verwandtschaft oder Orientierung. Stirbt die Sprache, verschwindet auch diese besondere Art, die Welt zu ordnen.",
+   "kw": [
+    "kodieren",
+    "Grammatik",
+    "Wissen",
+    "stirbt",
+    "ordnen"
+   ]
+  },
+  {
+   "q": "Welche Sprachen sprechen Sie und wo verwenden Sie welche? 1–2 Sätze.",
+   "model": "Zu Hause spreche ich meine Muttersprache, während ich im Beruf fast ausschließlich Englisch verwende. Deutsch benutze ich bisher vor allem im Alltag, etwa beim Einkaufen.",
+   "kw": [
+    "spreche",
+    "während",
+    "verwende",
+    "Beruf",
+    "Alltag"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "Nach „wenn“ wandert das konjugierte Verb ans Ende: „sprechen, lernen“.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "After “wenn” the conjugated verb moves to the end: “sprechen, lernen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bedroht",
+    "ist eine Sprache",
+    "nicht,",
+    "wenn wenige sie sprechen,",
+    "sondern",
+    "wenn Kinder",
+    "sie nicht mehr lernen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Satzklammer mit „kann“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „kann“ und „sein“.",
+     "en": [
+      "Sentence frame with “kann”",
+      "The modal verb is in second position, the infinitive right at the end: “kann” and “sein”."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "Nach „wenn“ wandert das konjugierte Verb ans Ende: „vorkommt“.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "After “wenn” the conjugated verb moves to the end: “vorkommt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eine Sprache",
+    "mit zweitausend Sprechern",
+    "kann stabil sein,",
+    "wenn sie",
+    "in Schule und Verwaltung",
+    "vorkommt."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „entwickelt“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “entwickelt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer so aufwächst,",
+    "entwickelt",
+    "einen dauerhaft anderen Sinn",
+    "für Orientierung."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Meist“ und nicht das Subjekt. Das Verb „ist“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Meist” stands first, not the subject. The verb “ist” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „kleiner Entscheidungen“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “kleiner Entscheidungen”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Meist",
+    "ist es",
+    "eine Kette kleiner Entscheidungen,",
+    "die für den Einzelnen",
+    "vernünftig",
+    "erscheinen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Aufgenommen“ steht vorn, weil es betont ist. „werden“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Aufgenommen” stands first because it is stressed. “werden” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    }
+   ],
+   "chunks": [
+    "Aufgenommen",
+    "werden",
+    "nicht mehr nur Wortlisten,",
+    "sondern",
+    "Gespräche, Erzählungen",
+    "und Streitfälle."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz mit „weil“",
+     "d": "Nach „weil“ wandert das konjugierte Verb ans Ende: „blieb“.",
+     "en": [
+      "Subordinate clause with “weil”",
+      "After “weil” the conjugated verb moves to the end: “blieb”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Das Hebräische",
+    "gilt als Ausnahme,",
+    "weil es",
+    "über religiöse Texte",
+    "durchgehend präsent",
+    "blieb."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "aufnehmen",
+   "to record · also: to take in, admit, include",
+   "Aufgenommen"
+  ],
+  [
+   "vorkommen",
+   "to occur, appear · also: to seem (es kommt mir vor)",
+   "vorkommt"
+  ],
+  [
+   "rein",
+   "pure, clean · reine Dokumentation: mere documentation",
+   "reiner"
+  ],
+  [
+   "das Verhältnis, -se",
+   "ratio, proportion · also: relationship",
+   "Verhältnis"
+  ],
+  [
+   "erfolgreich",
+   "successful",
+   "erfolgreich"
+  ],
+  [
+   "die Medien (Pl.)",
+   "the media · das Medium: medium",
+   "Medien"
+  ],
+  [
+   "die Behörde, -n",
+   "authority, public office",
+   "Behörden"
+  ],
+  [
+   "die Generation, -en",
+   "generation",
+   "Generation"
+  ],
+  [
+   "individuell",
+   "individual · adverbially: for the individual",
+   "individuell"
+  ],
+  [
+   "die Ausnahme, -n",
+   "exception · mit Ausnahme von: with the exception of",
+   "Ausnahme"
+  ],
+  [
+   "der Zugang, ¨-e",
+   "access · also: entrance",
+   "Zugang"
+  ],
+  [
+   "religiös",
+   "religious",
+   "religiöse"
+  ],
+  [
+   "der Standard, -s",
+   "standard, norm",
+   "Standards"
+  ],
+  [
+   "vernünftig",
+   "sensible, reasonable",
+   "vernünftig"
+  ]
+ ],
+ "words": [
+  [
+   "von",
+   "from"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "rund",
+   "around, about"
+  ],
+  [
+   "siebentausend",
+   "seven thousand"
+  ],
+  [
+   "die Sprache, -n",
+   "language"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Welt",
+   "world"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "das Prozent, -",
+   "per cent"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "bedrohen",
+   "to threaten"
+  ],
+  [
+   "statistisch",
+   "statistical, statistically"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "alle zwei Wochen",
+   "every two weeks"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "ihr",
+   "its · dative"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "der Sprecher, -",
+   "speaker"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "wenige",
+   "few people"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Punkt, -e",
+   "point"
+  ],
+  [
+   "abbrechen",
+   "to break off"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Weitergabe",
+   "passing on"
+  ],
+  [
+   "innerhalb (von)",
+   "within"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "einzig",
+   "single, only"
+  ],
+  [
+   "die Generation, -en",
+   "generation"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "gefährdet",
+   "endangered, at risk"
+  ],
+  [
+   "entscheidend",
+   "decisive"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Verhältnis, -se",
+   "relationship, balance"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "das Prestige",
+   "prestige"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "alltäglich",
+   "everyday"
+  ],
+  [
+   "die Nützlichkeit",
+   "usefulness"
+  ],
+  [
+   "zweitausend",
+   "two thousand"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "stabil",
+   "stable"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "die Verwaltung, -en",
+   "administration"
+  ],
+  [
+   "vorkommen",
+   "to occur, to be found"
+  ],
+  [
+   "umgekehrt",
+   "conversely, the other way round"
+  ],
+  [
+   "schwinden",
+   "to dwindle, to fade"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "sobald",
+   "as soon as"
+  ],
+  [
+   "rückständig",
+   "backward"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "die Sprecherzahl, -en",
+   "number of speakers"
+  ],
+  [
+   "die Verwendung",
+   "use"
+  ],
+  [
+   "die",
+   "which · dative feminine, relative pronoun"
+  ],
+  [
+   "der Vertrag, ¨-e",
+   "contract"
+  ],
+  [
+   "das Zeugnis, -se",
+   "certificate, school report"
+  ],
+  [
+   "ausstellen",
+   "to issue"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "wirken",
+   "to seem, to come across as"
+  ],
+  [
+   "nützlich",
+   "useful"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "der Zusammenhang, ¨-e",
+   "context"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "bloß",
+   "mere"
+  ],
+  [
+   "die Haussprache, -n",
+   "language only spoken at home"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Verlust, -e",
+   "loss"
+  ],
+  [
+   "betreffen",
+   "to concern, to affect"
+  ],
+  [
+   "die Vokabel, -n",
+   "word to learn, vocabulary"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "kodieren",
+   "to encode"
+  ],
+  [
+   "das Wissen",
+   "knowledge"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "die Pflanze, -n",
+   "plant"
+  ],
+  [
+   "die Jahreszeit, -en",
+   "season"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "die Verwandtschaft",
+   "family relationships, relatives"
+  ],
+  [
+   "ihr",
+   "their, its · dative feminine"
+  ],
+  [
+   "die Grammatik",
+   "grammar"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "Guugu Yimithirr",
+   "an Aboriginal language in Queensland"
+  ],
+  [
+   "australisch",
+   "Australian"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "links",
+   "on the left"
+  ],
+  [
+   "rechts",
+   "on the right"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "die Himmelsrichtung, -en",
+   "compass direction"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "aufwachsen",
+   "to grow up"
+  ],
+  [
+   "entwickeln",
+   "to develop"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "dauerhaft",
+   "permanent(ly)"
+  ],
+  [
+   "andere",
+   "different, other"
+  ],
+  [
+   "der Sinn",
+   "sense"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Orientierung",
+   "orientation, sense of direction"
+  ],
+  [
+   "sterben",
+   "to die"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "ihr",
+   "their, its"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "ablehnen",
+   "to reject"
+  ],
+  [
+   "meist",
+   "usually, mostly"
+  ],
+  [
+   "die Kette, -n",
+   "chain"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der / die Einzelne, -n",
+   "the individual"
+  ],
+  [
+   "vernünftig",
+   "reasonable"
+  ],
+  [
+   "erscheinen",
+   "to seem, to appear"
+  ],
+  [
+   "die Eltern",
+   "parents · plural"
+  ],
+  [
+   "ihr",
+   "their · dative plural"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Zugang",
+   "access"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "die Arbeit, -en",
+   "work"
+  ],
+  [
+   "die Behörde, -n",
+   "authority, public office"
+  ],
+  [
+   "verschaffen",
+   "to get (someone something), to provide"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "individuell",
+   "individually"
+  ],
+  [
+   "sinnvoll",
+   "useful, sensible"
+  ],
+  [
+   "führen",
+   "to lead"
+  ],
+  [
+   "kollektiv",
+   "collectively, as a group"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "das Verschwinden",
+   "disappearance"
+  ],
+  [
+   "die Dokumentation, -en",
+   "documentation"
+  ],
+  [
+   "folgen",
+   "to follow · with dative"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "der Standard, -s",
+   "standard"
+  ],
+  [
+   "vor",
+   "ago"
+  ],
+  [
+   "fünfzig",
+   "fifty"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "aufnehmen",
+   "to record"
+  ],
+  [
+   "die Wortliste, -n",
+   "word list"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "die Erzählung, -en",
+   "story, tale"
+  ],
+  [
+   "der Streitfall, ¨-e",
+   "dispute"
+  ],
+  [
+   "entscheidend",
+   "decisive(ly)"
+  ],
+  [
+   "beteiligt an",
+   "involved in"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "die Auswahl",
+   "choice"
+  ],
+  [
+   "mitbestimmen",
+   "to have a say in"
+  ],
+  [
+   "denn",
+   "because, for"
+  ],
+  [
+   "verfügen über",
+   "to have control over, to have"
+  ],
+  [
+   "zwangsläufig",
+   "inevitably"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "ihr",
+   "its, their"
+  ],
+  [
+   "die Darstellung, -en",
+   "portrayal, how it is presented"
+  ],
+  [
+   "die Wiederbelebung",
+   "revival"
+  ],
+  [
+   "möglich",
+   "possible"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "aufwendig",
+   "laborious, costly"
+  ],
+  [
+   "vollständig",
+   "complete, completely"
+  ],
+  [
+   "erfolgreich",
+   "successful"
+  ],
+  [
+   "das Hebräische",
+   "Hebrew"
+  ],
+  [
+   "die Ausnahme, -n",
+   "exception"
+  ],
+  [
+   "über",
+   "through, via"
+  ],
+  [
+   "religiös",
+   "religious"
+  ],
+  [
+   "der Text, -e",
+   "text"
+  ],
+  [
+   "durchgehend",
+   "continuous(ly)"
+  ],
+  [
+   "präsent",
+   "present"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "das Programm, -e",
+   "programme"
+  ],
+  [
+   "ansetzen",
+   "to start, to begin at a point"
+  ],
+  [
+   "früh",
+   "early"
+  ],
+  [
+   "der Kindergarten, ¨-",
+   "nursery school"
+  ],
+  [
+   "die Medien",
+   "the media · plural"
+  ],
+  [
+   "die Alltagssituation, -en",
+   "everyday situation"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "rein",
+   "pure, nothing but"
+  ],
+  [
+   "das Archiv, -e",
+   "archive"
+  ],
+  [
+   "bewahren",
+   "to preserve"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "erhalten bleiben",
+   "to survive, to be preserved"
+  ],
+  [
+   "letztlich",
+   "in the end, ultimately"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ]
+ ],
+ "forms": [
+  [
+   "gelten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bedrohen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "verschwinden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bedrohen",
+   "Partizip II",
+   "past participle",
+   [
+    "Bedroht ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is threatened"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "Bedroht ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is threatened"
+   ]
+  ],
+  [
+   "sprechen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "lernen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "abbrechen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abbrechen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entscheiden",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann sein",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can be"
+   ]
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   [
+    "kann sein",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can be"
+   ]
+  ],
+  [
+   "vorkommen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "schwinden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausstellen",
+   "Partizip II",
+   "past participle",
+   [
+    "ausgestellt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are issued"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "ausgestellt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are issued"
+   ]
+  ],
+  [
+   "wirken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "betreffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kodieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufwachsen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "entwickeln",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sterben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ablehnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "erscheinen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verschaffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "führen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "folgen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufnehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "Aufgenommen werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are recorded"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "Aufgenommen werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are recorded"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "mitbestimmen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verfügen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansetzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ansetzen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist bewahrt",
+    "Zustandspassiv",
+    "passive, a state",
+    "is preserved"
+   ]
+  ],
+  [
+   "bewahren",
+   "Partizip II",
+   "past participle",
+   [
+    "ist bewahrt",
+    "Zustandspassiv",
+    "passive, a state",
+    "is preserved"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird gesprochen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is spoken"
+   ]
+  ],
+  [
+   "sprechen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird gesprochen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is spoken"
+   ]
+  ],
+  [
+   "erhalten",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

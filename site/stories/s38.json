@@ -1,0 +1,2254 @@
+{
+ "id": "s38",
+ "title": "Wenn das Wasser knapp wird",
+ "level": "B2",
+ "theme": "Ressourcen & Politik",
+ "blurb": "Deutschland gilt als wasserreich. Trotzdem streiten Kommunen inzwischen über Entnahmerechte.",
+ "paragraphs": [
+  {
+   "de": [
+    "Deutschland gilt als wasserreiches Land, und im Durchschnitt trifft das auch {{zu}}.",
+    "Entscheidend ist jedoch nicht der Jahresdurchschnitt, sondern die zeitliche und räumliche {{Verteilung}}.",
+    "In den Sommern der letzten Jahre sanken die Grundwasserspiegel in einigen Regionen deutlich {{ab}}.",
+    "Besonders betroffen sind sandige Böden im Nordosten, die Wasser schlecht {{speichern}}."
+   ],
+   "enS": [
+    "Germany is regarded as a water-rich country, and on average that is true.",
+    "What is decisive, however, is not the annual average but the distribution over time and space.",
+    "In the summers of recent years groundwater levels have fallen markedly in some regions.",
+    "Particularly affected are sandy soils in the north-east, which store water poorly."
+   ],
+   "f": [
+    {
+     "1": 0,
+     "8": 1,
+     "11": 2
+    },
+    {
+     "0": 3,
+     "1": 4
+    },
+    {
+     "6": 5,
+     "13": 6
+    },
+    {
+     "2": 7,
+     "10": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     8
+    ],
+    [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     5,
+     -21,
+     -22
+    ],
+    [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     22,
+     31,
+     32,
+     33,
+     28
+    ],
+    [
+     34,
+     35,
+     36,
+     37,
+     38,
+     6,
+     39,
+     29,
+     40,
+     41,
+     42
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sichtbar wird Knappheit zuerst an den {{Rändern}} des Systems.",
+    "In trockenen Sommern untersagen einzelne Kommunen das Befüllen von Pools und das Wässern von {{Rasen}}.",
+    "Solche Verbote betreffen Mengen, die im Gesamtverbrauch kaum {{auffallen}}.",
+    "Ihre Funktion ist daher weniger hydrologisch als {{symbolisch}}.",
+    "Wirksam sind solche Regeln vor allem als {{Ankündigung}}.",
+    "Sie signalisieren, dass Wasser nicht unbegrenzt verfügbar {{ist}}.",
+    "Ob daraus eine dauerhafte Änderung des Verhaltens folgt, ist bislang wenig {{untersucht}}."
+   ],
+   "enS": [
+    "Scarcity first becomes visible at the edges of the system.",
+    "In dry summers individual municipalities prohibit filling pools and watering lawns.",
+    "Such bans concern quantities that hardly register in overall consumption.",
+    "Their function is therefore less hydrological than symbolic.",
+    "Such rules are effective above all as an announcement.",
+    "They signal that water is not available without limit.",
+    "Whether a lasting change in behaviour follows from this has so far been little studied."
+   ],
+   "f": [
+    {
+     "1": 9
+    },
+    {
+     "3": 10
+    },
+    {
+     "2": 11,
+     "8": 12
+    },
+    {
+     "2": 4
+    },
+    {
+     "1": 7
+    },
+    {
+     "1": 13,
+     "7": 4
+    },
+    {
+     "7": 14,
+     "8": 15,
+     "11": 16
+    }
+   ],
+   "w": [
+    [
+     43,
+     44,
+     -46,
+     46,
+     47,
+     23,
+     48,
+     49,
+     50
+    ],
+    [
+     22,
+     51,
+     24,
+     52,
+     53,
+     -55,
+     9,
+     55,
+     56,
+     57,
+     5,
+     9,
+     58,
+     56,
+     59
+    ],
+    [
+     60,
+     61,
+     62,
+     63,
+     29,
+     6,
+     64,
+     65,
+     66
+    ],
+    [
+     67,
+     68,
+     12,
+     69,
+     70,
+     71,
+     2,
+     72
+    ],
+    [
+     -74,
+     36,
+     60,
+     74,
+     75,
+     75,
+     2,
+     -77
+    ],
+    [
+     77,
+     78,
+     79,
+     40,
+     14,
+     80,
+     -82,
+     12
+    ],
+    [
+     82,
+     83,
+     84,
+     85,
+     86,
+     49,
+     87,
+     88,
+     12,
+     89,
+     90,
+     91
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Etwa drei Viertel des entnommenen Wassers gehen nicht in Haushalte, sondern in Industrie und {{Energiewirtschaft}}.",
+    "Der private Verbrauch liegt bei rund 125 Litern pro Person und {{Tag}}.",
+    "Weil er sichtbar ist, richten sich Appelle fast immer an {{Privatpersonen}}.",
+    "Über die großen Entnahmen entscheiden dagegen Genehmigungen, die oft jahrzehntelang {{gelten}}."
+   ],
+   "enS": [
+    "About three quarters of the water withdrawn goes not into households but into industry and the energy sector.",
+    "Private consumption is around 125 litres per person per day.",
+    "Because it is visible, appeals are almost always addressed to private individuals.",
+    "The large withdrawals, by contrast, are decided by permits that often remain valid for decades."
+   ],
+   "f": [
+    {
+     "4": 17,
+     "6": 18
+    },
+    {
+     "3": 19
+    },
+    {
+     "3": 4,
+     "4": 20
+    },
+    {
+     "4": 21,
+     "10": 22
+    }
+   ],
+   "w": [
+    [
+     92,
+     93,
+     94,
+     49,
+     -96,
+     40,
+     96,
+     14,
+     22,
+     97,
+     17,
+     22,
+     98,
+     5,
+     99
+    ],
+    [
+     15,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     5,
+     109
+    ],
+    [
+     110,
+     111,
+     112,
+     12,
+     113,
+     114,
+     -116,
+     116,
+     117,
+     47,
+     118
+    ],
+    [
+     119,
+     29,
+     120,
+     -122,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In Brandenburg führte das 2022 zu einem offenen {{Konflikt}}.",
+    "Eine Gemeinde verweigerte einem Getränkehersteller die Erhöhung seiner {{Entnahmemenge}}.",
+    "Das Unternehmen verwies auf Arbeitsplätze, die Gemeinde auf sinkende Brunnenstände in zwei {{Ortsteilen}}.",
+    "Der Fall zeigt, dass Wasser zunehmend als politische Ressource {{verhandelt}} wird."
+   ],
+   "enS": [
+    "In Brandenburg this led to an open conflict in 2022.",
+    "A municipality refused a drinks manufacturer an increase in its withdrawal volume.",
+    "The company pointed to jobs, the municipality to falling well levels in two districts.",
+    "The case shows that water is increasingly being negotiated as a political resource."
+   ],
+   "f": [
+    {
+     "2": 23
+    },
+    {
+     "2": 24
+    },
+    {
+     "2": 25
+    },
+    {
+     "2": 26,
+     "9": 27,
+     "10": 28
+    }
+   ],
+   "w": [
+    [
+     22,
+     129,
+     130,
+     9,
+     131,
+     130,
+     132,
+     133,
+     134
+    ],
+    [
+     84,
+     135,
+     136,
+     132,
+     137,
+     18,
+     138,
+     139,
+     140
+    ],
+    [
+     9,
+     141,
+     142,
+     143,
+     144,
+     18,
+     135,
+     143,
+     145,
+     146,
+     22,
+     147,
+     148
+    ],
+    [
+     15,
+     149,
+     150,
+     79,
+     40,
+     151,
+     2,
+     152,
+     153,
+     154,
+     44
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Erschwert wird die Steuerung durch die {{Langfristigkeit}} des Grundwassers.",
+    "Ein Wasserkörper reagiert auf Entnahmen mit Verzögerungen von Jahren bis {{Jahrzehnten}}.",
+    "Wer heute messbare Absenkungen beobachtet, sieht Folgen früherer {{Entscheidungen}}.",
+    "Umgekehrt wirken heutige Einschränkungen erst, wenn die Verantwortlichen längst nicht mehr im Amt {{sind}}."
+   ],
+   "enS": [
+    "Management is made more difficult by the long time horizons of groundwater.",
+    "A body of water responds to withdrawals with delays of years to decades.",
+    "Anyone observing measurable declines today is seeing the consequences of earlier decisions.",
+    "Conversely today’s restrictions only take effect when those responsible are long out of office."
+   ],
+   "f": [
+    {
+     "0": 29,
+     "1": 30
+    },
+    {
+     "2": 31
+    },
+    {
+     "4": 32,
+     "5": 33
+    },
+    {
+     "1": 34,
+     "13": 7
+    }
+   ],
+   "w": [
+    [
+     155,
+     44,
+     18,
+     156,
+     157,
+     18,
+     158,
+     49,
+     159
+    ],
+    [
+     160,
+     161,
+     162,
+     143,
+     121,
+     163,
+     164,
+     56,
+     165,
+     166,
+     167
+    ],
+    [
+     168,
+     169,
+     170,
+     -172,
+     172,
+     173,
+     174,
+     175,
+     176
+    ],
+    [
+     -178,
+     178,
+     179,
+     180,
+     181,
+     182,
+     125,
+     183,
+     -185,
+     14,
+     185,
+     6,
+     -187,
+     36
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Technische Lösungen existieren, sind aber langsam und {{teuer}}.",
+    "Regenwasser lässt sich in der Fläche halten, Leitungsverluste lassen sich {{senken}}, Kühlkreisläufe lassen sich schließen.",
+    "Wirksam wird das erst, wenn Genehmigungen regelmäßig überprüft und an Bedingungen {{gebunden}} werden.",
+    "Die eigentliche Frage lautet nicht, wie viel Wasser vorhanden ist, sondern wer im Zweifelsfall {{Vorrang}} hat.",
+    "Beantwortet wird diese Frage nicht technisch, sondern {{politisch}}."
+   ],
+   "enS": [
+    "Technical solutions exist but are slow and expensive.",
+    "Rainwater can be retained in the landscape, pipe losses can be reduced, cooling circuits can be closed.",
+    "This only becomes effective when permits are regularly reviewed and tied to conditions.",
+    "The real question is not how much water is available, but who has priority in case of doubt.",
+    "This question is answered not technically but politically."
+   ],
+   "f": [
+    {
+     "2": 35,
+     "3": 7
+    },
+    {
+     "1": 36,
+     "6": 37,
+     "8": 38,
+     "10": 39,
+     "12": 40,
+     "14": 41
+    },
+    {
+     "1": 9,
+     "7": 42,
+     "11": 43,
+     "12": 44
+    },
+    {
+     "3": 45,
+     "9": 4,
+     "15": 46
+    },
+    {
+     "0": 47,
+     "1": 48
+    }
+   ],
+   "w": [
+    [
+     187,
+     188,
+     189,
+     36,
+     190,
+     191,
+     5,
+     192
+    ],
+    [
+     193,
+     194,
+     194,
+     22,
+     195,
+     196,
+     197,
+     198,
+     194,
+     194,
+     -200,
+     200,
+     194,
+     194,
+     201
+    ],
+    [
+     73,
+     44,
+     9,
+     181,
+     182,
+     124,
+     202,
+     203,
+     5,
+     47,
+     204,
+     205,
+     206
+    ],
+    [
+     18,
+     207,
+     208,
+     -210,
+     14,
+     210,
+     211,
+     40,
+     -213,
+     12,
+     17,
+     213,
+     6,
+     -215,
+     -216,
+     216
+    ],
+    [
+     217,
+     44,
+     218,
+     208,
+     14,
+     219,
+     17,
+     220
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Trinkwasser",
+  "Umwelt",
+  "sparen",
+  "Gesetz",
+  "Fluss",
+  "Preis"
+ ],
+ "glossary": [
+  [
+   "die Verteilung",
+   "distribution"
+  ],
+  [
+   "der Grundwasserspiegel, -",
+   "groundwater level"
+  ],
+  [
+   "entnehmen",
+   "to withdraw, extract"
+  ],
+  [
+   "der Verbrauch",
+   "consumption"
+  ],
+  [
+   "die Genehmigung, -en",
+   "permit"
+  ],
+  [
+   "verweigern",
+   "to refuse"
+  ],
+  [
+   "die Entnahmemenge, -n",
+   "withdrawal volume"
+  ],
+  [
+   "verhandeln",
+   "to negotiate"
+  ],
+  [
+   "binden an",
+   "to tie to"
+  ],
+  [
+   "der Vorrang",
+   "priority"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum ist der Jahresdurchschnitt wenig aussagekräftig?",
+   "o": [
+    "In den letzten Jahren wurde er falsch berechnet.",
+    "Entscheidend ist die zeitliche und räumliche Verteilung.",
+    "Er zählt nur das Wasser in den Haushalten.",
+    "In Deutschland regnet es jedes Jahr gleich viel."
+   ],
+   "a": 1,
+   "e": "Regional und saisonal kann Wasser knapp sein, obwohl der Durchschnitt hoch ist."
+  },
+  {
+   "q": "Wohin geht der größte Teil des entnommenen Wassers?",
+   "o": [
+    "In private Haushalte.",
+    "In Pools und Gärten.",
+    "In andere Länder.",
+    "In Industrie und Energiewirtschaft."
+   ],
+   "a": 3,
+   "e": "Etwa drei Viertel, während Haushalte den kleineren Teil ausmachen."
+  },
+  {
+   "q": "Warum richten sich Appelle meist an Privatpersonen?",
+   "o": [
+    "Weil sie am meisten Wasser verbrauchen.",
+    "Weil das Gesetz es so vorschreibt.",
+    "Weil ihr Verbrauch sichtbar ist.",
+    "Weil Industrie kein Grundwasser nutzt."
+   ],
+   "a": 2,
+   "e": "Die großen Entnahmen laufen über langfristige Genehmigungen."
+  },
+  {
+   "q": "Worum ging es im Konflikt in Brandenburg?",
+   "o": [
+    "Um die Erhöhung einer Entnahmemenge.",
+    "Um den Bau eines neuen Kraftwerks.",
+    "Um ein Verbot von privaten Pools.",
+    "Um höhere Gebühren für Abwasser."
+   ],
+   "a": 0,
+   "e": "Arbeitsplätze standen gegen sinkende Brunnenstände."
+  },
+  {
+   "q": "Welche Frage hält der Text für die eigentliche?",
+   "o": [
+    "Wer im Zweifelsfall Vorrang hat.",
+    "Wie viel Wasser insgesamt vorhanden ist.",
+    "Wie man Regenwasser speichern kann.",
+    "Was ein Liter Wasser kosten sollte."
+   ],
+   "a": 0,
+   "e": "Es ist eine Verteilungs- und keine Mengenfrage."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum Wassersparen im Haushalt allein wenig bringt.",
+   "model": "Rund drei Viertel des Wassers wird von Industrie und Energiewirtschaft entnommen, nicht von Haushalten. Solange die großen Genehmigungen unverändert bleiben, fällt der private Beitrag kaum ins Gewicht.",
+   "kw": [
+    "drei Viertel",
+    "Industrie",
+    "Haushalten",
+    "Genehmigungen",
+    "Beitrag"
+   ]
+  },
+  {
+   "q": "Wer sollte bei Wasserknappheit Vorrang haben? Begründen Sie in 1–2 Sätzen.",
+   "model": "Meiner Meinung nach sollte die Trinkwasserversorgung der Bevölkerung immer Vorrang haben. Industrielle Entnahmen müssten dagegen an Bedingungen gebunden und regelmäßig überprüft werden.",
+   "kw": [
+    "Vorrang",
+    "Trinkwasserversorgung",
+    "Bevölkerung",
+    "Bedingungen",
+    "überprüft"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Entscheidend“ und nicht das Subjekt. Das Verb „ist“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Entscheidend” stands first, not the subject. The verb “ist” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    }
+   ],
+   "chunks": [
+    "Entscheidend",
+    "ist jedoch",
+    "nicht der Jahresdurchschnitt,",
+    "sondern",
+    "die zeitliche und räumliche Verteilung."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Sichtbar“ und nicht das Subjekt. Das Verb „wird“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Sichtbar” stands first, not the subject. The verb “wird” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "werden als Vollverb",
+     "d": "„wird … sichtbar“: Hier heißt „werden“, dass sich etwas verändert. Es ist kein Passiv, denn es gibt kein Partizip.",
+     "en": [
+      "werden as a full verb",
+      "“wird … sichtbar”: here “werden” means that something changes (to become). It is not a passive, because there is no participle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sichtbar",
+    "wird Knappheit",
+    "zuerst",
+    "an den Rändern",
+    "des Systems."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Über die großen Entnahmen“ und nicht das Subjekt. Das Verb „entscheiden“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Über die großen Entnahmen” stands first, not the subject. The verb “entscheiden” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Genehmigungen“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Genehmigungen”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Über die großen Entnahmen",
+    "entscheiden",
+    "dagegen Genehmigungen,",
+    "die oft",
+    "jahrzehntelang",
+    "gelten."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „wird“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “wird”."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „verhandelt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “verhandelt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Der Fall",
+    "zeigt,",
+    "dass Wasser",
+    "zunehmend",
+    "als politische Ressource",
+    "verhandelt wird."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Erschwert“ steht vorn, weil es betont ist. „wird“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Erschwert” stands first because it is stressed. “wird” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Grundwassers“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Grundwassers”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Erschwert",
+    "wird die Steuerung",
+    "durch die Langfristigkeit",
+    "des Grundwassers."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "werden als Vollverb",
+     "d": "„wird … wirksam“: Hier heißt „werden“, dass sich etwas verändert. Es ist kein Passiv, denn es gibt kein Partizip.",
+     "en": [
+      "werden as a full verb",
+      "“wird … wirksam”: here “werden” means that something changes (to become). It is not a passive, because there is no participle."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „werden“ und „überprüft … gebunden“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “werden” and “überprüft … gebunden”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wirksam",
+    "wird das erst,",
+    "wenn Genehmigungen",
+    "regelmäßig überprüft",
+    "und an Bedingungen",
+    "gebunden werden."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "betreffen",
+   "to concern, affect · was … betrifft: as regards",
+   "betreffen"
+  ],
+  [
+   "daraus",
+   "from it, out of it · daraus folgt: it follows that",
+   "daraus"
+  ],
+  [
+   "die Region, -en",
+   "region",
+   "Regionen"
+  ],
+  [
+   "bislang",
+   "so far, up to now",
+   "bislang"
+  ],
+  [
+   "richten",
+   "to direct, aim · sich richten an: to be addressed to",
+   "richten"
+  ],
+  [
+   "heutig",
+   "today's, present-day",
+   "heutige"
+  ],
+  [
+   "der Konflikt, -e",
+   "conflict, dispute",
+   "Konflikt"
+  ],
+  [
+   "die Gemeinde, -n",
+   "municipality, local council · also: parish",
+   "Gemeinde"
+  ],
+  [
+   "umgekehrt",
+   "the other way round · adverbially: conversely",
+   "Umgekehrt"
+  ],
+  [
+   "sichtbar",
+   "visible",
+   "Sichtbar"
+  ],
+  [
+   "die Industrie, -n",
+   "industry",
+   "Industrie"
+  ],
+  [
+   "die Kommune, -n",
+   "municipality, local authority",
+   "Kommunen"
+  ],
+  [
+   "die Ressource, -n",
+   "resource",
+   "Ressource"
+  ],
+  [
+   "der Liter, -",
+   "litre",
+   "Litern"
+  ]
+ ],
+ "words": [
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "wasserreich",
+   "rich in water"
+  ],
+  [
+   "das Land, ¨-er",
+   "land, country"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Durchschnitt, -e",
+   "average"
+  ],
+  [
+   "zutreffen",
+   "to be true, to apply"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "entscheidend",
+   "decisive"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "jedoch",
+   "however"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Jahresdurchschnitt, -e",
+   "annual average"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "zeitlich",
+   "in time"
+  ],
+  [
+   "räumlich",
+   "spatial, physical"
+  ],
+  [
+   "die Verteilung, -en",
+   "distribution"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Sommer, -",
+   "summer"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "absinken",
+   "to sink, to drop"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Grundwasserspiegel, -",
+   "groundwater level"
+  ],
+  [
+   "einige",
+   "some, a few"
+  ],
+  [
+   "die Region, -en",
+   "region"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "besonders",
+   "especially"
+  ],
+  [
+   "betroffen",
+   "affected"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "sandig",
+   "sandy"
+  ],
+  [
+   "der Boden, ¨-",
+   "soil"
+  ],
+  [
+   "der Nordosten",
+   "north-east"
+  ],
+  [
+   "das Wasser",
+   "water"
+  ],
+  [
+   "schlecht",
+   "bad(ly)"
+  ],
+  [
+   "speichern",
+   "to store"
+  ],
+  [
+   "sichtbar",
+   "visible"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "die Knappheit",
+   "shortage, scarcity"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "der Rand, ¨-er",
+   "edge"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "das System, -e",
+   "system"
+  ],
+  [
+   "trocken",
+   "dry"
+  ],
+  [
+   "untersagen",
+   "to prohibit"
+  ],
+  [
+   "einzeln",
+   "single, individual"
+  ],
+  [
+   "die Kommune, -n",
+   "municipality"
+  ],
+  [
+   "das Befüllen",
+   "filling"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "der Pool, -s",
+   "swimming pool"
+  ],
+  [
+   "das Wässern",
+   "watering"
+  ],
+  [
+   "der Rasen",
+   "lawn"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "das Verbot, -e",
+   "ban"
+  ],
+  [
+   "betreffen",
+   "to concern, to affect"
+  ],
+  [
+   "die Menge, -n",
+   "amount"
+  ],
+  [
+   "der Gesamtverbrauch",
+   "total consumption"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "auffallen",
+   "to stand out, to be noticed"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "die Funktion, -en",
+   "function"
+  ],
+  [
+   "daher",
+   "therefore, that is why"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "hydrologisch",
+   "hydrological, about water"
+  ],
+  [
+   "symbolisch",
+   "symbolic"
+  ],
+  [
+   "wirksam",
+   "effective"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "vor allem",
+   "above all, mainly"
+  ],
+  [
+   "die Ankündigung, -en",
+   "announcement"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "signalisieren",
+   "to signal"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "unbegrenzt",
+   "without limit"
+  ],
+  [
+   "verfügbar",
+   "available"
+  ],
+  [
+   "ob",
+   "whether"
+  ],
+  [
+   "daraus",
+   "out of it, from this"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "dauerhaft",
+   "permanent"
+  ],
+  [
+   "die Änderung, -en",
+   "change"
+  ],
+  [
+   "das Verhalten",
+   "behaviour"
+  ],
+  [
+   "folgen",
+   "to follow · with dative"
+  ],
+  [
+   "bislang",
+   "so far, up to now"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "untersuchen",
+   "to investigate, to study"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Viertel, -",
+   "quarter"
+  ],
+  [
+   "entnehmen",
+   "to take out, to extract"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "der Haushalt, -e",
+   "household"
+  ],
+  [
+   "die Industrie, -n",
+   "industry"
+  ],
+  [
+   "die Energiewirtschaft",
+   "energy industry"
+  ],
+  [
+   "privat",
+   "private"
+  ],
+  [
+   "der Verbrauch",
+   "consumption"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "rund",
+   "around, about"
+  ],
+  [
+   "125",
+   "a hundred and twenty-five"
+  ],
+  [
+   "der Liter, -",
+   "litre"
+  ],
+  [
+   "pro",
+   "per"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sichtbar",
+   "visible, visibly"
+  ],
+  [
+   "sich richten an",
+   "to be addressed to"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "der Appell, -e",
+   "appeal"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "die Privatperson, -en",
+   "private individual"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "die Entnahme, -n",
+   "removal, extraction"
+  ],
+  [
+   "entscheiden über",
+   "to decide on"
+  ],
+  [
+   "dagegen",
+   "by contrast, however"
+  ],
+  [
+   "die Genehmigung, -en",
+   "permit"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "jahrzehntelang",
+   "for decades"
+  ],
+  [
+   "gelten",
+   "to be valid, to apply"
+  ],
+  [
+   "Brandenburg",
+   "a state in eastern Germany"
+  ],
+  [
+   "führen zu",
+   "to lead to"
+  ],
+  [
+   "2022",
+   "(the year) 2022"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "offen",
+   "open"
+  ],
+  [
+   "der Konflikt, -e",
+   "conflict"
+  ],
+  [
+   "die Gemeinde, -n",
+   "municipality"
+  ],
+  [
+   "verweigern",
+   "to refuse"
+  ],
+  [
+   "der Getränkehersteller, -",
+   "drinks manufacturer"
+  ],
+  [
+   "die Erhöhung, -en",
+   "increase"
+  ],
+  [
+   "sein",
+   "his, its · genitive"
+  ],
+  [
+   "die Entnahmemenge, -n",
+   "amount taken out"
+  ],
+  [
+   "das Unternehmen, -",
+   "company"
+  ],
+  [
+   "verweisen auf",
+   "to point to, to refer to"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der Arbeitsplatz, ¨-e",
+   "job, workplace"
+  ],
+  [
+   "sinken",
+   "to fall, to drop"
+  ],
+  [
+   "der Brunnenstand, ¨-e",
+   "water level in a well"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Ortsteil, -e",
+   "district of a village"
+  ],
+  [
+   "der Fall, ¨-e",
+   "case"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "zunehmend",
+   "increasingly"
+  ],
+  [
+   "politisch",
+   "political"
+  ],
+  [
+   "die Ressource, -n",
+   "resource"
+  ],
+  [
+   "verhandeln",
+   "to negotiate"
+  ],
+  [
+   "erschweren",
+   "to make difficult"
+  ],
+  [
+   "die Steuerung",
+   "control, management"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "die Langfristigkeit",
+   "long-term nature"
+  ],
+  [
+   "das Grundwasser",
+   "groundwater"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Wasserkörper, -",
+   "body of water"
+  ],
+  [
+   "reagieren auf",
+   "to react to"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die Verzögerung, -en",
+   "delay"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "das Jahrzehnt, -e",
+   "decade"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "messbar",
+   "measurable"
+  ],
+  [
+   "die Absenkung, -en",
+   "drop, lowering"
+  ],
+  [
+   "beobachten",
+   "to observe"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "die Folge, -n",
+   "consequence"
+  ],
+  [
+   "früher",
+   "earlier"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "umgekehrt",
+   "conversely, the other way round"
+  ],
+  [
+   "wirken",
+   "to have an effect, to work"
+  ],
+  [
+   "heutig",
+   "today’s, present"
+  ],
+  [
+   "die Einschränkung, -en",
+   "restriction"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "der / die Verantwortliche, -n",
+   "person responsible"
+  ],
+  [
+   "längst",
+   "long since, long ago"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "das Amt, ¨-er",
+   "post, office"
+  ],
+  [
+   "technisch",
+   "technical"
+  ],
+  [
+   "die Lösung, -en",
+   "solution"
+  ],
+  [
+   "existieren",
+   "to exist"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "langsam",
+   "slowly"
+  ],
+  [
+   "teuer",
+   "expensive"
+  ],
+  [
+   "das Regenwasser",
+   "rainwater"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Fläche, -n",
+   "area, surface"
+  ],
+  [
+   "halten",
+   "to hold, to keep"
+  ],
+  [
+   "der Leitungsverlust, -e",
+   "loss from pipes"
+  ],
+  [
+   "senken",
+   "to lower"
+  ],
+  [
+   "der Kühlkreislauf, ¨-e",
+   "cooling circuit"
+  ],
+  [
+   "schließen",
+   "to close"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "überprüfen",
+   "to check"
+  ],
+  [
+   "die Bedingung, -en",
+   "condition"
+  ],
+  [
+   "binden an",
+   "to tie to"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "eigentlich",
+   "actual, real"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "lauten",
+   "to be, to go (words)"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "vorhanden",
+   "available, there"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "im Zweifelsfall",
+   "if in doubt"
+  ],
+  [
+   "der Vorrang",
+   "priority"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "beantworten",
+   "to answer"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "technisch",
+   "technical(ly)"
+  ],
+  [
+   "politisch",
+   "political(ly)"
+  ]
+ ],
+ "forms": [
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zutreffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zutreffen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "entscheiden",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "absinken",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "absinken",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "speichern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "untersagen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "betreffen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "auffallen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "signalisieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "folgen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist untersucht",
+    "Zustandspassiv",
+    "passive, a state",
+    "has been studied"
+   ]
+  ],
+  [
+   "untersuchen",
+   "Partizip II",
+   "past participle",
+   [
+    "ist untersucht",
+    "Zustandspassiv",
+    "passive, a state",
+    "has been studied"
+   ]
+  ],
+  [
+   "entnehmen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "gehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "richten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "führen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verweigern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verweisen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verhandeln",
+   "Partizip II",
+   "past participle",
+   [
+    "verhandelt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is negotiated"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "verhandelt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is negotiated"
+   ]
+  ],
+  [
+   "erschweren",
+   "Partizip II",
+   "past participle",
+   [
+    "Erschwert wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is made harder"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Erschwert wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is made harder"
+   ]
+  ],
+  [
+   "reagieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "beobachten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wirken",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "existieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   [
+    "lässt halten",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be kept"
+   ]
+  ],
+  [
+   "halten",
+   "Infinitiv",
+   "base form",
+   [
+    "lässt halten",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be kept"
+   ]
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   [
+    "lassen senken",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be lowered"
+   ]
+  ],
+  [
+   "senken",
+   "Infinitiv",
+   "base form",
+   [
+    "lassen senken",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be lowered"
+   ]
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   [
+    "lassen schließen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be closed"
+   ]
+  ],
+  [
+   "schließen",
+   "Infinitiv",
+   "base form",
+   [
+    "lassen schließen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be closed"
+   ]
+  ],
+  [
+   "überprüfen",
+   "Partizip II",
+   "past participle",
+   [
+    "überprüft gebunden werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are checked and tied"
+   ]
+  ],
+  [
+   "binden",
+   "Partizip II",
+   "past participle",
+   [
+    "überprüft gebunden werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are checked and tied"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "überprüft gebunden werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are checked and tied"
+   ]
+  ],
+  [
+   "lauten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "beantworten",
+   "Partizip II",
+   "past participle",
+   [
+    "Beantwortet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is answered"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Beantwortet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is answered"
+   ]
+  ]
+ ]
+}

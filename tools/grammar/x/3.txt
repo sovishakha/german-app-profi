@@ -1,0 +1,440 @@
+@ trennum
+UMsteigen: stress at the front, so it is separable.
+überNEHmen is not separable: no ge-.
+UMbauen is separable: ge goes in the middle.
+unterSCHÄTzen is not separable: no ge-.
+sich unterHALten is not separable.
+unterSCHREIben always stays together.
+UMdrehen is separable: um goes to the end.
+überARbeiten is not separable: no ge-.
+Not separable: zu comes before the whole verb.
+@ bekommenpass
+bekommen + participle.
+The person is the subject: nominative.
+Wir is the subject, and the verb agrees with it.
+bekommen + participle.
+The person is in the nominative.
+Perfect: participle + bekommen + haben.
+The class receives something: bekommen.
+The participle erklärt + bekommen.
+bekommen + participle.
+@ doppelinf
+With a second verb: the infinitive müssen, not gemusst.
+First the verb, then the modal verb.
+Modal verbs form the perfect with haben.
+Two infinitives at the end.
+No second verb: the participle gewollt.
+Infinitive + können.
+Infinitive + müssen.
+No second verb: the participle gekonnt.
+Infinitive + müssen.
+@ giltals
+gelten goes with als.
+halten goes with für.
+After gelten als comes the nominative.
+ansehen als.
+Only halten goes with für.
+betrachten + accusative als accusative.
+This is the rule for everyone: gelten als.
+bezeichnen als.
+halten für has an accusative object.
+@ gegenueber
+während opens a subordinate clause: verb at the end.
+Not a subordinate clause: dagegen.
+im Gegensatz zu + dative.
+The verb reden is at the end: während.
+The verb stays in position two.
+zu + dative plural: den.
+The subordinate clause comes first, then the verb follows.
+hingegen stands in a main clause.
+Verb at the end.
+@ futurverm
+A guess about now: werden + infinitive.
+wohl + werden + infinitive: I suppose so.
+A guess about something earlier: participle + haben.
+gehen forms the perfect with sein.
+werden + schon is encouraging.
+werden is in position two.
+die Nachbarn is plural: werden.
+sich ärgern forms the perfect with haben.
+morgen already says future: the present tense is enough.
+@ sichdativ
+Object in the accusative: das Haus. So mir.
+The accusative is Rat, so dir.
+No accusative object: sich ärgern goes with mich.
+sich etwas zutrauen: dative.
+sich etwas vorstellen: dative.
+wir goes with uns.
+sich etwas merken: dative.
+The accusative is die Hände, so dir.
+sich etwas überlegen: dative.
+@ dativverb
+schwerfallen + dative.
+gelingen: es gelingt + dative.
+The subject is die Noten: plural.
+schaden + dative.
+gehören + dative.
+widersprechen + dative.
+gefallen + dative.
+gelingen + dative.
+zuhören + dative.
+@ partadj
+It is happening now: sinken + d + ending en.
+It has already happened: participle II.
+The rain is falling now: participle I.
+It is over: participle II. Die, plural: en.
+They work now: participle I. After viele: e.
+It is finished: participle II.
+The bread is ready. Without an article, dative: em.
+It is sleeping now: participle I.
+The signature is already there: participle II.
+@ erstnur
+Later than expected: erst.
+No more than three: nur.
+Earlier than expected: schon.
+With age: erst, because she will get older.
+It goes on as before: noch.
+Not earlier than yesterday, so late: erst.
+With age and clock time: erst.
+Longer than expected: schon.
+Not before Monday, so later than one would like: erst.
+@ adjnomen
+Eine, female: e.
+Dative plural: den … en.
+After nichts: capital letter and -es.
+After etwas: capital letter and -es.
+Ein, male: er.
+After alles: e.
+After viele without an article: e.
+Accusative masculine: en.
+A woman, nominative: e.
+@ einer
+Accusative masculine: einen.
+das Buch: eins.
+Subject, on its own: keiner.
+der Schlüssel, nominative: meiner.
+die Schwester: keine.
+das Haus, on its own: unseres.
+man in the accusative: einen.
+man in the dative: einem.
+Subject, masculine: einer.
+@ hinher
+Towards the speaker: her.
+Away, from the bottom to the top: hinauf.
+The person comes to the speaker: herein.
+Towards him, out of the envelope: heraus.
+You ask about the origin with woher.
+A fixed verb: herausfinden (find out).
+A fixed verb: hervorheben (highlight).
+A fixed verb: hinzufügen (add).
+Up, in speech: rauf.
+@ umauf
+125 is the result: auf.
+Two metres is the difference: um.
+The value now: liegen bei.
+sich verdoppeln: twice as many.
+No change: gleich bleiben. „seit“ goes with the present tense.
+After the noun Anstieg you use von.
+The start with von, the result with auf.
+A fraction: das Drittel.
+doppelt so + adjective + wie.
+@ jenachdem
+je nachdem + ob.
+With a noun: je nach + dative.
+Subordinate clause: verb at the end.
+je nach + noun.
+Verb at the end.
+je nachdem is followed by ob or a question word.
+A short answer: Je nachdem.
+With a noun: je nach.
+je nachdem + question word.
+@ ratbitte
+raten + dative: ihr.
+empfehlen + zu + infinitive.
+bitten + accusative: sie.
+raten + dative.
+bitten + accusative + um.
+vorschlagen + dative.
+bitten + um + accusative.
+empfehlen + dative + accusative.
+raten + zu + dative.
+@ fristen
+The end of the period: bis zum.
+innerhalb + genitive: einer Woche.
+befristet auf + accusative.
+No later than Wednesday.
+A start in the future: ab.
+No earlier than September.
+It applies from now on: ab sofort.
+innerhalb von + dative.
+im Jahr: per year.
+@ mailbezug
+A fixed phrase: im Anhang.
+sich beziehen auf + accusative.
+danken für + accusative.
+wie + past participle.
+bezüglich + genitive.
+Fixed: zur Verfügung stehen.
+leider is an adverb in the sentence.
+der Eingang: the e-mail has arrived.
+A deadline: bis.
+@ regeln
+A ban: nicht dürfen.
+Not necessary: nicht müssen.
+Es ist verboten + zu + infinitive.
+verpflichtet sein + zu + infinitive.
+gestattet: allowed.
+untersagt: forbidden.
+eine Regel gilt: a rule applies.
+nicht brauchen + zu.
+Es ist erlaubt + zu + infinitive.
+@ redefrage
+A question without a question word: ob.
+A request or advice: solle.
+gehen forms the perfect with sein: sei gegangen.
+Indirect question: verb at the end.
+The past: habe beschlossen.
+The question word stays.
+A question without a question word: ob.
+Telling somebody to do something: solle.
+With an object, Lkw fahren: habe gefahren.
+@ grund2
+da + verb at the end.
+nämlich comes after the verb.
+A physical reaction: vor.
+schließlich: the reason is clear.
+da opens the subordinate clause.
+Fixed: aus Versehen (by mistake).
+A motive: aus Angst (out of fear).
+nämlich stands in the middle of the sentence.
+A spontaneous reaction: vor Freude (with joy).
+@ beschluss
+sich einigen auf + accusative.
+zustimmen + dative.
+A fixed phrase: offen bleiben (remain open).
+beschließen + zu + infinitive.
+ablehnen + accusative.
+sich einig sein in: darin.
+sich entscheiden für + accusative.
+zustimmen + dative.
+feststehen: it is decided.
+@ nomstil
+Nachdem man den Roman übersetzt hatte: nach der Übersetzung.
+The object becomes the genitive.
+Obwohl er sehr mehrdeutig war: trotz großer Mehrdeutigkeit.
+Um alte Akten zu bewahren: zur Bewahrung.
+Weil Platz fehlte: wegen fehlenden Platzes.
+Wenn man Dokumente auswählt: bei der Auswahl.
+Die Kosten stiegen deutlich: der deutliche Anstieg.
+Nachdem das Projekt abgeschlossen ist: nach Abschluss.
+Indem man die Preise senkte: durch die Senkung.
+@ vielmehr
+weniger … als.
+Fixed: nicht so sehr … als vielmehr.
+After „nicht“ comes the correction: sondern.
+After „kein“ comes the correction: sondern.
+„denn als“ avoids „als als“.
+vielmehr can start a new sentence, sondern cannot.
+weniger … als.
+nicht nur … sondern auch.
+In the middle of the sentence: vielmehr.
+@ langattr
+The letter was translated: participle II.
+The page is missing: participle I.
+The word is used: participle II, neuter: -es.
+The discovery was made.
+The device stands there: participle I.
+After „alle“: ending -en.
+The tasks were done: participle II.
+Fixed in references: geleistete Arbeit.
+The team is growing now: participle I.
+@ dativ2
+unterliegen + dative.
+entsprechen + dative plural.
+A fixed phrase with the dative.
+entstammen + dative.
+jemandem etwas entziehen: the person or thing is in the dative.
+zufallen + dative plural.
+widersprechen + dative.
+beitreten + dative.
+etwas einem Text zuordnen.
+@ folglich
+A result: folglich.
+A conclusion from the first sentence: demnach.
+A contrast: hingegen.
+somit + verb.
+infolgedessen stands in a main clause.
+A contrast: hingegen.
+A result: folglich.
+According to what the report says.
+A result: somit.
+@ vorfeld
+Adjective, then verb, without „es“.
+„es“ disappears.
+Participle at the start, then wurde.
+„Städte“ is plural: wurden.
+Adjective at the start, then the verb.
+The dass-clause is the subject: ist.
+„Regeln“ is plural: werden.
+„es“ disappears.
+Object at the start, verb in position two.
+@ redemix
+sie haben would look like the normal form: hätten.
+Singular: sei.
+Plural: könnten.
+man müsse is clear.
+Plural: hätten.
+The plural of sei: seien.
+Singular: habe.
+sie fahren looks like the normal form: führen.
+es gebe: Konjunktiv I.
+@ funktverb
+Fixed: zur Debatte stehen (be up for discussion).
+Fixed: in Kraft treten (come into force).
+Fixed: infrage stellen (question).
+Fixed: in Betracht ziehen (consider).
+Fixed: zum Ausdruck bringen (express).
+Fixed: in Aussicht stellen (promise, hold out).
+Fixed: in Anspruch nehmen (make use of).
+durchsetzen: get something accepted against resistance.
+Fixed: zur Verfügung stellen (provide).
+@ verbstil
+bei + a general action: wenn.
+nach becomes nachdem, and the first action is in the past perfect.
+trotz + genitive becomes obwohl + clause.
+durch + means becomes indem.
+zur + noun becomes um … zu + infinitive.
+The noun Erwärmung becomes the verb sich erwärmen.
+The genitive becomes the subject, der Rückgang becomes zurückgehen.
+vor + noun becomes bevor + clause.
+bis zum + noun becomes bis + clause.
+@ gerundiv
+zu + participle I: texts that must be read.
+nicht zu + participle I: you must not underestimate it.
+zu comes right before the participle I.
+A bridge that must be renovated: zu sanierende.
+Genitive plural: ending -en.
+Faults that must be put right.
+Separable verb: aus-zu-füllend.
+Data that must be deleted.
+Separable verb: ein-zu-haltend.
+@ sollten
+Sollte at the start replaces falls.
+The verb at the start replaces wenn.
+Verb at the start; the subject is ein Vitamin.
+After sollten the infinitive goes to the end of the sentence.
+Daten is plural: sollten.
+Unreal, in the past: Hätte … gesperrt, wäre …
+A polite offer: Sollten Sie …
+sollte + infinitive at the end.
+wären … gekommen: a condition in the past.
+@ quellen
+laut comes before the noun.
+zufolge comes after the dative.
+People say it about the chapel: soll.
+nach Angaben + genitive.
+Others say it about them: sollen.
+angeblich: he claims it, but it is not certain.
+He says it about himself: will.
+zufolge comes after the dative.
+A rumour about others: sollen.
+@ infperf
+verstehen forms the perfect with haben.
+The reading would have come before: gelesen zu haben.
+sein forms the perfect with sein: gewesen zu sein.
+After a modal verb there is no zu: gesagt haben.
+The calculating is now: simple infinitive.
+scheinen + past participle + zu sein.
+leiten forms the perfect with haben.
+Passive: gefragt worden zu sein.
+Past participle + zu haben.
+@ verweis
+der Zucker: dieser.
+dadurch means the whole sentence before it.
+Two things, the second one, plural: Letztere.
+die Fabrik is the first and feminine: Erstere.
+dabei: while learning to read.
+deren: the teacher’s daughter, not Anna’s.
+die Studie: diese.
+reagieren auf: darauf.
+dessen: the researcher’s sentence.
+@ ersatz
+lassen with a second verb: infinitive.
+hören with a second verb: infinitive.
+Without a second verb it is the participle: gekonnt.
+With a second verb: müssen instead of gemusst.
+In a subordinate clause hat comes before the two infinitives.
+No second verb: the participle gewollt.
+With a second verb: dürfen.
+hat comes before the two infinitives.
+sehen with a second verb: infinitive.
+@ partikel
+mal makes the request friendly.
+doch turns the order into an invitation.
+ja: we both know that.
+eben: that is how it is, you have to accept it.
+wohl shows a guess.
+doch contradicts a negative question.
+eigentlich makes the question open and friendly.
+ruhig: you are welcome to do it.
+halt: there was no other way.
+@ steigern
+By itself, without an object: steigen.
+With an object: senken.
+With the accusative: steigern.
+By itself: sinken, ist gesunken.
+With an object: steigern, hat gesteigert.
+Without another object, erhöhen needs sich.
+Somebody does it: legen, hat gelegt.
+A state: liegen, hat gelegen.
+By itself: wachsen.
+@ genprep2
+angesichts: in view of this.
+hinsichtlich: as far as the tax is concerned.
+mangels: because something is missing.
+anhand: with the help of.
+infolge: as a result of.
+Plural without an article: anhand von + dative.
+zwecks: for a purpose.
+angesichts + genitive.
+hinsichtlich + genitive.
+@ insofern
+insofern … als.
+insofern …, als.
+in dem Maße, wie.
+soweit ich weiß: as far as I know.
+Asking in what respect: inwiefern.
+After als the verb goes to the end.
+sofern: on condition that.
+soweit: to the extent that.
+insofern …, als.
+@ konzess
+Even in this case: selbst wenn.
+so + adjective … auch.
+es mag sein, dass …, aber.
+A normal main clause follows.
+auch wenn: the main clause is true anyway.
+Fixed: wie dem auch sei (be that as it may).
+so sehr … auch.
+With an object: senken.
+Short for: Es mag sein.
+@ einräumen
+gleichwohl objects: nevertheless.
+immerhin names something positive.
+freilich limits the statement.
+After dennoch in position 1 the verb follows.
+wohlgemerkt: mind you, note this.
+zwar … aber.
+allerdings limits the statement.
+nichtsdestotrotz objects: nevertheless.
+zwar … aber.
+@ gesetzt
+vorausgesetzt, dass: only then.
+abgesehen von + dative.
+angenommen: let us imagine it.
+Fixed: es sei denn.
+This is how you open a new option in negotiations.
+vorausgesetzt, dass: a condition.
+After es sei denn there is a main clause here.
+abgesehen von + dative.
+Fixed: unter der Voraussetzung, dass.

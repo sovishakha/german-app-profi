@@ -1,0 +1,168 @@
+s01 0.4 Langsam / wurde / ihr klar, / dass sie ihn / irgendwo / verloren hatte. | N dass=hatte ; Q hatte=verloren
+s01 1.2 Eine Frau / aus dem dritten Stock / kam vorbei / und fragte, / ob sie / helfen könne. | N ob=könne ; I könne
+s01 2.2 Am Nachmittag / hatte sie / einen Termin beim Zahnarzt / und war / dann noch / schwimmen gegangen. | V Am Nachmittag=hatte ; Q war=gegangen
+s01 3.2 Frau Brenner / öffnete sofort / und lachte, / als sie / das Problem / hörte. | N als=hörte
+s01 4.2 Trotzdem / gefiel ihr / der Gedanke / nicht, / dass ein Fremder / den Schlüssel / hatte. | V Trotzdem=gefiel ; N dass=hatte
+s01 5.3 So / sah sie / sofort, / ob alles / in der Tasche / lag. | V So=sah ; N ob=lag
+s02 0.4 Wer warten kann, / bekommt / eine Kruste, / die richtig / knuspert. | F Wer=bekommt ; R die=eine Kruste=N
+s02 1.1 Es gibt / verschiedene Typen, / die sich / in der Menge / der Mineralstoffe / unterscheiden. | R die=verschiedene Typen=N ; S sich unterscheiden
+s02 2.0 In der Backstube / von Herrn Öztürk / beginnt / die Arbeit / um halb drei / in der Nacht. | V In der Backstube=beginnt
+s02 3.3 Beim Backen / wird / das Wasser im Teig / zu Dampf, / und das Brot / geht auf. | V Beim Backen=wird ; X geht … auf=aufgehen
+s02 4.0 In den ersten Minuten / im Ofen / passiert etwas, / das man / riechen kann. | V In den ersten Minuten im Ofen=passiert ; R das=etwas=A
+s02 5.4 Am Ende, / sagt er, / ist Backen / vor allem / eine Frage / der Geduld. | V Am Ende=ist ; G der Geduld
+s03 0.0 Im Juli / fuhren / Marie und Sofia / mit dem Zug / in die Alpen. | V Im Juli=fuhren
+s03 1.0 Vor der Reise / hatten sie / zwei Wochen lang / alles genau / geplant. | V Vor der Reise=hatten ; Q hatten=geplant
+s03 2.1 Weit unten / lag ein Dorf, / das nur noch / so groß / wie eine Briefmarke / war. | V Weit unten=lag ; R das=ein Dorf=N
+s03 3.4 Marie / war froh, / dass sie / auf den Mann / gehört hatten. | N dass=hatten ; Q hatten=gehört
+s03 4.2 Ein Mann / aus Belgien / erzählte / von einem Weg, / der noch schöner / sein sollte. | R der=einem Weg=N ; KE sein sollte
+s03 5.0 Am nächsten Tag / war die Luft klar / und die Berge / sichtbar / bis zum Horizont. | V Am nächsten Tag=war
+s04 0.0 Seit April / wohnt / im zweiten Stock / ein Hund, / der jeden Vormittag / laut bellt. | V Seit April=wohnt ; R der=ein Hund=N
+s04 1.2 Auch ein Baby / im Haus / wurde / vom Bellen / regelmäßig / geweckt. | P wurde=geweckt
+s04 2.3 Sie erzählte, / dass ihr Hund / allein sei, / wenn sie / schlafe. | N dass=sei ; I sei
+s04 3.1 Er sei / morgens / sowieso wach / und könne / den Hund / zweimal die Woche / ausführen. | I sei ; K könne=ausführen
+s04 4.4 Im Park / trafen sie / andere Hundebesitzer, / die Herr Vogel / vorher nie / gegrüßt hatte. | R die=andere Hundebesitzer=A ; Q hatte=gegrüßt
+s04 5.3 Vier Leute / trugen sich ein, / darunter / eine Familie, / die vorher / Beschwerde führen / wollte. | S sich eintragen ; R die=eine Familie=N
+s05 0.2 Heute / weiß man, / dass das Gehirn / nachts / sehr aktiv / arbeitet. | V Heute=weiß ; N dass=arbeitet
+s05 1.6 Erst dadurch / wurde / überhaupt sichtbar, / dass Schlaf / aus klaren Abschnitten / besteht. | V Erst dadurch=wurde ; L wurde … sichtbar
+s05 2.0 Der Schlaf / hat / mehrere Phasen, / die sich / in der Nacht / wiederholen. | R die=mehrere Phasen=N ; S sich wiederholen
+s05 3.1 Studien zeigen, / dass die Konzentration / schon / nach wenigen Nächten / deutlich / sinkt. | N dass=sinkt
+s05 4.1 Ihr Körper / folgt / einer inneren Uhr, / die sich / nur langsam / umstellt. | R die=einer inneren Uhr=N ; S sich umstellen
+s05 5.1 Man sollte / jeden Tag / ungefähr / zur gleichen Zeit / ins Bett / gehen. | K sollte=gehen
+s06 0.4 Bis dahin / war ich / nur / auf einem Rad / mit vier Rädern / gefahren. | V Bis dahin=war ; Q war=gefahren
+s06 1.3 Er erklärte / auch, / dass man / den Reifen / jede Woche / prüfen muss. | N dass=muss ; KE prüfen muss
+s06 2.4 Das Knie / tat weh, / aber ich wollte / sofort wieder / aufsteigen. | K wollte=aufsteigen
+s06 3.0 Beim fünften Versuch / merkte ich / nicht, / dass er / längst / losgelassen hatte. | V Beim fünften Versuch=merkte ; Q hatte=losgelassen
+s06 4.2 Zum Glück / war / die Hecke weich / und mein Knie / schon verbunden. | V Zum Glück=war
+s06 5.0 In den folgenden Wochen / wurde / mein Aktionsradius / immer größer. | V In den folgenden Wochen=wurde ; L wurde … größer
+s07 0.1 Die ersten Kunden / kommen schon, / wenn es / noch fast / dunkel ist. | N wenn=ist
+s07 1.1 Sie holt / den Käse / bei zwei Höfen / ab / und fährt / vierzig Kilometer / in die Stadt. | X holt … ab=abholen
+s07 2.0 Viele Leute / glauben, / auf dem Markt / sei alles / teurer / als im Supermarkt. | I sei
+s07 3.0 Gegen elf Uhr / wird es / auf dem Platz / richtig voll. | V Gegen elf Uhr=wird ; L wird … voll
+s07 4.1 Er verkauft / alte Gemüsesorten, / die man / im Supermarkt / kaum noch / findet. | R die=alte Gemüsesorten=A
+s07 5.1 Was übrig bleibt, / geben / einige Händler / an eine soziale Einrichtung / weiter. | O Was=geben ; X geben … weiter=weitergeben
+s08 0.4 Er fragte / nicht nach, / ob acht Uhr / morgens oder abends / gemeint war. | X fragte … nach=nachfragen ; N ob=war
+s08 1.4 Später / konnte er / seine eigene Schrift / kaum noch / lesen. | V Später=konnte ; K konnte=lesen
+s08 2.0 Am Mittwochmorgen / stand er / um acht / vor einer geschlossenen Tür. | V Am Mittwochmorgen=stand
+s08 3.1 Sie hatte / „acht“ gesagt / und dabei / den Abend gemeint, / weil die Werkstatt / mittwochs / länger arbeitet. | Q hatte=gesagt … gemeint ; N weil=arbeitet
+s08 4.0 Am Telefon / fehlen / viele Informationen, / die ein Gespräch / normalerweise / leichter machen. | V Am Telefon=fehlen ; R die=viele Informationen=N
+s08 5.1 Er sagt / zum Beispiel: / „Also Mittwoch, / der vierte, / um acht Uhr / abends.“ | T sagt
+s09 0.4 Der nächste Zug / sollte / erst / zwei Stunden später / abfahren. | K sollte=abfahren
+s09 1.5 Ein Schaffner / erklärte, / die Strecke / werde vermutlich / am Abend / wieder freigegeben. | I werde ; P werde=freigegeben
+s09 2.1 Nadia / stellte sich an / und schrieb / ihrer Schwester / eine Nachricht. | S sich anstellen ; T stellte
+s09 3.1 Die Fahrt / dauerte länger, / aber sie mussten / nicht weiter / warten. | K mussten=warten
+s09 4.2 In Halle / stiegen sie um / und hatten / nur sieben Minuten / Zeit. | V In Halle=stiegen ; X stiegen … um=umsteigen
+s09 5.2 Ihre Schwester / lachte und sagte, / das Essen sei / sowieso / zu spät / fertig geworden. | I sei
+s10 0.2 Im März / fragte / eine Studentin, / ob sie dort / etwas pflanzen / dürfe. | V Im März=fragte ; I dürfe
+s10 1.4 Nach vier Stunden / war / eine Ecke / des Hofes / tatsächlich / frei. | V Nach vier Stunden=war ; G des Hofes
+s10 2.3 Nach drei Wochen / war / das erste Grün / zu sehen. | V Nach drei Wochen=war ; SZ war … zu sehen
+s10 3.4 Wichtiger / als das Gemüse / war, / dass sich die Leute / endlich / kannten. | V Wichtiger als das Gemüse=war ; N dass=kannten
+s10 4.1 Jemand / hatte / Salat geschnitten, / der einer anderen Familie / gehörte. | Q hatte=geschnitten ; R der=Salat=N
+s10 5.1 Die Kisten / wurden / mit Blättern bedeckt, / damit die Erde / im Winter / geschützt ist. | P wurden=bedeckt ; N damit=ist
+b11 0.2 In der Stadt / brauchte sie / kein Auto, / weil Busse und Bahnen / überall / hielten. | V In der Stadt=brauchte ; N weil=hielten
+b11 1.3 Dort / ging es / oft / um drei Autos, / die gleichzeitig / an einer Kreuzung / ankamen. | V Dort=ging ; R die=drei Autos=N
+b11 2.2 Beim dritten Mal / weinte Selma / nach der Stunde / im Auto. | V Beim dritten Mal=weinte
+b11 3.4 Selma / war sicher, / dass sie es / nie schaffen / würde. | N dass=würde ; D schaffen würde
+b11 4.3 Was zuerst / albern wirkte, / wurde / nach fünfzig Runden / zur Gewohnheit. | F Was=wurde ; L wurde … zur Gewohnheit
+b11 5.5 Ihre Kollegin / hat sich / inzwischen / bei derselben Fahrschule / angemeldet. | H hat=angemeldet ; S sich anmelden
+b12 0.3 Mein Vater / sagte, / das Gerät sei / mindestens / fünfzig Jahre alt. | I sei
+b12 1.4 Dabei / erzählte er, / dass sein Vater / dasselbe Modell / benutzt hatte. | V Dabei=erzählte ; Q hatte=benutzt
+b12 2.4 Mit dem Handy / hätte ich / in derselben Zeit / hundert Fotos / gemacht. | V Mit dem Handy=hätte ; C hätte … gemacht
+b12 3.1 In dieser Zeit / konnte ich / die Bilder / nicht prüfen / und nicht löschen. | V In dieser Zeit=konnte ; K konnte=prüfen … löschen
+b12 4.1 Nicht weil / die Technik / besser war, / sondern weil ich / vorher / nachgedacht hatte. | B nicht … sondern ; N weil=hatte
+b12 5.2 Die alte Kamera / nehme ich / nur mit, / wenn ich / Zeit habe. | V Die alte Kamera=nehme ; N wenn=habe
+p01 0.0 Nach der zehnten Klasse / suchte Yusuf / ein Praktikum, / weil er / noch keinen Berufswunsch / hatte. | V Nach der zehnten Klasse=suchte ; N weil=hatte
+p01 1.2 Abends / war er müde, / obwohl er / das Gefühl hatte, / gar nichts / geschafft zu haben. | N obwohl=hatte ; Z geschafft zu haben
+p01 2.0 In der zweiten Woche / änderte sich das, / weil ein Kollege / krank / wurde. | V In der zweiten Woche=änderte ; L krank wurde
+p01 3.2 Am Ende / ging die Frau / zufrieden, / obwohl der Preis / derselbe / geblieben war. | V Am Ende=ging ; Q war=geblieben
+p01 4.1 Er hatte / gemerkt, / dass niemand wusste, / welche Schrauben / gerade / fehlten. | Q hatte=gemerkt ; W welche=fehlten
+p01 5.0 Am letzten Tag / fragte ihn / der Meister, / ob er sich / eine Ausbildung / vorstellen könne. | V Am letzten Tag=fragte ; I könne
+p02 0.3 Er kostete / zwölf Euro / und passte, / als wäre er / für sie / genäht worden. | C als wäre … genäht worden
+p02 1.1 Es war / eine Quittung / aus dem Jahr 1994 / über einen Betrag / von 480 Mark. | T war
+p02 2.3 Am Ende / schrieb sie / einen kurzen Brief, / ohne zu wissen, / ob er jemanden / erreicht. | Y ohne … zu wissen ; N ob=erreicht
+p02 3.1 Am anderen Ende / war eine Frau, / die sich / mehrmals / bedankte. | V Am anderen Ende=war ; R die=eine Frau=N
+p02 4.2 Ein Kleidungsstück, / das getragen wird, / sei / ihrer Mutter / lieber / als ein Karton / im Keller. | R das=ein Kleidungsstück=N ; I sei
+p02 5.2 Sie sagt, / die Kunden / wählten seitdem / langsamer / und sorgfältiger. | J wählten
+p03 0.2 Trotzdem / nimmt / fast niemand / die Treppe, / obwohl sie / direkt daneben / liegt. | V Trotzdem=nimmt ; N obwohl=liegt
+p03 1.1 Herr Lorenz / hielt das / für unrealistisch, / weil im Alltag / immer etwas / dazwischenkommt. | N weil=dazwischenkommt
+p03 2.0 Interessant / wurde es, / als andere Kollegen / die Tabelle / im Flur / entdeckten. | V Interessant=wurde ; N als=entdeckten
+p03 3.3 Umgekehrt / verschwand sie / bei drei Personen, / sobald der Zettel / abgenommen wurde. | N sobald=wurde ; P wurde=abgenommen
+p03 4.3 Wer täglich / fünf Stockwerke steigt, / kommt / auf mehr Bewegung / als bei einem Kurs / pro Woche. | F Wer=kommt
+p03 5.2 Frau Adamek / erklärt / das damit, / dass ein Plakat / niemanden / persönlich anspricht. | N dass=anspricht ; DB damit, dass
+p04 0.3 Ihre Mutter / unterschrieb, / obwohl sie / die Wohnung / nie / gesehen hatte. | N obwohl=hatte ; Q hatte=gesehen
+p04 1.1 Jeder / räumte / seine Sachen weg / und fragte, / bevor er / etwas benutzte. | X räumte … weg=wegräumen ; N bevor=benutzte
+p04 2.0 Der erste Streit / entstand / nicht wegen / des Schmutzes, / sondern / wegen einer Beschwerde. | B nicht … sondern ; GP wegen=des Schmutzes
+p04 3.2 Anonyme Zettel / wurden / ausdrücklich verboten, / weil sie / niemanden / erreichen. | P wurden=verboten ; N weil=erreichen
+p04 4.2 Ein Mitbewohner / zog im Februar / aus, / weil er / näher an der Uni / wohnen wollte. | X zog … aus=ausziehen ; KE wohnen wollte
+p04 5.1 Am wichtigsten / sei / die Erkenntnis, / dass ungesagte Erwartungen / jeden Haushalt / belasten. | I sei ; N dass=belasten
+p05 0.3 Die Schule / versuchte es / zunächst / mit mehr Übungsblättern, / ohne dass / sich etwas / änderte. | OD ohne dass
+p05 1.1 Sie begann / nicht / mit Formeln, / sondern / mit Fragen / aus dem Alltag / der Klasse. | B nicht … sondern ; G der Klasse
+p05 2.3 Wer einen Fehler / zweimal machte, / bekam / denselben Fehler / ein drittes Mal / als Frage. | F Wer=bekam
+p05 3.0 Nach zwei Jahren / lag / die Durchfallquote / bei / unter zehn Prozent. | V Nach zwei Jahren=lag
+p05 4.2 Bei anderen Themen / sei / diese Brücke / deutlich schwerer / zu bauen. | I sei ; SZ sei … zu bauen
+p05 5.2 Nach zwei Semestern / seien es / weniger als vorher, / weil die Fragen / einfacher / würden. | I seien ; J würden
+p06 0.4 Bestellt / hatte er / bewusst früh, / damit die Lampe / vor dem Fest / ankommt. | PF Bestellt=hatte ; N damit=ankommt
+p06 1.0 Beim ersten Versuch / war niemand / zu Hause, / weil beide Eltern / arbeiteten. | V Beim ersten Versuch=war ; N weil=arbeiteten
+p06 2.3 Im System / galt / die Sendung / damit / als erfolgreich / zugestellt. | V Im System=galt ; DA damit
+p06 3.2 Erst am Telefon / verstand / eine Mitarbeiterin, / dass ein Missverständnis / vorlag. | V Erst am Telefon=verstand ; N dass=vorlag
+p06 4.5 Sie war / davon ausgegangen, / dass sich / Herr Kaya / von selbst / melden würde. | DB davon ausgehen, dass ; D melden würde
+p06 5.0 Auffällig / ist, / dass / in diesem Ablauf / niemand / einen echten Fehler / gemacht hat. | N dass=hat ; H hat=gemacht
+p07 0.3 Alle sollten / anschließend / ein kurzes Protokoll / über ihren Tag / schreiben. | K sollten=schreiben
+p07 1.2 Ein Schüler / schrieb, / er habe sich / ständig gefragt, / ob ihn jemand / brauche. | I habe … gefragt ; N ob=brauche
+p07 2.1 Vierzehn Schülerinnen und Schüler / erwähnten / Gespräche, / die sonst / nicht / stattgefunden hätten. | R die=Gespräche=N ; C stattgefunden hätten
+p07 3.2 Eine Schülerin / verpasste / eine Verabredung, / weil der Treffpunkt / kurzfristig / geändert wurde. | N weil=wurde ; P wurde=geändert
+p07 4.1 Fast alle / sagten jedoch, / sie hätten / etwas / über ihre eigene Gewohnheit / gelernt. | J hätten
+p07 5.3 Wirksam / sei offenbar / der Unterschied / zwischen einem Verbot / und einer eigenen Entscheidung. | I sei
+p08 0.1 Gekocht / wird ausschließlich / mit Lebensmitteln, / die Händler / nicht mehr / verkaufen können. | PV Gekocht=wird ; KE verkaufen können
+p08 1.2 Was übrig bleibt, / wird gewogen, / damit der Verein / seine Zahlen / kennt. | F Was=wird ; N damit=kennt
+p08 2.1 Niemand / weiß am Morgen, / welche Zutaten / am Nachmittag / vorhanden sind. | W welche=sind
+p08 3.0 Gegessen / wird / um achtzehn Uhr / an langen Tischen, / und zwar / gemeinsam. | PV Gegessen=wird
+p08 4.5 Ohne diese Unterstützung / hätte / der Verein / wohl / ein halbes Jahr länger / gebraucht. | C hätte … gebraucht
+p08 5.2 Wer das / ändern wolle, / müsse / dort ansetzen, / wo die Ware / bereits da ist. | F Wer=müsse ; I müsse
+p09 0.0 Vor dem Haus / in der Lindenstraße / steht eine Linde, / die etwa / achtzig Jahre alt / ist. | V Vor dem Haus=steht ; R die=eine Linde=N
+p09 1.1 Nach der örtlichen Satzung / sind Bäume / ab einem bestimmten Umfang / geschützt. | V Nach der örtlichen Satzung=sind ; ZP sind=geschützt
+p09 2.3 Gesprochen / wurde / über das Thema / fast nur / in kleinen Gruppen. | PV Gesprochen=wurde
+p09 3.3 Damit / käme / deutlich mehr Licht / in die Wohnungen, / ohne dass / der Baum / fällt. | C käme ; OD ohne dass
+p09 4.3 Das Ergebnis / überzeugte / auch jene, / die den Rückschnitt / zuerst / abgelehnt hatten. | R die=jene=N ; Q hatten=abgelehnt
+p09 5.2 Ihr eigentliches Problem / sei gewesen, / dass niemand / ihre Beschwerde / ernst nahm. | I sei gewesen ; N dass=nahm
+p10 0.3 Die Beamtin / sprach schnell / und benutzte / ein Wort, / das er / nie gehört hatte. | R das=ein Wort=A ; Q hatte=gehört
+p10 1.2 In der ersten Stunde / nickten / fast alle, / obwohl viele / nur die Hälfte / verstanden. | V In der ersten Stunde=nickten ; N obwohl=verstanden
+p10 2.3 Und er / entschuldigte sich / bei einer Frau, / die überhaupt nichts / bemerkt hatte. | S sich entschuldigen ; R die=einer Frau=N
+p10 3.1 Dort / notierte er / jeden Abend / Sätze, / die tagsüber / schiefgegangen waren. | V Dort=notierte ; Q waren=schiefgegangen
+p10 4.2 Dort / konnte er / nicht warten, / bis er / den perfekten Satz / gefunden hatte. | K konnte=warten ; N bis=hatte
+p10 5.3 Diese hartnäckigen Fälle, / sagt er, / seien / seine eigentliche Hausaufgabe. | I seien
+p11 0.2 Bis sechs Uhr morgens / müssen / rund achtzig Paletten Ware / in die Regale / gebracht werden. | V Bis sechs Uhr morgens=müssen ; PM müssen=gebracht
+p11 1.3 Wer suchen muss, / verliert Zeit, / die / am Ende der Schicht / fehlt. | F Wer=verliert ; R die=Zeit=N
+p11 2.4 Trotzdem / bleibt ein Rest, / den man / nicht / wegorganisieren kann. | V Trotzdem=bleibt ; R den=ein Rest=A
+p11 3.0 Bezahlt / wird / die Nacht / mit einem gesetzlichen Zuschlag. | PV Bezahlt=wird
+p11 4.2 Der Schichtleiter / bringt manchmal / Brot mit, / das er / selbst / gebacken hat. | X bringt … mit=mitbringen ; R das=Brot=A
+p11 5.4 Genau das, / sagt der Schichtleiter, / sei / das Zeichen / für gute Arbeit. | I sei
+p12 0.2 Zwei Mitglieder / zogen weg, / die Vorsitzende / wurde / ernsthaft krank. | X zogen … weg=wegziehen ; L wurde … krank
+p12 1.3 Am Ende / meldete sich / niemand / für ein Amt. | V Am Ende=meldete ; S sich melden
+p12 2.2 Nicht / den Vorstand, / nicht / die Verantwortung, / sondern / eine konkrete Tätigkeit. | B nicht … sondern
+p12 3.3 Rechtlich / war / das möglich, / weil die Satzung / nichts Genaues / vorschrieb. | V Rechtlich=war ; N weil=vorschrieb
+p12 4.1 Es gab / sogar / zwei neue Kurse, / weil sich / zwei Übungsleiterinnen / fanden. | N weil=fanden
+p12 5.2 Wichtig / sei nur, / dass niemand mehr / das Gefühl habe, / allein verantwortlich / zu sein. | I sei ; Z allein verantwortlich zu sein
+d01 0.1 „Keine Ahnung“, / sagte Marie. / „Irgendwas / mit draußen, / wenn das Wetter / hält.“ | N wenn=hält
+d01 1.1 Zwei Minuten später / fiel Marie ein, / dass am Samstag / ihre Cousine / zu Besuch kommt. | X fiel … ein=einfallen ; N dass=kommt
+d01 2.2 „Wieso nicht. / Da ist es kühl, / und deine Cousine / muss nichts / sagen.“ | K muss=sagen
+d01 3.0 Nach zehn Minuten / hatten sie / eine Liste / mit sieben Vorschlägen. | V Nach zehn Minuten=hatten
+d01 4.0 Am Ende / schlug / die Cousine selbst / etwas vor, / per Sprachnachricht. | V Am Ende=schlug ; X schlug … vor=vorschlagen
+d01 5.1 Es gab / zu viel Essen, / und niemand / musste / irgendwohin gehen. | K musste=gehen
+d03 0.0 „Na, / lebst du noch?“, / sagte Mama, / als Lea / den Anruf / annahm. | N als=annahm
+d03 1.1 „Wie ist / das Wetter / bei dir?“, / fragte er, / obwohl es / dieselbe Stadt war. | N obwohl=war
+d03 2.1 Sie hatte es / drei Wochen / für sich behalten, / ohne genau / zu wissen, / warum. | Q hatte=behalten ; Y ohne … zu wissen
+d03 3.5 Lea wusste, / dass sie / trotzdem / etwas / mitbringen würde. | N dass=würde ; D mitbringen würde
+d03 4.2 Lea / sagte zweimal, / sie müsse / jetzt wirklich / Schluss machen. | I müsse
+d03 5.4 Beim Abschied / sagte Papa noch, / sie solle / sich melden, / wenn etwas / sei. | V Beim Abschied=sagte ; I solle
+d04 0.0 An der Kühlschranktür / klebte / ein Zettel / mit vier Wörtern: / „Bitte auch mal putzen!“ | V An der Kühlschranktür=klebte
+d04 1.0 „Vielleicht jemand, / der / seit drei Wochen / die Küche macht“, / sagte Jana. | R der=jemand=N
+d04 2.1 Sofia / gab / nach zwei Minuten / zu, / dass sie / den Zettel / geschrieben hatte. | X gab … zu=zugeben ; Q hatte=geschrieben
+d04 3.1 Tim wiederum / gab zu, / dass er das Bad / seit dem Sommer / nicht / angerührt hatte. | X gab … zu=zugeben ; Q hatte=angerührt
+d04 4.0 Sie schrieben / eine Liste, / die sie / an dieselbe Tür / hängten. | R die=eine Liste=A
+d04 5.1 Zweimal / musste jemand / freundlich / an seine Woche / erinnert werden. | V Zweimal=musste ; PM musste=erinnert
+d05 0.5 Bastian / überlegte / länger, / als die Frage / vermuten ließ. | N als=ließ
+d05 1.0 Der Arzt / ließ ihn / den Arm / heben / und wieder / senken. | LS ließ=heben … senken
+d05 2.1 Ein dritter / hatte ihm / eine Salbe / verschrieben, / die nichts / brachte. | Q hatte=verschrieben ; R die=eine Salbe=N
+d05 3.1 Wie viele Stunden / er arbeite, / ob er Sport treibe, / ob sich zu Hause / etwas / verändert habe. | W wie viele, ob=arbeite, treibe, habe ; I arbeite
+d05 4.2 Das heiße nicht, / dass der Schmerz / eingebildet sei / – im Gegenteil. | I heiße ; N dass=sei
+d05 5.4 Nach drei Monaten / konnte er / den Arm wieder / ohne Angst / heben. | V Nach drei Monaten=konnte ; K konnte=heben

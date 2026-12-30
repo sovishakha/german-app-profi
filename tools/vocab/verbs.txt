@@ -1,0 +1,267 @@
+achten auf | achtet | achtete | hat geachtet
+sich anstrengen | strengt sich an | strengte sich an | hat sich angestrengt
+auffordern | fordert auf | forderte auf | hat aufgefordert
+aufpassen auf | passt auf | passte auf | hat aufgepasst
+sich aufregen über | regt sich auf | regte sich auf | hat sich aufgeregt
+ausfüllen | füllt aus | füllte aus | hat ausgefüllt
+ausreichen | reicht aus | reichte aus | hat ausgereicht
+sich ausruhen | ruht sich aus | ruhte sich aus | hat sich ausgeruht
+beantragen | beantragt | beantragte | hat beantragt
+sich beeilen | beeilt sich | beeilte sich | hat sich beeilt
+begrüßen | begrüßt | begrüßte | hat begrüßt
+beleidigen | beleidigt | beleidigte | hat beleidigt
+sich bemühen um | bemüht sich | bemühte sich | hat sich bemüht
+beruhigen | beruhigt | beruhigte | hat beruhigt
+besorgen | besorgt | besorgte | hat besorgt
+betrügen | betrügt | betrog | hat betrogen
+entlassen | entlässt | entließ | hat entlassen
+sich erkälten | erkältet sich | erkältete sich | hat sich erkältet
+sich ernähren von | ernährt sich | ernährte sich | hat sich ernährt
+erziehen | erzieht | erzog | hat erzogen
+fördern | fördert | förderte | hat gefördert
+genehmigen | genehmigt | genehmigte | hat genehmigt
+sich gewöhnen an | gewöhnt sich | gewöhnte sich | hat sich gewöhnt
+loben | lobt | lobte | hat gelobt
+nützen | nützt | nützte | hat genützt
+schätzen | schätzt | schätzte | hat geschätzt
+stehlen | stiehlt | stahl | hat gestohlen
+überreden | überredet | überredete | hat überredet
+umgehen mit | geht um | ging um | ist umgegangen
+unterbrechen | unterbricht | unterbrach | hat unterbrochen
+versäumen | versäumt | versäumte | hat versäumt
+verwechseln | verwechselt | verwechselte | hat verwechselt
+verzeihen | verzeiht | verzieh | hat verziehen
+zweifeln an | zweifelt | zweifelte | hat gezweifelt
+sich auskennen mit | kennt sich aus | kannte sich aus | hat sich ausgekannt
+jemanden abhalten von | hält ab | hielt ab | hat abgehalten
+ablenken | lenkt ab | lenkte ab | hat abgelenkt
+ausgrenzen | grenzt aus | grenzte aus | hat ausgegrenzt
+ausnutzen | nutzt aus | nutzte aus | hat ausgenutzt
+bedauern | bedauert | bedauerte | hat bedauert
+beeindrucken | beeindruckt | beeindruckte | hat beeindruckt
+beherrschen | beherrscht | beherrschte | hat beherrscht
+beibringen | bringt bei | brachte bei | hat beigebracht
+sich bewähren | bewährt sich | bewährte sich | hat sich bewährt
+bewältigen | bewältigt | bewältigte | hat bewältigt
+einschränken | schränkt ein | schränkte ein | hat eingeschränkt
+erteilen | erteilt | erteilte | hat erteilt
+faszinieren | fasziniert | faszinierte | hat fasziniert
+konfrontieren mit | konfrontiert | konfrontierte | hat konfrontiert
+loswerden | wird los | wurde los | ist losgeworden
+sicherstellen | stellt sicher | stellte sicher | hat sichergestellt
+überfordern | überfordert | überforderte | hat überfordert
+unterbringen | bringt unter | brachte unter | hat untergebracht
+vernachlässigen | vernachlässigt | vernachlässigte | hat vernachlässigt
+verschwenden | verschwendet | verschwendete | hat verschwendet
+zufriedenstellen | stellt zufrieden | stellte zufrieden | hat zufriedengestellt
+absolvieren | absolviert | absolvierte | hat absolviert
+ausüben | übt aus | übte aus | hat ausgeübt
+hinterfragen | hinterfragt | hinterfragte | hat hinterfragt
+relativieren | relativiert | relativierte | hat relativiert
+bemängeln | bemängelt | bemängelte | hat bemängelt
+untermauern | untermauert | untermauerte | hat untermauert
+plädieren für | plädiert | plädierte | hat plädiert
+etwas in Kauf nehmen | nimmt in Kauf | nahm in Kauf | hat in Kauf genommen
+etwas außer Acht lassen | lässt außer Acht | ließ außer Acht | hat außer Acht gelassen
+etwas infrage stellen | stellt infrage | stellte infrage | hat infrage gestellt
+etwas unter Beweis stellen | stellt unter Beweis | stellte unter Beweis | hat unter Beweis gestellt
+zur Debatte stehen | steht zur Debatte | stand zur Debatte | hat zur Debatte gestanden
+sich krankmelden | meldet sich krank | meldete sich krank | hat sich krankgemeldet
+zurückrufen | ruft zurück | rief zurück | hat zurückgerufen
+weiterleiten | leitet weiter | leitete weiter | hat weitergeleitet
+erledigen | erledigt | erledigte | hat erledigt
+einarbeiten | arbeitet ein | arbeitete ein | hat eingearbeitet
+vereinbaren | vereinbart | vereinbarte | hat vereinbart
+beauftragen | beauftragt | beauftragte | hat beauftragt
+kalkulieren | kalkuliert | kalkulierte | hat kalkuliert
+einreichen | reicht ein | reichte ein | hat eingereicht
+delegieren | delegiert | delegierte | hat delegiert
+einstellen | stellt ein | stellte ein | hat eingestellt
+aushandeln | handelt aus | handelte aus | hat ausgehandelt
+veranlassen | veranlasst | veranlasste | hat veranlasst
+erörtern | erörtert | erörterte | hat erörtert
+priorisieren | priorisiert | priorisierte | hat priorisiert
+abwägen | wägt ab | wog ab | hat abgewogen
+einräumen | räumt ein | räumte ein | hat eingeräumt
+sich abstimmen mit | stimmt sich ab | stimmte sich ab | hat sich abgestimmt
+in die Wege leiten | leitet in die Wege | leitete in die Wege | hat in die Wege geleitet
+Bezug nehmen auf | nimmt Bezug | nahm Bezug | hat Bezug genommen
+Rücksprache halten mit | hält Rücksprache | hielt Rücksprache | hat Rücksprache gehalten
+zur Verfügung stellen | stellt zur Verfügung | stellte zur Verfügung | hat zur Verfügung gestellt
+verstecken | versteckt | versteckte | hat versteckt
+mitteilen | teilt mit | teilte mit | hat mitgeteilt
+aufwachen | wacht auf | wachte auf | ist aufgewacht
+herausfinden | findet heraus | fand heraus | hat herausgefunden
+durchführen | führt durch | führte durch | hat durchgeführt
+erläutern | erläutert | erläuterte | hat erläutert
+anwenden | wendet an | wendete an | hat angewendet
+zusammenfassen | fasst zusammen | fasste zusammen | hat zusammengefasst
+steigern | steigert | steigerte | hat gesteigert
+garantieren | garantiert | garantierte | hat garantiert
+überwinden | überwindet | überwand | hat überwunden
+voraussetzen | setzt voraus | setzte voraus | hat vorausgesetzt
+bestreiten | bestreitet | bestritt | hat bestritten
+erarbeiten | erarbeitet | erarbeitete | hat erarbeitet
+rechtfertigen | rechtfertigt | rechtfertigte | hat gerechtfertigt
+anstreben | strebt an | strebte an | hat angestrebt
+beinhalten | beinhaltet | beinhaltete | hat beinhaltet
+gewähren | gewährt | gewährte | hat gewährt
+resultieren aus | resultiert | resultierte | hat resultiert
+ableiten | leitet ab | leitete ab | hat abgeleitet
+ausscheiden | scheidet aus | schied aus | ist ausgeschieden
+übergeben | übergibt | übergab | hat übergeben
+sich qualifizieren für | qualifiziert sich | qualifizierte sich | hat sich qualifiziert
+einbeziehen | bezieht ein | bezog ein | hat einbezogen
+verdeutlichen | verdeutlicht | verdeutlichte | hat verdeutlicht
+motivieren | motiviert | motivierte | hat motiviert
+übertreiben | übertreibt | übertrieb | hat übertrieben
+kommentieren | kommentiert | kommentierte | hat kommentiert
+demonstrieren | demonstriert | demonstrierte | hat demonstriert
+staunen | staunt | staunte | hat gestaunt
+ausweichen | weicht aus | wich aus | ist ausgewichen
+eingreifen | greift ein | griff ein | hat eingegriffen
+bevorstehen | steht bevor | stand bevor | hat bevorgestanden
+kommunizieren | kommuniziert | kommunizierte | hat kommuniziert
+blockieren | blockiert | blockierte | hat blockiert
+mitbekommen | bekommt mit | bekam mit | hat mitbekommen
+gewährleisten | gewährleistet | gewährleistete | hat gewährleistet
+einleiten | leitet ein | leitete ein | hat eingeleitet
+erbringen | erbringt | erbrachte | hat erbracht
+heranziehen | zieht heran | zog heran | hat herangezogen
+entfallen | entfällt | entfiel | ist entfallen
+skizzieren | skizziert | skizzierte | hat skizziert
+besagen | besagt | besagte | hat besagt
+tippen | tippt | tippte | hat getippt
+protestieren | protestiert | protestierte | hat protestiert
+kombinieren | kombiniert | kombinierte | hat kombiniert
+hervorheben | hebt hervor | hob hervor | hat hervorgehoben
+gestehen | gesteht | gestand | hat gestanden
+weiterentwickeln | entwickelt weiter | entwickelte weiter | hat weiterentwickelt
+aufschieben | schiebt auf | schob auf | hat aufgeschoben
+erlangen | erlangt | erlangte | hat erlangt
+aufgreifen | greift auf | griff auf | hat aufgegriffen
+charakterisieren | charakterisiert | charakterisierte | hat charakterisiert
+vermindern | vermindert | verminderte | hat vermindert
+verzichten auf | verzichtet | verzichtete | hat verzichtet
+sich auswirken auf | wirkt sich aus | wirkte sich aus | hat sich ausgewirkt
+beheben | behebt | behob | hat behoben
+speichern unter | speichert | speicherte | hat gespeichert
+verladen | verlädt | verlud | hat verladen
+montieren | montiert | montierte | hat montiert
+entgegenkommen | kommt entgegen | kam entgegen | ist entgegengekommen
+nachhaken | hakt nach | hakte nach | hat nachgehakt
+durchstellen | stellt durch | stellte durch | hat durchgestellt
+überwachen | überwacht | überwachte | hat überwacht
+desinfizieren | desinfiziert | desinfizierte | hat desinfiziert
+anregen | regt an | regte an | hat angeregt
+ausbauen | baut aus | baute aus | hat ausgebaut
+überlassen | überlässt | überließ | hat überlassen
+registrieren | registriert | registrierte | hat registriert
+werben für | wirbt | warb | hat geworben
+errichten | errichtet | errichtete | hat errichtet
+decken | deckt | deckte | hat gedeckt
+aufrufen | ruft auf | rief auf | hat aufgerufen
+die Zuständigkeit klären | klärt die Zuständigkeit | klärte die Zuständigkeit | hat die Zuständigkeit geklärt
+das Wort ergreifen | ergreift das Wort | ergriff das Wort | hat das Wort ergriffen
+etwas zur Sprache bringen | bringt zur Sprache | brachte zur Sprache | hat zur Sprache gebracht
+auf den Punkt bringen | bringt auf den Punkt | brachte auf den Punkt | hat auf den Punkt gebracht
+etablieren | etabliert | etablierte | hat etabliert
+bestrebt sein | ist | war | ist gewesen
+infrage kommen | kommt infrage | kam infrage | ist infrage gekommen
+vergrößern | vergrößert | vergrößerte | hat vergrößert
+sich versammeln | versammelt sich | versammelte sich | hat sich versammelt
+umwandeln | wandelt um | wandelte um | hat umgewandelt
+senden | sendet | sendete | hat gesendet
+einschalten | schaltet ein | schaltete ein | hat eingeschaltet
+erkranken | erkrankt | erkrankte | ist erkrankt
+feststehen | steht fest | stand fest | hat festgestanden
+andeuten | deutet an | deutete an | hat angedeutet
+wischen | wischt | wischte | hat gewischt
+einbauen | baut ein | baute ein | hat eingebaut
+stabilisieren | stabilisiert | stabilisierte | hat stabilisiert
+anbringen | bringt an | brachte an | hat angebracht
+das Protokoll führen | führt das Protokoll | führte das Protokoll | hat das Protokoll geführt
+die Verspätung melden | meldet die Verspätung | meldete die Verspätung | hat die Verspätung gemeldet
+die Bestellung aufnehmen | nimmt die Bestellung auf | nahm die Bestellung auf | hat die Bestellung aufgenommen
+fortfahren | fährt fort | fuhr fort | ist fortgefahren
+sich einlassen auf | lässt sich ein | ließ sich ein | hat sich eingelassen
+agieren | agiert | agierte | hat agiert
+entfalten | entfaltet | entfaltete | hat entfaltet
+berechtigen zu | berechtigt | berechtigte | hat berechtigt
+reflektieren | reflektiert | reflektierte | hat reflektiert
+anfallen | fällt an | fiel an | ist angefallen
+anmerken | merkt an | merkte an | hat angemerkt
+eindringen | dringt ein | drang ein | ist eingedrungen
+zulegen | legt zu | legte zu | hat zugelegt
+sich annähern | nähert sich an | näherte sich an | hat sich angenähert
+jemanden verbinden mit | verbindet | verband | hat verbunden
+in der Leitung bleiben | bleibt in der Leitung | blieb in der Leitung | ist in der Leitung geblieben
+ausrichten | richtet aus | richtete aus | hat ausgerichtet
+sich verwählen | verwählt sich | verwählte sich | hat sich verwählt
+vertagen | vertagt | vertagte | hat vertagt
+das Wort haben | hat das Wort | hatte das Wort | hat das Wort gehabt
+zuständig sein | ist zuständig | war zuständig | ist zuständig gewesen
+in Kopie setzen | setzt in Kopie | setzte in Kopie | hat in Kopie gesetzt
+beanstanden | beanstandet | beanstandete | hat beanstandet
+erstatten | erstattet | erstattete | hat erstattet
+bedienen | bedient | bediente | hat bedient
+in Betrieb nehmen | nimmt in Betrieb | nahm in Betrieb | hat in Betrieb genommen
+die Störung beheben | behebt die Störung | behob die Störung | hat die Störung behoben
+mobil arbeiten | arbeitet mobil | arbeitete mobil | hat mobil gearbeitet
+bewilligen | bewilligt | bewilligte | hat bewilligt
+sich umorientieren | orientiert sich um | orientierte sich um | hat sich umorientiert
+etwas in Erwägung ziehen | zieht in Erwägung | zog in Erwägung | hat in Erwägung gezogen
+Stellung nehmen | nimmt Stellung | nahm Stellung | hat Stellung genommen
+etwas zur Kenntnis nehmen | nimmt zur Kenntnis | nahm zur Kenntnis | hat zur Kenntnis genommen
+auf etwas zurückkommen | kommt zurück | kam zurück | ist zurückgekommen
+darlegen | legt dar | legte dar | hat dargelegt
+ausloten | lotet aus | lotete aus | hat ausgelotet
+versorgen | versorgt | versorgte | hat versorgt
+verringern | verringert | verringerte | hat verringert
+ausstatten | stattet aus | stattete aus | hat ausgestattet
+implizieren | impliziert | implizierte | hat impliziert
+widerlegen | widerlegt | widerlegte | hat widerlegt
+beimessen | misst bei | maß bei | hat beigemessen
+präsentieren | präsentiert | präsentierte | hat präsentiert
+ausdrücken | drückt aus | drückte aus | hat ausgedrückt
+begeistern | begeistert | begeisterte | hat begeistert
+integrieren | integriert | integrierte | hat integriert
+kennzeichnen | kennzeichnet | kennzeichnete | hat gekennzeichnet
+aufhalten | hält auf | hielt auf | hat aufgehalten
+stoppen | stoppt | stoppte | hat gestoppt
+analysieren | analysiert | analysierte | hat analysiert
+sich ausbreiten | breitet sich aus | breitete sich aus | hat sich ausgebreitet
+empfangen | empfängt | empfing | hat empfangen
+überschreiten | überschreitet | überschritt | hat überschritten
+basieren auf | basiert | basierte | hat basiert
+bekämpfen | bekämpft | bekämpfte | hat bekämpft
+sich beklagen über | beklagt sich | beklagte sich | hat sich beklagt
+abwarten | wartet ab | wartete ab | hat abgewartet
+schlucken | schluckt | schluckte | hat geschluckt
+eingehen auf | geht ein | ging ein | ist eingegangen
+drohen | droht | drohte | hat gedroht
+angehen | geht an | ging an | ist angegangen
+drängen auf | drängt | drängte | hat gedrängt
+zukommen | kommt zu | kam zu | ist zugekommen
+verbergen | verbirgt | verbarg | hat verborgen
+absehen von | sieht ab | sah ab | hat abgesehen
+befürchten | befürchtet | befürchtete | hat befürchtet
+sich widmen | widmet sich | widmete sich | hat sich gewidmet
+identifizieren | identifiziert | identifizierte | hat identifiziert
+vergeben | vergibt | vergab | hat vergeben
+auszeichnen | zeichnet aus | zeichnete aus | hat ausgezeichnet
+ergreifen | ergreift | ergriff | hat ergriffen
+verbleiben | verbleibt | verblieb | ist verblieben
+dominieren | dominiert | dominierte | hat dominiert
+mangeln an | mangelt | mangelte | hat gemangelt
+verkünden | verkündet | verkündete | hat verkündet
+hemmen | hemmt | hemmte | hat gehemmt
+verdanken | verdankt | verdankte | hat verdankt
+neigen zu | neigt | neigte | hat geneigt
+nachgehen | geht nach | ging nach | ist nachgegangen
+aufzeigen | zeigt auf | zeigte auf | hat aufgezeigt
+erleiden | erleidet | erlitt | hat erlitten
+freisetzen | setzt frei | setzte frei | hat freigesetzt
+sich aneignen | eignet sich an | eignete sich an | hat sich angeeignet
+vernetzen | vernetzt | vernetzte | hat vernetzt
+hinzuziehen | zieht hinzu | zog hinzu | hat hinzugezogen

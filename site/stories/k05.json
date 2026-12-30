@@ -1,0 +1,1311 @@
+{
+ "id": "k05",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Montag kam die Polizei.",
+    "Kommissarin Aylin Demir trank ihren Kaffee schwarz und stellte kurze Fragen.",
+    "Einer nach dem anderen musste zu ihr in den Besprechungsraum.",
+    "Im Flur wurde so leise geflüstert, dass man jedes Wort verstand."
+   ],
+   "enS": [
+    "On Monday the police came.",
+    "Inspector Aylin Demir drank her coffee black and asked short questions.",
+    "One after the other had to go to her in the meeting room.",
+    "In the corridor people whispered so quietly that you could understand every word."
+   ],
+   "en": "On Monday the police came. Inspector Aylin Demir drank her coffee black and asked short questions. One after the other had to go to her in the meeting room. In the corridor people whispered so quietly that you could understand every word.",
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "3": 1,
+     "8": 2
+    },
+    {
+     "4": 3
+    },
+    {
+     "2": 4,
+     "5": 5,
+     "10": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     -6,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     13
+    ],
+    [
+     15,
+     15,
+     16,
+     15,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    [
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     26,
+     29,
+     30,
+     31,
+     32
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Es war Ines, das ist doch klar“, sagte Frau Voss. „Sie war wütend auf die Firma.“",
+    "„Woher wissen Sie, dass sie wütend war?“, fragte die Kommissarin.",
+    "Frau Voss öffnete den Mund und schloss ihn wieder."
+   ],
+   "enS": [
+    "“It was Ines, that’s obvious,” said Ms Voss. “She was furious with the company.”",
+    "“How do you know that she was furious?” asked the inspector.",
+    "Ms Voss opened her mouth and closed it again."
+   ],
+   "en": "“It was Ines, that’s obvious,” said Ms Voss. “She was furious with the company.” “How do you know that she was furious?” asked the inspector. Ms Voss opened her mouth and closed it again.",
+   "f": [
+    {
+     "1": 7,
+     "4": 8,
+     "7": 9,
+     "11": 7
+    },
+    {
+     "1": 10,
+     "6": 7,
+     "7": 11
+    },
+    {
+     "2": 12,
+     "6": 13
+    }
+   ],
+   "w": [
+    [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     34,
+     -45,
+     -46,
+     3,
+     46
+    ],
+    [
+     47,
+     48,
+     49,
+     50,
+     43,
+     44,
+     34,
+     51,
+     3,
+     5
+    ],
+    [
+     41,
+     42,
+     52,
+     21,
+     53,
+     12,
+     54,
+     55,
+     56
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann war Tomasz an der Reihe.",
+    "„Ich habe am Samstag den ganzen Abend am Eingang gestanden“, erzählte er. „Es gibt nur diese eine Tür.“",
+    "„Und Frau Albrecht?“",
+    "„Ich hätte sie gesehen, wenn sie da gewesen wäre“, sagte Tomasz."
+   ],
+   "enS": [
+    "Then it was Tomasz’s turn.",
+    "“On Saturday I stood at the entrance all evening,” he said. “There is only this one door.”",
+    "“And Ms Albrecht?”",
+    "“I would have seen her if she had been there,” said Tomasz."
+   ],
+   "en": "Then it was Tomasz’s turn. “On Saturday I stood at the entrance all evening,” he said. “There is only this one door.” “And Ms Albrecht?” “I would have seen her if she had been there,” said Tomasz.",
+   "f": [
+    {
+     "1": 7
+    },
+    {
+     "1": 14,
+     "9": 15,
+     "10": 16,
+     "13": 17
+    },
+    {},
+    {
+     "1": 18,
+     "3": 19,
+     "7": 20,
+     "8": 21,
+     "9": 9
+    }
+   ],
+   "w": [
+    [
+     57,
+     34,
+     58,
+     -60,
+     60,
+     59
+    ],
+    [
+     61,
+     62,
+     63,
+     64,
+     21,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     72,
+     73,
+     74,
+     75,
+     76
+    ],
+    [
+     12,
+     41,
+     77
+    ],
+    [
+     61,
+     78,
+     43,
+     79,
+     80,
+     43,
+     81,
+     82,
+     83,
+     40,
+     58
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Kommissarin legte die weiße Karte neben den Kalender von Ines.",
+    "Im Kalender waren die Buchstaben klein und schief.",
+    "Auf der Karte waren sie groß, rund und mit einem Füller geschrieben.",
+    "„Hier schreibt doch jeder mit Kugelschreiber“, sagte Samira."
+   ],
+   "enS": [
+    "The inspector put the white card next to Ines’s calendar.",
+    "In the calendar the letters were small and crooked.",
+    "On the card they were big, round and written with a fountain pen.",
+    "“But everybody here writes with a ballpoint pen,” said Samira."
+   ],
+   "en": "The inspector put the white card next to Ines’s calendar. In the calendar the letters were small and crooked. On the card they were big, round and written with a fountain pen. “But everybody here writes with a ballpoint pen,” said Samira.",
+   "f": [
+    {
+     "2": 22
+    },
+    {
+     "2": 23
+    },
+    {
+     "3": 23,
+     "11": 24
+    },
+    {
+     "1": 25,
+     "6": 9
+    }
+   ],
+   "w": [
+    [
+     3,
+     5,
+     84,
+     3,
+     85,
+     86,
+     87,
+     21,
+     88,
+     89,
+     35
+    ],
+    [
+     23,
+     88,
+     90,
+     91,
+     92,
+     93,
+     12,
+     -95
+    ],
+    [
+     95,
+     96,
+     86,
+     82,
+     43,
+     97,
+     98,
+     12,
+     99,
+     100,
+     -102,
+     102
+    ],
+    [
+     103,
+     102,
+     38,
+     104,
+     99,
+     105,
+     40,
+     106
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Jemand möchte, dass wir Frau Albrecht suchen“, sagte die Kommissarin.",
+    "„Dann suchen wir nämlich nicht nach ihm.“",
+    "„Und wo ist Ines wirklich?“, fragte Samira.",
+    "„Wenn ich das wüsste, wäre ich nicht mehr hier.“"
+   ],
+   "enS": [
+    "“Somebody wants us to look for Ms Albrecht,” said the inspector.",
+    "“Because then we are not looking for him.”",
+    "“And where is Ines really?” asked Samira.",
+    "“If I knew that, I would no longer be here.”"
+   ],
+   "en": "“Somebody wants us to look for Ms Albrecht,” said the inspector. “Because then we are not looking for him.” “And where is Ines really?” asked Samira. “If I knew that, I would no longer be here.”",
+   "f": [
+    {
+     "6": 26,
+     "7": 9
+    },
+    {
+     "1": 26
+    },
+    {
+     "2": 8,
+     "5": 11
+    },
+    {
+     "3": 27,
+     "4": 28
+    }
+   ],
+   "w": [
+    [
+     107,
+     108,
+     50,
+     109,
+     41,
+     77,
+     110,
+     40,
+     3,
+     5
+    ],
+    [
+     57,
+     111,
+     109,
+     112,
+     113,
+     111,
+     114
+    ],
+    [
+     12,
+     115,
+     37,
+     35,
+     116,
+     51,
+     106
+    ],
+    [
+     80,
+     61,
+     36,
+     117,
+     118,
+     61,
+     119,
+     119,
+     103
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Abend wartete Samira allein auf den Bus, als ihr Handy vibrierte.",
+    "Die Nummer war unbekannt.",
+    "„Fragen Sie nicht so laut nach mir. Jemand hört mit.“",
+    "Dann kam noch eine Nachricht.",
+    "„Morgen um sechs, Café am Bahnhof. Kommen Sie allein. Ines“"
+   ],
+   "enS": [
+    "In the evening Samira was waiting for the bus alone when her mobile vibrated.",
+    "The number was unknown.",
+    "“Don’t ask about me so loudly. Somebody is listening.”",
+    "Then another message came.",
+    "“Tomorrow at six, café at the station. Come alone. Ines”"
+   ],
+   "en": "In the evening Samira was waiting for the bus alone when her mobile vibrated. The number was unknown. “Don’t ask about me so loudly. Somebody is listening.” Then another message came. “Tomorrow at six, café at the station. Come alone. Ines”",
+   "f": [
+    {
+     "2": 29,
+     "11": 30
+    },
+    {
+     "2": 7
+    },
+    {
+     "0": 31,
+     "8": 32,
+     "9": 33
+    },
+    {
+     "1": 0
+    },
+    {
+     "6": 34
+    }
+   ],
+   "w": [
+    [
+     0,
+     66,
+     120,
+     106,
+     121,
+     120,
+     21,
+     122,
+     123,
+     19,
+     124,
+     125
+    ],
+    [
+     3,
+     126,
+     34,
+     127
+    ],
+    [
+     128,
+     49,
+     113,
+     129,
+     130,
+     128,
+     131,
+     107,
+     132,
+     132
+    ],
+    [
+     57,
+     2,
+     133,
+     75,
+     134
+    ],
+    [
+     135,
+     136,
+     137,
+     138,
+     67,
+     139,
+     2,
+     49,
+     121,
+     35
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Einer nach dem anderen",
+ "level": "B1+",
+ "blurb": "Kommissarin Demir stellt kurze Fragen und bekommt eine sehr genaue Antwort.",
+ "clue": {
+  "at": [
+   2,
+   3
+  ],
+  "q": "Was sagt Tomasz über Ines?",
+  "o": [
+   "Sie war am Samstag nicht auf dem Fest.",
+   "Er hat sie am Eingang gesehen.",
+   "Er weiß es nicht, weil er nicht aufgepasst hat."
+  ],
+  "x": "„Ich hätte sie gesehen, wenn sie da gewesen wäre“: Der Konjunktiv II der Vergangenheit sagt, was nicht passiert ist. Sie war nicht da, also hat er sie nicht gesehen."
+ },
+ "words": [
+  [
+   "am",
+   "on (a day), in (the evening)"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Polizei",
+   "police"
+  ],
+  [
+   "die Kommissarin, -nen",
+   "(police) inspector (f.)"
+  ],
+  [
+   "Aylin",
+   "a first name"
+  ],
+  [
+   "Demir",
+   "a surname"
+  ],
+  [
+   "trinken",
+   "to drink"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "der Kaffee",
+   "coffee"
+  ],
+  [
+   "schwarz",
+   "black"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "eine Frage stellen",
+   "to ask a question"
+  ],
+  [
+   "kurz",
+   "short"
+  ],
+  [
+   "einer nach dem anderen",
+   "one after the other"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "zu",
+   "to · with dative"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Besprechungsraum, ¨-e",
+   "meeting room"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Flur, -e",
+   "hallway"
+  ],
+  [
+   "werden",
+   "here: people were whispering (passive)"
+  ],
+  [
+   "so … dass",
+   "so … that"
+  ],
+  [
+   "leise",
+   "quiet(ly)"
+  ],
+  [
+   "flüstern",
+   "to whisper"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "jeder",
+   "every, each · neuter"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "verstehen",
+   "to understand"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "Ines",
+   "a first name"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "doch",
+   "after all, surely"
+  ],
+  [
+   "klar",
+   "clear"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Voss",
+   "a surname"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "wütend",
+   "furious, angry"
+  ],
+  [
+   "wütend auf",
+   "furious with"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "woher",
+   "from where, here: how"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "der Mund, ¨-er",
+   "mouth"
+  ],
+  [
+   "schließen",
+   "to close"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "Tomasz",
+   "a first name"
+  ],
+  [
+   "an der Reihe sein",
+   "to be someone’s turn"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Samstag, -e",
+   "Saturday"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "am",
+   "at the · an + dem"
+  ],
+  [
+   "der Eingang, ¨-e",
+   "entrance"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "Albrecht",
+   "a surname"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "wenn",
+   "if"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "sein",
+   "to be, here: had been"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "weiß",
+   "white"
+  ],
+  [
+   "die Karte, -n",
+   "card"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "der Kalender, -",
+   "calendar, diary"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Buchstabe, -n",
+   "letter (of the alphabet)"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "schief",
+   "crooked"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "rund",
+   "round"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Füller, -",
+   "fountain pen"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "jeder",
+   "everybody"
+  ],
+  [
+   "der Kugelschreiber, -",
+   "ballpoint pen"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "möchten",
+   "would like (to)"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "suchen",
+   "to look for, to search"
+  ],
+  [
+   "suchen nach",
+   "to look for"
+  ],
+  [
+   "nämlich",
+   "because, you see"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "wirklich",
+   "really"
+  ],
+  [
+   "wissen",
+   "to know (a fact)"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "nicht mehr",
+   "not any more"
+  ],
+  [
+   "warten auf",
+   "to wait for"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "der Bus, -se",
+   "bus"
+  ],
+  [
+   "als",
+   "when"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "vibrieren",
+   "to vibrate"
+  ],
+  [
+   "die Nummer, -n",
+   "number"
+  ],
+  [
+   "unbekannt",
+   "unknown"
+  ],
+  [
+   "fragen nach",
+   "to ask about"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "mithören",
+   "to listen in"
+  ],
+  [
+   "noch eine",
+   "another, one more"
+  ],
+  [
+   "die Nachricht, -en",
+   "message"
+  ],
+  [
+   "morgen",
+   "tomorrow"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "das Café, -s",
+   "café"
+  ],
+  [
+   "der Bahnhof, ¨-e",
+   "station"
+  ]
+ ],
+ "forms": [
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "trinken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde geflüstert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people were whispering"
+   ]
+  ],
+  [
+   "flüstern",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde geflüstert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people were whispering"
+   ]
+  ],
+  [
+   "verstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present, with Sie",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "öffnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schließen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe gestanden",
+    "Perfekt",
+    "perfect",
+    "stood"
+   ]
+  ],
+  [
+   "stehen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gestanden",
+    "Perfekt",
+    "perfect",
+    "stood"
+   ]
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte gesehen",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have seen"
+   ]
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   [
+    "hätte gesehen",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have seen"
+   ]
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "part of the unreal past: had been",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "part of the unreal past: had been",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "suchen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wissen",
+   "Konjunktiv II",
+   "unreal: knew",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "warten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vibrieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Imperativ",
+   "polite command, to Sie",
+   0
+  ],
+  [
+   "mithören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "mithören",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "kommen",
+   "Imperativ",
+   "polite command, to Sie",
+   0
+  ]
+ ]
+}

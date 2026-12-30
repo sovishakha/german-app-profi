@@ -1,0 +1,2187 @@
+{
+ "id": "p01",
+ "title": "Ein Praktikum in der Werkstatt",
+ "level": "B1+",
+ "theme": "Arbeit & Ausbildung",
+ "blurb": "Vier Wochen zwischen Öl und Ordnung – und die Frage, was man eigentlich lernt, wenn man nur zuschaut.",
+ "paragraphs": [
+  {
+   "de": [
+    "Nach der zehnten Klasse suchte Yusuf ein Praktikum, weil er noch keinen Berufswunsch {{hatte}}.",
+    "Seine Lehrerin gab ihm die Adresse einer kleinen Werkstatt am Rand der {{Stadt}}.",
+    "Beim ersten Anruf war er so nervös, dass er seinen eigenen Namen {{vergaß}}.",
+    "Der Meister lachte kurz und nannte ihm einen Termin für den nächsten {{Montag}}."
+   ],
+   "enS": [
+    "After the tenth grade Yusuf looked for a work placement, because he did not yet have a career in mind.",
+    "His teacher gave him the address of a small workshop on the edge of town.",
+    "On the first phone call he was so nervous that he forgot his own name.",
+    "The foreman laughed briefly and gave him an appointment for the following Monday."
+   ],
+   "f": [
+    {
+     "4": 0,
+     "13": 1
+    },
+    {
+     "2": 2
+    },
+    {
+     "3": 3,
+     "12": 4
+    },
+    {
+     "2": 5,
+     "5": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     -13,
+     13
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     -23,
+     23,
+     24,
+     1,
+     25
+    ],
+    [
+     26,
+     27,
+     28,
+     29,
+     9,
+     30,
+     31,
+     32,
+     9,
+     33,
+     34,
+     35,
+     36
+    ],
+    [
+     37,
+     -39,
+     39,
+     40,
+     41,
+     42,
+     17,
+     43,
+     -45,
+     45,
+     46,
+     47,
+     48
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der ersten Woche durfte er fast {{nichts}} anfassen.",
+    "Er fegte den Boden, sortierte Schrauben und brachte den Kollegen {{Kaffee}}.",
+    "Abends war er müde, obwohl er das Gefühl hatte, gar nichts {{geschafft}} zu haben.",
+    "Seinem Vater erklärte er, ein Praktikum sei offenbar vor allem eine Übung in {{Geduld}}.",
+    "Der Meister erklärte ihm, wer sortieren könne, finde später auch schneller etwas {{wieder}}.",
+    "Yusuf hielt das zunächst für eine Ausrede und verstand es erst in der dritten {{Woche}}."
+   ],
+   "enS": [
+    "In the first week he was allowed to touch almost nothing.",
+    "He swept the floor, sorted screws and brought the colleagues coffee.",
+    "In the evening he was tired, although he had the feeling of having achieved nothing at all.",
+    "He explained to his father that a work placement was evidently above all an exercise in patience.",
+    "The foreman explained to him that anyone who can sort will later also find things again more quickly.",
+    "At first Yusuf thought this was an excuse and only understood it in the third week."
+   ],
+   "f": [
+    {
+     "4": 7,
+     "8": 8
+    },
+    {
+     "1": 9,
+     "4": 10,
+     "7": 11
+    },
+    {
+     "1": 3,
+     "8": 1,
+     "11": 12,
+     "13": 13
+    },
+    {
+     "2": 14,
+     "6": 15
+    },
+    {
+     "2": 14,
+     "5": 16,
+     "6": 17,
+     "7": 18,
+     "12": 19
+    },
+    {
+     "1": 20,
+     "8": 21
+    }
+   ],
+   "w": [
+    [
+     49,
+     1,
+     27,
+     50,
+     51,
+     9,
+     52,
+     53,
+     -55
+    ],
+    [
+     9,
+     -56,
+     46,
+     56,
+     57,
+     -59,
+     41,
+     59,
+     60,
+     61,
+     62
+    ],
+    [
+     63,
+     29,
+     9,
+     64,
+     65,
+     9,
+     66,
+     67,
+     13,
+     68,
+     68,
+     69,
+     70,
+     71
+    ],
+    [
+     72,
+     73,
+     74,
+     9,
+     6,
+     7,
+     75,
+     -77,
+     77,
+     77,
+     78,
+     79,
+     49,
+     -81
+    ],
+    [
+     37,
+     38,
+     74,
+     17,
+     81,
+     57,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     83
+    ],
+    [
+     5,
+     -89,
+     66,
+     89,
+     88,
+     78,
+     -91,
+     41,
+     91,
+     92,
+     93,
+     49,
+     1,
+     94,
+     50
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der zweiten Woche änderte sich das, weil ein Kollege {{krank}} wurde.",
+    "Yusuf durfte plötzlich Reifen wechseln, Öl prüfen und Werkzeug {{anreichen}}.",
+    "Er machte dabei zwei Fehler, die der Meister sofort {{bemerkte}}.",
+    "Statt zu schimpfen, zeigte dieser ihm, wie man den Fehler beim nächsten Mal {{verhindert}}."
+   ],
+   "enS": [
+    "In the second week that changed, because a colleague fell ill.",
+    "Yusuf was suddenly allowed to change tyres, check oil and hand over tools.",
+    "In the process he made two mistakes, which the foreman noticed immediately.",
+    "Instead of telling him off, he showed him how to prevent the mistake next time."
+   ],
+   "f": [
+    {
+     "4": 22,
+     "11": 23
+    },
+    {
+     "1": 24,
+     "4": 25,
+     "6": 26,
+     "9": 27
+    },
+    {
+     "1": 28,
+     "9": 29
+    },
+    {
+     "2": 30,
+     "3": 31,
+     "13": 32
+    }
+   ],
+   "w": [
+    [
+     49,
+     1,
+     95,
+     50,
+     96,
+     97,
+     98,
+     8,
+     6,
+     61,
+     99,
+     99
+    ],
+    [
+     5,
+     51,
+     100,
+     101,
+     102,
+     103,
+     104,
+     41,
+     105,
+     -107
+    ],
+    [
+     9,
+     107,
+     108,
+     109,
+     110,
+     111,
+     37,
+     38,
+     112,
+     113
+    ],
+    [
+     114,
+     114,
+     115,
+     116,
+     117,
+     17,
+     118,
+     119,
+     46,
+     110,
+     120,
+     47,
+     121,
+     -123
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Donnerstag kam eine Kundin, die sich über eine hohe Rechnung {{beschwerte}}.",
+    "Yusuf hörte zu, wie der Meister ihr jeden einzelnen Posten ruhig {{erklärte}}.",
+    "Am Ende ging die Frau zufrieden, obwohl der Preis derselbe geblieben {{war}}.",
+    "Später sagte der Meister, die Hälfte seiner Arbeit bestehe aus {{Gesprächen}}."
+   ],
+   "enS": [
+    "On Thursday a customer came who complained about a high bill.",
+    "Yusuf listened to how the foreman calmly explained every single item to her.",
+    "In the end the woman left satisfied, although the price had stayed the same.",
+    "Later the foreman said that half of his work consisted of conversations."
+   ],
+   "f": [
+    {
+     "2": 33,
+     "11": 34
+    },
+    {
+     "1": 35,
+     "2": 36,
+     "11": 14
+    },
+    {
+     "2": 37,
+     "10": 38,
+     "11": 39
+    },
+    {
+     "1": 40,
+     "8": 41
+    }
+   ],
+   "w": [
+    [
+     123,
+     124,
+     125,
+     78,
+     126,
+     127,
+     97,
+     128,
+     78,
+     129,
+     130,
+     131
+    ],
+    [
+     5,
+     132,
+     132,
+     118,
+     37,
+     38,
+     133,
+     134,
+     135,
+     -137,
+     137,
+     74
+    ],
+    [
+     123,
+     138,
+     139,
+     18,
+     140,
+     141,
+     65,
+     37,
+     142,
+     143,
+     144,
+     29
+    ],
+    [
+     84,
+     145,
+     37,
+     38,
+     18,
+     146,
+     147,
+     148,
+     149,
+     149,
+     150
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der letzten Woche machte Yusuf einen eigenen {{Vorschlag}}.",
+    "Er hatte gemerkt, dass niemand wusste, welche Schrauben gerade {{fehlten}}.",
+    "Deshalb schrieb er eine einfache Liste, die er an den Schrank {{klebte}}.",
+    "Der Meister nahm den Vorschlag an und ergänzte nur eine {{Spalte}}."
+   ],
+   "enS": [
+    "In the last week Yusuf made a suggestion of his own.",
+    "He had noticed that nobody knew which screws were currently missing.",
+    "So he wrote a simple list, which he stuck on the cupboard.",
+    "The foreman accepted the suggestion and only added one column."
+   ],
+   "f": [
+    {
+     "4": 28
+    },
+    {
+     "1": 42,
+     "2": 43,
+     "5": 44,
+     "9": 45
+    },
+    {
+     "1": 46,
+     "11": 47
+    },
+    {
+     "2": 48,
+     "5": 49,
+     "7": 50
+    }
+   ],
+   "w": [
+    [
+     49,
+     1,
+     151,
+     50,
+     107,
+     5,
+     43,
+     34,
+     152
+    ],
+    [
+     9,
+     13,
+     153,
+     32,
+     154,
+     155,
+     156,
+     58,
+     157,
+     158
+    ],
+    [
+     159,
+     160,
+     9,
+     78,
+     161,
+     162,
+     111,
+     9,
+     163,
+     46,
+     164,
+     165
+    ],
+    [
+     37,
+     38,
+     166,
+     46,
+     152,
+     166,
+     41,
+     -168,
+     168,
+     78,
+     -170
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am letzten Tag fragte ihn der Meister, ob er sich eine Ausbildung {{vorstellen}} könne.",
+    "Yusuf sagte, er wisse es noch nicht, wolle aber im Sommer {{wiederkommen}}.",
+    "Auf dem Weg nach Hause bedankte er sich in einer Nachricht bei seiner {{Lehrerin}}.",
+    "Gelernt habe er vor allem, schrieb er, dass Fragen keine Schwäche {{sind}}."
+   ],
+   "enS": [
+    "On the last day the foreman asked him whether he could imagine an apprenticeship.",
+    "Yusuf said he did not know yet, but wanted to come back in the summer.",
+    "On the way home he thanked his teacher in a message.",
+    "What he had learned above all, he wrote, was that asking questions is not a weakness."
+   ],
+   "f": [
+    {
+     "3": 51,
+     "12": 52,
+     "13": 53
+    },
+    {
+     "1": 40,
+     "3": 54,
+     "7": 55,
+     "11": 56
+    },
+    {
+     "5": 57
+    },
+    {
+     "0": 58,
+     "1": 59,
+     "5": 46,
+     "11": 60
+    }
+   ],
+   "w": [
+    [
+     123,
+     151,
+     170,
+     171,
+     172,
+     37,
+     38,
+     173,
+     9,
+     97,
+     78,
+     174,
+     175,
+     82
+    ],
+    [
+     5,
+     145,
+     9,
+     155,
+     92,
+     176,
+     176,
+     177,
+     178,
+     179,
+     180,
+     181
+    ],
+    [
+     182,
+     183,
+     184,
+     185,
+     185,
+     186,
+     9,
+     97,
+     49,
+     187,
+     188,
+     189,
+     147,
+     15
+    ],
+    [
+     190,
+     191,
+     9,
+     77,
+     77,
+     160,
+     9,
+     32,
+     192,
+     193,
+     -195,
+     195
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Prüfung",
+  "Zeugnis",
+  "Gehalt",
+  "Kunde",
+  "Pause",
+  "Schule"
+ ],
+ "glossary": [
+  [
+   "das Praktikum, Praktika",
+   "work placement"
+  ],
+  [
+   "der Meister, -",
+   "master craftsman, foreman"
+  ],
+  [
+   "der Berufswunsch, ¨-e",
+   "career aspiration"
+  ],
+  [
+   "die Schraube, -n",
+   "screw"
+  ],
+  [
+   "das Werkzeug, -e",
+   "tool"
+  ],
+  [
+   "schimpfen",
+   "to tell off, scold"
+  ],
+  [
+   "der Posten, -",
+   "item (on a bill)"
+  ],
+  [
+   "die Ausbildung, -en",
+   "vocational training"
+  ],
+  [
+   "die Schwäche, -n",
+   "weakness"
+  ],
+  [
+   "anfassen",
+   "to touch"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum suchte Yusuf ein Praktikum?",
+   "o": [
+    "Er brauchte Geld für den Sommer.",
+    "Sein Vater arbeitete in der Werkstatt.",
+    "Er hatte noch keinen Berufswunsch.",
+    "Die Schule verlangte einen Bericht."
+   ],
+   "a": 2,
+   "e": "Er wusste noch nicht, welcher Beruf zu ihm passt."
+  },
+  {
+   "q": "Was durfte er in der ersten Woche machen?",
+   "o": [
+    "Fegen, sortieren und Kaffee bringen.",
+    "Reifen wechseln und Öl prüfen.",
+    "Rechnungen schreiben und ablegen.",
+    "Kundinnen und Kunden beraten."
+   ],
+   "a": 0,
+   "e": "Anfassen durfte er fast nichts – deshalb die Übung in Geduld."
+  },
+  {
+   "q": "Wie reagierte der Meister auf Yusufs Fehler?",
+   "o": [
+    "Er schimpfte laut vor allen Kollegen.",
+    "Er machte die Arbeit wortlos selbst fertig.",
+    "Er schickte ihn für einen Tag nach Hause.",
+    "Er zeigte ihm, wie man den Fehler verhindert."
+   ],
+   "a": 3,
+   "e": "Statt zu schimpfen, erklärte er die Ursache."
+  },
+  {
+   "q": "Warum ging die Kundin zufrieden, obwohl der Preis gleich blieb?",
+   "o": [
+    "Der Meister gab ihr einen kleinen Rabatt.",
+    "Der Meister erklärte ihr jeden Posten ruhig.",
+    "Ein Fehler in der Rechnung wurde korrigiert.",
+    "Yusuf entschuldigte sich höflich bei ihr."
+   ],
+   "a": 1,
+   "e": "Deshalb sagt der Meister, die Hälfte seiner Arbeit seien Gespräche."
+  },
+  {
+   "q": "Was war Yusufs eigener Beitrag?",
+   "o": [
+    "Ein Plan für die Pausen.",
+    "Eine Liste für fehlende Schrauben.",
+    "Ein neuer Platz für das Werkzeug.",
+    "Eine Nachricht an die Kunden."
+   ],
+   "a": 1,
+   "e": "Der Meister nahm den Vorschlag an und ergänzte eine Spalte."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Beschreiben Sie in 1–2 Sätzen, was Yusuf im Praktikum gelernt hat.",
+   "model": "Yusuf hat gelernt, dass man Fragen stellen darf, ohne schwach zu wirken. Außerdem hat er gemerkt, dass zu einer Werkstatt nicht nur Technik, sondern auch Gespräche mit Kunden gehören.",
+   "kw": [
+    "gelernt",
+    "Fragen",
+    "schwach",
+    "gemerkt",
+    "Gespräche"
+   ]
+  },
+  {
+   "q": "Was möchten Sie in einem Praktikum lernen – oder was haben Sie gelernt? 1–2 Sätze.",
+   "model": "In einem Praktikum möchte ich vor allem sehen, wie ein Team seine Arbeit organisiert. Fachliches kann man nachlesen, aber den Alltag versteht man erst, wenn man dabei ist.",
+   "kw": [
+    "möchte",
+    "sehen",
+    "organisiert",
+    "nachlesen",
+    "Alltag"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Nach der zehnten Klasse“ und nicht das Subjekt. Das Verb „suchte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Nach der zehnten Klasse” stands first, not the subject. The verb “suchte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „weil“",
+     "d": "Nach „weil“ wandert das konjugierte Verb ans Ende: „hatte“.",
+     "en": [
+      "Subordinate clause with “weil”",
+      "After “weil” the conjugated verb moves to the end: “hatte”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach der zehnten Klasse",
+    "suchte Yusuf",
+    "ein Praktikum,",
+    "weil er",
+    "noch keinen Berufswunsch",
+    "hatte."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz mit „obwohl“",
+     "d": "Nach „obwohl“ wandert das konjugierte Verb ans Ende: „hatte“.",
+     "en": [
+      "Subordinate clause with “obwohl”",
+      "After “obwohl” the conjugated verb moves to the end: “hatte”."
+     ]
+    },
+    {
+     "t": "Infinitiv mit „zu“",
+     "d": "„geschafft zu haben“ hängt von einem Wort im anderen Satzteil ab. „zu“ steht direkt vor dem Infinitiv, bei trennbaren Verben in der Mitte.",
+     "en": [
+      "Infinitive with “zu”",
+      "“geschafft zu haben” depends on a word in the other part of the sentence. “zu” comes right before the infinitive; with separable verbs it goes in the middle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Abends",
+    "war er müde,",
+    "obwohl er",
+    "das Gefühl hatte,",
+    "gar nichts",
+    "geschafft zu haben."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „In der zweiten Woche“ und nicht das Subjekt. Das Verb „änderte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“In der zweiten Woche” stands first, not the subject. The verb “änderte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "werden als Vollverb",
+     "d": "„krank wurde“: Hier heißt „werden“, dass sich etwas verändert. Es ist kein Passiv, denn es gibt kein Partizip.",
+     "en": [
+      "werden as a full verb",
+      "“krank wurde”: here “werden” means that something changes (to become). It is not a passive, because there is no participle."
+     ]
+    }
+   ],
+   "chunks": [
+    "In der zweiten Woche",
+    "änderte sich das,",
+    "weil ein Kollege",
+    "krank",
+    "wurde."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Am Ende“ und nicht das Subjekt. Das Verb „ging“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Am Ende” stands first, not the subject. The verb “ging” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„war“ und „geblieben“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“war” and “geblieben”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Am Ende",
+    "ging die Frau",
+    "zufrieden,",
+    "obwohl der Preis",
+    "derselbe",
+    "geblieben war."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „gemerkt“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “gemerkt”: this had already happened before the other events."
+     ]
+    },
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („welche“) leitet den Nebensatz ein, das Verb steht am Ende: „fehlten“.",
+     "en": [
+      "Indirect question",
+      "The question word (“welche”) opens the clause and the verb goes to the end: “fehlten”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er hatte",
+    "gemerkt,",
+    "dass niemand wusste,",
+    "welche Schrauben",
+    "gerade",
+    "fehlten."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Am letzten Tag“ und nicht das Subjekt. Das Verb „fragte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Am letzten Tag” stands first, not the subject. The verb “fragte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Indirekte Rede: „könne“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “könne”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Am letzten Tag",
+    "fragte ihn",
+    "der Meister,",
+    "ob er sich",
+    "eine Ausbildung",
+    "vorstellen könne."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "gar",
+   "at all (with a negation: gar nichts = nothing at all)",
+   "gar"
+  ],
+  [
+   "einzeln",
+   "individual, separate · jeden einzelnen: each and every one",
+   "einzelnen"
+  ],
+  [
+   "derselbe, dieselbe, dasselbe",
+   "the same (one)",
+   "derselbe"
+  ],
+  [
+   "der Rand, ¨-er",
+   "edge, rim · am Rand der Stadt: on the outskirts",
+   "Rand"
+  ]
+ ],
+ "words": [
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "zehnte",
+   "tenth"
+  ],
+  [
+   "die Klasse, -n",
+   "class, school year"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search"
+  ],
+  [
+   "Yusuf",
+   "a first name"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Praktikum, Praktika",
+   "work placement, internship"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Berufswunsch, ¨-e",
+   "career one has in mind"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "die Lehrerin, -nen",
+   "teacher (f.)"
+  ],
+  [
+   "geben",
+   "to give"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Adresse, -n",
+   "address"
+  ],
+  [
+   "eine",
+   "of a · genitive feminine"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "die Werkstatt, ¨-en",
+   "garage, workshop"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Rand, ¨-er",
+   "edge"
+  ],
+  [
+   "die Stadt, ¨-e",
+   "town, city"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "der Anruf, -e",
+   "phone call"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "nervös",
+   "nervous"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "vergessen",
+   "to forget"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Meister, -",
+   "foreman, master craftsman"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "nennen",
+   "to name, to mention, to give"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Termin, -e",
+   "appointment"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "dürfen",
+   "was allowed to"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "anfassen",
+   "to touch"
+  ],
+  [
+   "fegen",
+   "to sweep"
+  ],
+  [
+   "der Boden, ¨-",
+   "floor"
+  ],
+  [
+   "sortieren",
+   "to sort"
+  ],
+  [
+   "die Schraube, -n",
+   "screw"
+  ],
+  [
+   "bringen",
+   "to bring, to take"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "der Kaffee",
+   "coffee"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "müde",
+   "tired"
+  ],
+  [
+   "obwohl",
+   "although"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Gefühl, -e",
+   "feeling"
+  ],
+  [
+   "gar nichts",
+   "nothing at all"
+  ],
+  [
+   "schaffen",
+   "to manage, to achieve"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "sein",
+   "his · dative"
+  ],
+  [
+   "der Vater, ¨-",
+   "father"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "offenbar",
+   "evidently, apparently"
+  ],
+  [
+   "vor allem",
+   "above all"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Übung, -en",
+   "exercise, practice"
+  ],
+  [
+   "die Geduld",
+   "patience"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "können",
+   "can, could · reported speech"
+  ],
+  [
+   "wiederfinden",
+   "to find again"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "schnell",
+   "fast · schneller: faster"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "halten für",
+   "to consider, to think something is"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "die Ausrede, -n",
+   "excuse"
+  ],
+  [
+   "verstehen",
+   "to understand"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "sich ändern",
+   "to change"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "krank werden",
+   "to fall ill"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "der Reifen, -",
+   "tyre"
+  ],
+  [
+   "wechseln",
+   "to change"
+  ],
+  [
+   "das Öl",
+   "oil"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "das Werkzeug, -e",
+   "tool, tools"
+  ],
+  [
+   "anreichen",
+   "to hand (over)"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "bemerken",
+   "to notice"
+  ],
+  [
+   "statt … zu",
+   "instead of (doing)"
+  ],
+  [
+   "schimpfen",
+   "to scold, to tell off"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "dieser",
+   "he, the latter"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "verhindern",
+   "to prevent"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Donnerstag, -e",
+   "Thursday"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "die Kundin, -nen",
+   "customer (f.)"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "sich beschweren über",
+   "to complain about"
+  ],
+  [
+   "hoch",
+   "high"
+  ],
+  [
+   "die Rechnung, -en",
+   "bill"
+  ],
+  [
+   "sich beschweren (über)",
+   "to complain (about)"
+  ],
+  [
+   "zuhören",
+   "to listen"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "einzeln",
+   "single, individual"
+  ],
+  [
+   "der Posten, -",
+   "item (on a bill)"
+  ],
+  [
+   "ruhig",
+   "quiet, calm"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "zufrieden",
+   "satisfied, content"
+  ],
+  [
+   "der Preis, -e",
+   "price"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "die Hälfte, -n",
+   "half"
+  ],
+  [
+   "sein",
+   "his · dative feminine, genitive"
+  ],
+  [
+   "die Arbeit, -en",
+   "work"
+  ],
+  [
+   "bestehen aus",
+   "to consist of"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "der Vorschlag, ¨-e",
+   "suggestion"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "gerade",
+   "just now, at the moment"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "einfach",
+   "simple"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "an",
+   "to, on"
+  ],
+  [
+   "der Schrank, ¨-e",
+   "cupboard"
+  ],
+  [
+   "kleben",
+   "to stick"
+  ],
+  [
+   "annehmen",
+   "to accept"
+  ],
+  [
+   "ergänzen",
+   "to add, to complete"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "die Spalte, -n",
+   "column"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "die Ausbildung, -en",
+   "apprenticeship, training"
+  ],
+  [
+   "sich vorstellen",
+   "to imagine"
+  ],
+  [
+   "noch nicht",
+   "not yet"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Sommer, -",
+   "summer"
+  ],
+  [
+   "wiederkommen",
+   "to come back"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Weg, -e",
+   "way, path"
+  ],
+  [
+   "nach Hause",
+   "(to) home"
+  ],
+  [
+   "sich bedanken (bei)",
+   "to thank"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Nachricht, -en",
+   "message"
+  ],
+  [
+   "sich bedanken bei",
+   "to thank (somebody)"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "haben",
+   "had · reported speech"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Schwäche, -n",
+   "weakness"
+  ],
+  [
+   "sein",
+   "are"
+  ]
+ ],
+ "forms": [
+  [
+   "suchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vergessen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dürfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anfassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sortieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schaffen",
+   "Partizip II",
+   "past participle",
+   [
+    "geschafft haben",
+    "Infinitiv Perfekt",
+    "to have done",
+    "to have achieved"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "geschafft haben",
+    "Infinitiv Perfekt",
+    "to have done",
+    "to have achieved"
+   ]
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sortieren",
+   "Infinitiv",
+   "base form",
+   [
+    "sortieren könne",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can sort"
+   ]
+  ],
+  [
+   "können",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sortieren könne",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can sort"
+   ]
+  ],
+  [
+   "wiederfinden",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "wiederfinden",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ändern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dürfen",
+   "Präteritum",
+   "simple past",
+   [
+    "durfte wechseln prüfen anreichen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to change, check, hand over"
+   ]
+  ],
+  [
+   "wechseln",
+   "Infinitiv",
+   "base form",
+   [
+    "durfte wechseln prüfen anreichen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to change, check, hand over"
+   ]
+  ],
+  [
+   "prüfen",
+   "Infinitiv",
+   "base form",
+   [
+    "durfte wechseln prüfen anreichen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to change, check, hand over"
+   ]
+  ],
+  [
+   "anreichen",
+   "Infinitiv",
+   "base form",
+   [
+    "durfte wechseln prüfen anreichen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was allowed to change, check, hand over"
+   ]
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bemerken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schimpfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verhindern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beschweren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zuhören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zuhören",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bleiben",
+   "Partizip II",
+   "past participle",
+   [
+    "geblieben war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had stayed"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "geblieben war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had stayed"
+   ]
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bestehen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gemerkt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had noticed"
+   ]
+  ],
+  [
+   "merken",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gemerkt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had noticed"
+   ]
+  ],
+  [
+   "wissen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fehlen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kleben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "annehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "annehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "ergänzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorstellen",
+   "Infinitiv",
+   "base form",
+   [
+    "vorstellen könne",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could imagine"
+   ]
+  ],
+  [
+   "können",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "vorstellen könne",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could imagine"
+   ]
+  ],
+  [
+   "wissen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "wollen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "wolle wiederkommen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to come back"
+   ]
+  ],
+  [
+   "wiederkommen",
+   "Infinitiv",
+   "base form",
+   [
+    "wolle wiederkommen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to come back"
+   ]
+  ],
+  [
+   "bedanken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lernen",
+   "Partizip II",
+   "past participle",
+   [
+    "Gelernt habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had learned"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "Gelernt habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had learned"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ]
+ ]
+}

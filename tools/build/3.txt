@@ -1,0 +1,120 @@
+s19 0.0 Das Rex / in der Bahnhofstraße / hat 180 Plätze, / von denen / an guten Abenden / vierzig / besetzt sind. | R von denen=180 Plätze=D
+s19 1.2 Wer / den Anfang verpasste, / musste / bis zur nächsten Vorstellung / warten. | F Wer=musste ; K musste=warten
+s19 2.3 Gerettet / hat ihn damals / eine Sammelaktion / von Zuschauern, / die er / bis heute namentlich / im Foyer aufführt. | PF Gerettet=hat ; R die=Zuschauern=A
+s19 3.0 Gegen Streamingdienste / könne er / beim Angebot / nicht konkurrieren, / sagt Rieger. | I könne ; K könne=konkurrieren
+s19 4.3 Ein Saal, / der / halb leer bleibt, / kostet / dieselbe Miete / und dieselbe Heizung. | R der=ein Saal=N
+s19 5.3 Solange aber / freitags Leute / an der Kasse stehen, / sagt Rieger, / sei die Frage / nach dem Ende / noch nicht gestellt. | E Solange=sei ; I sei
+s18 0.2 Deshalb / kann ein Lied / innerhalb von Sekunden / eine Erinnerung / auslösen, / die man / längst verloren glaubte. | V Deshalb=kann ; K kann=auslösen
+s18 1.2 Selbst / bei völliger Bewegungslosigkeit / reagieren / Regionen, / die für Motorik / zuständig sind. | V Selbst bei völliger Bewegungslosigkeit=reagieren ; R die=Regionen=N
+s18 2.3 Manche / singen ganze Strophen mit, / obwohl sie / im Gespräch / keinen Satz mehr / bilden können. | X singen … mit=mitsingen ; KE bilden können
+s18 3.0 Der Grund / liegt darin, / dass musikalische Erinnerungen / in Regionen gespeichert werden, / die vergleichsweise spät / angegriffen werden. | DB darin liegen, dass ; P werden=gespeichert
+s18 4.1 In der Rehabilitation / nach Schlaganfällen / wird Rhythmus genutzt, / um Schritte / neu zu ordnen. | P wird=genutzt ; U um … zu ordnen
+s18 5.1 Wirksam / ist sie nur, / wenn sie / individuell ausgewählt / und mit der Biografie des Menschen / abgestimmt ist. | V Wirksam=ist ; ZP ist=ausgewählt … abgestimmt
+s14 0.0 Eine Joghurtverpackung / wird / in Deutschland / durchschnittlich zwölf Tage / benutzt / und bleibt danach / Jahrhunderte erhalten. | P wird=benutzt
+s14 1.0 Bevor die Verpackung / überhaupt / in der Tonne landet, / ist sie / mehrfach / transportiert worden. | E Bevor=ist ; P ist=transportiert worden
+s14 2.1 Ein großer Anteil / wird verbrannt, / wobei die Energie / immerhin / zur Wärmeerzeugung / genutzt wird. | P wird=verbrannt ; N wobei=wird
+s14 3.1 Dort / zerfällt es / unter Sonne und Wellen / zu Partikeln, / die kleiner / als fünf Millimeter / sind. | V Dort=zerfällt ; R die=Partikeln=N
+s14 4.2 Je mehr Sorten / gemischt werden, / desto geringer / ist / die Qualität / des Rezyklats. | JD Je … desto=werden=ist ; G des Rezyklats
+s14 5.1 Wirksamer / sei es, / Verpackungen / von vornherein einfacher / und sortenrein / zu gestalten. | I sei ; Z Verpackungen … zu gestalten
+s12 0.2 Fachleute / sprechen deshalb / von städtischen Hitzeinseln, / die vor allem / ältere Menschen / belasten. | R die=städtischen Hitzeinseln=N
+s12 1.2 Auffällig ist, / dass / schon eine einzelne Baumreihe / die Temperatur am Gehweg / spürbar / senkt. | N dass=senkt
+s12 2.1 Inzwischen / werden sie / in vielen Verwaltungen / wie Infrastruktur behandelt / – ähnlich / wie Leitungen oder Brücken. | V Inzwischen=werden ; P werden=behandelt
+s12 3.1 Unter dem Pflaster / ist der Boden / verdichtet, / sodass die Wurzeln / kaum Luft und Wasser / bekommen. | V Unter dem Pflaster=ist ; N sodass=bekommen
+s12 4.2 Gepflanzt / werden / deshalb zunehmend / Arten aus trockeneren Regionen, / was ökologisch / nicht unumstritten / ist. | PV Gepflanzt=werden ; WS was=ist
+s12 5.1 Manche Straßen / werden / zu sogenannten Schwammstädten / umgebaut, / die Wasser speichern / statt es abzuleiten. | P werden=umgebaut ; Y statt … abzuleiten
+s23 0.0 Wer / in den Schweizer Ort Zermatt / fahren will, / muss den Wagen / fünf Kilometer vorher / stehen lassen. | F Wer=muss ; KE fahren will
+s23 1.3 Wer ankommt, / hat den Verzicht / bereits akzeptiert, / bevor er / das Dorf / betritt. | F Wer=hat ; N bevor=betritt
+s23 2.1 Man fürchtete, / Lärm und Abgase / könnten / den Ruf / des Kurorts / beschädigen. | J könnten ; G des Kurorts
+s23 3.2 Was zunächst / als Einschränkung erscheint, / hat / die räumliche Struktur / des Ortes / dauerhaft geprägt. | F Was=hat ; H hat=geprägt
+s23 4.3 Der Ort / diskutiert daher inzwischen / über Regeln / für jene Fahrzeuge, / die das Verbot / einst ersetzen sollten. | R die=jene Fahrzeuge=N ; KE ersetzen sollten
+s23 5.2 Dennoch / zeigt der Ort, / dass Gewohnheiten / sich verschieben, / sobald die Infrastruktur / eine andere Wahl / nahelegt. | V Dennoch=zeigt ; N dass=verschieben
+s24 0.1 Entscheidend / war der Raum, / den sie schufen: / halb öffentlich, / halb privat, / für jeden / gegen wenig Geld zugänglich. | V Entscheidend=war ; R den=der Raum=A
+s24 1.3 Die europäische Debatte / wiederholte damit / ein Muster, / das älter / war / als sie selbst. | DA damit ; R das=ein Muster=N
+s24 2.0 In London / hießen sie deshalb bald / „penny universities“, / weil ein Penny / den Eintritt zu jedem Gespräch / verschaffte. | V In London=hießen ; N weil=verschaffte
+s24 3.2 Der Widerstand / war so groß, / dass die Anordnung / nach elf Tagen / wieder / zurückgenommen wurde. | SO so … dass ; P wurde=zurückgenommen
+s24 4.1 In London / erschien 1674 / eine Petition, / in der sich Ehefrauen / über die Abwesenheit ihrer Männer / beschwerten. | R in der=eine Petition=D ; S sich beschweren
+s24 5.3 Es verschwand also / nicht durch Verbote, / sondern / weil seine Funktion / anderswo / übernommen wurde. | B nicht … sondern ; P wurde=übernommen
+s31 0.1 Seit der Erstbesteigung 1865 / sind / an seinen Flanken / über fünfhundert Menschen / ums Leben / gekommen. | V Seit der Erstbesteigung 1865=sind ; H sind=gekommen
+s31 1.0 Die Erstbesteigung / endete / in einem Unglück, / das den Ruf / des Berges / begründete. | R das=einem Unglück=N ; G des Berges
+s31 2.2 Die meisten Unfälle / passieren / beim Abstieg, / wenn Konzentration und Kräfte / nachlassen. | N wenn=nachlassen
+s31 3.0 Psychologen / erklären / die anhaltende Faszination / unter anderem / mit dem sogenannten Gipfelfieber. | A die anhaltende Faszination
+s31 4.3 Gerade deshalb / gelten feste Regeln, / die / nicht individuell / verhandelt werden / dürfen. | V Gerade deshalb=gelten ; PM dürfen=verhandelt
+s31 5.3 Wer Risiko / regulieren will, / muss verstehen, / warum Menschen / es überhaupt / suchen. | F Wer=muss ; W warum=suchen
+s26 0.2 Bedroht / ist eine Sprache / nicht, / wenn wenige sie sprechen, / sondern / wenn Kinder / sie nicht mehr lernen. | B nicht … sondern ; N wenn=sprechen, lernen
+s26 1.2 Eine Sprache / mit zweitausend Sprechern / kann stabil sein, / wenn sie / in Schule und Verwaltung / vorkommt. | K kann=sein ; N wenn=vorkommt
+s26 2.3 Wer so aufwächst, / entwickelt / einen dauerhaft anderen Sinn / für Orientierung. | F Wer=entwickelt
+s26 3.1 Meist / ist es / eine Kette kleiner Entscheidungen, / die für den Einzelnen / vernünftig / erscheinen. | V Meist=ist ; R die=kleiner Entscheidungen=N
+s26 4.1 Aufgenommen / werden / nicht mehr nur Wortlisten, / sondern / Gespräche, Erzählungen / und Streitfälle. | PV Aufgenommen=werden ; B nicht … sondern
+s26 5.1 Das Hebräische / gilt als Ausnahme, / weil es / über religiöse Texte / durchgehend präsent / blieb. | N weil=blieb
+s32 0.1 Wo früher Bäume / gestanden hatten, / lag nun / trockener, / aufgerissener Boden. | E Wo=lag ; Q hatten=gestanden
+s32 1.1 Über Jahrzehnte / war Holz / als Brennstoff / geschlagen worden, / ohne dass / nachgepflanzt wurde. | P war=geschlagen worden ; OD ohne dass
+s32 2.1 Nicht das Pflanzen / sei / das Problem, / sagte sie, / sondern / die ersten drei Jahre. | I sei ; B nicht … sondern
+s32 3.3 Heute / gehören die Bäume / zur Fläche, / ohne dass / jemand sie noch / verteidigen muss. | V Heute=gehören ; OD ohne dass
+s32 4.2 Diese / verlangte Zahlen, / die zuvor / niemand / systematisch / erhoben hatte. | R die=Zahlen=A ; Q hatte=erhoben
+s32 5.2 Die Erträge / liegen heute höher / als vor der Erosion, / obwohl weniger Fläche / rein ackerbaulich / genutzt wird. | N obwohl=wird ; P wird=genutzt
+s28 0.2 Damit / kann er / wie ein Unternehmen / Rechte besitzen / und vor Gericht / vertreten werden. | V Damit=kann ; PM kann=vertreten
+s28 1.1 Bereits 1972 / argumentierte / ein amerikanischer Rechtswissenschaftler, / Bäume müssten / klagen können. | V Bereits 1972=argumentierte ; J müssten
+s28 2.3 Die Lösung / bestand darin, / nicht das Eigentum / zu klären, / sondern die Kategorie / zu wechseln. | DB darin bestehen, zu … ; B nicht … sondern
+s28 3.0 Praktisch / bedeutet der Status, / dass Schäden am Fluss / unmittelbar / einklagbar sind. | V Praktisch=bedeutet ; N dass=sind
+s28 4.0 Rechtlich / ist die Figur / weniger ungewöhnlich, / als sie / klingt. | V Rechtlich=ist ; N als=klingt
+s28 5.3 Unbestritten ist, / dass sie / eine alte Frage / neu stellen: / Wem gehört / ein Fluss / überhaupt? | N dass=stellen
+s15 0.1 Dort / stehen Bücher, / die seit ihrer Anschaffung / nicht ein einziges Mal / ausgeliehen worden / sind. | R die=Bücher=N ; P sind=ausgeliehen worden
+s15 1.1 Bei einer Bestandsprüfung 2009 / sollte er / Bücher / zum Aussortieren / markieren. | V Bei einer Bestandsprüfung 2009=sollte ; K sollte=markieren
+s15 2.1 Falk aber argumentiert, / ein ungelesenes Buch / sei / nicht wertlos, / sondern / lediglich noch nicht / gebraucht worden. | I sei ; B nicht … sondern
+s15 3.1 Sie sucht Titel, / die ihr verstorbener Vater / als Student / vergeblich / zu finden / versucht hatte. | R die=Titel=A ; Q hatte=versucht
+s15 4.0 Sein Verzeichnis / enthält / Angaben, / die kein Katalog / vorsieht. | R die=Angaben=A
+s15 5.3 Ein Buch, / sagt er, / sei / erst dann verloren, / wenn niemand mehr / danach sucht. | I sei ; N wenn=sucht
+s29 0.1 Ines, / die seit zwanzig Jahren / in Lissabon lebt, / wollte es / möglichst schnell / verkaufen. | R die=Ines=N ; K wollte=verkaufen
+s29 1.3 Wer / zwanzig Jahre Pflege geleistet hat, / empfindet / einen gleichen Anteil / nicht zwangsläufig / als gerecht. | F Wer=empfindet ; H hat=geleistet
+s29 2.2 Katrin / hielt dagegen, / dass Ines / in fünfzehn Jahren / dreimal / zu Besuch gewesen / sei. | X hielt … dagegen=dagegenhalten ; I gewesen sei
+s29 3.3 Danach / zeigte sich, / dass Katrin / die Hälfte / über einen Kredit / tatsächlich aufbringen konnte. | V Danach=zeigte ; KE aufbringen konnte
+s29 4.1 In dieser Zeit / schrieben sich / beide / Nachrichten, / die sie / wieder löschten. | V In dieser Zeit=schrieben ; R die=Nachrichten=A
+s29 5.0 Der Vertrag / wurde / im Herbst / unterschrieben, / gefeiert / hat ihn / niemand. | P wurde=unterschrieben ; PF gefeiert=hat
+s39 0.3 Bruck / hatte / weder Noten verteilt / noch / ein Programm / vorbereitet. | B weder … noch ; Q hatte=verteilt … vorbereitet
+s39 1.4 Eingeladen / wurde deshalb / nicht über Aushänge, / sondern / über persönliche Ansprache. | PV Eingeladen=wurde ; B nicht … sondern
+s39 2.2 Wer singt, / trainiert also / Atemmuskulatur, / ohne es / als Training / zu empfinden. | F Wer=trainiert ; Y ohne … zu empfinden
+s39 3.3 Wer / weniger Angst vor Atemnot / hat, / vermeidet / Bewegung seltener / – und bleibt / dadurch mobiler. | F Wer=vermeidet
+s39 4.3 Eine Gruppe, / die sich / selbst verwaltet, / hängt / nicht mehr / an einer einzelnen Person. | R die=eine Gruppe=N ; T hängt
+s39 5.3 Finanziert / werden sie / meist über Vereine, / weil Krankenkassen / für so etwas / keine klare Kategorie / haben. | PV Finanziert=werden ; N weil=haben
+s35 0.2 Eine Briefmarke / klebte darauf, / doch abgeschickt / worden war er / offenbar nie. | P war=abgeschickt worden
+s35 1.6 Der Umschlag / fiel / nur auf, / weil er / nicht geöffnet / war. | X fiel … auf=auffallen ; ZP war=geöffnet
+s35 2.2 Sie fragte, / ob der Termin / am Samstag noch stehe, / und erwähnte / beiläufig einen Mantel, / den sie / zurückgeben wollte. | N ob=stehe ; R den=einen Mantel=A
+s35 3.1 Der Satz / zeigt, / dass sie / mit einer vorübergehenden Störung / rechnete. | N dass=rechnete ; A einer vorübergehenden Störung
+s35 4.3 Am Ende / überwog / das Argument, / dass ein Brief / geschrieben wird, / um gelesen / zu werden. | P wird=geschrieben ; U um … gelesen zu werden
+s35 5.2 Er / hat ihr / den Brief / geschickt, / zusammen / mit einer kurzen Erklärung. | H hat=geschickt
+s36 0.2 Die Nervenbahnen / führen / direkt zu Bereichen, / die / für Gefühl und Erinnerung / zuständig sind. | R die=Bereichen=N
+s36 1.4 Getestet / wird das / mit Listen, / auf denen Probanden / Düfte / benennen sollen. | PV Getestet=wird ; R auf denen=Listen=D
+s36 2.1 Fachleute / sprechen deshalb / vom Proust-Phänomen, / obwohl der Autor / selbst / kein Forscher war. | N obwohl=war
+s36 3.2 Ein Geruch, / der mit einem angenehmen Aufenthalt / verknüpft ist, / erhöht / die Wahrscheinlichkeit / einer Rückkehr. | R der=ein Geruch=N ; T erhöht
+s36 4.3 Das / legt nahe, / dass die Wahrnehmung / selbst / durch verfügbare Wörter / geschärft wird. | X legt … nahe=nahelegen ; P wird=geschärft
+s36 5.3 Wer aufmerksam riecht, / erinnert sich / erstaunlich oft / an mehr, / als er / erwartet hätte. | F Wer=erinnert ; C erwartet hätte
+s38 0.1 Entscheidend / ist jedoch / nicht der Jahresdurchschnitt, / sondern / die zeitliche und räumliche Verteilung. | V Entscheidend=ist ; B nicht … sondern
+s38 1.0 Sichtbar / wird Knappheit / zuerst / an den Rändern / des Systems. | V Sichtbar=wird ; L wird … sichtbar
+s38 2.3 Über die großen Entnahmen / entscheiden / dagegen Genehmigungen, / die oft / jahrzehntelang / gelten. | V Über die großen Entnahmen=entscheiden ; R die=Genehmigungen=N
+s38 3.3 Der Fall / zeigt, / dass Wasser / zunehmend / als politische Ressource / verhandelt wird. | N dass=wird ; P wird=verhandelt
+s38 4.0 Erschwert / wird die Steuerung / durch die Langfristigkeit / des Grundwassers. | PV Erschwert=wird ; G des Grundwassers
+s38 5.2 Wirksam / wird das erst, / wenn Genehmigungen / regelmäßig überprüft / und an Bedingungen / gebunden werden. | L wird … wirksam ; P werden=überprüft … gebunden
+e09 0.3 Über die Verantwortung dafür / wurde / in vielen Familien / jahrzehntelang / geschwiegen. | V Über die Verantwortung dafür=wurde ; PU wurde=geschwiegen
+e09 1.3 In Berlin / stand ab 1961 / zusätzlich eine Mauer, / die eine Stadt / in zwei Hälften / schnitt. | V In Berlin=stand ; R die=eine Mauer=N
+e09 2.1 Viele / stießen dabei / auf Fotos, Briefe und Akten, / die niemand / je vernichtet / hatte. | R die=Fotos, Briefe und Akten=A ; Q hatte=vernichtet
+e09 3.2 Kritiker / halten dem entgegen, / dass Rituale / das Erinnern / auch / ersetzen können. | X halten … entgegen=entgegenhalten ; KE ersetzen können
+e09 4.0 1989 / fiel / die Mauer, / ohne dass / ein Schuss / fiel. | V 1989=fiel ; OD ohne dass
+e09 5.1 Jede Generation / entscheide neu, / welche Fragen / sie überhaupt / zu stellen / bereit ist. | I entscheide ; W welche=ist
+s40 0.0 Die verbreitete Annahme / lautet, / Menschen / wanderten aus, / weil sie / arm seien. | J wanderten ; I seien
+s40 1.4 Gemessen / wird dieser Anteil / über nationale Erhebungen, / die nicht überall / vergleichbar sind. | PV Gemessen=wird ; R die=nationale Erhebungen=N
+s40 2.2 Politische Programme, / die Migration / durch Entwicklungshilfe / kurzfristig senken wollen, / unterschätzen / diesen Zusammenhang. | R die=politische Programme=N ; T unterschätzen
+s40 3.1 Wo bereits / Verwandte leben, / sinken / Kosten und Risiko / einer Wanderung / erheblich. | E Wo=sinken ; G einer Wanderung
+s40 4.1 Wer verfolgt wird / oder vor Krieg flieht, / wählt / sein Ziel / selten / nach Kriterien. | F Wer=wählt ; P wird=verfolgt
+s40 5.2 Gleichzeitig / fehlen / ausgerechnet jene Fachkräfte, / deren Ausbildung / das Land / finanziert hat. | V Gleichzeitig=fehlen ; RG deren Ausbildung=jene Fachkräfte
+e11 0.3 Wer / eine Szene mitdenkt, / prüft sie nicht, / sondern erlebt sie / in gewisser Weise / mit. | F Wer=prüft ; B nicht … sondern
+e11 1.2 Vor allem / zeigt er nicht, / ob Lesen / dieses Vermögen erzeugt / oder ob es / umgekehrt ist. | V Vor allem=zeigt ; N ob=erzeugt, ist
+e11 2.3 Deswegen / gelingt ein Roman / selten dort, / wo alles / nach Plan / verläuft. | V Deswegen=gelingt ; N wo=verläuft
+e11 3.3 Genau dieser Wechsel / macht literarische Texte / im Unterricht / so schwer / zu definieren. | T macht
+e11 4.5 Genau deshalb / wirkt er / auf Leser, / die einem Aufsatz / sofort / widersprechen würden. | V Genau deshalb=wirkt ; C widersprechen würden
+e11 5.1 Wer sich / durch einen Klassiker quält, / weil er es soll, / erzielt / selten mehr / als Erschöpfung. | F Wer=erzielt ; N weil=soll
+s21 0.2 Im Februar / hörte sie abends / zum ersten Mal / Schritte, / die langsam / durch das obere Stockwerk / gingen. | V Im Februar=hörte ; R die=Schritte=N
+s21 1.1 Geräusche / wanderten dort / auf Wegen, / die sich / nicht immer / erklären ließen. | R die=Wegen=N ; SL ließen=erklären
+s21 2.2 Dennoch / fand sie / eines Morgens / im Treppenhaus / einen nassen Fußabdruck, / der nach oben / führte. | V Dennoch=fand ; R der=einen nassen Fußabdruck=N
+s21 3.0 Sie sprach / mit einer Kollegin, / die ihr riet, / nichts allein / zu unternehmen. | R die=einer Kollegin=N ; Z nichts allein zu unternehmen
+s21 4.2 Sie ging / die Treppe hinauf / und stellte fest, / dass die Wohnungstür / nur angelehnt / war. | X stellte … fest=feststellen ; ZP war=angelehnt
+s21 5.2 Tagsüber / blieb er still, / nachts bewegte er sich, / weil er glaubte, / dann niemanden / zu stören. | V Tagsüber=blieb ; Z dann niemanden zu stören

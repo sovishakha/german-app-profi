@@ -1,0 +1,2158 @@
+{
+ "id": "p05",
+ "title": "Der Kurs, den niemand wollte",
+ "level": "B1+",
+ "theme": "Lernen & Motivation",
+ "blurb": "Ein Pflichtkurs am Freitagnachmittag – und eine Lehrerin, die die Regeln umdreht.",
+ "paragraphs": [
+  {
+   "de": [
+    "An einer Berufsschule in Kassel steht Statistik freitags um vierzehn Uhr auf dem {{Stundenplan}}.",
+    "Der Kurs ist Pflicht, und fast alle Studierenden halten ihn für {{überflüssig}}.",
+    "In den ersten Jahren fielen regelmäßig mehr als dreißig Prozent durch die {{Prüfung}}.",
+    "Die Schule versuchte es zunächst mit mehr Übungsblättern, ohne dass sich etwas {{änderte}}."
+   ],
+   "enS": [
+    "At a vocational school in Kassel statistics is on the timetable on Fridays at two o’clock.",
+    "The course is compulsory, and almost all students consider it superfluous.",
+    "In the first years more than thirty per cent regularly failed the exam.",
+    "The school first tried more worksheets, without anything changing."
+   ],
+   "f": [
+    {
+     "5": 0
+    },
+    {
+     "2": 1,
+     "8": 2
+    },
+    {
+     "4": 3,
+     "10": 4
+    },
+    {
+     "2": 5,
+     "12": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     -23,
+     23,
+     22,
+     -25
+    ],
+    [
+     3,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     28,
+     34,
+     35
+    ],
+    [
+     34,
+     36,
+     37,
+     38,
+     39,
+     40,
+     30,
+     41,
+     42,
+     42,
+     43,
+     44,
+     45
+    ]
+   ]
+  },
+  {
+   "de": [
+    "2019 übernahm eine neue Lehrerin den Kurs und drehte die Reihenfolge {{um}}.",
+    "Sie begann nicht mit Formeln, sondern mit Fragen aus dem Alltag der {{Klasse}}.",
+    "Warum wirkt eine Umfrage mit zwanzig Personen anders als eine mit {{zweitausend}}?",
+    "Erst wenn die Frage jemanden störte, führte sie die passende Formel {{ein}}."
+   ],
+   "enS": [
+    "In 2019 a new teacher took over the course and reversed the order.",
+    "She began not with formulas but with questions from the class’s everyday life.",
+    "Why does a survey with twenty people work differently from one with two thousand?",
+    "Only when the question bothered somebody did she introduce the appropriate formula."
+   ],
+   "f": [
+    {
+     "1": 7,
+     "8": 8,
+     "11": 9
+    },
+    {
+     "1": 10
+    },
+    {
+     "1": 11
+    },
+    {
+     "5": 12,
+     "6": 13,
+     "9": 14,
+     "11": 15
+    }
+   ],
+   "w": [
+    [
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     15,
+     18,
+     52,
+     34,
+     53,
+     52
+    ],
+    [
+     54,
+     55,
+     56,
+     40,
+     -58,
+     58,
+     40,
+     59,
+     60,
+     12,
+     61,
+     62,
+     63
+    ],
+    [
+     64,
+     65,
+     48,
+     66,
+     40,
+     67,
+     68,
+     69,
+     31,
+     70,
+     40,
+     71
+    ],
+    [
+     72,
+     73,
+     34,
+     59,
+     74,
+     75,
+     -77,
+     54,
+     34,
+     77,
+     57,
+     76
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zusätzlich änderte sie die Form der {{Prüfung}}.",
+    "Statt einer großen Klausur schrieb die Klasse jede Woche eine kurze {{Aufgabe}}.",
+    "Diese Aufgaben zählten wenig, wurden aber immer mit einem Kommentar {{zurückgegeben}}.",
+    "Wer einen Fehler zweimal machte, bekam denselben Fehler ein drittes Mal als {{Frage}}."
+   ],
+   "enS": [
+    "In addition she changed the form of the assessment.",
+    "Instead of one big exam the class wrote a short task every week.",
+    "These tasks counted for little but were always returned with a comment.",
+    "Anyone who made a mistake twice got the same mistake a third time as a question."
+   ],
+   "f": [
+    {
+     "1": 6
+    },
+    {
+     "4": 16
+    },
+    {
+     "2": 17,
+     "4": 18,
+     "10": 19
+    },
+    {
+     "4": 20,
+     "5": 21
+    }
+   ],
+   "w": [
+    [
+     78,
+     45,
+     54,
+     34,
+     79,
+     62,
+     35
+    ],
+    [
+     80,
+     1,
+     81,
+     82,
+     83,
+     34,
+     63,
+     84,
+     85,
+     48,
+     86,
+     87
+    ],
+    [
+     88,
+     87,
+     89,
+     90,
+     91,
+     92,
+     93,
+     40,
+     94,
+     95,
+     96
+    ],
+    [
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     99,
+     104,
+     105,
+     106,
+     107,
+     59
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach zwei Jahren lag die Durchfallquote bei unter zehn {{Prozent}}.",
+    "Die Studierenden fanden den Kurs weiterhin anstrengend, aber nicht mehr {{sinnlos}}.",
+    "In einer Befragung nannten sie besonders häufig die schnellen {{Rückmeldungen}}.",
+    "Eine Teilnehmerin schrieb, sie habe erstmals gemerkt, wo genau ihr Denken {{falsch}} abbiege."
+   ],
+   "enS": [
+    "After two years the failure rate was below ten per cent.",
+    "The students still found the course demanding, but no longer pointless.",
+    "In a survey they mentioned the fast feedback particularly often.",
+    "One participant wrote that she had noticed for the first time exactly where her thinking took a wrong turn."
+   ],
+   "f": [
+    {
+     "3": 22
+    },
+    {
+     "2": 23
+    },
+    {
+     "3": 24
+    },
+    {
+     "2": 16,
+     "4": 25,
+     "6": 26,
+     "12": 27
+    }
+   ],
+   "w": [
+    [
+     108,
+     109,
+     27,
+     110,
+     34,
+     -112,
+     110,
+     112,
+     113,
+     33
+    ],
+    [
+     114,
+     21,
+     115,
+     51,
+     15,
+     116,
+     117,
+     92,
+     118,
+     118,
+     119
+    ],
+    [
+     3,
+     1,
+     120,
+     121,
+     122,
+     123,
+     124,
+     114,
+     125,
+     -127
+    ],
+    [
+     48,
+     127,
+     83,
+     54,
+     128,
+     -130,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Lehrerin warnt davor, ihr Vorgehen für ein allgemeines {{Rezept}} zu halten.",
+    "Ihr Fach lasse sich leicht mit Beispielen aus dem Alltag {{verbinden}}.",
+    "Bei anderen Themen sei diese Brücke deutlich schwerer zu {{bauen}}.",
+    "Übertragbar sei aber die Idee, Fehler früh und ohne Folgen sichtbar zu {{machen}}.",
+    "Sie räumt außerdem ein, dass ihr Vorgehen mehr {{Vorbereitung}} verlangt.",
+    "Wer wöchentlich korrigiert, kann nicht dieselben Folien wie im Vorjahr {{benutzen}}."
+   ],
+   "enS": [
+    "The teacher warns against taking her approach for a general recipe.",
+    "Her subject, she says, can easily be connected with examples from everyday life.",
+    "With other topics this bridge is considerably harder to build.",
+    "What is transferable, however, is the idea of making mistakes visible early and without consequences.",
+    "She also concedes that her approach demands more preparation.",
+    "Anyone who marks weekly cannot use the same slides as the previous year."
+   ],
+   "f": [
+    {
+     "2": 28,
+     "11": 29
+    },
+    {
+     "2": 30,
+     "10": 31
+    },
+    {
+     "3": 32,
+     "9": 33
+    },
+    {
+     "1": 34,
+     "12": 35
+    },
+    {
+     "1": 36,
+     "3": 37,
+     "9": 38
+    },
+    {
+     "2": 39,
+     "3": 40,
+     "10": 41
+    }
+   ],
+   "w": [
+    [
+     34,
+     50,
+     137,
+     137,
+     133,
+     -139,
+     22,
+     104,
+     139,
+     140,
+     141,
+     22
+    ],
+    [
+     133,
+     142,
+     143,
+     43,
+     144,
+     40,
+     145,
+     60,
+     12,
+     61,
+     146
+    ],
+    [
+     147,
+     148,
+     149,
+     150,
+     88,
+     151,
+     152,
+     153,
+     141,
+     154
+    ],
+    [
+     -156,
+     150,
+     156,
+     34,
+     157,
+     99,
+     158,
+     18,
+     159,
+     160,
+     161,
+     141,
+     162
+    ],
+    [
+     54,
+     -164,
+     164,
+     163,
+     165,
+     133,
+     138,
+     30,
+     166,
+     167
+    ],
+    [
+     97,
+     168,
+     169,
+     170,
+     56,
+     103,
+     -172,
+     172,
+     173,
+     174,
+     175
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Kollegen fragen sie oft, wie viel zusätzliche Zeit das alles {{kostet}}.",
+    "Ihre Antwort überrascht viele: Am Anfang etwa vier Stunden pro {{Woche}}.",
+    "Nach zwei Semestern seien es weniger als vorher, weil die Fragen einfacher {{würden}}.",
+    "Wer früh korrigiert, muss später deutlich seltener alles neu {{erklären}}.",
+    "Zwei Kolleginnen haben ihr Vorgehen inzwischen in eigenen Kursen {{ausprobiert}}."
+   ],
+   "enS": [
+    "Colleagues often ask her how much extra time all this costs.",
+    "Her answer surprises many: at the beginning about four hours a week.",
+    "After two semesters, she says, it is less than before, because the questions become simpler.",
+    "Anyone who corrects early has to explain everything again far less often later.",
+    "Two colleagues have by now tried out her approach in their own courses."
+   ],
+   "f": [
+    {
+     "1": 42,
+     "10": 43
+    },
+    {
+     "2": 44
+    },
+    {
+     "3": 34,
+     "12": 45
+    },
+    {
+     "2": 39,
+     "3": 46,
+     "9": 47
+    },
+    {
+     "2": 48,
+     "9": 49
+    }
+   ],
+   "w": [
+    [
+     176,
+     177,
+     178,
+     179,
+     180,
+     180,
+     181,
+     182,
+     183,
+     183,
+     184
+    ],
+    [
+     133,
+     185,
+     186,
+     187,
+     188,
+     189,
+     190,
+     191,
+     192,
+     193,
+     85
+    ],
+    [
+     108,
+     109,
+     194,
+     195,
+     38,
+     196,
+     31,
+     197,
+     198,
+     114,
+     59,
+     199,
+     200
+    ],
+    [
+     97,
+     158,
+     169,
+     201,
+     202,
+     152,
+     203,
+     204,
+     205,
+     206
+    ],
+    [
+     109,
+     207,
+     208,
+     133,
+     138,
+     209,
+     3,
+     210,
+     15,
+     211
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Note",
+  "Hausaufgabe",
+  "Lehrbuch",
+  "Semester",
+  "Vorlesung",
+  "Punkte"
+ ],
+ "glossary": [
+  [
+   "der Stundenplan, ¨-e",
+   "timetable"
+  ],
+  [
+   "überflüssig",
+   "superfluous"
+  ],
+  [
+   "die Durchfallquote",
+   "failure rate"
+  ],
+  [
+   "die Klausur, -en",
+   "written exam"
+  ],
+  [
+   "die Rückmeldung, -en",
+   "feedback"
+  ],
+  [
+   "die Befragung, -en",
+   "survey"
+  ],
+  [
+   "anstrengend",
+   "demanding, tiring"
+  ],
+  [
+   "sinnlos",
+   "pointless"
+  ],
+  [
+   "übertragbar",
+   "transferable"
+  ],
+  [
+   "die Reihenfolge, -n",
+   "order, sequence"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was versuchte die Schule zuerst?",
+   "o": [
+    "Kleinere Gruppen.",
+    "Einen Termin am Morgen.",
+    "Mehr Übungsblätter.",
+    "Neue Lehrbücher."
+   ],
+   "a": 2,
+   "e": "Ohne dass sich etwas änderte."
+  },
+  {
+   "q": "Wie begann die neue Lehrerin ihren Unterricht?",
+   "o": [
+    "Mit Fragen aus dem Alltag der Klasse.",
+    "Mit den wichtigsten Formeln an der Tafel.",
+    "Mit einer kurzen Klausur am ersten Tag.",
+    "Mit den Folien aus dem Vorjahr."
+   ],
+   "a": 0,
+   "e": "Die Formel kam erst, wenn die Frage jemanden störte."
+  },
+  {
+   "q": "Wie veränderte sie die Prüfung?",
+   "o": [
+    "Eine große Klausur am Ende des Jahres.",
+    "Eine mündliche Prüfung in kleinen Gruppen.",
+    "Eine gemeinsame Arbeit ohne Noten.",
+    "Wöchentliche kurze Aufgaben mit Kommentar."
+   ],
+   "a": 3,
+   "e": "Die Aufgaben zählten wenig, lieferten aber Rückmeldung."
+  },
+  {
+   "q": "Was nannten die Studierenden in der Befragung besonders häufig?",
+   "o": [
+    "Die viel leichteren Aufgaben.",
+    "Die schnellen Rückmeldungen.",
+    "Die kürzere Zeit am Freitag.",
+    "Die freundliche Lehrerin."
+   ],
+   "a": 1,
+   "e": "Sie erkannten dadurch, wo ihr Denken falsch abbog."
+  },
+  {
+   "q": "Wovor warnt die Lehrerin?",
+   "o": [
+    "Davor, in einem Kurs zu viele Beispiele zu benutzen.",
+    "Davor, ihr Vorgehen als allgemeines Rezept zu sehen.",
+    "Davor, Aufgaben jede Woche zu korrigieren.",
+    "Davor, Statistik erst spät zu lernen."
+   ],
+   "a": 1,
+   "e": "Nicht jedes Fach lässt sich so leicht mit dem Alltag verbinden."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum die wöchentlichen Aufgaben geholfen haben.",
+   "model": "Die Studierenden bekamen jede Woche eine Rückmeldung und konnten Fehler früh erkennen. Da die Aufgaben wenig zählten, war ein Fehler außerdem ohne Folgen.",
+   "kw": [
+    "Rückmeldung",
+    "Fehler",
+    "früh",
+    "zählten",
+    "Folgen"
+   ]
+  },
+  {
+   "q": "Wie lernen Sie am besten – und warum? 1–2 Sätze.",
+   "model": "Ich lerne am besten, wenn ich etwas sofort anwenden kann, weil ich mir reine Regeln schlecht merke. Deshalb übe ich lieber täglich zwanzig Minuten als drei Stunden am Wochenende.",
+   "kw": [
+    "lerne",
+    "wenn",
+    "anwenden",
+    "merke",
+    "deshalb"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "ohne dass",
+     "d": "Mit einem neuen Subjekt sagt man „ohne dass“ und nicht „ohne … zu“. Das Verb steht am Ende.",
+     "en": [
+      "ohne dass (without … -ing)",
+      "With a new subject German uses “ohne dass”, not “ohne … zu”. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Schule",
+    "versuchte es",
+    "zunächst",
+    "mit mehr Übungsblättern,",
+    "ohne dass",
+    "sich etwas",
+    "änderte."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Genitiv: „der Klasse“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “der Klasse”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie begann",
+    "nicht",
+    "mit Formeln,",
+    "sondern",
+    "mit Fragen",
+    "aus dem Alltag",
+    "der Klasse."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „bekam“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “bekam”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer einen Fehler",
+    "zweimal machte,",
+    "bekam",
+    "denselben Fehler",
+    "ein drittes Mal",
+    "als Frage."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Nach zwei Jahren“ und nicht das Subjekt. Das Verb „lag“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Nach zwei Jahren” stands first, not the subject. The verb “lag” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach zwei Jahren",
+    "lag",
+    "die Durchfallquote",
+    "bei",
+    "unter zehn Prozent."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „sei“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “sei”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    },
+    {
+     "t": "sein + zu + Infinitiv",
+     "d": "„sei … zu bauen“ heißt: Das kann man tun, oder das muss man tun.",
+     "en": [
+      "sein + zu + infinitive",
+      "“sei … zu bauen” means that this can be done, or must be done."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bei anderen Themen",
+    "sei",
+    "diese Brücke",
+    "deutlich schwerer",
+    "zu bauen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „seien“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “seien”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    },
+    {
+     "t": "Indirekte Rede: „würden“",
+     "d": "Der Konjunktiv I sähe hier aus wie die normale Form. Deshalb nimmt man den Konjunktiv II.",
+     "en": [
+      "Reported speech: “würden”",
+      "The Konjunktiv I would look like the normal form here. That is why German uses the Konjunktiv II."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach zwei Semestern",
+    "seien es",
+    "weniger als vorher,",
+    "weil die Fragen",
+    "einfacher",
+    "würden."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "das Prozent, -e",
+   "per cent",
+   "Prozent"
+  ],
+  [
+   "allgemein",
+   "general, universal · ein allgemeines Rezept: a one-size-fits-all recipe",
+   "allgemeines"
+  ],
+  [
+   "häufig",
+   "frequent · adverbially: often",
+   "häufig"
+  ],
+  [
+   "weiterhin",
+   "still, continuing to · also: furthermore",
+   "weiterhin"
+  ],
+  [
+   "die Formel, -n",
+   "formula",
+   "Formeln"
+  ],
+  [
+   "davor",
+   "in front of it · of time: before that · warnen davor: to warn against",
+   "davor"
+  ],
+  [
+   "die Pflicht, -en",
+   "duty, obligation · Pflicht sein: to be compulsory",
+   "Pflicht"
+  ],
+  [
+   "die Umfrage, -n",
+   "survey, poll",
+   "Umfrage"
+  ],
+  [
+   "das Vorjahr",
+   "the previous year",
+   "Vorjahr"
+  ],
+  [
+   "der Kommentar, -e",
+   "comment, commentary · here: written feedback",
+   "Kommentar"
+  ]
+ ],
+ "words": [
+  [
+   "an",
+   "at"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Berufsschule, -n",
+   "vocational school"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "Kassel",
+   "a city in the middle of Germany"
+  ],
+  [
+   "auf dem Stundenplan stehen",
+   "to be on the timetable"
+  ],
+  [
+   "die Statistik, -en",
+   "statistics"
+  ],
+  [
+   "freitags",
+   "on Fridays"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "vierzehn",
+   "fourteen"
+  ],
+  [
+   "die Uhr, -en",
+   "o'clock; clock"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Stundenplan, ¨-e",
+   "timetable"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Kurs, -e",
+   "course, class"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Pflicht, -en",
+   "duty; compulsory"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "die Studierenden",
+   "students · plural"
+  ],
+  [
+   "halten für",
+   "to consider, to think something is"
+  ],
+  [
+   "er",
+   "it · der Kurs"
+  ],
+  [
+   "überflüssig",
+   "superfluous, unnecessary"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "durchfallen (durch)",
+   "to fail (an exam)"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "das Prozent, -",
+   "per cent"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Prüfung, -en",
+   "exam, test"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "versuchen",
+   "to try"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "das Übungsblatt, ¨-er",
+   "worksheet"
+  ],
+  [
+   "ohne dass",
+   "without"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "etwas",
+   "anything, something"
+  ],
+  [
+   "sich ändern",
+   "to change"
+  ],
+  [
+   "2019",
+   "zweitausendneunzehn"
+  ],
+  [
+   "übernehmen",
+   "to take over"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "die Lehrerin, -nen",
+   "teacher (f.)"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "umdrehen",
+   "to turn round, to reverse"
+  ],
+  [
+   "die Reihenfolge, -n",
+   "order, sequence"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "die Formel, -n",
+   "formula"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "aus",
+   "from"
+  ],
+  [
+   "der Alltag",
+   "everyday life"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Klasse, -n",
+   "class, school year"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "wirken",
+   "to have an effect, to work"
+  ],
+  [
+   "die Umfrage, -n",
+   "survey"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "anders",
+   "differently, different"
+  ],
+  [
+   "eine",
+   "one"
+  ],
+  [
+   "zweitausend",
+   "two thousand"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "jemand",
+   "somebody · accusative"
+  ],
+  [
+   "stören",
+   "to bother, to disturb"
+  ],
+  [
+   "einführen",
+   "to introduce"
+  ],
+  [
+   "passend",
+   "suitable, right"
+  ],
+  [
+   "zusätzlich",
+   "in addition"
+  ],
+  [
+   "die Form, -en",
+   "form"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "die Klausur, -en",
+   "written exam"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "kurz",
+   "short"
+  ],
+  [
+   "die Aufgabe, -n",
+   "task, exercise"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "zählen",
+   "to count"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Kommentar, -e",
+   "comment"
+  ],
+  [
+   "zurückgeben",
+   "to give back"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "zweimal",
+   "twice"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "liegen bei",
+   "to be at (a number)"
+  ],
+  [
+   "die Durchfallquote, -n",
+   "failure rate"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "weiterhin",
+   "still, as before"
+  ],
+  [
+   "anstrengend",
+   "exhausting, demanding"
+  ],
+  [
+   "nicht mehr",
+   "no longer"
+  ],
+  [
+   "sinnlos",
+   "pointless"
+  ],
+  [
+   "die Befragung, -en",
+   "survey, questioning"
+  ],
+  [
+   "nennen",
+   "to name, to mention, to give"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "besonders",
+   "especially"
+  ],
+  [
+   "häufig",
+   "often, frequently"
+  ],
+  [
+   "schnell",
+   "quick, fast"
+  ],
+  [
+   "die Rückmeldung, -en",
+   "feedback, response"
+  ],
+  [
+   "die Teilnehmerin, -nen",
+   "participant (f.)"
+  ],
+  [
+   "haben",
+   "had · reported speech"
+  ],
+  [
+   "erstmals",
+   "for the first time"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "das Denken",
+   "thinking"
+  ],
+  [
+   "falsch",
+   "wrong, wrongly"
+  ],
+  [
+   "abbiegen",
+   "to turn off, to take a turn"
+  ],
+  [
+   "warnen vor",
+   "to warn against"
+  ],
+  [
+   "das Vorgehen",
+   "approach, way of doing things"
+  ],
+  [
+   "allgemein",
+   "general"
+  ],
+  [
+   "das Rezept, -e",
+   "recipe"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "das Fach, ¨-er",
+   "subject"
+  ],
+  [
+   "lassen",
+   "to let; with sich: can be"
+  ],
+  [
+   "leicht",
+   "slightly; easy"
+  ],
+  [
+   "das Beispiel, -e",
+   "example"
+  ],
+  [
+   "verbinden",
+   "to connect"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "das Thema, Themen",
+   "topic"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "die Brücke, -n",
+   "bridge"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "schwer",
+   "difficult, heavy · schwerer: harder"
+  ],
+  [
+   "bauen",
+   "to build"
+  ],
+  [
+   "übertragbar",
+   "transferable"
+  ],
+  [
+   "aber",
+   "however"
+  ],
+  [
+   "die Idee, -n",
+   "idea"
+  ],
+  [
+   "früh",
+   "early"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "die Folge, -n",
+   "consequence"
+  ],
+  [
+   "sichtbar",
+   "visible, visibly"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "einräumen",
+   "to admit, to concede"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "die Vorbereitung, -en",
+   "preparation"
+  ],
+  [
+   "verlangen",
+   "to demand, to require"
+  ],
+  [
+   "wöchentlich",
+   "weekly, every week"
+  ],
+  [
+   "korrigieren",
+   "to correct, to mark"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "die Folie, -n",
+   "slide (for a talk)"
+  ],
+  [
+   "wie",
+   "as"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Vorjahr, -e",
+   "previous year"
+  ],
+  [
+   "benutzen",
+   "to use"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "sie",
+   "her · accusative"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "wie viel",
+   "how much"
+  ],
+  [
+   "zusätzlich",
+   "additional, extra"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "das alles",
+   "all this"
+  ],
+  [
+   "kosten",
+   "to cost"
+  ],
+  [
+   "die Antwort, -en",
+   "answer, reply"
+  ],
+  [
+   "überraschen",
+   "to surprise"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Anfang, ¨-e",
+   "beginning"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "pro",
+   "per"
+  ],
+  [
+   "das Semester, -",
+   "semester"
+  ],
+  [
+   "sein",
+   "are, were · reported speech"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "einfach",
+   "simple · einfacher: simpler"
+  ],
+  [
+   "werden",
+   "to become · reported speech"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "selten",
+   "rare, rarely · seltener: less often"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "neu",
+   "(all over) again"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "die Kollegin, -nen",
+   "colleague (f.)"
+  ],
+  [
+   "haben",
+   "have"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "ausprobieren",
+   "to try out"
+  ]
+ ],
+ "forms": [
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "durchfallen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "durchfallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "versuchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ändern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "übernehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "umdrehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "umdrehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wirken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einführen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "passen",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "einführen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zählen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "wurden zurückgegeben",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were returned"
+   ]
+  ],
+  [
+   "zurückgeben",
+   "Partizip II",
+   "past participle",
+   [
+    "wurden zurückgegeben",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were returned"
+   ]
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "nennen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gemerkt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had noticed"
+   ]
+  ],
+  [
+   "merken",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gemerkt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had noticed"
+   ]
+  ],
+  [
+   "abbiegen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "warnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "halten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "lasse verbinden",
+    "lassen + Infinitiv",
+    "can be done",
+    "can be connected"
+   ]
+  ],
+  [
+   "verbinden",
+   "Infinitiv",
+   "base form",
+   [
+    "lasse verbinden",
+    "lassen + Infinitiv",
+    "can be done",
+    "can be connected"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei bauen",
+    "sein + zu + Infinitiv",
+    "can be done",
+    "is (harder) to build"
+   ]
+  ],
+  [
+   "bauen",
+   "Infinitiv",
+   "base form",
+   [
+    "sei bauen",
+    "sein + zu + Infinitiv",
+    "can be done",
+    "is (harder) to build"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "einräumen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einräumen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verlangen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "korrigieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann benutzen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can use"
+   ]
+  ],
+  [
+   "benutzen",
+   "Infinitiv",
+   "base form",
+   [
+    "kann benutzen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can use"
+   ]
+  ],
+  [
+   "fragen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "kosten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "überraschen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Konjunktiv II",
+   "reported speech",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "muss erklären",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to explain"
+   ]
+  ],
+  [
+   "erklären",
+   "Infinitiv",
+   "base form",
+   [
+    "muss erklären",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to explain"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   [
+    "haben ausprobiert",
+    "Perfekt",
+    "present perfect",
+    "have tried out"
+   ]
+  ],
+  [
+   "ausprobieren",
+   "Partizip II",
+   "past participle",
+   [
+    "haben ausprobiert",
+    "Perfekt",
+    "present perfect",
+    "have tried out"
+   ]
+  ]
+ ]
+}

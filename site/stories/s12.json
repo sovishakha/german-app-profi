@@ -1,0 +1,2244 @@
+{
+ "id": "s12",
+ "title": "Wenn Städte grün werden",
+ "level": "B2",
+ "theme": "Umwelt & Stadtplanung",
+ "blurb": "Warum Bäume in der Innenstadt keine Dekoration sind, sondern Infrastruktur.",
+ "paragraphs": [
+  {
+   "de": [
+    "An einem heißen Julitag kann der Unterschied zwischen zwei Straßen derselben Stadt zehn Grad {{betragen}}.",
+    "Asphalt und Beton speichern die Wärme und geben sie nachts nur langsam wieder {{ab}}.",
+    "Fachleute sprechen deshalb von städtischen {{Hitzeinseln}}, die vor allem ältere Menschen belasten.",
+    "Bäume dagegen kühlen die Luft, indem sie Wasser über ihre Blätter {{verdunsten}}."
+   ],
+   "enS": [
+    "On a hot July day the difference between two streets in the same city can amount to ten degrees.",
+    "Asphalt and concrete store the heat and release it only slowly again at night.",
+    "Experts therefore speak of urban heat islands, which are a particular burden on older people.",
+    "Trees, by contrast, cool the air by evaporating water through their leaves."
+   ],
+   "f": [
+    {
+     "4": 0,
+     "14": 1
+    },
+    {
+     "3": 2,
+     "7": 3,
+     "13": 4
+    },
+    {
+     "1": 5,
+     "11": 6
+    },
+    {
+     "2": 7,
+     "11": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     15,
+     16,
+     -18,
+     18,
+     19,
+     20,
+     16,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     21
+    ],
+    [
+     27,
+     28,
+     29,
+     30,
+     31,
+     -33,
+     33,
+     34,
+     34,
+     35,
+     36,
+     -38
+    ],
+    [
+     38,
+     39,
+     40,
+     19,
+     41,
+     -43,
+     43,
+     44,
+     45,
+     46,
+     47,
+     -49
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Messbar wird der Unterschied mit einfachen {{Sensoren}}, die viele Kommunen inzwischen einsetzen.",
+    "Sie zeichnen auf, wie stark sich Fassaden, Asphalt und begrünte Flächen tagsüber {{aufheizen}}.",
+    "Auffällig ist, dass schon eine einzelne Baumreihe die Temperatur am Gehweg spürbar {{senkt}}.",
+    "Solche Daten haben Debatten verändert, weil sie Behauptungen überprüfbar {{machen}}."
+   ],
+   "enS": [
+    "The difference can be measured with simple sensors that many municipalities now use.",
+    "They record how strongly facades, asphalt and planted areas heat up during the day.",
+    "It is striking that even a single row of trees noticeably lowers the temperature on the pavement.",
+    "Such data have changed debates, because they make claims verifiable."
+   ],
+   "f": [
+    {
+     "1": 9,
+     "11": 10
+    },
+    {
+     "1": 11,
+     "2": 12,
+     "12": 13
+    },
+    {
+     "1": 14,
+     "12": 15
+    },
+    {
+     "2": 16,
+     "4": 17,
+     "9": 18
+    }
+   ],
+   "w": [
+    [
+     49,
+     50,
+     5,
+     6,
+     51,
+     52,
+     53,
+     33,
+     54,
+     -56,
+     56,
+     -58
+    ],
+    [
+     58,
+     -60,
+     59,
+     60,
+     61,
+     62,
+     63,
+     15,
+     16,
+     64,
+     -66,
+     66,
+     67
+    ],
+    [
+     -69,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     19,
+     75,
+     76,
+     77,
+     78,
+     79
+    ],
+    [
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     43,
+     86,
+     -88,
+     88
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Lange galten Stadtbäume als reine {{Dekoration}}, um die man sich kümmerte, wenn Geld übrig war.",
+    "Inzwischen werden sie in vielen Verwaltungen wie {{Infrastruktur}} behandelt – ähnlich wie Leitungen oder Brücken.",
+    "Denn ein großer Baum ersetzt an heißen Tagen rechnerisch mehrere {{Klimaanlagen}}.",
+    "Zugleich nimmt er Regenwasser auf, das sonst die Kanalisation {{überlasten}} würde."
+   ],
+   "enS": [
+    "For a long time urban trees were regarded as pure decoration, looked after when money was left over.",
+    "By now they are treated in many administrations like infrastructure – similar to pipes or bridges.",
+    "For on hot days a large tree replaces, in arithmetical terms, several air conditioners.",
+    "At the same time it absorbs rainwater that would otherwise overload the sewer system."
+   ],
+   "f": [
+    {
+     "1": 19,
+     "10": 20,
+     "14": 21
+    },
+    {
+     "1": 22,
+     "8": 23
+    },
+    {
+     "4": 24
+    },
+    {
+     "1": 25,
+     "4": 26,
+     "9": 27
+    }
+   ],
+   "w": [
+    [
+     89,
+     90,
+     91,
+     90,
+     92,
+     93,
+     94,
+     95,
+     96,
+     62,
+     94,
+     97,
+     98,
+     99,
+     100
+    ],
+    [
+     56,
+     101,
+     43,
+     102,
+     54,
+     103,
+     104,
+     105,
+     106,
+     107,
+     107,
+     108,
+     109,
+     110
+    ],
+    [
+     111,
+     112,
+     113,
+     38,
+     114,
+     0,
+     2,
+     115,
+     116,
+     117,
+     118
+    ],
+    [
+     -120,
+     120,
+     121,
+     122,
+     120,
+     33,
+     123,
+     19,
+     -125,
+     125,
+     126
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Allerdings ist ein Baum in der Innenstadt kein einfacher {{Bewohner}}.",
+    "Unter dem Pflaster ist der Boden verdichtet, sodass die Wurzeln kaum Luft und Wasser {{bekommen}}.",
+    "Streusalz im Winter und Hundeurin das ganze Jahr über {{schädigen}} zusätzlich die Rinde.",
+    "Deshalb sterben viele frisch gepflanzte Bäume in den ersten fünf Jahren {{ab}}."
+   ],
+   "enS": [
+    "However, a tree in the city centre is no simple resident.",
+    "Under the paving the soil is compacted, so that the roots hardly get any air and water.",
+    "Road salt in winter and dog urine all year round additionally damage the bark.",
+    "That is why many freshly planted trees die off in the first five years."
+   ],
+   "f": [
+    {
+     "1": 14
+    },
+    {
+     "3": 14,
+     "14": 28
+    },
+    {
+     "9": 29
+    },
+    {
+     "1": 30,
+     "4": 31,
+     "11": 32
+    }
+   ],
+   "w": [
+    [
+     127,
+     69,
+     112,
+     38,
+     102,
+     128,
+     129,
+     130,
+     131,
+     -133
+    ],
+    [
+     133,
+     134,
+     -136,
+     69,
+     5,
+     136,
+     137,
+     138,
+     139,
+     -141,
+     141,
+     41,
+     16,
+     44,
+     142
+    ],
+    [
+     143,
+     144,
+     145,
+     16,
+     146,
+     147,
+     148,
+     149,
+     150,
+     -152,
+     152,
+     19,
+     -154
+    ],
+    [
+     29,
+     154,
+     54,
+     155,
+     156,
+     38,
+     102,
+     157,
+     158,
+     159,
+     160,
+     154
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Auch die Auswahl der Arten hat sich {{verändert}}.",
+    "Klassische Straßenbäume wie die Rosskastanie leiden unter Hitze und {{Schädlingen}}.",
+    "Gepflanzt werden deshalb zunehmend Arten aus trockeneren Regionen, was ökologisch nicht {{unumstritten}} ist.",
+    "Kritiker warnen, dass fremde Arten heimischen Insekten kaum {{Nahrung}} bieten."
+   ],
+   "enS": [
+    "The choice of species, too, has changed.",
+    "Classic street trees such as the horse chestnut suffer from heat and pests.",
+    "Species from drier regions are therefore increasingly being planted, which is not ecologically uncontroversial.",
+    "Critics warn that foreign species offer hardly any food to native insects."
+   ],
+   "f": [
+    {
+     "5": 33,
+     "7": 34
+    },
+    {
+     "5": 35
+    },
+    {
+     "0": 36,
+     "1": 37,
+     "12": 14
+    },
+    {
+     "1": 38,
+     "9": 39
+    }
+   ],
+   "w": [
+    [
+     161,
+     19,
+     162,
+     163,
+     164,
+     165,
+     62,
+     84
+    ],
+    [
+     166,
+     167,
+     168,
+     19,
+     169,
+     170,
+     133,
+     171,
+     16,
+     -173
+    ],
+    [
+     156,
+     101,
+     29,
+     173,
+     164,
+     174,
+     175,
+     176,
+     177,
+     178,
+     179,
+     -181,
+     69
+    ],
+    [
+     181,
+     182,
+     70,
+     183,
+     164,
+     -185,
+     185,
+     141,
+     186,
+     187
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Städte wie Kopenhagen oder Barcelona setzen deshalb auf größere {{Baumgruben}} und durchlässige Beläge.",
+    "Manche Straßen werden zu sogenannten Schwammstädten {{umgebaut}}, die Wasser speichern statt es abzuleiten.",
+    "Solche Projekte sind teuer und dauern Jahre, bis sie sichtbar {{wirken}}.",
+    "Wer heute pflanzt, arbeitet also für eine Generation, die er selbst kaum noch {{erleben}} wird.",
+    "Den Schatten genießt erst eine andere {{Generation}}.",
+    "Genau darin liegt die politische Schwierigkeit solcher {{Vorhaben}}."
+   ],
+   "enS": [
+    "Cities like Copenhagen or Barcelona therefore rely on larger tree pits and permeable surfaces.",
+    "Some streets are being converted into so-called sponge cities that store water instead of draining it away.",
+    "Such projects are expensive and take years before they visibly take effect.",
+    "Anyone who plants today is therefore working for a generation they themselves will hardly live to see.",
+    "The shade will only be enjoyed by another generation.",
+    "It is precisely in this that the political difficulty of such undertakings lies."
+   ],
+   "f": [
+    {
+     "5": 40
+    },
+    {
+     "2": 41,
+     "6": 42,
+     "9": 43,
+     "12": 44
+    },
+    {
+     "2": 45,
+     "5": 46,
+     "10": 47
+    },
+    {
+     "2": 48,
+     "3": 49,
+     "13": 50,
+     "14": 9
+    },
+    {
+     "2": 51
+    },
+    {
+     "2": 52
+    }
+   ],
+   "w": [
+    [
+     11,
+     168,
+     188,
+     109,
+     189,
+     -191,
+     29,
+     190,
+     113,
+     -192,
+     16,
+     -193,
+     -194
+    ],
+    [
+     194,
+     9,
+     101,
+     195,
+     196,
+     197,
+     198,
+     33,
+     44,
+     18,
+     199,
+     200,
+     201
+    ],
+    [
+     80,
+     202,
+     203,
+     204,
+     16,
+     205,
+     149,
+     206,
+     43,
+     207,
+     208
+    ],
+    [
+     209,
+     210,
+     156,
+     211,
+     212,
+     213,
+     72,
+     214,
+     33,
+     121,
+     215,
+     141,
+     216,
+     217,
+     50
+    ],
+    [
+     218,
+     219,
+     220,
+     221,
+     72,
+     222,
+     214
+    ],
+    [
+     223,
+     224,
+     225,
+     19,
+     226,
+     227,
+     228,
+     -230
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Fassade",
+  "Verkehr",
+  "Kosten",
+  "anpflanzen",
+  "Bürgersteig",
+  "Erwärmung"
+ ],
+ "glossary": [
+  [
+   "die Hitzeinsel, -n",
+   "heat island"
+  ],
+  [
+   "verdunsten",
+   "to evaporate"
+  ],
+  [
+   "die Kanalisation",
+   "sewer system"
+  ],
+  [
+   "verdichtet",
+   "compacted"
+  ],
+  [
+   "das Streusalz",
+   "road salt"
+  ],
+  [
+   "die Rinde",
+   "bark"
+  ],
+  [
+   "die Baumgrube, -n",
+   "tree pit"
+  ],
+  [
+   "durchlässig",
+   "permeable"
+  ],
+  [
+   "belasten",
+   "to burden, strain"
+  ],
+  [
+   "absterben",
+   "to die off"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wodurch entstehen städtische Hitzeinseln?",
+   "o": [
+    "Weil zu viele Bäume den Wind aufhalten.",
+    "Weil Asphalt und Beton Wärme speichern.",
+    "Weil Klimaanlagen zu wenig genutzt werden.",
+    "Weil alte Leitungen im Boden heiß werden."
+   ],
+   "a": 1,
+   "e": "Versiegelte Flächen speichern Wärme und geben sie nachts nur langsam ab."
+  },
+  {
+   "q": "Wie kühlen Bäume die Luft?",
+   "o": [
+    "Indem sie ihre Blätter nachts abwerfen.",
+    "Indem sie mit den Wurzeln Wärme aufnehmen.",
+    "Indem sie den Wind durch die Straßen lenken.",
+    "Indem sie Wasser über die Blätter verdunsten."
+   ],
+   "a": 3,
+   "e": "Verdunstung über die Blätter ist der zentrale Kühlmechanismus im Text."
+  },
+  {
+   "q": "Wie hat sich der Blick der Verwaltungen auf Stadtbäume verändert?",
+   "o": [
+    "Sie gelten nur noch als reine Dekoration.",
+    "Sie gelten als Gefahr für den Verkehr.",
+    "Sie werden wie Infrastruktur behandelt.",
+    "Sie werden nur noch am Stadtrand gepflanzt."
+   ],
+   "a": 2,
+   "e": "Bäume werden inzwischen ähnlich wie Leitungen oder Brücken eingeordnet."
+  },
+  {
+   "q": "Warum sterben viele junge Stadtbäume?",
+   "o": [
+    "Wegen verdichtetem Boden, Streusalz und Urin.",
+    "Wegen Insekten, Regen und zu viel Schatten.",
+    "Wegen zu großer Baumgruben und nasser Böden.",
+    "Wegen Abgasen, Lärm und vieler Bauarbeiten."
+   ],
+   "a": 0,
+   "e": "Der Text nennt genau diese drei Belastungen."
+  },
+  {
+   "q": "Was ist eine „Schwammstadt“?",
+   "o": [
+    "Eine Stadt, die Wasser speichert statt es abzuleiten.",
+    "Eine Stadt, die ihr Wasser aus dem Meer gewinnt.",
+    "Eine Stadt, in der keine Autos mehr fahren dürfen.",
+    "Eine Stadt, die Regenwasser schnell in Flüsse leitet."
+   ],
+   "a": 0,
+   "e": "Durchlässige Beläge und große Baumgruben halten Wasser in der Fläche."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum Bäume in Städten als Infrastruktur gelten.",
+   "model": "Bäume kühlen die Luft durch Verdunstung und nehmen Regenwasser auf, das sonst die Kanalisation überlasten würde. Damit erfüllen sie technische Aufgaben, ähnlich wie Leitungen oder Klimaanlagen.",
+   "kw": [
+    "kühlen",
+    "Verdunstung",
+    "Regenwasser",
+    "Kanalisation",
+    "Aufgaben"
+   ]
+  },
+  {
+   "q": "Welche Maßnahme gegen Hitze würden Sie in Ihrer Stadt vorschlagen? 1–2 Sätze.",
+   "model": "Ich würde vorschlagen, die Parkplätze an einer Hauptstraße durch Baumreihen zu ersetzen. Dadurch entstünde Schatten, und die Straße würde im Sommer deutlich kühler.",
+   "kw": [
+    "würde vorschlagen",
+    "ersetzen",
+    "Schatten",
+    "dadurch",
+    "kühler"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „städtischen Hitzeinseln“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “städtischen Hitzeinseln”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Fachleute",
+    "sprechen deshalb",
+    "von städtischen Hitzeinseln,",
+    "die vor allem",
+    "ältere Menschen",
+    "belasten."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „senkt“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “senkt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Auffällig ist,",
+    "dass",
+    "schon eine einzelne Baumreihe",
+    "die Temperatur am Gehweg",
+    "spürbar",
+    "senkt."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Inzwischen“ und nicht das Subjekt. Das Verb „werden“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Inzwischen” stands first, not the subject. The verb “werden” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „werden“ und „behandelt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “werden” and “behandelt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Inzwischen",
+    "werden sie",
+    "in vielen Verwaltungen",
+    "wie Infrastruktur behandelt",
+    "– ähnlich",
+    "wie Leitungen oder Brücken."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Unter dem Pflaster“ und nicht das Subjekt. Das Verb „ist“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Unter dem Pflaster” stands first, not the subject. The verb “ist” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „sodass“",
+     "d": "Nach „sodass“ wandert das konjugierte Verb ans Ende: „bekommen“.",
+     "en": [
+      "Subordinate clause with “sodass”",
+      "After “sodass” the conjugated verb moves to the end: “bekommen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Unter dem Pflaster",
+    "ist der Boden",
+    "verdichtet,",
+    "sodass die Wurzeln",
+    "kaum Luft und Wasser",
+    "bekommen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Gepflanzt“ steht vorn, weil es betont ist. „werden“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Gepflanzt” stands first because it is stressed. “werden” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „was“",
+     "d": "„was“ meint hier den ganzen Satz davor. Das Verb steht am Ende: „ist“.",
+     "en": [
+      "Relative clause with “was”",
+      "“was” refers to the whole sentence before it (which …). The verb goes to the end: “ist”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Gepflanzt",
+    "werden",
+    "deshalb zunehmend",
+    "Arten aus trockeneren Regionen,",
+    "was ökologisch",
+    "nicht unumstritten",
+    "ist."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „werden“ und „umgebaut“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “werden” and “umgebaut”. What happens matters, not who does it."
+     ]
+    },
+    {
+     "t": "statt … zu",
+     "d": "„statt … abzuleiten“: Das eine passiert nicht, das andere passiert dafür.",
+     "en": [
+      "statt … zu (instead of)",
+      "“statt … abzuleiten”: the one thing is not done, the other is done instead."
+     ]
+    }
+   ],
+   "chunks": [
+    "Manche Straßen",
+    "werden",
+    "zu sogenannten Schwammstädten",
+    "umgebaut,",
+    "die Wasser speichern",
+    "statt es abzuleiten."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Art, -en",
+   "kind, type · in biology: species",
+   "Arten"
+  ],
+  [
+   "politisch",
+   "political",
+   "politische"
+  ],
+  [
+   "ähnlich",
+   "similar · ähnlich wie: much like",
+   "ähnlich"
+  ],
+  [
+   "einsetzen",
+   "to deploy, put to use · sich einsetzen für: to campaign for",
+   "einsetzen"
+  ],
+  [
+   "die Luft",
+   "air",
+   "Luft"
+  ],
+  [
+   "bieten",
+   "to offer, provide",
+   "bieten"
+  ],
+  [
+   "der Boden, ¨-",
+   "ground, floor · in agriculture: soil",
+   "Boden"
+  ],
+  [
+   "die Temperatur, -en",
+   "temperature",
+   "Temperatur"
+  ],
+  [
+   "ableiten",
+   "to derive, deduce · of water: to drain away",
+   "abzuleiten"
+  ],
+  [
+   "die Wurzel, -n",
+   "root",
+   "Wurzeln"
+  ],
+  [
+   "die Nahrung",
+   "food, nourishment (of animals and in general)",
+   "Nahrung"
+  ],
+  [
+   "heimisch",
+   "native, indigenous · sich heimisch fühlen: to feel at home",
+   "heimischen"
+  ]
+ ],
+ "words": [
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "heiß",
+   "hot"
+  ],
+  [
+   "der Julitag, -e",
+   "day in July"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Unterschied, -e",
+   "difference"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Straße, -n",
+   "street"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Stadt, ¨-e",
+   "town, city"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "der Grad, -",
+   "degree"
+  ],
+  [
+   "betragen",
+   "to amount to"
+  ],
+  [
+   "der Asphalt",
+   "asphalt"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "der Beton",
+   "concrete"
+  ],
+  [
+   "speichern",
+   "to store"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Wärme",
+   "warmth, heat"
+  ],
+  [
+   "abgeben",
+   "to give off, to release"
+  ],
+  [
+   "sie",
+   "it: the heat"
+  ],
+  [
+   "nachts",
+   "at night"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "langsam",
+   "slowly"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "die Fachleute",
+   "experts · plural"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "städtisch",
+   "urban, of the city"
+  ],
+  [
+   "die Hitzeinsel, -n",
+   "heat island, very hot part of a city"
+  ],
+  [
+   "die, das",
+   "which, that · relative pronoun"
+  ],
+  [
+   "vor allem",
+   "above all"
+  ],
+  [
+   "älter",
+   "older, elderly"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "belasten",
+   "to burden, to put a strain on"
+  ],
+  [
+   "der Baum, ¨-e",
+   "tree"
+  ],
+  [
+   "dagegen",
+   "by contrast"
+  ],
+  [
+   "kühlen",
+   "to cool"
+  ],
+  [
+   "die Luft",
+   "air"
+  ],
+  [
+   "indem",
+   "by (doing)"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "das Wasser",
+   "water"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "das Blatt, ¨-er",
+   "leaf"
+  ],
+  [
+   "verdunsten",
+   "to let (water) evaporate"
+  ],
+  [
+   "messbar",
+   "measurable"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "einfach",
+   "simple"
+  ],
+  [
+   "der Sensor, -en",
+   "sensor"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "die Kommune, -n",
+   "municipality"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "einsetzen",
+   "to use, to put to use"
+  ],
+  [
+   "sie",
+   "they: the sensors"
+  ],
+  [
+   "aufzeichnen",
+   "to record"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "stark",
+   "strong, hard"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "die Fassade, -n",
+   "front of a building"
+  ],
+  [
+   "begrünt",
+   "planted with greenery"
+  ],
+  [
+   "die Fläche, -n",
+   "area, surface"
+  ],
+  [
+   "tagsüber",
+   "during the day"
+  ],
+  [
+   "sich aufheizen",
+   "to heat up"
+  ],
+  [
+   "auffällig",
+   "striking, noticeably"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "einzeln",
+   "single, individual"
+  ],
+  [
+   "die Baumreihe, -n",
+   "row of trees"
+  ],
+  [
+   "die Temperatur, -en",
+   "temperature"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Gehweg, -e",
+   "pavement, sidewalk"
+  ],
+  [
+   "spürbar",
+   "noticeable, noticeably"
+  ],
+  [
+   "senken",
+   "to lower"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Daten (plural)",
+   "data"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "die Debatte, -n",
+   "debate"
+  ],
+  [
+   "verändern",
+   "to change something"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "die Behauptung, -en",
+   "claim"
+  ],
+  [
+   "überprüfbar",
+   "verifiable"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "der Stadtbaum, ¨-e",
+   "city tree"
+  ],
+  [
+   "rein",
+   "pure"
+  ],
+  [
+   "die Dekoration, -en",
+   "decoration"
+  ],
+  [
+   "sich kümmern um",
+   "to look after"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "übrig",
+   "left over"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Verwaltung, -en",
+   "administration, authority"
+  ],
+  [
+   "wie",
+   "like"
+  ],
+  [
+   "die Infrastruktur, -en",
+   "infrastructure"
+  ],
+  [
+   "behandeln",
+   "to treat"
+  ],
+  [
+   "ähnlich wie",
+   "similar to"
+  ],
+  [
+   "die Leitung, -en",
+   "pipe, cable"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "die Brücke, -n",
+   "bridge"
+  ],
+  [
+   "denn",
+   "because, for"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "groß",
+   "big (größer: bigger)"
+  ],
+  [
+   "ersetzen",
+   "to replace"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "rechnerisch",
+   "on paper, arithmetically"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "die Klimaanlage, -n",
+   "air conditioner"
+  ],
+  [
+   "zugleich",
+   "at the same time"
+  ],
+  [
+   "aufnehmen",
+   "to take in, to absorb"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "das Regenwasser",
+   "rainwater"
+  ],
+  [
+   "sonst",
+   "otherwise"
+  ],
+  [
+   "die Kanalisation, -en",
+   "sewer system"
+  ],
+  [
+   "überlasten",
+   "to overload"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "allerdings",
+   "however"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Innenstadt, ¨-e",
+   "city centre"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "einfach",
+   "simple · einfacher: simpler"
+  ],
+  [
+   "der Bewohner, -",
+   "resident"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Pflaster, -",
+   "paving; also: sticking plaster"
+  ],
+  [
+   "der Boden, ¨-",
+   "soil, ground"
+  ],
+  [
+   "verdichtet",
+   "compacted, pressed hard"
+  ],
+  [
+   "sodass",
+   "so that, with the result that"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Wurzel, -n",
+   "root"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "bekommen",
+   "to get"
+  ],
+  [
+   "das Streusalz",
+   "road salt"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Winter, -",
+   "winter"
+  ],
+  [
+   "der Hundeurin",
+   "dog urine"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "das ganze Jahr über",
+   "all year round"
+  ],
+  [
+   "schädigen",
+   "to damage"
+  ],
+  [
+   "zusätzlich",
+   "additionally, in addition"
+  ],
+  [
+   "die Rinde, -n",
+   "bark"
+  ],
+  [
+   "absterben",
+   "to die off"
+  ],
+  [
+   "frisch",
+   "freshly, newly"
+  ],
+  [
+   "pflanzen",
+   "to plant"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "die Auswahl",
+   "choice"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "die Art, -en",
+   "species, kind"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "klassisch",
+   "classic"
+  ],
+  [
+   "der Straßenbaum, ¨-e",
+   "street tree"
+  ],
+  [
+   "wie",
+   "such as"
+  ],
+  [
+   "die Rosskastanie, -n",
+   "horse chestnut tree"
+  ],
+  [
+   "leiden unter",
+   "to suffer from"
+  ],
+  [
+   "die Hitze",
+   "heat"
+  ],
+  [
+   "der Schädling, -e",
+   "pest"
+  ],
+  [
+   "zunehmend",
+   "increasingly"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "trocken",
+   "dry (comparative: drier)"
+  ],
+  [
+   "die Region, -en",
+   "region"
+  ],
+  [
+   "was",
+   "which · refers to the whole clause"
+  ],
+  [
+   "ökologisch",
+   "ecological(ly)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "unumstritten",
+   "undisputed"
+  ],
+  [
+   "der Kritiker, -",
+   "critic"
+  ],
+  [
+   "warnen",
+   "to warn"
+  ],
+  [
+   "fremd",
+   "unfamiliar, strange"
+  ],
+  [
+   "heimisch",
+   "native, local"
+  ],
+  [
+   "das Insekt, -en",
+   "insect"
+  ],
+  [
+   "die Nahrung",
+   "food"
+  ],
+  [
+   "bieten",
+   "to offer"
+  ],
+  [
+   "Kopenhagen",
+   "Copenhagen"
+  ],
+  [
+   "Barcelona",
+   "a city in Spain"
+  ],
+  [
+   "setzen auf",
+   "to rely on, to go for"
+  ],
+  [
+   "die Baumgrube, -n",
+   "hole for planting a tree"
+  ],
+  [
+   "durchlässig",
+   "letting water through"
+  ],
+  [
+   "der Belag, ¨-e",
+   "surface, covering"
+  ],
+  [
+   "manche",
+   "some"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "sogenannt",
+   "so-called"
+  ],
+  [
+   "die Schwammstadt, ¨-e",
+   "“sponge city”: it stores rainwater"
+  ],
+  [
+   "umbauen",
+   "to convert, to rebuild"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "ableiten",
+   "to drain off, to divert"
+  ],
+  [
+   "das Projekt, -e",
+   "project"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "teuer",
+   "expensive"
+  ],
+  [
+   "dauern",
+   "to last, to take (time)"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "sichtbar",
+   "visible, visibly"
+  ],
+  [
+   "wirken",
+   "to take effect"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Generation, -en",
+   "generation"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "erleben",
+   "to live to see, to experience"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Schatten, -",
+   "shade, shadow"
+  ],
+  [
+   "genießen",
+   "to enjoy"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "darin",
+   "in it · da + in"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "politisch",
+   "political"
+  ],
+  [
+   "die Schwierigkeit, -en",
+   "difficulty"
+  ],
+  [
+   "solcher",
+   "such"
+  ],
+  [
+   "das Vorhaben, -",
+   "plan, undertaking"
+  ]
+ ],
+ "forms": [
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "betragen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "speichern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "abgeben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "abgeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sprechen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "belasten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "kühlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verdunsten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einsetzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "aufzeichnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "aufzeichnen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "aufheizen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "senken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "haben verändert",
+    "Perfekt",
+    "perfect",
+    "have changed"
+   ]
+  ],
+  [
+   "verändern",
+   "Partizip II",
+   "past participle",
+   [
+    "haben verändert",
+    "Perfekt",
+    "perfect",
+    "have changed"
+   ]
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "gelten",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kümmern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "werden behandelt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are treated"
+   ]
+  ],
+  [
+   "behandeln",
+   "Partizip II",
+   "past participle",
+   [
+    "werden behandelt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are treated"
+   ]
+  ],
+  [
+   "ersetzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufnehmen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufnehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "überlasten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bekommen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "schädigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "absterben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "pflanzen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "absterben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat verändert",
+    "Perfekt",
+    "perfect",
+    "has changed"
+   ]
+  ],
+  [
+   "verändern",
+   "Partizip II",
+   "past participle",
+   [
+    "hat verändert",
+    "Perfekt",
+    "perfect",
+    "has changed"
+   ]
+  ],
+  [
+   "leiden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "pflanzen",
+   "Partizip II",
+   "past participle",
+   [
+    "Gepflanzt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are planted"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "Gepflanzt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are planted"
+   ]
+  ],
+  [
+   "warnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bieten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "setzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "werden umgebaut",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are converted"
+   ]
+  ],
+  [
+   "umbauen",
+   "Partizip II",
+   "past participle",
+   [
+    "werden umgebaut",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are converted"
+   ]
+  ],
+  [
+   "speichern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ableiten",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "dauern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wirken",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "pflanzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erleben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "genießen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

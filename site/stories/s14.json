@@ -1,0 +1,2327 @@
+{
+ "id": "s14",
+ "title": "Was mit dem Plastik geschieht",
+ "level": "B2",
+ "theme": "Umwelt & Konsum",
+ "blurb": "Der Weg einer Verpackung von der gelben Tonne bis ins Meer – und wo die Rechnung nicht aufgeht.",
+ "paragraphs": [
+  {
+   "de": [
+    "Eine Joghurtverpackung wird in Deutschland durchschnittlich zwölf Tage {{benutzt}} und bleibt danach Jahrhunderte erhalten.",
+    "Landet sie in der gelben Tonne, beginnt ein technisch aufwendiger {{Sortierprozess}}.",
+    "Anlagen trennen die Kunststoffe mit Infrarotlicht nach ihrer chemischen {{Zusammensetzung}}.",
+    "Verbundmaterialien aus Kunststoff und Aluminium lassen sich dabei allerdings kaum {{trennen}}."
+   ],
+   "enS": [
+    "A yoghurt package is used in Germany for an average of twelve days and then survives for centuries.",
+    "If it ends up in the yellow bin, a technically elaborate sorting process begins.",
+    "Plants separate the plastics with infrared light according to their chemical composition.",
+    "Composite materials made of plastic and aluminium, however, can hardly be separated in the process."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "8": 1,
+     "10": 2,
+     "13": 3
+    },
+    {
+     "0": 4,
+     "6": 5
+    },
+    {
+     "1": 6
+    },
+    {
+     "5": 7,
+     "10": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     -11,
+     11,
+     12,
+     10
+    ],
+    [
+     13,
+     14,
+     3,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     -22,
+     22
+    ],
+    [
+     -24,
+     24,
+     25,
+     -27,
+     27,
+     28,
+     29,
+     30,
+     31,
+     -33
+    ],
+    [
+     33,
+     34,
+     26,
+     9,
+     35,
+     36,
+     36,
+     37,
+     38,
+     39,
+     24
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Bevor die Verpackung überhaupt in der Tonne {{landet}}, ist sie mehrfach transportiert worden.",
+    "Ein einziger Joghurtbecher legt bis zum Regal häufig mehrere hundert Kilometer {{zurück}}.",
+    "Deshalb entsteht ein Teil der Umweltbelastung nicht beim Material, sondern beim {{Transport}}.",
+    "Wer nur über Recycling spricht, übersieht diesen Anteil {{regelmäßig}}.",
+    "Hinzu kommt, dass leichte Verpackungen den Transport {{günstiger}} machen.",
+    "Genau deshalb setzten Hersteller jahrzehntelang auf möglichst dünne {{Folien}}.",
+    "Was den Transport entlastet, erschwert allerdings das spätere {{Sortieren}}."
+   ],
+   "enS": [
+    "Before the packaging even lands in the bin it has been transported several times.",
+    "A single yoghurt pot frequently covers several hundred kilometres before reaching the shelf.",
+    "That is why part of the environmental burden arises not from the material but from transport.",
+    "Anyone who talks only about recycling regularly overlooks this share.",
+    "In addition, light packaging makes transport cheaper.",
+    "It is precisely for this reason that manufacturers relied for decades on films that were as thin as possible.",
+    "What eases transport, however, makes later sorting more difficult."
+   ],
+   "f": [
+    {
+     "7": 4,
+     "8": 9,
+     "11": 10,
+     "12": 11
+    },
+    {
+     "3": 12,
+     "11": 13
+    },
+    {
+     "1": 14
+    },
+    {
+     "4": 15,
+     "5": 16
+    },
+    {
+     "0": 17,
+     "1": 18,
+     "8": 19
+    },
+    {
+     "2": 20
+    },
+    {
+     "3": 21,
+     "4": 22
+    }
+   ],
+   "w": [
+    [
+     40,
+     41,
+     42,
+     43,
+     3,
+     15,
+     17,
+     13,
+     44,
+     14,
+     45,
+     46,
+     47
+    ],
+    [
+     19,
+     48,
+     49,
+     -51,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     50
+    ],
+    [
+     58,
+     -60,
+     19,
+     60,
+     15,
+     61,
+     62,
+     63,
+     64,
+     65,
+     63,
+     66
+    ],
+    [
+     67,
+     68,
+     69,
+     70,
+     71,
+     -73,
+     73,
+     -75,
+     75
+    ],
+    [
+     76,
+     76,
+     77,
+     78,
+     42,
+     79,
+     66,
+     80,
+     81
+    ],
+    [
+     82,
+     58,
+     -84,
+     -85,
+     85,
+     83,
+     86,
+     87,
+     -89
+    ],
+    [
+     89,
+     79,
+     66,
+     -91,
+     -92,
+     38,
+     92,
+     93,
+     94
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nur ein Teil des gesammelten Plastiks wird tatsächlich zu neuem Material {{verarbeitet}}.",
+    "Ein großer Anteil wird verbrannt, wobei die Energie immerhin zur Wärmeerzeugung {{genutzt}} wird.",
+    "Weil recyceltes Granulat oft teurer ist als neues, greifen Hersteller lieber zur {{Neuware}}.",
+    "Solange Erdöl billig bleibt, hat Recycling einen strukturellen {{Nachteil}}."
+   ],
+   "enS": [
+    "Only a part of the collected plastic is actually processed into new material.",
+    "A large proportion is burnt, whereby the energy is at least used for generating heat.",
+    "Because recycled granulate is often more expensive than new material, manufacturers prefer to reach for virgin plastic.",
+    "As long as crude oil stays cheap, recycling is at a structural disadvantage."
+   ],
+   "f": [
+    {
+     "4": 23,
+     "6": 24,
+     "11": 25
+    },
+    {
+     "3": 26,
+     "4": 27,
+     "11": 28,
+     "12": 29
+    },
+    {
+     "1": 30,
+     "5": 31,
+     "8": 32
+    },
+    {
+     "3": 2,
+     "4": 33
+    }
+   ],
+   "w": [
+    [
+     68,
+     19,
+     60,
+     95,
+     96,
+     97,
+     2,
+     98,
+     99,
+     100,
+     64,
+     101
+    ],
+    [
+     19,
+     102,
+     74,
+     2,
+     103,
+     104,
+     41,
+     105,
+     106,
+     107,
+     108,
+     109,
+     2
+    ],
+    [
+     110,
+     111,
+     112,
+     113,
+     114,
+     44,
+     115,
+     100,
+     116,
+     84,
+     117,
+     116,
+     118
+    ],
+    [
+     119,
+     -121,
+     121,
+     122,
+     123,
+     70,
+     124,
+     125,
+     126
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Was nicht im System bleibt, gelangt über Flüsse ins {{Meer}}.",
+    "Dort zerfällt es unter Sonne und Wellen zu Partikeln, die kleiner als fünf Millimeter {{sind}}.",
+    "Dieses Mikroplastik wurde inzwischen in Fischen, im Trinkwasser und sogar in menschlichem Blut {{nachgewiesen}}.",
+    "Welche gesundheitlichen Folgen das langfristig hat, ist bislang nicht abschließend {{geklärt}}."
+   ],
+   "enS": [
+    "What does not stay in the system reaches the sea via rivers.",
+    "There it breaks down under sun and waves into particles smaller than five millimetres.",
+    "This microplastic has by now been detected in fish, in drinking water and even in human blood.",
+    "What health consequences this has in the long term has so far not been conclusively clarified."
+   ],
+   "f": [
+    {
+     "4": 2,
+     "5": 34
+    },
+    {
+     "1": 35,
+     "14": 36
+    },
+    {
+     "2": 37,
+     "13": 38
+    },
+    {
+     "5": 33,
+     "6": 39,
+     "10": 40
+    }
+   ],
+   "w": [
+    [
+     89,
+     62,
+     127,
+     128,
+     122,
+     -130,
+     130,
+     131,
+     132,
+     133
+    ],
+    [
+     134,
+     -136,
+     136,
+     137,
+     138,
+     9,
+     139,
+     140,
+     141,
+     142,
+     143,
+     115,
+     144,
+     145,
+     146
+    ],
+    [
+     73,
+     147,
+     148,
+     149,
+     3,
+     150,
+     127,
+     151,
+     9,
+     152,
+     3,
+     153,
+     154,
+     -156
+    ],
+    [
+     156,
+     157,
+     158,
+     92,
+     159,
+     160,
+     44,
+     161,
+     62,
+     -163,
+     163
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein weiteres Problem ist die {{Sortenvielfalt}} der Kunststoffe.",
+    "Allein für Lebensmittelverpackungen sind mehrere Dutzend Varianten im {{Umlauf}}.",
+    "Je mehr Sorten gemischt werden, desto geringer ist die Qualität des {{Rezyklats}}.",
+    "Aus gemischtem Material entstehen deshalb selten neue Becher, sondern eher Bänke oder {{Rohre}}."
+   ],
+   "enS": [
+    "A further problem is the variety of plastic types.",
+    "For food packaging alone several dozen variants are in circulation.",
+    "The more types are mixed, the lower the quality of the recyclate.",
+    "Out of mixed material, therefore, new pots rarely emerge, but rather benches or pipes."
+   ],
+   "f": [
+    {
+     "3": 31
+    },
+    {
+     "3": 36
+    },
+    {
+     "3": 41,
+     "4": 42,
+     "7": 31
+    },
+    {
+     "3": 43
+    }
+   ],
+   "w": [
+    [
+     19,
+     164,
+     165,
+     44,
+     41,
+     166,
+     167,
+     26
+    ],
+    [
+     168,
+     169,
+     170,
+     146,
+     55,
+     171,
+     172,
+     -174,
+     173
+    ],
+    [
+     174,
+     175,
+     176,
+     177,
+     178,
+     174,
+     179,
+     44,
+     41,
+     180,
+     95,
+     181
+    ],
+    [
+     34,
+     182,
+     64,
+     59,
+     58,
+     183,
+     100,
+     184,
+     65,
+     185,
+     186,
+     187,
+     188
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Fachleute halten das Sammeln aus dem Meer für weitgehend {{aussichtslos}}.",
+    "Wirksamer sei es, Verpackungen von vornherein einfacher und sortenrein zu {{gestalten}}.",
+    "Einige Länder verlangen deshalb von Herstellern eine Abgabe, die sich am Recyclingaufwand {{orientiert}}.",
+    "Das verlagert die Verantwortung dorthin, wo die Entscheidung tatsächlich {{getroffen}} wird.",
+    "Entschieden wird über eine Verpackung ohnehin lange vor dem {{Einkauf}}."
+   ],
+   "enS": [
+    "Experts consider collecting from the sea largely hopeless.",
+    "It would be more effective to design packaging from the outset in a simpler and single-material way.",
+    "Some countries therefore require a levy from manufacturers that is based on the recycling effort.",
+    "That shifts responsibility to where the decision is actually made.",
+    "A decision about packaging is in any case made long before the shopping trip."
+   ],
+   "f": [
+    {
+     "1": 44
+    },
+    {
+     "1": 45,
+     "10": 46
+    },
+    {
+     "2": 47,
+     "12": 48
+    },
+    {
+     "1": 49,
+     "9": 50,
+     "10": 51
+    },
+    {
+     "0": 52,
+     "1": 53
+    }
+   ],
+   "w": [
+    [
+     189,
+     190,
+     92,
+     191,
+     34,
+     192,
+     133,
+     190,
+     193,
+     -195
+    ],
+    [
+     195,
+     196,
+     136,
+     42,
+     -198,
+     197,
+     198,
+     9,
+     199,
+     99,
+     200
+    ],
+    [
+     201,
+     202,
+     203,
+     58,
+     204,
+     84,
+     0,
+     -206,
+     142,
+     206,
+     207,
+     208,
+     -210
+    ],
+    [
+     92,
+     -211,
+     41,
+     211,
+     212,
+     213,
+     41,
+     214,
+     98,
+     215,
+     2
+    ],
+    [
+     216,
+     2,
+     69,
+     0,
+     42,
+     -218,
+     218,
+     219,
+     192,
+     220
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Verbraucher",
+  "Deponie",
+  "einsammeln",
+  "Vorschrift",
+  "Gewicht",
+  "Verpackung"
+ ],
+ "glossary": [
+  [
+   "die Verpackung, -en",
+   "packaging"
+  ],
+  [
+   "der Kunststoff, -e",
+   "plastic"
+  ],
+  [
+   "die Zusammensetzung",
+   "composition"
+  ],
+  [
+   "das Verbundmaterial, -ien",
+   "composite material"
+  ],
+  [
+   "verarbeiten",
+   "to process"
+  ],
+  [
+   "nachweisen",
+   "to detect, prove"
+  ],
+  [
+   "sortenrein",
+   "single-material, sorted by type"
+  ],
+  [
+   "die Abgabe, -n",
+   "levy, charge"
+  ],
+  [
+   "aussichtslos",
+   "hopeless"
+  ],
+  [
+   "verlagern",
+   "to shift"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wie werden Kunststoffe in Sortieranlagen getrennt?",
+   "o": [
+    "Mit starken Magneten nach ihrem Gewicht.",
+    "Von Hand nach Farbe und Größe der Verpackung.",
+    "In Wasserbädern nach ihrem Alter.",
+    "Mit Infrarotlicht nach chemischer Zusammensetzung."
+   ],
+   "a": 3,
+   "e": "Infrarot erkennt die Kunststoffart."
+  },
+  {
+   "q": "Warum greifen Hersteller oft zu neuem Plastik?",
+   "o": [
+    "Neues Plastik ist gesetzlich vorgeschrieben.",
+    "Recyceltes Granulat ist häufig teurer.",
+    "Recyceltes Granulat ist immer giftig.",
+    "Neues Plastik lässt sich leichter sortieren."
+   ],
+   "a": 1,
+   "e": "Solange Erdöl billig ist, hat Recycling einen Kostennachteil."
+  },
+  {
+   "q": "Was ist Mikroplastik?",
+   "o": [
+    "Partikel kleiner als fünf Millimeter.",
+    "Folien dünner als fünf Millimeter.",
+    "Ein besonders leichter Werkstoff.",
+    "Kunststoff, der sich im Wasser löst."
+   ],
+   "a": 0,
+   "e": "Es entsteht, wenn Plastik unter Sonne und Wellen zerfällt."
+  },
+  {
+   "q": "Wie bewerten Fachleute das Einsammeln von Plastik im Meer?",
+   "o": [
+    "Als wichtigste Maßnahme.",
+    "Als einfach und billig.",
+    "Als weitgehend aussichtslos.",
+    "Als bereits abgeschlossen."
+   ],
+   "a": 2,
+   "e": "Wirksamer sei bessere Gestaltung der Verpackung von Anfang an."
+  },
+  {
+   "q": "Was bewirkt eine Abgabe nach Recyclingaufwand?",
+   "o": [
+    "Sie verbietet alle Verpackungen aus Plastik.",
+    "Sie senkt den Preis für neues Erdöl.",
+    "Sie verlagert Verantwortung zu den Herstellern.",
+    "Sie bezahlt das Sammeln im offenen Meer."
+   ],
+   "a": 2,
+   "e": "Die Entscheidung über das Material fällt beim Hersteller."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie in 1–2 Sätzen zusammen, warum Recycling in der Praxis schwierig ist.",
+   "model": "Verbundmaterialien lassen sich kaum trennen, und recyceltes Granulat ist oft teurer als Neuware. Deshalb wird ein großer Teil des gesammelten Plastiks verbrannt statt wiederverwertet.",
+   "kw": [
+    "Verbundmaterialien",
+    "trennen",
+    "teurer",
+    "Neuware",
+    "verbrannt"
+   ]
+  },
+  {
+   "q": "Welche Verantwortung sollten Hersteller Ihrer Meinung nach tragen? 1–2 Sätze.",
+   "model": "Hersteller sollten Verpackungen so gestalten, dass sie sortenrein und leicht zu recyceln sind. Eine Abgabe, die sich am Recyclingaufwand orientiert, wäre dafür ein sinnvoller Anreiz.",
+   "kw": [
+    "Hersteller",
+    "gestalten",
+    "sortenrein",
+    "Abgabe",
+    "Anreiz"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „benutzt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “benutzt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eine Joghurtverpackung",
+    "wird",
+    "in Deutschland",
+    "durchschnittlich zwölf Tage",
+    "benutzt",
+    "und bleibt danach",
+    "Jahrhunderte erhalten."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Bevor“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „ist“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Bevor” fills position one. So the verb of the main clause follows at once: “ist”."
+     ]
+    },
+    {
+     "t": "Passiv, abgeschlossen",
+     "d": "sein + Partizip II + worden: „ist“ und „transportiert worden“. Wichtig ist, was passiert ist, nicht, wer es getan hat.",
+     "en": [
+      "Passive, completed",
+      "sein + past participle + worden: “ist” and “transportiert worden”. What happened matters, not who did it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bevor die Verpackung",
+    "überhaupt",
+    "in der Tonne landet,",
+    "ist sie",
+    "mehrfach",
+    "transportiert worden."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „verbrannt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “verbrannt”. What happens matters, not who does it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wobei“",
+     "d": "Nach „wobei“ wandert das konjugierte Verb ans Ende: „wird“.",
+     "en": [
+      "Subordinate clause with “wobei”",
+      "After “wobei” the conjugated verb moves to the end: “wird”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein großer Anteil",
+    "wird verbrannt,",
+    "wobei die Energie",
+    "immerhin",
+    "zur Wärmeerzeugung",
+    "genutzt wird."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Dort“ und nicht das Subjekt. Das Verb „zerfällt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Dort” stands first, not the subject. The verb “zerfällt” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Partikeln“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Partikeln”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Dort",
+    "zerfällt es",
+    "unter Sonne und Wellen",
+    "zu Partikeln,",
+    "die kleiner",
+    "als fünf Millimeter",
+    "sind."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "je … desto",
+     "d": "Nach „je“ steht das Verb am Ende („werden“). Nach „desto“ und dem Komparativ folgt sofort das Verb („ist“).",
+     "en": [
+      "je … desto (the … the …)",
+      "After “je” the verb goes to the end (“werden”). After “desto” and the comparative the verb follows at once (“ist”)."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Rezyklats“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Rezyklats”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Je mehr Sorten",
+    "gemischt werden,",
+    "desto geringer",
+    "ist",
+    "die Qualität",
+    "des Rezyklats."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „sei“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “sei”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    },
+    {
+     "t": "Infinitiv mit „zu“",
+     "d": "„Verpackungen … zu gestalten“ hängt von einem Wort im anderen Satzteil ab. „zu“ steht direkt vor dem Infinitiv, bei trennbaren Verben in der Mitte.",
+     "en": [
+      "Infinitive with “zu”",
+      "“Verpackungen … zu gestalten” depends on a word in the other part of the sentence. “zu” comes right before the infinitive; with separable verbs it goes in the middle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wirksamer",
+    "sei es,",
+    "Verpackungen",
+    "von vornherein einfacher",
+    "und sortenrein",
+    "zu gestalten."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Anlage, -n",
+   "plant, installation · also: investment; enclosure; talent",
+   "Anlagen"
+  ],
+  [
+   "eher",
+   "rather, more likely · also: earlier, sooner",
+   "eher"
+  ],
+  [
+   "nutzen",
+   "to use, make use of · also: to be of use",
+   "genutzt"
+  ],
+  [
+   "die Energie, -n",
+   "energy",
+   "Energie"
+  ],
+  [
+   "das Jahrhundert, -e",
+   "century",
+   "Jahrhunderte"
+  ],
+  [
+   "gering",
+   "low, small, slight",
+   "geringer"
+  ],
+  [
+   "bevor",
+   "before (conjunction)",
+   "Bevor"
+  ],
+  [
+   "wobei",
+   "whereby, in the course of which",
+   "wobei"
+  ],
+  [
+   "technisch",
+   "technical",
+   "technisch"
+  ],
+  [
+   "die Folie, -n",
+   "film, foil · in a talk: slide",
+   "Folien"
+  ],
+  [
+   "chemisch",
+   "chemical",
+   "chemischen"
+  ],
+  [
+   "das Blut",
+   "blood",
+   "Blut"
+  ],
+  [
+   "immerhin",
+   "at least, after all — concedes a small positive",
+   "immerhin"
+  ],
+  [
+   "die Welle, -n",
+   "wave",
+   "Wellen"
+  ],
+  [
+   "desto",
+   "the … (je mehr … desto weniger: the more … the less)",
+   "desto"
+  ],
+  [
+   "das Dutzend, -e",
+   "dozen",
+   "Dutzend"
+  ],
+  [
+   "der Millimeter, -",
+   "millimetre",
+   "Millimeter"
+  ],
+  [
+   "der Nachteil, -e",
+   "disadvantage, drawback",
+   "Nachteil"
+  ],
+  [
+   "die Tonne, -n",
+   "tonne (weight) · also: bin, barrel",
+   "Tonne"
+  ],
+  [
+   "dorthin",
+   "(to) there — motion towards",
+   "dorthin"
+  ]
+ ],
+ "words": [
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Joghurtverpackung, -en",
+   "yoghurt package"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "durchschnittlich",
+   "on average"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "benutzen",
+   "to use"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "erhalten bleiben",
+   "to survive, to be preserved"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "das Jahrhundert, -e",
+   "century"
+  ],
+  [
+   "landen",
+   "to end up, to land"
+  ],
+  [
+   "sie",
+   "it: the packaging"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "gelb",
+   "yellow"
+  ],
+  [
+   "die Tonne, -n",
+   "bin"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "technisch",
+   "technical(ly)"
+  ],
+  [
+   "aufwendig",
+   "elaborate, involving a lot of work"
+  ],
+  [
+   "der Sortierprozess, -e",
+   "sorting process"
+  ],
+  [
+   "die Anlage, -n",
+   "plant, facility"
+  ],
+  [
+   "trennen",
+   "to separate"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Kunststoff, -e",
+   "plastic"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "das Infrarotlicht",
+   "infrared light"
+  ],
+  [
+   "nach",
+   "according to, by"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "chemisch",
+   "chemical"
+  ],
+  [
+   "die Zusammensetzung, -en",
+   "composition, make-up"
+  ],
+  [
+   "das Verbundmaterial, -ien",
+   "composite material"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "das Aluminium",
+   "aluminium"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "bevor",
+   "before"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Verpackung, -en",
+   "packaging"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "mehrfach",
+   "several times"
+  ],
+  [
+   "transportieren",
+   "to transport"
+  ],
+  [
+   "werden",
+   "been · forms the passive perfect"
+  ],
+  [
+   "einzig",
+   "single, only"
+  ],
+  [
+   "der Joghurtbecher, -",
+   "yoghurt pot"
+  ],
+  [
+   "zurücklegen",
+   "to cover (a distance)"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "das Regal, -e",
+   "shelf"
+  ],
+  [
+   "häufig",
+   "often, frequently"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "hundert",
+   "hundred"
+  ],
+  [
+   "der Kilometer, -",
+   "kilometre"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "die Umweltbelastung, -en",
+   "harm to the environment"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Material, -ien",
+   "material"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "der Transport, -e",
+   "transport"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "das Recycling",
+   "recycling"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "übersehen",
+   "to overlook"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Anteil, -e",
+   "share, proportion"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "hinzukommen",
+   "to be added; here: what is more"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "leicht",
+   "light"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "günstig",
+   "cheap (comparative: cheaper)"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "setzen auf",
+   "to rely on, to go for"
+  ],
+  [
+   "der Hersteller, -",
+   "manufacturer"
+  ],
+  [
+   "jahrzehntelang",
+   "for decades"
+  ],
+  [
+   "möglichst",
+   "as … as possible"
+  ],
+  [
+   "dünn",
+   "thin"
+  ],
+  [
+   "die Folie, -n",
+   "film, plastic foil"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "entlasten",
+   "to relieve, to take the load off"
+  ],
+  [
+   "erschweren",
+   "to make harder"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "das Sortieren",
+   "sorting"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "sammeln",
+   "to collect"
+  ],
+  [
+   "das Plastik",
+   "plastic"
+  ],
+  [
+   "tatsächlich",
+   "really, in fact"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "verarbeiten",
+   "to process"
+  ],
+  [
+   "groß",
+   "big (größer: bigger)"
+  ],
+  [
+   "verbrennen",
+   "to burn"
+  ],
+  [
+   "wobei",
+   "and in the process, whereby"
+  ],
+  [
+   "die Energie, -n",
+   "energy"
+  ],
+  [
+   "immerhin",
+   "at least, after all"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Wärmeerzeugung",
+   "heat production"
+  ],
+  [
+   "nutzen",
+   "to use"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "recyceln",
+   "to recycle"
+  ],
+  [
+   "das Granulat, -e",
+   "small grains (of plastic)"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "teuer",
+   "expensive · teurer: more expensive"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "greifen zu",
+   "to reach for; here: to choose"
+  ],
+  [
+   "lieber",
+   "rather, preferably"
+  ],
+  [
+   "die Neuware, -n",
+   "new material"
+  ],
+  [
+   "solange",
+   "as long as"
+  ],
+  [
+   "das Erdöl",
+   "crude oil"
+  ],
+  [
+   "billig",
+   "cheap"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "strukturell",
+   "structural"
+  ],
+  [
+   "der Nachteil, -e",
+   "disadvantage"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das System, -e",
+   "system"
+  ],
+  [
+   "gelangen",
+   "to get to, to reach"
+  ],
+  [
+   "über",
+   "via"
+  ],
+  [
+   "der Fluss, ¨-e",
+   "river"
+  ],
+  [
+   "in",
+   "into the · in + das"
+  ],
+  [
+   "das Meer, -e",
+   "sea"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "zerfallen",
+   "to break down, to fall apart"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "unter",
+   "in, under (the effect of)"
+  ],
+  [
+   "die Sonne, -n",
+   "sun"
+  ],
+  [
+   "die Welle, -n",
+   "wave"
+  ],
+  [
+   "zerfallen zu",
+   "to break down into"
+  ],
+  [
+   "das Partikel, -",
+   "particle"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "klein",
+   "small (comparative: smaller)"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "der Millimeter, -",
+   "millimetre"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "das Mikroplastik",
+   "tiny pieces of plastic"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "der Fisch, -e",
+   "fish"
+  ],
+  [
+   "das Trinkwasser",
+   "drinking water"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "menschlich",
+   "human"
+  ],
+  [
+   "das Blut",
+   "blood"
+  ],
+  [
+   "nachweisen",
+   "to prove, to detect"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "gesundheitlich",
+   "for one’s health, health-related"
+  ],
+  [
+   "die Folge, -n",
+   "consequence"
+  ],
+  [
+   "langfristig",
+   "in the long term"
+  ],
+  [
+   "Folgen haben",
+   "to have consequences"
+  ],
+  [
+   "bislang",
+   "so far, up to now"
+  ],
+  [
+   "abschließend",
+   "finally, conclusively"
+  ],
+  [
+   "klären",
+   "to clarify, to settle"
+  ],
+  [
+   "weiter",
+   "further, another"
+  ],
+  [
+   "das Problem, -e",
+   "problem"
+  ],
+  [
+   "die Sortenvielfalt",
+   "large number of types"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "allein",
+   "alone, just"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Lebensmittelverpackung, -en",
+   "food packaging"
+  ],
+  [
+   "das Dutzend, -e",
+   "dozen"
+  ],
+  [
+   "die Variante, -n",
+   "variant, version"
+  ],
+  [
+   "im Umlauf",
+   "in circulation"
+  ],
+  [
+   "je … desto",
+   "the … the"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "die Sorte, -n",
+   "kind, type"
+  ],
+  [
+   "mischen",
+   "to mix"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "gering",
+   "low (comparative: lower)"
+  ],
+  [
+   "die Qualität, -en",
+   "quality"
+  ],
+  [
+   "das Rezyklat, -e",
+   "recycled material"
+  ],
+  [
+   "gemischt",
+   "mixed"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "der Becher, -",
+   "pot, cup"
+  ],
+  [
+   "eher",
+   "rather"
+  ],
+  [
+   "die Bank, ¨-e",
+   "bench"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "das Rohr, -e",
+   "pipe"
+  ],
+  [
+   "die Fachleute",
+   "experts · plural"
+  ],
+  [
+   "halten für",
+   "to consider, to regard as"
+  ],
+  [
+   "das Sammeln",
+   "collecting"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "weitgehend",
+   "largely, to a great extent"
+  ],
+  [
+   "aussichtslos",
+   "hopeless"
+  ],
+  [
+   "wirksam",
+   "effective (comparative: more effective)"
+  ],
+  [
+   "sein",
+   "Konjunktiv I: is · reported speech"
+  ],
+  [
+   "von vornherein",
+   "from the start"
+  ],
+  [
+   "einfach",
+   "simple (comparative: more simply)"
+  ],
+  [
+   "sortenrein",
+   "made of only one type of material"
+  ],
+  [
+   "gestalten",
+   "to design"
+  ],
+  [
+   "einige",
+   "some"
+  ],
+  [
+   "das Land, ¨-er",
+   "country"
+  ],
+  [
+   "verlangen",
+   "to demand"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Abgabe, -n",
+   "charge, levy"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Recyclingaufwand",
+   "effort needed to recycle"
+  ],
+  [
+   "sich orientieren an",
+   "to be based on"
+  ],
+  [
+   "verlagern",
+   "to shift"
+  ],
+  [
+   "die Verantwortung",
+   "responsibility"
+  ],
+  [
+   "dorthin",
+   "(to) there"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "eine Entscheidung treffen",
+   "to make a decision"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "ohnehin",
+   "anyway"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "der Einkauf, ¨-e",
+   "shopping"
+  ]
+ ],
+ "forms": [
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird benutzt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is used"
+   ]
+  ],
+  [
+   "benutzen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird benutzt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is used"
+   ]
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erhalten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "landen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "beginnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "trennen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "trennen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist transportiert worden",
+    "Passiv im Perfekt",
+    "passive, perfect",
+    "has been transported"
+   ]
+  ],
+  [
+   "transportieren",
+   "Partizip II",
+   "past participle",
+   [
+    "ist transportiert worden",
+    "Passiv im Perfekt",
+    "passive, perfect",
+    "has been transported"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle in the passive",
+   [
+    "ist transportiert worden",
+    "Passiv im Perfekt",
+    "passive, perfect",
+    "has been transported"
+   ]
+  ],
+  [
+   "zurücklegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zurücklegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sprechen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "übersehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hinzukommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hinzukommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "setzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "entlasten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erschweren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sammeln",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird verarbeitet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is processed"
+   ]
+  ],
+  [
+   "verarbeiten",
+   "Partizip II",
+   "past participle",
+   [
+    "wird verarbeitet",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is processed"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird verbrannt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is burnt"
+   ]
+  ],
+  [
+   "verbrennen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird verbrannt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is burnt"
+   ]
+  ],
+  [
+   "nutzen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "recyceln",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "greifen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gelangen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zerfallen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde nachgewiesen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was detected"
+   ]
+  ],
+  [
+   "nachweisen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde nachgewiesen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was detected"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist geklärt",
+    "Zustandspassiv",
+    "passive, a state",
+    "is settled"
+   ]
+  ],
+  [
+   "klären",
+   "Partizip II",
+   "past participle",
+   [
+    "ist geklärt",
+    "Zustandspassiv",
+    "passive, a state",
+    "is settled"
+   ]
+  ],
+  [
+   "mischen",
+   "Partizip II",
+   "past participle",
+   [
+    "gemischt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are mixed"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "gemischt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are mixed"
+   ]
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "gestalten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verlangen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "orientieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verlagern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "treffen",
+   "Partizip II",
+   "past participle",
+   [
+    "getroffen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is made"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "getroffen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is made"
+   ]
+  ],
+  [
+   "entscheiden",
+   "Partizip II",
+   "past participle",
+   [
+    "Entschieden wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "the decision is made"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Entschieden wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "the decision is made"
+   ]
+  ]
+ ]
+}

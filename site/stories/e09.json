@@ -1,0 +1,2265 @@
+{
+ "id": "e09",
+ "title": "Die Jahre, über die niemand sprach",
+ "level": "B2",
+ "theme": "Geschichte & Erinnerung",
+ "blurb": "Wie eine Familie und ein Land dieselbe Vergangenheit sehr unterschiedlich behandelten.",
+ "paragraphs": [
+  {
+   "de": [
+    "Der Zweite Weltkrieg endete für Europa im Mai {{1945}}.",
+    "Zurück blieben zerstörte Städte, Millionen Tote und ein Land ohne funktionierende {{Verwaltung}}.",
+    "Sechs Millionen Jüdinnen und Juden waren systematisch getötet {{worden}}.",
+    "Über die Verantwortung dafür wurde in vielen Familien jahrzehntelang {{geschwiegen}}."
+   ],
+   "enS": [
+    "The Second World War ended for Europe in May 1945.",
+    "What remained were destroyed cities, millions of dead and a country without a functioning administration.",
+    "Six million Jews had been systematically killed.",
+    "In many families there was silence for decades about responsibility for this."
+   ],
+   "f": [
+    {
+     "3": 0
+    },
+    {
+     "0": 1,
+     "1": 2,
+     "2": 3
+    },
+    {
+     "5": 4,
+     "7": 5,
+     "8": 6
+    },
+    {
+     "4": 7,
+     "9": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     9,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     20,
+     12,
+     21,
+     14,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die ehemaligen Verbündeten teilten Deutschland in vier {{Zonen}}.",
+    "Aus dreien entstand 1949 die Bundesrepublik, aus der vierten die {{DDR}}.",
+    "Vierzig Jahre lang verlief mitten durch das Land eine bewachte {{Grenze}}.",
+    "In Berlin stand ab 1961 zusätzlich eine {{Mauer}}, die eine Stadt in zwei Hälften schnitt.",
+    "Die Teilung prägte beide Staaten stärker, als damals jemand {{annahm}}.",
+    "Sowohl im Osten als auch im Westen entstand eine eigene Sicht auf dieselben {{Ereignisse}}."
+   ],
+   "enS": [
+    "The former allies divided Germany into four zones.",
+    "Out of three of them the Federal Republic arose in 1949, out of the fourth the GDR.",
+    "For forty years a guarded border ran right through the country.",
+    "In Berlin from 1961 there was additionally a wall, which cut a city into two halves.",
+    "The division shaped both states more strongly than anyone assumed at the time.",
+    "Both in the east and in the west a distinct view of the same events arose."
+   ],
+   "f": [
+    {
+     "3": 9
+    },
+    {
+     "2": 10
+    },
+    {
+     "3": 11,
+     "9": 12
+    },
+    {
+     "2": 13,
+     "14": 14
+    },
+    {
+     "2": 15,
+     "9": 16
+    },
+    {
+     "7": 10
+    }
+   ],
+   "w": [
+    [
+     36,
+     37,
+     -39,
+     39,
+     40,
+     31,
+     41,
+     42
+    ],
+    [
+     43,
+     44,
+     45,
+     46,
+     27,
+     47,
+     43,
+     48,
+     49,
+     27,
+     50
+    ],
+    [
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     16,
+     58,
+     59,
+     60
+    ],
+    [
+     31,
+     61,
+     62,
+     63,
+     64,
+     65,
+     58,
+     66,
+     27,
+     58,
+     11,
+     31,
+     67,
+     68,
+     69
+    ],
+    [
+     27,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78
+    ],
+    [
+     79,
+     6,
+     80,
+     79,
+     79,
+     6,
+     81,
+     45,
+     58,
+     82,
+     83,
+     84,
+     85,
+     86
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Erst die Generation der Enkel begann, gezielt {{nachzufragen}}.",
+    "Viele stießen dabei auf Fotos, Briefe und Akten, die niemand je vernichtet {{hatte}}.",
+    "Manche fanden heraus, dass ihr Großvater kein Opfer, sondern {{Täter}} gewesen war.",
+    "Dieser Befund lässt sich schwerer ertragen als jede allgemeine {{Schuld}}."
+   ],
+   "enS": [
+    "It was only the grandchildren’s generation that began asking pointed questions.",
+    "Many came upon photos, letters and files that nobody had ever destroyed.",
+    "Some found out that their grandfather had been not a victim but a perpetrator.",
+    "This finding is harder to bear than any general guilt."
+   ],
+   "f": [
+    {
+     "5": 17,
+     "7": 18
+    },
+    {
+     "1": 19,
+     "11": 20,
+     "12": 21
+    },
+    {
+     "1": 22,
+     "2": 23,
+     "10": 24,
+     "11": 25
+    },
+    {
+     "2": 26,
+     "5": 27
+    }
+   ],
+   "w": [
+    [
+     87,
+     27,
+     88,
+     0,
+     89,
+     90,
+     -92,
+     92
+    ],
+    [
+     93,
+     -95,
+     95,
+     84,
+     96,
+     97,
+     14,
+     -99,
+     36,
+     99,
+     100,
+     -102,
+     102
+    ],
+    [
+     103,
+     104,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     -112,
+     112,
+     113
+    ],
+    [
+     114,
+     -116,
+     116,
+     116,
+     117,
+     -119,
+     75,
+     119,
+     120,
+     121
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Umgang mit dieser Vergangenheit gilt international als vergleichsweise {{gründlich}}.",
+    "Denkmäler, Schulunterricht und Prozesse gehören seit Jahrzehnten {{dazu}}.",
+    "Kritiker halten dem entgegen, dass Rituale das Erinnern auch ersetzen {{können}}.",
+    "Ein Kranz ist schnell niedergelegt, eine unbequeme Frage {{nicht}}."
+   ],
+   "enS": [
+    "The way this past is dealt with is regarded internationally as comparatively thorough.",
+    "Memorials, school teaching and trials have been part of it for decades.",
+    "Critics counter that rituals can also replace remembering.",
+    "A wreath is quickly laid; an uncomfortable question is not."
+   ],
+   "f": [
+    {
+     "5": 28
+    },
+    {
+     "4": 29
+    },
+    {
+     "1": 30,
+     "3": 31,
+     "9": 32,
+     "10": 33
+    },
+    {
+     "2": 34,
+     "4": 35
+    }
+   ],
+   "w": [
+    [
+     0,
+     -123,
+     123,
+     114,
+     124,
+     125,
+     126,
+     75,
+     127,
+     128
+    ],
+    [
+     129,
+     130,
+     14,
+     131,
+     132,
+     133,
+     134,
+     135
+    ],
+    [
+     136,
+     -138,
+     138,
+     137,
+     105,
+     139,
+     57,
+     140,
+     141,
+     142,
+     143
+    ],
+    [
+     15,
+     -145,
+     145,
+     146,
+     -148,
+     58,
+     148,
+     149,
+     150
+    ]
+   ]
+  },
+  {
+   "de": [
+    "1989 fiel die Mauer, ohne dass ein Schuss {{fiel}}.",
+    "Ein Jahr später war das Land wieder {{vereint}}, wirtschaftlich allerdings sehr ungleich.",
+    "Löhne, Vermögen und Renten unterscheiden sich bis heute messbar zwischen Ost und {{West}}.",
+    "Dass daraus politischer Ärger entstand, überrascht rückblickend {{niemanden}}.",
+    "Die Bilder der Nacht gingen um die ganze {{Welt}}.",
+    "Zumindest für einen Augenblick schien alles {{möglich}}.",
+    "Was danach folgte, war deutlich mühsamer als der {{Jubel}}."
+   ],
+   "enS": [
+    "In 1989 the Wall fell without a shot being fired.",
+    "A year later the country was united again, though economically very unequal.",
+    "Wages, wealth and pensions still differ measurably between east and west today.",
+    "That political anger arose from this surprises nobody in hindsight.",
+    "The pictures of that night went around the whole world.",
+    "At least for a moment everything seemed possible.",
+    "What followed was considerably more laborious than the celebration."
+   ],
+   "f": [
+    {
+     "1": 36,
+     "8": 36
+    },
+    {
+     "3": 37,
+     "7": 38
+    },
+    {
+     "4": 39
+    },
+    {
+     "4": 10,
+     "5": 40
+    },
+    {
+     "4": 41
+    },
+    {
+     "4": 42
+    },
+    {
+     "2": 43,
+     "3": 44
+    }
+   ],
+   "w": [
+    [
+     151,
+     152,
+     27,
+     66,
+     153,
+     153,
+     15,
+     154,
+     155
+    ],
+    [
+     15,
+     52,
+     156,
+     113,
+     57,
+     16,
+     157,
+     -159,
+     159,
+     160,
+     161,
+     162
+    ],
+    [
+     163,
+     164,
+     14,
+     165,
+     166,
+     167,
+     168,
+     169,
+     -171,
+     171,
+     172,
+     14,
+     173
+    ],
+    [
+     105,
+     174,
+     175,
+     176,
+     45,
+     177,
+     -179,
+     179
+    ],
+    [
+     180,
+     181,
+     48,
+     182,
+     183,
+     184,
+     27,
+     185,
+     186
+    ],
+    [
+     187,
+     4,
+     188,
+     189,
+     190,
+     191,
+     192
+    ],
+    [
+     193,
+     194,
+     195,
+     113,
+     196,
+     -198,
+     75,
+     0,
+     -199
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Geschichte, sagt eine Historikerin, sei kein abgeschlossener {{Vorgang}}.",
+    "Jede Generation entscheide neu, welche Fragen sie überhaupt zu stellen {{bereit}} ist.",
+    "Was heute selbstverständlich erscheint, war vor fünfzig Jahren nicht einmal {{sagbar}}.",
+    "Insofern ist Erinnern weniger ein Blick zurück als eine Entscheidung über die {{Gegenwart}}."
+   ],
+   "enS": [
+    "History, one historian says, is not a closed process.",
+    "Every generation decides anew which questions it is prepared to ask at all.",
+    "What seems self-evident today was not even sayable fifty years ago.",
+    "In that sense remembering is less a look back than a decision about the present."
+   ],
+   "f": [
+    {
+     "1": 45,
+     "4": 46,
+     "6": 47
+    },
+    {
+     "2": 48,
+     "9": 49,
+     "11": 50
+    },
+    {
+     "3": 51,
+     "4": 44
+    },
+    {
+     "1": 50
+    }
+   ],
+   "w": [
+    [
+     199,
+     200,
+     58,
+     201,
+     202,
+     108,
+     203,
+     -205
+    ],
+    [
+     119,
+     88,
+     205,
+     206,
+     207,
+     149,
+     208,
+     209,
+     210,
+     211,
+     212,
+     145
+    ],
+    [
+     193,
+     169,
+     213,
+     214,
+     113,
+     215,
+     216,
+     217,
+     218,
+     218,
+     219
+    ],
+    [
+     -221,
+     145,
+     140,
+     221,
+     15,
+     222,
+     223,
+     75,
+     58,
+     224,
+     26,
+     27,
+     225
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Soldat",
+  "Frieden",
+  "Flucht",
+  "Vertrag",
+  "Truppe",
+  "Stadt"
+ ],
+ "glossary": [
+  [
+   "der Verbündete, -n",
+   "ally"
+  ],
+  [
+   "bewacht",
+   "guarded"
+  ],
+  [
+   "vernichten",
+   "to destroy, annihilate"
+  ],
+  [
+   "der Täter, -",
+   "perpetrator"
+  ],
+  [
+   "ertragen",
+   "to bear, endure"
+  ],
+  [
+   "das Denkmal, ¨-er",
+   "memorial, monument"
+  ],
+  [
+   "der Kranz, ¨-e",
+   "wreath"
+  ],
+  [
+   "vereint",
+   "united"
+  ],
+  [
+   "das Vermögen",
+   "assets, wealth"
+  ],
+  [
+   "sagbar",
+   "sayable, able to be said"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was geschah 1949?",
+   "o": [
+    "Der Krieg endete, und die Verbündeten teilten das Land in vier Zonen.",
+    "Quer durch Berlin wurde eine Mauer gebaut, die die Stadt teilte.",
+    "Ost und West wurden vereint, blieben aber wirtschaftlich ungleich.",
+    "Aus drei Zonen entstand die Bundesrepublik, aus der vierten die DDR."
+   ],
+   "a": 3,
+   "e": "Vorher hatten die Verbündeten das Land in vier Zonen geteilt."
+  },
+  {
+   "q": "Wer begann gezielt nachzufragen?",
+   "o": [
+    "Die ehemaligen Verbündeten.",
+    "Die Generation der Enkel.",
+    "Die Generation, die den Krieg erlebte.",
+    "Die Regierung der DDR."
+   ],
+   "a": 1,
+   "e": "Sie stießen auf Fotos, Briefe und Akten."
+  },
+  {
+   "q": "Was werfen Kritiker der Erinnerungskultur vor?",
+   "o": [
+    "Rituale könnten das Erinnern auch ersetzen.",
+    "Sie beschäftige sich nur mit den Opfern.",
+    "Sie koste jedes Jahr zu viel Geld.",
+    "Sie werde in Schulen zu selten behandelt."
+   ],
+   "a": 0,
+   "e": "„Ein Kranz ist schnell niedergelegt, eine unbequeme Frage nicht.“"
+  },
+  {
+   "q": "Wie beschreibt der Text die Lage nach 1990?",
+   "o": [
+    "Wirtschaftlich schnell ausgeglichen.",
+    "Vereint und politisch ohne jeden Ärger.",
+    "Vereint, aber wirtschaftlich sehr ungleich.",
+    "Weiterhin durch eine Grenze geteilt."
+   ],
+   "a": 2,
+   "e": "Löhne, Vermögen und Renten unterscheiden sich bis heute."
+  },
+  {
+   "q": "Was meint die Historikerin mit ihrem Schlusssatz?",
+   "o": [
+    "Über alte Fragen sollte man nicht mehr sprechen.",
+    "Geschichte ist ein abgeschlossener Vorgang.",
+    "Erinnern ist eine Entscheidung über die Gegenwart.",
+    "Für die Erinnerung zählen allein die Akten."
+   ],
+   "a": 2,
+   "e": "Jede Generation entscheidet neu, welche Fragen sie stellt."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum der Befund über den eigenen Großvater schwerer wiegt.",
+   "model": "Eine allgemeine Schuld bleibt abstrakt und betrifft niemanden persönlich. Wenn der eigene Großvater aber Täter war, lässt sich die Vergangenheit nicht mehr von der eigenen Familie trennen.",
+   "kw": [
+    "allgemeine",
+    "abstrakt",
+    "Großvater",
+    "Täter",
+    "trennen"
+   ]
+  },
+  {
+   "q": "Wie geht Ihr Land mit schwierigen Teilen seiner Geschichte um? 1–2 Sätze.",
+   "model": "In meinem Land wird über manche Abschnitte offen gesprochen, über andere kaum. Meiner Ansicht nach hängt das weniger von den Fakten ab als davon, wer die Fragen stellen darf.",
+   "kw": [
+    "offen",
+    "gesprochen",
+    "Ansicht",
+    "Fakten",
+    "Fragen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Über die Verantwortung dafür“ und nicht das Subjekt. Das Verb „wurde“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Über die Verantwortung dafür” stands first, not the subject. The verb “wurde” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv ohne Subjekt",
+     "d": "„wurde“ und „geschwiegen“: Der Satz sagt nur, was man tut, und hat kein Subjekt. Das Verb steht dann in der 3. Person Singular.",
+     "en": [
+      "Passive without a subject",
+      "“wurde” and “geschwiegen”: the sentence only says what is done and has no subject. The verb is then third person singular."
+     ]
+    }
+   ],
+   "chunks": [
+    "Über die Verantwortung dafür",
+    "wurde",
+    "in vielen Familien",
+    "jahrzehntelang",
+    "geschwiegen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „In Berlin“ und nicht das Subjekt. Das Verb „stand“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“In Berlin” stands first, not the subject. The verb “stand” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „eine Mauer“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “eine Mauer”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "In Berlin",
+    "stand ab 1961",
+    "zusätzlich eine Mauer,",
+    "die eine Stadt",
+    "in zwei Hälften",
+    "schnitt."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Fotos, Briefe und Akten“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Fotos, Briefe und Akten”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „vernichtet“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “vernichtet”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Viele",
+    "stießen dabei",
+    "auf Fotos, Briefe und Akten,",
+    "die niemand",
+    "je vernichtet",
+    "hatte."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Trennbares Verb: entgegenhalten",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „halten … entgegen“.",
+     "en": [
+      "Separable verb: entgegenhalten",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “halten … entgegen”."
+     ]
+    },
+    {
+     "t": "Modalverb im Nebensatz",
+     "d": "Im Nebensatz steht das Modalverb ganz am Ende, nach dem Infinitiv: „ersetzen können“.",
+     "en": [
+      "Modal verb in a subordinate clause",
+      "In a subordinate clause the modal verb comes last, after the infinitive: “ersetzen können”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Kritiker",
+    "halten dem entgegen,",
+    "dass Rituale",
+    "das Erinnern",
+    "auch",
+    "ersetzen können."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „1989“ und nicht das Subjekt. Das Verb „fiel“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“1989” stands first, not the subject. The verb “fiel” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "ohne dass",
+     "d": "Mit einem neuen Subjekt sagt man „ohne dass“ und nicht „ohne … zu“. Das Verb steht am Ende.",
+     "en": [
+      "ohne dass (without … -ing)",
+      "With a new subject German uses “ohne dass”, not “ohne … zu”. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "1989",
+    "fiel",
+    "die Mauer,",
+    "ohne dass",
+    "ein Schuss",
+    "fiel."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „entscheide“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “entscheide”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    },
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („welche“) leitet den Nebensatz ein, das Verb steht am Ende: „ist“.",
+     "en": [
+      "Indirect question",
+      "The question word (“welche”) opens the clause and the verb goes to the end: “ist”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Jede Generation",
+    "entscheide neu,",
+    "welche Fragen",
+    "sie überhaupt",
+    "zu stellen",
+    "bereit ist."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "zumindest",
+   "at least, at any rate",
+   "Zumindest"
+  ],
+  [
+   "sowohl",
+   "both (sowohl … als auch: both … and)",
+   "Sowohl"
+  ],
+  [
+   "ehemalig",
+   "former, ex-",
+   "ehemaligen"
+  ],
+  [
+   "die Mauer, -n",
+   "wall (freestanding) — die Wand is an interior wall",
+   "Mauer"
+  ],
+  [
+   "der Jude, -n / die Jüdin, -nen",
+   "Jew · jüdisch: Jewish",
+   "Juden"
+  ],
+  [
+   "der Weltkrieg, -e",
+   "world war",
+   "Weltkrieg"
+  ],
+  [
+   "die Gegenwart",
+   "the present · also: presence",
+   "Gegenwart"
+  ],
+  [
+   "die Bundesrepublik",
+   "the Federal Republic (of Germany)",
+   "Bundesrepublik"
+  ],
+  [
+   "der Schuss, ¨-e",
+   "shot",
+   "Schuss"
+  ]
+ ],
+ "words": [
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Weltkrieg, -e",
+   "world war"
+  ],
+  [
+   "enden",
+   "to end"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "Europa",
+   "Europe"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Mai",
+   "May"
+  ],
+  [
+   "1945",
+   "(the year) 1945"
+  ],
+  [
+   "zurückbleiben",
+   "to be left behind"
+  ],
+  [
+   "zerstören",
+   "to destroy"
+  ],
+  [
+   "die Stadt, ¨-e",
+   "town, city"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "der / die Tote, -n",
+   "dead person"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Land, ¨-er",
+   "land, country"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "die Verwaltung, -en",
+   "administration"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "die Jüdinnen und Juden",
+   "Jewish women and men"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "systematisch",
+   "systematically"
+  ],
+  [
+   "töten",
+   "to kill"
+  ],
+  [
+   "werden",
+   "been · forms the passive perfect"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Verantwortung",
+   "responsibility"
+  ],
+  [
+   "dafür",
+   "for it · da + für"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "die Familie, -n",
+   "family"
+  ],
+  [
+   "jahrzehntelang",
+   "for decades"
+  ],
+  [
+   "schweigen",
+   "to stay silent"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "ehemalig",
+   "former"
+  ],
+  [
+   "der / die Verbündete, -n",
+   "ally"
+  ],
+  [
+   "teilen",
+   "to divide"
+  ],
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Zone, -n",
+   "zone"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "drei",
+   "three · dative"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "1949",
+   "nineteen forty-nine (the year)"
+  ],
+  [
+   "die Bundesrepublik",
+   "Federal Republic (West Germany until 1990)"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "vierte",
+   "fourth"
+  ],
+  [
+   "die DDR",
+   "GDR, East Germany"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "verlaufen",
+   "to go, to proceed"
+  ],
+  [
+   "mitten durch",
+   "right through the middle of"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "bewachen",
+   "to guard"
+  ],
+  [
+   "die Grenze, -n",
+   "border"
+  ],
+  [
+   "Berlin",
+   "Berlin"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "ab",
+   "from … on"
+  ],
+  [
+   "1961",
+   "(the year) 1961"
+  ],
+  [
+   "zusätzlich",
+   "additionally, in addition"
+  ],
+  [
+   "die Mauer, -n",
+   "wall"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Hälfte, -n",
+   "half"
+  ],
+  [
+   "schneiden",
+   "to cut"
+  ],
+  [
+   "die Teilung, -en",
+   "division"
+  ],
+  [
+   "prägen",
+   "to shape"
+  ],
+  [
+   "beide",
+   "both"
+  ],
+  [
+   "der Staat, -en",
+   "state"
+  ],
+  [
+   "stark",
+   "strong · stärker: more strongly"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "damals",
+   "back then, at the time"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "annehmen",
+   "to assume, to expect"
+  ],
+  [
+   "sowohl … als auch",
+   "both … and"
+  ],
+  [
+   "der Osten",
+   "the east"
+  ],
+  [
+   "der Westen",
+   "the west"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "die Sicht, -en",
+   "view, perspective"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "das Ereignis, -se",
+   "event"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "die Generation, -en",
+   "generation"
+  ],
+  [
+   "der Enkel, -",
+   "grandchild, grandson"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "gezielt",
+   "deliberately, in a targeted way"
+  ],
+  [
+   "nachfragen",
+   "to ask questions, to ask again"
+  ],
+  [
+   "viele",
+   "many people"
+  ],
+  [
+   "stoßen auf",
+   "to come across"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "der Brief, -e",
+   "letter"
+  ],
+  [
+   "die Akte, -n",
+   "file"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "je",
+   "ever"
+  ],
+  [
+   "vernichten",
+   "to destroy"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "manche",
+   "some"
+  ],
+  [
+   "herausfinden",
+   "to find out"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "der Großvater, ¨-",
+   "grandfather"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Opfer, -",
+   "victim"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "der Täter, -",
+   "perpetrator, offender"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Befund, -e",
+   "finding"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "schwer",
+   "difficult, heavy · schwerer: harder"
+  ],
+  [
+   "ertragen",
+   "to bear"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "allgemein",
+   "general"
+  ],
+  [
+   "die Schuld",
+   "guilt"
+  ],
+  [
+   "der Umgang mit",
+   "way of dealing with"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die Vergangenheit",
+   "the past"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "international",
+   "international(ly)"
+  ],
+  [
+   "vergleichsweise",
+   "comparatively"
+  ],
+  [
+   "gründlich",
+   "thorough"
+  ],
+  [
+   "das Denkmal, ¨-er",
+   "monument, memorial"
+  ],
+  [
+   "der Schulunterricht",
+   "school lessons"
+  ],
+  [
+   "der Prozess, -e",
+   "trial"
+  ],
+  [
+   "dazugehören",
+   "to be part of it"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "das Jahrzehnt, -e",
+   "decade"
+  ],
+  [
+   "dazu",
+   "to it, for it · da + zu"
+  ],
+  [
+   "der Kritiker, -",
+   "critic"
+  ],
+  [
+   "entgegenhalten",
+   "to say against it, to object"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Ritual, -e",
+   "ritual"
+  ],
+  [
+   "das Erinnern",
+   "remembering"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "ersetzen",
+   "to replace"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "der Kranz, ¨-e",
+   "wreath"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "niederlegen",
+   "to lay down"
+  ],
+  [
+   "unbequem",
+   "uncomfortable"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "1989",
+   "(the year) 1989"
+  ],
+  [
+   "fallen",
+   "to fall"
+  ],
+  [
+   "ohne dass",
+   "without (something happening)"
+  ],
+  [
+   "der Schuss, ¨-e",
+   "shot"
+  ],
+  [
+   "fallen",
+   "to be fired (a shot) · usually: to fall"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "vereinen",
+   "to unite"
+  ],
+  [
+   "wirtschaftlich",
+   "economically, financially"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "sehr",
+   "very"
+  ],
+  [
+   "ungleich",
+   "unequal"
+  ],
+  [
+   "der Lohn, ¨-e",
+   "wage"
+  ],
+  [
+   "das Vermögen, -",
+   "wealth, assets"
+  ],
+  [
+   "die Rente, -n",
+   "pension"
+  ],
+  [
+   "sich unterscheiden",
+   "to differ"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "messbar",
+   "measurably"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "Ost",
+   "East"
+  ],
+  [
+   "West",
+   "West"
+  ],
+  [
+   "daraus",
+   "out of it, from this"
+  ],
+  [
+   "politisch",
+   "political"
+  ],
+  [
+   "der Ärger",
+   "trouble, annoyance"
+  ],
+  [
+   "überraschen",
+   "to surprise"
+  ],
+  [
+   "rückblickend",
+   "looking back"
+  ],
+  [
+   "niemand",
+   "nobody · accusative"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "das Bild, -er",
+   "picture, image"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "um",
+   "around"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Welt",
+   "world"
+  ],
+  [
+   "zumindest",
+   "at least"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Augenblick, -e",
+   "moment"
+  ],
+  [
+   "scheinen",
+   "to seem"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "möglich",
+   "possible"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "folgen",
+   "to follow"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "mühsam",
+   "laborious, hard"
+  ],
+  [
+   "der Jubel",
+   "cheering, joy"
+  ],
+  [
+   "die Geschichte",
+   "history"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "die Historikerin, -nen",
+   "historian (f.)"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "abschließen",
+   "to complete, to finish"
+  ],
+  [
+   "der Vorgang, ¨-e",
+   "process, event"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "neu",
+   "anew, again"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "stellen",
+   "to put, to ask (a question)"
+  ],
+  [
+   "bereit",
+   "ready, willing"
+  ],
+  [
+   "selbstverständlich",
+   "obvious, taken for granted"
+  ],
+  [
+   "erscheinen",
+   "to seem, to appear"
+  ],
+  [
+   "vor",
+   "ago"
+  ],
+  [
+   "fünfzig",
+   "fifty"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "nicht einmal",
+   "not even"
+  ],
+  [
+   "sagbar",
+   "sayable"
+  ],
+  [
+   "insofern",
+   "in this respect"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "der Blick, -e",
+   "look, view"
+  ],
+  [
+   "zurück",
+   "back"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "die Gegenwart",
+   "the present"
+  ]
+ ],
+ "forms": [
+  [
+   "enden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückbleiben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zurückbleiben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "zerstören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "waren getötet worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been killed"
+   ]
+  ],
+  [
+   "töten",
+   "Partizip II",
+   "past participle",
+   [
+    "waren getötet worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been killed"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle in the passive",
+   [
+    "waren getötet worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been killed"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde geschwiegen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people stayed silent"
+   ]
+  ],
+  [
+   "schweigen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde geschwiegen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "people stayed silent"
+   ]
+  ],
+  [
+   "teilen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "entstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verlaufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bewachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schneiden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "prägen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "annehmen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachfragen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "stoßen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "vernichten",
+   "Partizip II",
+   "past participle",
+   [
+    "vernichtet hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had destroyed"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "vernichtet hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had destroyed"
+   ]
+  ],
+  [
+   "herausfinden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "herausfinden",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "gewesen war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "gewesen war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   [
+    "lässt ertragen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be borne"
+   ]
+  ],
+  [
+   "ertragen",
+   "Infinitiv",
+   "base form",
+   [
+    "lässt ertragen",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "can be borne"
+   ]
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dazugehören",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entgegenhalten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entgegenhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "ersetzen",
+   "Infinitiv",
+   "base form",
+   [
+    "ersetzen können",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can replace"
+   ]
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   [
+    "ersetzen können",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can replace"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist niedergelegt",
+    "Zustandspassiv",
+    "passive, a state",
+    "is laid down"
+   ]
+  ],
+  [
+   "niederlegen",
+   "Partizip II",
+   "past participle",
+   [
+    "ist niedergelegt",
+    "Zustandspassiv",
+    "passive, a state",
+    "is laid down"
+   ]
+  ],
+  [
+   "fallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war vereint",
+    "Zustandspassiv",
+    "passive, a state",
+    "was united"
+   ]
+  ],
+  [
+   "vereinen",
+   "Partizip II",
+   "past participle",
+   [
+    "war vereint",
+    "Zustandspassiv",
+    "passive, a state",
+    "was united"
+   ]
+  ],
+  [
+   "unterscheiden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "überraschen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "scheinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "folgen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "abschließen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "entscheiden",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "stellen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erscheinen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

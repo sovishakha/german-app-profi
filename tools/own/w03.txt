@@ -1,0 +1,60 @@
+# w03 | Das Protokoll | B2 | Arbeit & Besprechung | Sieben Leute reden neunzig Minuten. Was haben sie eigentlich beschlossen?
+==
+In der Besprechung am Montag ging es um den Umzug in das neue {{Lager}}. = The meeting on Monday was about the move to the new warehouse.
+Sieben Personen redeten neunzig Minuten lang, und Tomasz führte das {{Protokoll}}. = Seven people talked for ninety minutes, and Tomasz took the minutes.
+Er war erst seit vier Wochen in der Firma und schrieb deshalb fast alles {{mit}}. = He had only been with the company for four weeks and therefore wrote down almost everything.
+Am Ende nickten alle und gingen zufrieden in die {{Pause}}. = At the end everybody nodded and went happily into the break.
+==
+Erst am Schreibtisch merkte Tomasz, dass etwas {{fehlte}}. = Only at his desk did Tomasz notice that something was missing.
+Auf seinen sechs Seiten standen viele Meinungen, aber keine einzige {{Entscheidung}}. = On his six pages there were many opinions but not a single decision.
+„Man müsste mal mit dem Vermieter sprechen“, hatte der Verkaufsleiter {{gesagt}}. = “Somebody ought to speak to the landlord some time,” the sales manager had said.
+„Das sollte bald jemand klären“, hatte die Einkäuferin {{ergänzt}}. = “Somebody should sort that out soon,” the buyer had added.
+Wer dieser Jemand war, hatte keiner {{gefragt}}. = Nobody had asked who this somebody was.
+Auch ein Datum für den Umzug suchte er {{vergeblich}}. = He also looked in vain for a date for the move.
+==
+Seine Kollegin Ines riet ihm, einfach etwas Allgemeines zu {{schreiben}}. = His colleague Ines advised him to simply write something general.
+Ein gutes Protokoll, meinte sie, störe {{niemanden}}. = Good minutes, she said, disturb nobody.
+Tomasz dachte darüber nach und entschied sich {{dagegen}}. = Tomasz thought about it and decided against it.
+Er teilte die Seite in drei Spalten: was, wer, bis {{wann}}. = He divided the page into three columns: what, who, by when.
+In der ersten Spalte standen neun Aufgaben, die beiden anderen blieben {{leer}}. = In the first column there were nine tasks, the other two stayed empty.
+==
+Am Abend schickte er das Protokoll an alle {{Teilnehmer}}. = In the evening he sent the minutes to all the participants.
+„Bitte ergänzen Sie die leeren Felder bis Mittwoch“, stand in der {{Betreffzeile}}. = “Please fill in the empty fields by Wednesday,” said the subject line.
+Zehn Minuten später klingelte sein {{Telefon}}. = Ten minutes later his phone rang.
+Die Geschäftsführerin wollte wissen, ob das ein Scherz {{sei}}. = The managing director wanted to know whether this was a joke.
+Tomasz erklärte, er habe nur aufgeschrieben, was beschlossen worden {{sei}}. = Tomasz explained that he had only written down what had been decided.
+Am anderen Ende der Leitung blieb es eine Weile {{still}}. = At the other end of the line it was quiet for a while.
+==
+Am Mittwoch trafen sich dieselben sieben Personen noch {{einmal}}. = On Wednesday the same seven people met once more.
+Diesmal lag das Protokoll ausgedruckt in der {{Mitte}}. = This time the minutes lay printed out in the middle.
+Die Geschäftsführerin ging die Punkte der Reihe nach {{durch}}. = The managing director went through the points one after the other.
+Nach fünfundzwanzig Minuten standen hinter jeder Aufgabe ein Name und ein {{Datum}}. = After twenty-five minutes there was a name and a date behind every task.
+==
+Seitdem beginnt jede Besprechung mit dem letzten {{Protokoll}}. = Since then every meeting has begun with the last minutes.
+Wer eine Aufgabe übernimmt, sagt es laut, damit es alle {{hören}}. = Anyone who takes on a task says so aloud so that everybody hears it.
+Der Umzug fand im September statt, zwei Tage früher als {{geplant}}. = The move took place in September, two days earlier than planned.
+Das Wort „man“, erzählt Tomasz, sei aus den Sitzungen fast {{verschwunden}}. = The word “man” (one, somebody), says Tomasz, has almost disappeared from the meetings.
+X Tagesordnung, Vertrag, Ergebnis, absagen, Vorschlag, Abstimmung
+G die Besprechung, -en=meeting ; das Protokoll führen=to take the minutes ; die Entscheidung, -en=decision ; der Verkaufsleiter, -=sales manager ; klären=to sort out, to clarify ; ergänzen=to add, to complete ; die Spalte, -n=column ; die Betreffzeile, -n=subject line ; die Geschäftsführerin, -nen=managing director (f.) ; beschließen=to decide, to resolve
+Q Was fehlte in den Notizen von Tomasz? | Die Namen der Teilnehmer. ; Die Meinungen. ; Eine Entscheidung. ; Das Thema. | 3 | Es gab viele Meinungen, aber keine einzige Entscheidung.
+Q Was riet ihm Ines? | Etwas Allgemeines zu schreiben. ; Den Chef zu fragen. ; Das Protokoll nicht zu schicken. ; Die Besprechung zu wiederholen. | 1 | Ein gutes Protokoll störe niemanden, meinte sie.
+Q Wie war das Protokoll aufgebaut? | Als langer Bericht. ; In drei Spalten: was, wer, bis wann. ; Als Liste der Meinungen. ; Nach der Uhrzeit. | 2 | Zwei der Spalten waren am Anfang leer.
+Q Warum rief die Geschäftsführerin an? | Sie wollte Tomasz loben. ; Sie hatte die Mail nicht bekommen. ; Sie wollte den Umzug absagen. ; Sie hielt die leeren Felder für einen Scherz. | 4 | Tomasz hatte aber nur aufgeschrieben, was beschlossen worden war.
+Q Was hat sich seitdem verändert? | Es gibt keine Besprechungen mehr. ; Wer eine Aufgabe übernimmt, sagt es laut. ; Ines schreibt die Protokolle. ; Die Besprechungen dauern länger. | 2 | Außerdem beginnt jede Besprechung mit dem letzten Protokoll.
+W Erklären Sie in 1–2 Sätzen, warum die erste Besprechung kein Ergebnis hatte. | Alle hatten ihre Meinung gesagt, aber niemand hatte eine Aufgabe übernommen. Deshalb gab es weder einen Verantwortlichen noch ein Datum. | Meinung ; niemand ; Aufgabe übernommen ; weder ; noch ; Datum
+W Schreiben Sie drei Zeilen für ein Protokoll: Was? Wer? Bis wann? | Vermieter anrufen: Herr Kaya, bis Freitag. Angebote für den Transport einholen: Frau Lind, bis 12. Mai. Kunden über die neue Adresse informieren: Tomasz, bis Ende Juni. | anrufen ; einholen ; informieren ; bis
+B 0 2 Er war / erst / seit vier Wochen / in der Firma / und schrieb / deshalb / fast alles / mit. | klammer | Trennbares Verb | „mitschreiben“ ist trennbar. „mit“ steht ganz am Ende des Satzes.
+B 1 4 Wer dieser Jemand / war, / hatte / keiner / gefragt. | neben | Der Fragesatz steht vorn | Der indirekte Fragesatz nimmt die erste Position ein. Danach kommt sofort das Verb „hatte“.
+B 2 0 Seine Kollegin Ines / riet ihm, / einfach / etwas Allgemeines / zu / schreiben. | inf | raten + zu + Infinitiv | jemandem raten, etwas zu tun: Die Person steht im Dativ.
+B 3 4 Tomasz erklärte, / er habe / nur aufgeschrieben, / was / beschlossen / worden / sei. | passiv | Passiv in der Vergangenheit | beschlossen worden sein: Im Passiv heißt es „worden“, ohne ge-.
+B 4 3 Nach fünfundzwanzig Minuten / standen / hinter jeder Aufgabe / ein Name / und / ein Datum. | vorfeld | Verb an Position zwei | Die Zeitangabe steht vorn. Das Subjekt „ein Name und ein Datum“ kommt ganz am Ende.
+B 5 1 Wer / eine Aufgabe / übernimmt, / sagt / es laut, / damit / es alle / hören. | frei | Satz mit „wer“ | „Wer“ bedeutet: jeder, der. Danach steht der Zweck mit „damit“.
+C vergeblich=in vain=vergeblich ; der Teilnehmer, -=participant=Teilnehmer ; der Scherz, -e=joke=Scherz ; übernehmen=to take on=übernimmt ; die Sitzung, -en=meeting, session=Sitzungen ; stattfinden=to take place=fand statt ; die Aufgabe, -n=task=Aufgaben ; nicken=to nod=nickten
+T mail | Protokoll der Besprechung | Thema: Umzug in das neue Lager
+Anwesend: sieben Personen, {{entschuldigt;schuldig;verschuldet}} fehlt Frau Lind.
+Das alte Lager wird zum 30. September {{gekündigt;kündigen;gekündet}}.
+Herr Kaya spricht {{bis;seit;während}} Freitag mit dem Vermieter.
+Die Einkäuferin {{holt;nimmt;stellt}} drei Angebote für den Transport ein.
+Tomasz {{informiert;informieren;Information}} die Kunden über die neue Adresse.
+Die Kosten {{dürfen;müssen;wollen}} 12.000 Euro nicht übersteigen.
+Die nächste Besprechung findet am 14. Mai um 10 Uhr {{statt;an;ab}}.

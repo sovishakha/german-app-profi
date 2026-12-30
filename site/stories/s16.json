@@ -1,0 +1,2248 @@
+{
+ "id": "s16",
+ "title": "Wie ein Gerücht entsteht",
+ "level": "B2",
+ "theme": "Psychologie & Medien",
+ "blurb": "Eine falsche Meldung über eine Schule zeigt, warum Korrekturen selten so weit reisen wie der Irrtum.",
+ "paragraphs": [
+  {
+   "de": [
+    "Ein Gerücht beginnt fast nie mit einer bewussten {{Lüge}}.",
+    "Meistens steht am Anfang eine Beobachtung, die richtig ist, aber falsch {{gedeutet}} wird.",
+    "In einer Kleinstadt sah jemand mehrere Polizeiwagen vor einer {{Schule}} halten.",
+    "Zwei Stunden später stand in einer Chatgruppe, an der Schule habe es eine {{Bedrohung}} gegeben."
+   ],
+   "enS": [
+    "A rumour almost never begins with a deliberate lie.",
+    "Usually at the start there is an observation that is correct but interpreted wrongly.",
+    "In a small town somebody saw several police cars stop in front of a school.",
+    "Two hours later a chat group said there had been a threat at the school."
+   ],
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "1": 1,
+     "8": 2,
+     "11": 3,
+     "12": 4
+    },
+    {
+     "3": 5,
+     "10": 6
+    },
+    {
+     "3": 7,
+     "10": 8,
+     "14": 9
+    }
+   ],
+   "w": [
+    [
+     0,
+     -2,
+     2,
+     3,
+     4,
+     5,
+     6,
+     -8,
+     8
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     -15,
+     15,
+     16,
+     17,
+     18,
+     19,
+     -21,
+     21
+    ],
+    [
+     22,
+     6,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     6,
+     29,
+     30
+    ],
+    [
+     31,
+     32,
+     33,
+     34,
+     22,
+     6,
+     35,
+     36,
+     37,
+     29,
+     38,
+     38,
+     13,
+     -40,
+     38
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Untersucht wurde der Fall später von einer Journalistin, die die {{Chatgruppe}} rekonstruierte.",
+    "Zwischen der Beobachtung und der ersten Behauptung lagen genau vier {{Nachrichten}}.",
+    "In jeder Weitergabe verschwand eine Einschränkung wie „vielleicht“ oder {{„angeblich“}}.",
+    "Am Ende stand ein Satz ohne Zweifel, obwohl niemand etwas hinzugefügt {{hatte}}.",
+    "Rekonstruieren ließ sich das nur, weil eine Teilnehmerin alle Nachrichten {{aufbewahrt}} hatte.",
+    "In den meisten Fällen fehlt eine solche {{Quelle}} vollständig.",
+    "Deshalb bleibt der Weg eines Gerüchts in der Regel {{unbeobachtet}}."
+   ],
+   "enS": [
+    "The case was later examined by a journalist who reconstructed the chat group.",
+    "Between the observation and the first assertion there were exactly four messages.",
+    "In each act of passing on, a qualifier such as \"perhaps\" or \"allegedly\" disappeared.",
+    "At the end there was a sentence without doubt, although nobody had added anything.",
+    "This could only be reconstructed because one participant had kept all the messages.",
+    "In most cases such a source is completely missing.",
+    "That is why the path of a rumour usually remains unobserved."
+   ],
+   "f": [
+    {
+     "0": 10,
+     "1": 11,
+     "11": 12
+    },
+    {
+     "7": 13
+    },
+    {
+     "3": 14
+    },
+    {
+     "2": 7,
+     "10": 15,
+     "11": 16
+    },
+    {
+     "0": 17,
+     "1": 18,
+     "10": 19,
+     "11": 20
+    },
+    {
+     "4": 21
+    },
+    {
+     "1": 22
+    }
+   ],
+   "w": [
+    [
+     40,
+     41,
+     42,
+     43,
+     33,
+     44,
+     6,
+     45,
+     46,
+     47,
+     35,
+     -49
+    ],
+    [
+     49,
+     37,
+     14,
+     50,
+     37,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56
+    ],
+    [
+     22,
+     57,
+     58,
+     59,
+     13,
+     -61,
+     61,
+     62,
+     63,
+     -65
+    ],
+    [
+     65,
+     66,
+     10,
+     0,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     -74,
+     74
+    ],
+    [
+     48,
+     75,
+     75,
+     76,
+     77,
+     78,
+     13,
+     79,
+     80,
+     56,
+     -82,
+     74
+    ],
+    [
+     22,
+     82,
+     83,
+     43,
+     84,
+     13,
+     85,
+     86,
+     87
+    ],
+    [
+     88,
+     89,
+     42,
+     90,
+     91,
+     1,
+     92,
+     42,
+     92,
+     93
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Tatsächlich hatte die Polizei lediglich eine {{Übung}} durchgeführt, die lange angekündigt war.",
+    "Die Schulleitung stellte das noch am selben Abend {{richtig}}.",
+    "Doch die Korrektur erreichte nur einen Bruchteil derjenigen, die das Gerücht {{gelesen}} hatten.",
+    "Studien zeigen, dass falsche Meldungen sich deutlich schneller verbreiten als ihre {{Richtigstellung}}."
+   ],
+   "enS": [
+    "In fact the police had merely carried out an exercise that had been announced long in advance.",
+    "The school management corrected this the same evening.",
+    "But the correction reached only a fraction of those who had read the rumour.",
+    "Studies show that false reports spread considerably faster than their correction."
+   ],
+   "f": [
+    {
+     "1": 23,
+     "7": 24,
+     "10": 25,
+     "11": 26
+    },
+    {
+     "2": 27,
+     "8": 28
+    },
+    {
+     "3": 29,
+     "11": 30,
+     "12": 31
+    },
+    {
+     "1": 32,
+     "8": 33
+    }
+   ],
+   "w": [
+    [
+     94,
+     74,
+     47,
+     95,
+     96,
+     13,
+     97,
+     98,
+     15,
+     99,
+     -101,
+     101
+    ],
+    [
+     47,
+     102,
+     -104,
+     76,
+     104,
+     11,
+     105,
+     106,
+     103
+    ],
+    [
+     107,
+     47,
+     108,
+     109,
+     77,
+     110,
+     -112,
+     -113,
+     113,
+     76,
+     1,
+     114,
+     74
+    ],
+    [
+     115,
+     116,
+     117,
+     118,
+     119,
+     -121,
+     121,
+     122,
+     120,
+     123,
+     124,
+     -126
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Grund liegt weniger in der Technik als in unserer {{Aufmerksamkeit}}.",
+    "Eine Nachricht, die Angst oder Empörung auslöst, wird eher {{weitergegeben}} als eine langweilige Entwarnung.",
+    "Hinzu kommt, dass wir Informationen bevorzugen, die zu unserem bisherigen Weltbild {{passen}}.",
+    "Psychologen nennen dieses Muster den {{Bestätigungsfehler}}."
+   ],
+   "enS": [
+    "The reason lies less in the technology than in our attention.",
+    "A piece of news that triggers fear or outrage is more likely to be passed on than a boring all-clear.",
+    "In addition, we prefer information that fits our existing view of the world.",
+    "Psychologists call this pattern confirmation bias."
+   ],
+   "f": [
+    {
+     "2": 34
+    },
+    {
+     "6": 35,
+     "7": 36,
+     "9": 37
+    },
+    {
+     "0": 38,
+     "1": 39,
+     "5": 40,
+     "11": 41
+    },
+    {
+     "1": 42
+    }
+   ],
+   "w": [
+    [
+     42,
+     126,
+     127,
+     128,
+     22,
+     37,
+     129,
+     123,
+     22,
+     130,
+     131
+    ],
+    [
+     13,
+     132,
+     133,
+     134,
+     63,
+     -136,
+     -137,
+     21,
+     137,
+     138,
+     123,
+     13,
+     139,
+     -141
+    ],
+    [
+     -142,
+     141,
+     117,
+     142,
+     143,
+     -145,
+     113,
+     145,
+     130,
+     -147,
+     -148,
+     145
+    ],
+    [
+     148,
+     149,
+     150,
+     151,
+     152,
+     153
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Verstärkt wird dieser Vorgang durch die Art, wie wir Quellen {{einschätzen}}.",
+    "Eine Nachricht von einer bekannten Person wirkt glaubwürdiger als dieselbe Nachricht von einer {{Behörde}}.",
+    "Vertrauen richtet sich also weniger auf die Herkunft der Information als auf die {{Beziehung}}.",
+    "Deshalb erreichen Richtigstellungen aus offiziellen Kanälen oft genau die Richtigen {{nicht}}."
+   ],
+   "enS": [
+    "This process is reinforced by the way we assess sources.",
+    "A message from a person we know seems more credible than the same message from an authority.",
+    "Trust is therefore directed less at the origin of the information than at the relationship.",
+    "That is why corrections from official channels often fail to reach precisely the right people."
+   ],
+   "f": [
+    {
+     "0": 43,
+     "1": 44,
+     "10": 45
+    },
+    {
+     "6": 46
+    },
+    {
+     "1": 47
+    },
+    {
+     "1": 48
+    }
+   ],
+   "w": [
+    [
+     -155,
+     21,
+     150,
+     -156,
+     156,
+     47,
+     157,
+     158,
+     142,
+     86,
+     -160
+    ],
+    [
+     13,
+     132,
+     44,
+     6,
+     160,
+     161,
+     162,
+     -164,
+     123,
+     105,
+     132,
+     44,
+     6,
+     164
+    ],
+    [
+     165,
+     -167,
+     166,
+     167,
+     128,
+     166,
+     47,
+     168,
+     37,
+     143,
+     123,
+     166,
+     47,
+     169
+    ],
+    [
+     88,
+     109,
+     125,
+     170,
+     171,
+     172,
+     173,
+     54,
+     113,
+     174,
+     175
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wirksam gegen Gerüchte ist erstaunlicherweise nicht das bloße {{Widerlegen}}.",
+    "Wer eine Falschmeldung wiederholt, um sie zu korrigieren, kann sie ungewollt {{verstärken}}.",
+    "Besser ist es, die richtige Version als vollständige Geschichte zu {{erzählen}}.",
+    "Erst wenn die Lücke gefüllt ist, verliert das Gerücht seine {{Funktion}}."
+   ],
+   "enS": [
+    "What works against rumours is surprisingly not mere refutation.",
+    "Anyone who repeats a false report in order to correct it may unintentionally reinforce it.",
+    "It is better to tell the correct version as a complete story.",
+    "Only when the gap is filled does the rumour lose its function."
+   ],
+   "f": [
+    {
+     "3": 2
+    },
+    {
+     "3": 49,
+     "7": 50,
+     "8": 51,
+     "11": 52
+    },
+    {
+     "1": 2,
+     "10": 53
+    },
+    {
+     "4": 54,
+     "5": 55,
+     "6": 56
+    }
+   ],
+   "w": [
+    [
+     -177,
+     177,
+     1,
+     17,
+     -179,
+     175,
+     76,
+     -180,
+     -181
+    ],
+    [
+     181,
+     13,
+     182,
+     183,
+     184,
+     185,
+     184,
+     186,
+     187,
+     185,
+     -189,
+     154
+    ],
+    [
+     189,
+     17,
+     190,
+     47,
+     191,
+     192,
+     193,
+     -195,
+     195,
+     196,
+     197
+    ],
+    [
+     198,
+     199,
+     47,
+     200,
+     201,
+     17,
+     202,
+     76,
+     1,
+     203,
+     204
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Zeitung",
+  "Behauptung",
+  "glauben",
+  "Leserschaft",
+  "Öffentlichkeit",
+  "Vertrauen"
+ ],
+ "glossary": [
+  [
+   "das Gerücht, -e",
+   "rumour"
+  ],
+  [
+   "deuten",
+   "to interpret"
+  ],
+  [
+   "die Bedrohung, -en",
+   "threat"
+  ],
+  [
+   "richtigstellen",
+   "to set straight, correct"
+  ],
+  [
+   "die Entwarnung",
+   "all-clear"
+  ],
+  [
+   "die Empörung",
+   "outrage"
+  ],
+  [
+   "der Bestätigungsfehler",
+   "confirmation bias"
+  ],
+  [
+   "widerlegen",
+   "to refute"
+  ],
+  [
+   "verstärken",
+   "to reinforce"
+  ],
+  [
+   "sich verbreiten",
+   "to spread"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Womit beginnt ein Gerücht laut Text meistens?",
+   "o": [
+    "Mit einer bewussten Lüge, die jemand schaden soll.",
+    "Mit einer richtigen, aber falsch gedeuteten Beobachtung.",
+    "Mit einer offiziellen Meldung, die zu spät kommt.",
+    "Mit einem Zeitungsartikel, den niemand geprüft hat."
+   ],
+   "a": 1,
+   "e": "Die Polizeiwagen waren real – die Deutung war falsch."
+  },
+  {
+   "q": "Was war tatsächlich passiert?",
+   "o": [
+    "An der Schule hatte es eine Bedrohung gegeben.",
+    "Ein Schüler hatte sich im Unterricht schwer verletzt.",
+    "Die Schule war wegen eines Fehlers geschlossen.",
+    "Die Polizei führte eine angekündigte Übung durch."
+   ],
+   "a": 3,
+   "e": "Eine lange angekündigte Übung."
+  },
+  {
+   "q": "Warum verbreiten sich Falschmeldungen schneller?",
+   "o": [
+    "Sie sind kürzer und einfacher.",
+    "Sie stehen oft in Zeitungen.",
+    "Sie lösen Angst oder Empörung aus.",
+    "Sie werden technisch bevorzugt."
+   ],
+   "a": 2,
+   "e": "Emotionale Inhalte werden eher weitergegeben als eine Entwarnung."
+  },
+  {
+   "q": "Was ist der Bestätigungsfehler?",
+   "o": [
+    "Die Neigung, Informationen zu bevorzugen, die zum eigenen Weltbild passen.",
+    "Ein technischer Fehler, bei dem Nachrichten in einer Chatgruppe doppelt ankommen.",
+    "Die Gewohnheit, jede Nachricht zuerst von einer Behörde bestätigen zu lassen.",
+    "Ein Fehler, den Redaktionen nach einer Korrektur öffentlich bestätigen müssen."
+   ],
+   "a": 0,
+   "e": "Wir suchen und glauben bevorzugt, was zu unserer Überzeugung passt."
+  },
+  {
+   "q": "Was empfiehlt der Text gegen Gerüchte?",
+   "o": [
+    "Die richtige Version als vollständige Geschichte erzählen.",
+    "Die Falschmeldung möglichst oft wörtlich wiederholen.",
+    "Schweigen, bis sich niemand mehr daran erinnert.",
+    "Alle Nachrichten mit dem Gerücht sofort löschen."
+   ],
+   "a": 0,
+   "e": "Bloßes Widerlegen kann das Gerücht sogar verstärken."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum eine Korrektur oft weniger Menschen erreicht.",
+   "model": "Eine Korrektur ist meist langweiliger als das Gerücht und löst keine starken Gefühle aus. Deshalb wird sie seltener weitergegeben und erreicht nur einen Bruchteil der ursprünglichen Leser.",
+   "kw": [
+    "Korrektur",
+    "langweiliger",
+    "Gefühle",
+    "weitergegeben",
+    "Bruchteil"
+   ]
+  },
+  {
+   "q": "Wie prüfen Sie eine Nachricht, bevor Sie sie weiterleiten? 1–2 Sätze.",
+   "model": "Bevor ich etwas weiterleite, suche ich nach einer zweiten Quelle und schaue auf das Datum der Meldung. Wenn ich nichts finde, teile ich die Nachricht lieber gar nicht.",
+   "kw": [
+    "bevor",
+    "Quelle",
+    "Datum",
+    "wenn",
+    "teile"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Meistens“ und nicht das Subjekt. Das Verb „steht“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Meistens” stands first, not the subject. The verb “steht” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „gedeutet“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “gedeutet”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Meistens",
+    "steht am Anfang",
+    "eine Beobachtung,",
+    "die richtig ist,",
+    "aber",
+    "falsch gedeutet",
+    "wird."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Am Ende“ und nicht das Subjekt. Das Verb „stand“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Am Ende” stands first, not the subject. The verb “stand” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „hinzugefügt“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “hinzugefügt”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Am Ende",
+    "stand ein Satz",
+    "ohne Zweifel,",
+    "obwohl niemand",
+    "etwas",
+    "hinzugefügt hatte."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Tatsächlich“ und nicht das Subjekt. Das Verb „hatte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Tatsächlich” stands first, not the subject. The verb “hatte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Zustand mit „sein“",
+     "d": "„angekündigt“ mit „war“ beschreibt einen Zustand, also das Ergebnis. Für den Vorgang nimmt man „werden“.",
+     "en": [
+      "A state with “sein”",
+      "“angekündigt” with “war” describes a state, the result. For the action itself German uses “werden”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Tatsächlich",
+    "hatte die Polizei",
+    "lediglich eine Übung",
+    "durchgeführt,",
+    "die lange",
+    "angekündigt war."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „bevorzugen“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “bevorzugen”."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Informationen“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Informationen”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Hinzu kommt,",
+    "dass wir",
+    "Informationen bevorzugen,",
+    "die zu unserem bisherigen Weltbild",
+    "passen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Verstärkt“ steht vorn, weil es betont ist. „wird“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Verstärkt” stands first because it is stressed. “wird” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wie“",
+     "d": "Nach „wie“ wandert das konjugierte Verb ans Ende: „einschätzen“.",
+     "en": [
+      "Subordinate clause with “wie”",
+      "After “wie” the conjugated verb moves to the end: “einschätzen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Verstärkt",
+    "wird",
+    "dieser Vorgang",
+    "durch die Art,",
+    "wie wir Quellen",
+    "einschätzen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „kann“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “kann”."
+     ]
+    },
+    {
+     "t": "Ziel mit „um … zu“",
+     "d": "„um … zu korrigieren“ nennt das Ziel. Das Subjekt ist in beiden Satzteilen dasselbe oder klar.",
+     "en": [
+      "Purpose with “um … zu”",
+      "“um … zu korrigieren” gives the purpose, like English “in order to”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer eine Falschmeldung",
+    "wiederholt,",
+    "um sie zu korrigieren,",
+    "kann sie",
+    "ungewollt",
+    "verstärken."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Funktion, -en",
+   "function, role",
+   "Funktion"
+  ],
+  [
+   "verschwinden",
+   "to disappear, vanish",
+   "verschwand"
+  ],
+  [
+   "die Beziehung, -en",
+   "relationship, connection · in Beziehung zu: in relation to",
+   "Beziehung"
+  ],
+  [
+   "bloß",
+   "mere, bare · adverbially: only, just",
+   "bloße"
+  ],
+  [
+   "bewusst",
+   "conscious, deliberate · sich bewusst sein: to be aware",
+   "bewussten"
+  ],
+  [
+   "vollständig",
+   "complete, full · adverbially: entirely",
+   "vollständig"
+  ],
+  [
+   "durchführen",
+   "to carry out, conduct (an exercise, a study)",
+   "durchgeführt"
+  ],
+  [
+   "ankündigen",
+   "to announce, give notice of",
+   "angekündigt"
+  ],
+  [
+   "die Übung, -en",
+   "exercise, practice · here: a drill",
+   "Übung"
+  ],
+  [
+   "der Zweifel, -",
+   "doubt · ohne Zweifel: beyond doubt",
+   "Zweifel"
+  ],
+  [
+   "die Herkunft",
+   "origin, provenance · of a person: background",
+   "Herkunft"
+  ],
+  [
+   "die Version, -en",
+   "version",
+   "Version"
+  ]
+ ],
+ "words": [
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Gerücht, -e",
+   "rumour"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "bewusst",
+   "conscious, deliberate"
+  ],
+  [
+   "die Lüge, -n",
+   "lie"
+  ],
+  [
+   "meistens",
+   "mostly, usually"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Anfang, ¨-e",
+   "beginning"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Beobachtung, -en",
+   "observation"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "richtig",
+   "properly, really"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "falsch",
+   "wrongly"
+  ],
+  [
+   "deuten",
+   "to interpret"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Kleinstadt, ¨-e",
+   "small town"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "der Polizeiwagen, -",
+   "police car"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "halten",
+   "to stop"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "stehen",
+   "to be written, to stand"
+  ],
+  [
+   "die Chatgruppe, -n",
+   "chat group"
+  ],
+  [
+   "an",
+   "at"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "die Bedrohung, -en",
+   "threat"
+  ],
+  [
+   "untersuchen",
+   "to examine, to study"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Fall, ¨-e",
+   "case"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Journalistin, -nen",
+   "journalist (f.)"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "rekonstruieren",
+   "to reconstruct"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "die Behauptung, -en",
+   "claim"
+  ],
+  [
+   "liegen",
+   "to lie, to be"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Nachricht, -en",
+   "news, message"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "die Weitergabe",
+   "passing on"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "die Einschränkung, -en",
+   "reservation, restriction"
+  ],
+  [
+   "wie",
+   "such as"
+  ],
+  [
+   "vielleicht",
+   "perhaps"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "angeblich",
+   "allegedly"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der Zweifel, -",
+   "doubt"
+  ],
+  [
+   "obwohl",
+   "although"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "hinzufügen",
+   "to add"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "die Teilnehmerin, -nen",
+   "participant (f.)"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "aufbewahren",
+   "to keep"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die meisten",
+   "most"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Quelle, -n",
+   "source"
+  ],
+  [
+   "vollständig",
+   "complete, completely"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "der Weg, -e",
+   "way, path"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "in der Regel",
+   "as a rule"
+  ],
+  [
+   "unbeobachtet",
+   "unobserved"
+  ],
+  [
+   "tatsächlich",
+   "in fact, actually"
+  ],
+  [
+   "die Polizei",
+   "police"
+  ],
+  [
+   "lediglich",
+   "merely, only"
+  ],
+  [
+   "die Übung, -en",
+   "exercise, practice"
+  ],
+  [
+   "durchführen",
+   "to carry out"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "ankündigen",
+   "to announce"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die Schulleitung, -en",
+   "school management"
+  ],
+  [
+   "richtigstellen",
+   "to correct, to put right"
+  ],
+  [
+   "noch am selben Abend",
+   "that very evening"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "die Korrektur, -en",
+   "correction"
+  ],
+  [
+   "erreichen",
+   "to reach"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Bruchteil, -e",
+   "fraction"
+  ],
+  [
+   "diejenigen",
+   "those (people)"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "die Studie, -n",
+   "study"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "falsch",
+   "wrong, false"
+  ],
+  [
+   "die Meldung, -en",
+   "news item, report"
+  ],
+  [
+   "sich verbreiten",
+   "to spread"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "schnell",
+   "fast · schneller: faster"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "die Richtigstellung, -en",
+   "correction"
+  ],
+  [
+   "der Grund, ¨-e",
+   "reason"
+  ],
+  [
+   "liegen in",
+   "to lie in"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "die Technik, -en",
+   "technology"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "die Aufmerksamkeit",
+   "attention"
+  ],
+  [
+   "die Nachricht, -en",
+   "message"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "die Angst, ¨-e",
+   "fear"
+  ],
+  [
+   "die Empörung",
+   "outrage"
+  ],
+  [
+   "auslösen",
+   "to trigger"
+  ],
+  [
+   "eher",
+   "rather"
+  ],
+  [
+   "weitergeben",
+   "to pass on"
+  ],
+  [
+   "langweilig",
+   "boring"
+  ],
+  [
+   "die Entwarnung, -en",
+   "all-clear"
+  ],
+  [
+   "hinzukommen",
+   "to be added; here: what is more"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "die Information, -en",
+   "information"
+  ],
+  [
+   "bevorzugen",
+   "to prefer"
+  ],
+  [
+   "passen zu",
+   "to go with, to fit"
+  ],
+  [
+   "bisherig",
+   "previous, existing"
+  ],
+  [
+   "das Weltbild, -er",
+   "view of the world"
+  ],
+  [
+   "der Psychologe, -n",
+   "psychologist"
+  ],
+  [
+   "nennen",
+   "to call, to name"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "das Muster, -",
+   "pattern"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Bestätigungsfehler, -",
+   "confirmation bias"
+  ],
+  [
+   "verstärken",
+   "to strengthen, to intensify"
+  ],
+  [
+   "der Vorgang, ¨-e",
+   "process, procedure"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "die Art, -en",
+   "way, manner"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "einschätzen",
+   "to judge, to assess"
+  ],
+  [
+   "bekannt",
+   "known, familiar"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "wirken",
+   "to have an effect, to work"
+  ],
+  [
+   "glaubwürdig",
+   "credible (comparative: more credible)"
+  ],
+  [
+   "die Behörde, -n",
+   "authority, public office"
+  ],
+  [
+   "das Vertrauen",
+   "trust"
+  ],
+  [
+   "sich richten auf",
+   "to be directed at"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "die Herkunft",
+   "origin"
+  ],
+  [
+   "die Beziehung, -en",
+   "relationship"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "offiziell",
+   "official"
+  ],
+  [
+   "der Kanal, ¨-e",
+   "channel"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "der Richtige, -n",
+   "the right person"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "wirksam",
+   "effective"
+  ],
+  [
+   "gegen",
+   "against"
+  ],
+  [
+   "erstaunlicherweise",
+   "surprisingly"
+  ],
+  [
+   "bloß",
+   "mere"
+  ],
+  [
+   "das Widerlegen",
+   "disproving, refuting"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "die Falschmeldung, -en",
+   "false report"
+  ],
+  [
+   "wiederholen",
+   "to repeat"
+  ],
+  [
+   "um … zu",
+   "in order to"
+  ],
+  [
+   "sie",
+   "it: the report"
+  ],
+  [
+   "korrigieren",
+   "to correct, to mark"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "ungewollt",
+   "unintentionally"
+  ],
+  [
+   "gut",
+   "good · besser: better"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "richtig",
+   "right, correct"
+  ],
+  [
+   "die Version, -en",
+   "version"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "vollständig",
+   "complete"
+  ],
+  [
+   "die Geschichte, -n",
+   "story"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "die Lücke, -n",
+   "gap"
+  ],
+  [
+   "füllen",
+   "to fill"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "sein",
+   "its"
+  ],
+  [
+   "die Funktion, -en",
+   "function"
+  ]
+ ],
+ "forms": [
+  [
+   "beginnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "deuten",
+   "Partizip II",
+   "past participle",
+   [
+    "gedeutet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is interpreted"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "gedeutet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is interpreted"
+   ]
+  ],
+  [
+   "sehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gegeben",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "there had been"
+   ]
+  ],
+  [
+   "geben",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gegeben",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "there had been"
+   ]
+  ],
+  [
+   "untersuchen",
+   "Partizip II",
+   "past participle",
+   [
+    "Untersucht wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was investigated"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "Untersucht wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was investigated"
+   ]
+  ],
+  [
+   "rekonstruieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "verschwinden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinzufügen",
+   "Partizip II",
+   "past participle",
+   [
+    "hinzugefügt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had added"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hinzugefügt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had added"
+   ]
+  ],
+  [
+   "rekonstruieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufbewahren",
+   "Partizip II",
+   "past participle",
+   [
+    "aufbewahrt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had kept"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "aufbewahrt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had kept"
+   ]
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte durchgeführt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had carried out"
+   ]
+  ],
+  [
+   "durchführen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte durchgeführt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had carried out"
+   ]
+  ],
+  [
+   "ankündigen",
+   "Partizip II",
+   "past participle",
+   [
+    "angekündigt war",
+    "Zustandspassiv",
+    "passive, a state",
+    "had been announced"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "angekündigt war",
+    "Zustandspassiv",
+    "passive, a state",
+    "had been announced"
+   ]
+  ],
+  [
+   "richtigstellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "richtigstellen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erreichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Partizip II",
+   "past participle",
+   [
+    "gelesen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had read"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "gelesen hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had read"
+   ]
+  ],
+  [
+   "zeigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verbreiten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "auslösen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird weitergegeben",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is passed on"
+   ]
+  ],
+  [
+   "weitergeben",
+   "Partizip II",
+   "past participle",
+   [
+    "wird weitergegeben",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is passed on"
+   ]
+  ],
+  [
+   "hinzukommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hinzukommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bevorzugen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "passen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "nennen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verstärken",
+   "Partizip II",
+   "past participle",
+   [
+    "Verstärkt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is intensified"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Verstärkt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is intensified"
+   ]
+  ],
+  [
+   "einschätzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wirken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "richten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erreichen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wiederholen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "korrigieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verstärken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "erzählen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "füllen",
+   "Partizip II",
+   "past participle",
+   [
+    "gefüllt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is filled"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "gefüllt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is filled"
+   ]
+  ],
+  [
+   "verlieren",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

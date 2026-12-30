@@ -1,0 +1,2426 @@
+{
+ "id": "e06",
+ "title": "Wie eine Nachricht entsteht",
+ "level": "B2",
+ "theme": "Medien & Journalismus",
+ "blurb": "Zwischen Ereignis und Meldung liegen Entscheidungen, die niemand veröffentlicht.",
+ "paragraphs": [
+  {
+   "de": [
+    "Eine Meldung beginnt selten mit einem Reporter, sondern meistens mit einer {{Agentur}}.",
+    "Deren Redaktionen erhalten täglich Tausende Hinweise und geben nur einen Bruchteil {{weiter}}.",
+    "Was insgesamt durchkommt, hängt von Kriterien ab, die in keiner Ausbildung vollständig gelehrt {{werden}}.",
+    "Nähe, Prominenz und Konflikt gelten dabei als die wesentlichen {{Faktoren}}.",
+    "Genauer gesagt: Sie geben weiter, was sich in wenigen Zeilen erzählen {{lässt}}.",
+    "Nachrichtenwert entsteht insofern nicht im Ereignis, sondern in der {{Redaktion}}."
+   ],
+   "enS": [
+    "A news item rarely begins with a reporter but usually with an agency.",
+    "Their newsrooms receive thousands of tips daily and pass on only a fraction.",
+    "What gets through overall depends on criteria that are not taught fully in any training.",
+    "Proximity, prominence and conflict count as the essential factors.",
+    "More precisely: they pass on what can be told in a few lines.",
+    "News value in that sense arises not in the event but in the newsroom."
+   ],
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "2": 1,
+     "7": 2,
+     "11": 3
+    },
+    {
+     "2": 4,
+     "3": 5,
+     "6": 6,
+     "12": 7,
+     "13": 8
+    },
+    {
+     "4": 9
+    },
+    {
+     "1": 10,
+     "3": 2,
+     "4": 3,
+     "10": 11,
+     "11": 12
+    },
+    {
+     "1": 13
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     4,
+     9,
+     10
+    ],
+    [
+     11,
+     -13,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     -22,
+     18
+    ],
+    [
+     22,
+     23,
+     24,
+     25,
+     25,
+     -27,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     -33,
+     33
+    ],
+    [
+     34,
+     -36,
+     17,
+     36,
+     37,
+     38,
+     37,
+     39,
+     -41,
+     41
+    ],
+    [
+     42,
+     43,
+     44,
+     18,
+     18,
+     22,
+     45,
+     28,
+     46,
+     47,
+     48,
+     45
+    ],
+    [
+     49,
+     -51,
+     -52,
+     52,
+     53,
+     54,
+     7,
+     28,
+     55,
+     12
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein Ereignis in der Nachbarstadt hat eine bessere {{Chance}} als eines in Russland.",
+    "Betrifft es dagegen den Präsidenten eines großen Landes, kehrt sich das Verhältnis sofort {{um}}.",
+    "Deswegen dauern manche Krisen jahrelang an, ohne je erwähnt zu {{werden}}.",
+    "Sie beginnen für das Publikum erst in dem Augenblick, in dem sie zentral {{platziert}} werden."
+   ],
+   "enS": [
+    "An event in the neighbouring town has a better chance than one in Russia.",
+    "If, on the other hand, it concerns the president of a large country, the relationship reverses at once.",
+    "That is why some crises go on for years without ever being mentioned.",
+    "For the audience they only begin at the moment when they are placed centrally."
+   ],
+   "f": [
+    {
+     "5": 14
+    },
+    {
+     "0": 15,
+     "8": 16,
+     "13": 17
+    },
+    {
+     "1": 18,
+     "5": 19,
+     "8": 20,
+     "10": 21
+    },
+    {
+     "1": 22,
+     "13": 23,
+     "14": 24
+    }
+   ],
+   "w": [
+    [
+     56,
+     54,
+     28,
+     55,
+     57,
+     58,
+     0,
+     59,
+     60,
+     61,
+     62,
+     28,
+     63
+    ],
+    [
+     -65,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     -73,
+     72,
+     73,
+     -75,
+     75,
+     72
+    ],
+    [
+     76,
+     -78,
+     78,
+     79,
+     80,
+     77,
+     81,
+     82,
+     -84,
+     84,
+     33
+    ],
+    [
+     85,
+     2,
+     86,
+     73,
+     87,
+     88,
+     28,
+     89,
+     90,
+     28,
+     89,
+     85,
+     91,
+     92,
+     33
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach der Auswahl folgt die {{Formulierung}}, und hier entsteht der zweite Filter.",
+    "Ob eine Zahl als riesig oder als relativ klein erscheint, entscheidet der {{Vergleich}}.",
+    "Eine Milliarde klingt gewaltig, beträgt aber im Bundeshaushalt nur etwa zwei {{Promille}}.",
+    "Angesichts solcher Größen ist die Sicht des Lesers fast vollständig eine Frage der {{Darstellung}}."
+   ],
+   "enS": [
+    "After the selection comes the wording, and here the second filter arises.",
+    "Whether a figure appears huge or relatively small is decided by the comparison.",
+    "A billion sounds enormous, but in the federal budget it amounts to only about two thousandths.",
+    "In view of such magnitudes, the reader’s view is almost entirely a question of presentation."
+   ],
+   "f": [
+    {
+     "3": 25,
+     "8": 13
+    },
+    {
+     "9": 26,
+     "10": 27
+    },
+    {
+     "2": 28,
+     "4": 29
+    },
+    {
+     "3": 30
+    }
+   ],
+   "w": [
+    [
+     93,
+     94,
+     95,
+     96,
+     97,
+     -99,
+     17,
+     99,
+     50,
+     94,
+     100,
+     101
+    ],
+    [
+     102,
+     0,
+     103,
+     104,
+     105,
+     106,
+     104,
+     107,
+     108,
+     -110,
+     110,
+     94,
+     111
+    ],
+    [
+     0,
+     112,
+     113,
+     -115,
+     -116,
+     116,
+     53,
+     -118,
+     19,
+     118,
+     119,
+     -121
+    ],
+    [
+     -122,
+     122,
+     123,
+     124,
+     97,
+     125,
+     126,
+     127,
+     128,
+     31,
+     0,
+     129,
+     55,
+     -131
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Redaktionen arbeiten unter Zeitdruck, und das prägt die {{Sprache}}.",
+    "Wer schnell schreibt, greift auf fertige Wendungen zurück, die den Eindruck von Klarheit {{vermitteln}}.",
+    "Formulierungen wie „Experten warnen“ nennen niemanden und lassen sich kaum {{überprüfen}}.",
+    "Sie sind nicht falsch, aber sie schieben die Verantwortung ins {{Unbestimmte}}.",
+    "Ebenso verbreitet ist die passive Formulierung, bei der niemand etwas {{tut}}.",
+    "„Es kam zu Ausschreitungen“ nennt weder Täter noch {{Anlass}}.",
+    "Sprachlich ist das bequem, inhaltlich ist es eine {{Entscheidung}}."
+   ],
+   "enS": [
+    "Newsrooms work under time pressure, and that shapes the language.",
+    "Anyone writing fast falls back on ready-made phrases that convey an impression of clarity.",
+    "Formulations like \"experts warn\" name nobody and can hardly be checked.",
+    "They are not false, but they push responsibility into the indeterminate.",
+    "Just as widespread is the passive formulation, in which nobody does anything.",
+    "\"There were riots\" names neither perpetrators nor cause.",
+    "Linguistically that is convenient; in terms of content it is a decision."
+   ],
+   "f": [
+    {
+     "1": 31,
+     "6": 32
+    },
+    {
+     "2": 33,
+     "3": 34,
+     "7": 35,
+     "13": 36
+    },
+    {
+     "3": 37,
+     "4": 38,
+     "7": 39,
+     "10": 40
+    },
+    {
+     "1": 41,
+     "6": 42
+    },
+    {
+     "2": 30,
+     "10": 43
+    },
+    {
+     "4": 44
+    },
+    {
+     "1": 30,
+     "5": 30
+    }
+   ],
+   "w": [
+    [
+     12,
+     131,
+     132,
+     -134,
+     17,
+     73,
+     134,
+     97,
+     135
+    ],
+    [
+     136,
+     137,
+     138,
+     -140,
+     139,
+     140,
+     -142,
+     139,
+     27,
+     142,
+     143,
+     144,
+     145,
+     -147
+    ],
+    [
+     98,
+     147,
+     148,
+     149,
+     150,
+     151,
+     17,
+     45,
+     45,
+     152,
+     -154
+    ],
+    [
+     154,
+     155,
+     52,
+     156,
+     116,
+     154,
+     157,
+     97,
+     158,
+     159,
+     160
+    ],
+    [
+     161,
+     -163,
+     124,
+     97,
+     163,
+     98,
+     164,
+     165,
+     166,
+     167,
+     168
+    ],
+    [
+     -170,
+     169,
+     169,
+     -171,
+     171,
+     172,
+     -174,
+     172,
+     -175
+    ],
+    [
+     175,
+     124,
+     73,
+     176,
+     177,
+     124,
+     65,
+     0,
+     178
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Seit einigen Jahren geht die Kontrolle zusätzlich vom Publikum {{aus}}.",
+    "Fehler werden mittlerweile innerhalb von Minuten öffentlich {{festgehalten}}.",
+    "Das erhöht den Druck, führt aber auch dazu, dass Redaktionen Korrekturen zügiger {{umsetzen}}.",
+    "Ob dadurch insgesamt besser berichtet wird, ist empirisch schwer zu {{ermitteln}}."
+   ],
+   "enS": [
+    "For some years now scrutiny has additionally come from the audience.",
+    "Errors are by now recorded publicly within minutes.",
+    "That increases the pressure, but it also means that newsrooms implement corrections more promptly.",
+    "Whether reporting is better overall as a result is empirically hard to establish."
+   ],
+   "f": [
+    {
+     "3": 45,
+     "9": 46
+    },
+    {
+     "1": 47,
+     "7": 48
+    },
+    {
+     "1": 49,
+     "4": 50,
+     "12": 51
+    },
+    {
+     "4": 52,
+     "5": 53,
+     "6": 30,
+     "10": 54
+    }
+   ],
+   "w": [
+    [
+     179,
+     180,
+     181,
+     -183,
+     97,
+     183,
+     184,
+     182,
+     87,
+     182
+    ],
+    [
+     185,
+     33,
+     186,
+     187,
+     144,
+     188,
+     189,
+     -191
+    ],
+    [
+     73,
+     191,
+     142,
+     192,
+     193,
+     116,
+     194,
+     195,
+     196,
+     12,
+     197,
+     -199,
+     -200
+    ],
+    [
+     102,
+     200,
+     23,
+     59,
+     201,
+     202,
+     124,
+     203,
+     204,
+     84,
+     -206
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wer Nachrichten liest, sollte deshalb zwei Fragen stets {{mitdenken}}.",
+    "Erstens: Warum steht das hier, und warum steht es {{jetzt}} hier?",
+    "Zweitens: Womit wird verglichen, und was wäre der andere {{Maßstab}}?",
+    "Diese beiden Fragen ersetzen keine Medienkompetenz, aber sie sind ein {{Anfang}}."
+   ],
+   "enS": [
+    "Anyone reading the news should therefore always keep two questions in mind.",
+    "First: why is this here, and why is it here now?",
+    "Second: what is being compared with what, and what would the other yardstick be?",
+    "These two questions do not replace media literacy, but they are a start."
+   ],
+   "f": [
+    {
+     "2": 55,
+     "3": 56,
+     "8": 57
+    },
+    {
+     "2": 58,
+     "7": 58
+    },
+    {
+     "2": 59,
+     "3": 60,
+     "6": 61
+    },
+    {
+     "3": 62,
+     "8": 41
+    }
+   ],
+   "w": [
+    [
+     136,
+     206,
+     207,
+     208,
+     209,
+     119,
+     129,
+     -211,
+     211
+    ],
+    [
+     212,
+     213,
+     214,
+     73,
+     99,
+     17,
+     213,
+     214,
+     65,
+     215,
+     99
+    ],
+    [
+     216,
+     217,
+     202,
+     218,
+     17,
+     22,
+     219,
+     94,
+     220,
+     -222
+    ],
+    [
+     222,
+     223,
+     129,
+     224,
+     225,
+     226,
+     116,
+     227,
+     155,
+     56,
+     228
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Zeitung",
+  "Leser",
+  "Bericht",
+  "Kanal",
+  "Titel",
+  "Quelle"
+ ],
+ "glossary": [
+  [
+   "die Agentur, -en",
+   "(news) agency"
+  ],
+  [
+   "der Bruchteil, -e",
+   "fraction"
+  ],
+  [
+   "die Prominenz",
+   "prominence, celebrity"
+  ],
+  [
+   "sich umkehren",
+   "to reverse"
+  ],
+  [
+   "das Promille",
+   "one thousandth"
+  ],
+  [
+   "die Wendung, -en",
+   "turn of phrase"
+  ],
+  [
+   "unbestimmt",
+   "indeterminate, vague"
+  ],
+  [
+   "zügig",
+   "prompt, brisk"
+  ],
+  [
+   "der Maßstab, ¨-e",
+   "yardstick, standard"
+  ],
+  [
+   "die Medienkompetenz",
+   "media literacy"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Womit beginnt eine Meldung meistens?",
+   "o": [
+    "Mit einer Agentur.",
+    "Mit einem Reporter vor Ort.",
+    "Mit dem Publikum.",
+    "Mit einer Pressekonferenz."
+   ],
+   "a": 0,
+   "e": "Deren Redaktionen geben nur einen Bruchteil weiter."
+  },
+  {
+   "q": "Welche Kriterien nennt der Text als wesentlich?",
+   "o": [
+    "Wahrheit, Länge und gute Bilder.",
+    "Kosten, Zeit und Personal.",
+    "Nähe, Prominenz und Konflikt.",
+    "Sprache, Stil und Humor."
+   ],
+   "a": 2,
+   "e": "Sie werden in keiner Ausbildung vollständig gelehrt."
+  },
+  {
+   "q": "Wodurch entsteht der zweite Filter?",
+   "o": [
+    "Durch die Leser, die Fehler öffentlich melden.",
+    "Durch die Formulierung und den gewählten Vergleich.",
+    "Durch die Technik, mit der Meldungen verschickt werden.",
+    "Durch die Auswahl der Ereignisse in der Agentur."
+   ],
+   "a": 1,
+   "e": "Eine Milliarde sind im Bundeshaushalt nur etwa zwei Promille."
+  },
+  {
+   "q": "Was ist an „Experten warnen“ problematisch?",
+   "o": [
+    "Es ist fast immer falsch und macht den Lesern Angst.",
+    "Es ist für die meisten Leser zu wissenschaftlich.",
+    "Es verrät, welche Experten bezahlt wurden.",
+    "Es nennt niemanden und lässt sich kaum überprüfen."
+   ],
+   "a": 3,
+   "e": "Die Verantwortung wird ins Unbestimmte geschoben."
+  },
+  {
+   "q": "Welche zwei Fragen empfiehlt der Text?",
+   "o": [
+    "Wer hat es geschrieben, und wann wurde es zuletzt geändert?",
+    "Ist es wahr, und haben es auch andere Zeitungen gemeldet?",
+    "Wer bezahlt die Redaktion, und wer liest die Zeitung?",
+    "Warum steht es hier und jetzt – und womit wird verglichen?"
+   ],
+   "a": 3,
+   "e": "Sie ersetzen keine Medienkompetenz, sind aber ein Anfang."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum derselbe Betrag riesig oder klein wirken kann.",
+   "model": "Ob eine Zahl groß erscheint, hängt vom gewählten Vergleich ab. Eine Milliarde klingt gewaltig, beträgt im Bundeshaushalt aber weniger als ein Promille.",
+   "kw": [
+    "Vergleich",
+    "Milliarde",
+    "gewaltig",
+    "Bundeshaushalt",
+    "Promille"
+   ]
+  },
+  {
+   "q": "Wie prüfen Sie eine Nachricht? 1–2 Sätze.",
+   "model": "Ich frage mich zuerst, warum eine Meldung gerade jetzt erscheint und wer sie platziert hat. Danach schaue ich, womit die genannten Zahlen verglichen werden.",
+   "kw": [
+    "frage",
+    "jetzt",
+    "platziert",
+    "verglichen",
+    "Zahlen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „was“",
+     "d": "„Was“ heißt hier: alles, was. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „hängt“.",
+     "en": [
+      "A clause as the subject: “was”",
+      "“Was” here means “whatever”. The whole clause is the subject, and the verb follows at once: “hängt”."
+     ]
+    },
+    {
+     "t": "Trennbares Verb: abhängen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „hängt … ab“.",
+     "en": [
+      "Separable verb: abhängen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “hängt … ab”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Was insgesamt durchkommt,",
+    "hängt",
+    "von Kriterien ab,",
+    "die in keiner Ausbildung",
+    "vollständig",
+    "gelehrt werden."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Deswegen“ und nicht das Subjekt. Das Verb „dauern“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Deswegen” stands first, not the subject. The verb “dauern” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "ohne … zu",
+     "d": "„ohne … erwähnt zu werden“: Es passiert nicht, was man erwarten könnte. Der Infinitiv steht am Ende.",
+     "en": [
+      "ohne … zu (without)",
+      "“ohne … erwähnt zu werden”: something you might expect does not happen. The infinitive goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Deswegen",
+    "dauern",
+    "manche Krisen",
+    "jahrelang an,",
+    "ohne je erwähnt",
+    "zu werden."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Nach der Auswahl“ und nicht das Subjekt. Das Verb „folgt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Nach der Auswahl” stands first, not the subject. The verb “folgt” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach der Auswahl",
+    "folgt",
+    "die Formulierung,",
+    "und hier",
+    "entsteht",
+    "der zweite Filter."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „greift“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “greift”."
+     ]
+    },
+    {
+     "t": "Trennbares Verb: zurückgreifen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „greift … zurück“.",
+     "en": [
+      "Separable verb: zurückgreifen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “greift … zurück”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer schnell schreibt,",
+    "greift",
+    "auf fertige Wendungen zurück,",
+    "die den Eindruck",
+    "von Klarheit",
+    "vermitteln."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "dazu führen, dass",
+     "d": "Das Wort mit „da-“ kündigt den Nebensatz an, der danach kommt. Lernen Sie beides zusammen.",
+     "en": [
+      "dazu führen, dass",
+      "The word with “da-” announces the clause that follows. Learn the two together."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „umsetzen“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “umsetzen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Das",
+    "erhöht den Druck,",
+    "führt aber",
+    "auch dazu,",
+    "dass Redaktionen",
+    "Korrekturen zügiger",
+    "umsetzen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „sollte“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “sollte”."
+     ]
+    },
+    {
+     "t": "Satzklammer mit „sollte“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „sollte“ und „mitdenken“.",
+     "en": [
+      "Sentence frame with “sollte”",
+      "The modal verb is in second position, the infinitive right at the end: “sollte” and “mitdenken”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer Nachrichten liest,",
+    "sollte",
+    "deshalb",
+    "zwei Fragen",
+    "stets mitdenken."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "beziehungsweise (bzw.)",
+   "or rather, or to be precise · also: respectively",
+   "Beziehungsweise"
+  ],
+  [
+   "die Milliarde, -n",
+   "billion (a thousand million)",
+   "Milliarde"
+  ],
+  [
+   "insgesamt",
+   "in total, altogether · also: on the whole",
+   "insgesamt"
+  ],
+  [
+   "ebenso",
+   "just as, equally · ebenso wie: as well as",
+   "Ebenso"
+  ],
+  [
+   "der Präsident, -en",
+   "president",
+   "Präsidenten"
+  ],
+  [
+   "die Chance, -n",
+   "chance, opportunity",
+   "Chance"
+  ],
+  [
+   "relativ",
+   "relative · adverbially: fairly, comparatively",
+   "relativ"
+  ],
+  [
+   "wesentlich",
+   "essential, fundamental · adverbially: considerably",
+   "wesentlichen"
+  ],
+  [
+   "deswegen",
+   "for that reason, that is why",
+   "Deswegen"
+  ],
+  [
+   "zentral",
+   "central · here: prominently placed",
+   "zentral"
+  ],
+  [
+   "mittlerweile",
+   "by now, in the meantime",
+   "mittlerweile"
+  ],
+  [
+   "der Faktor, -en",
+   "factor",
+   "Faktoren"
+  ],
+  [
+   "die Sicht",
+   "view, perspective · aus meiner Sicht: as I see it",
+   "Sicht"
+  ],
+  [
+   "stets",
+   "always, invariably — more formal than immer",
+   "stets"
+  ],
+  [
+   "der Eindruck, ¨-e",
+   "impression",
+   "Eindruck"
+  ],
+  [
+   "riesig",
+   "huge, enormous",
+   "riesig"
+  ],
+  [
+   "die Kontrolle, -n",
+   "scrutiny, monitoring · also: checkpoint",
+   "Kontrolle"
+  ],
+  [
+   "angesichts",
+   "in view of, given (+ genitive)",
+   "Angesichts"
+  ],
+  [
+   "der Augenblick, -e",
+   "moment, instant",
+   "Augenblick"
+  ],
+  [
+   "schieben",
+   "to push, shove · Verantwortung schieben: to shift responsibility",
+   "schieben"
+  ],
+  [
+   "umsetzen",
+   "to implement, put into practice · also: to convert",
+   "umsetzen"
+  ],
+  [
+   "der Experte, -n",
+   "expert",
+   "Experten"
+  ],
+  [
+   "die Krise, -n",
+   "crisis",
+   "Krisen"
+  ]
+ ],
+ "words": [
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Meldung, -en",
+   "report, notification"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Reporter, -",
+   "reporter"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "meistens",
+   "mostly, usually"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Agentur, -en",
+   "agency"
+  ],
+  [
+   "deren",
+   "whose, its"
+  ],
+  [
+   "die Redaktion, -en",
+   "newsroom, editorial team"
+  ],
+  [
+   "erhalten",
+   "to receive"
+  ],
+  [
+   "täglich",
+   "daily, every day"
+  ],
+  [
+   "Tausende",
+   "thousands"
+  ],
+  [
+   "der Hinweis, -e",
+   "tip, piece of information"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "weitergeben",
+   "to pass on"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Bruchteil, -e",
+   "fraction"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "insgesamt",
+   "altogether, in total"
+  ],
+  [
+   "durchkommen",
+   "to get through"
+  ],
+  [
+   "abhängen von",
+   "to depend on"
+  ],
+  [
+   "das Kriterium, Kriterien",
+   "criterion"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "keiner",
+   "nobody, none"
+  ],
+  [
+   "die Ausbildung, -en",
+   "apprenticeship, training"
+  ],
+  [
+   "vollständig",
+   "complete, completely"
+  ],
+  [
+   "lehren",
+   "to teach"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "die Nähe",
+   "closeness"
+  ],
+  [
+   "die Prominenz",
+   "fame"
+  ],
+  [
+   "der Konflikt, -e",
+   "conflict"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "wesentlich",
+   "essential"
+  ],
+  [
+   "der Faktor, -en",
+   "factor"
+  ],
+  [
+   "genau",
+   "exact (comparative: more precisely)"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "sie",
+   "they: the newsrooms"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "wenige",
+   "a few, only a few"
+  ],
+  [
+   "die Zeile, -n",
+   "line (of text)"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "der Nachrichtenwert, -e",
+   "news value"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "insofern",
+   "in that sense"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Ereignis, -se",
+   "event"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "die Nachbarstadt, ¨-e",
+   "neighbouring town"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "gut",
+   "good · besser: better"
+  ],
+  [
+   "die Chance, -n",
+   "chance"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "eines",
+   "one: an event"
+  ],
+  [
+   "Russland",
+   "Russia"
+  ],
+  [
+   "betreffen",
+   "to concern, to affect"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "dagegen",
+   "on the other hand"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Präsident, -en",
+   "president"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "das Land, ¨-er",
+   "country"
+  ],
+  [
+   "sich umkehren",
+   "to reverse, to turn around"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Verhältnis, -se",
+   "ratio, relationship"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "deswegen",
+   "that is why"
+  ],
+  [
+   "andauern",
+   "to continue, to go on"
+  ],
+  [
+   "manche",
+   "some"
+  ],
+  [
+   "die Krise, -n",
+   "crisis"
+  ],
+  [
+   "jahrelang",
+   "for years"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "je",
+   "ever"
+  ],
+  [
+   "erwähnen",
+   "to mention"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "sie",
+   "they: the crises"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "das Publikum",
+   "audience, crowd"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "dem",
+   "which · relative pronoun"
+  ],
+  [
+   "der Augenblick, -e",
+   "moment"
+  ],
+  [
+   "zentral",
+   "central, prominently"
+  ],
+  [
+   "platzieren",
+   "to place"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "die Auswahl",
+   "choice"
+  ],
+  [
+   "folgen",
+   "to follow · with dative"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Formulierung, -en",
+   "wording"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Filter, -",
+   "filter"
+  ],
+  [
+   "ob",
+   "whether"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "riesig",
+   "huge"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "relativ",
+   "relatively"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "erscheinen",
+   "to appear"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "der Vergleich, -e",
+   "comparison"
+  ],
+  [
+   "die Milliarde, -n",
+   "billion"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "gewaltig",
+   "enormous"
+  ],
+  [
+   "betragen",
+   "to amount to"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "der Bundeshaushalt, -e",
+   "federal budget"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "das Promille, -",
+   "per mille, one thousandth"
+  ],
+  [
+   "angesichts",
+   "in view of"
+  ],
+  [
+   "solcher",
+   "such"
+  ],
+  [
+   "die Größe, -n",
+   "size, magnitude"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Sicht, -en",
+   "view, perspective"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Leser, -",
+   "reader"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "die Darstellung, -en",
+   "account, portrayal"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "der Zeitdruck",
+   "time pressure"
+  ],
+  [
+   "prägen",
+   "to shape"
+  ],
+  [
+   "die Sprache, -n",
+   "language"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "zurückgreifen auf",
+   "to fall back on"
+  ],
+  [
+   "fertig",
+   "ready-made, finished"
+  ],
+  [
+   "die Wendung, -en",
+   "phrase, set expression"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Eindruck, ¨-e",
+   "impression"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Klarheit",
+   "clarity"
+  ],
+  [
+   "vermitteln",
+   "to give, to convey"
+  ],
+  [
+   "wie",
+   "such as"
+  ],
+  [
+   "der Experte, -n",
+   "expert"
+  ],
+  [
+   "warnen",
+   "to warn"
+  ],
+  [
+   "nennen",
+   "to call, to name"
+  ],
+  [
+   "niemand",
+   "nobody · accusative"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "überprüfen",
+   "to check, to review"
+  ],
+  [
+   "sie",
+   "they: the phrases"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "falsch",
+   "wrong, wrongly"
+  ],
+  [
+   "schieben",
+   "to push"
+  ],
+  [
+   "die Verantwortung",
+   "responsibility"
+  ],
+  [
+   "in",
+   "into the · in + das"
+  ],
+  [
+   "das Unbestimmte",
+   "the vague, the unspecified"
+  ],
+  [
+   "ebenso",
+   "just as, equally"
+  ],
+  [
+   "verbreitet",
+   "widespread, common"
+  ],
+  [
+   "passiv",
+   "passive"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "der",
+   "which · relative pronoun"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "tun",
+   "to do"
+  ],
+  [
+   "es kommt zu",
+   "there is, … occurs"
+  ],
+  [
+   "die Ausschreitungen",
+   "riots, violent clashes"
+  ],
+  [
+   "nennen",
+   "to name"
+  ],
+  [
+   "weder … noch",
+   "neither … nor"
+  ],
+  [
+   "der Täter, -",
+   "perpetrator, offender"
+  ],
+  [
+   "der Anlass, ¨-e",
+   "occasion, reason"
+  ],
+  [
+   "sprachlich",
+   "in terms of language"
+  ],
+  [
+   "bequem",
+   "convenient, comfortable"
+  ],
+  [
+   "inhaltlich",
+   "in terms of content"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "einige",
+   "some, a few"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "ausgehen von",
+   "to come from"
+  ],
+  [
+   "die Kontrolle, -n",
+   "control, check"
+  ],
+  [
+   "zusätzlich",
+   "additionally, in addition"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "mittlerweile",
+   "by now, meanwhile"
+  ],
+  [
+   "innerhalb (von)",
+   "within"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "öffentlich",
+   "public, publicly"
+  ],
+  [
+   "festhalten",
+   "to record, to note down"
+  ],
+  [
+   "erhöhen",
+   "to increase, to raise"
+  ],
+  [
+   "der Druck",
+   "pressure"
+  ],
+  [
+   "führen zu",
+   "to lead to"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "dazu",
+   "to it, for it · da + zu"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "die Korrektur, -en",
+   "correction"
+  ],
+  [
+   "zügig",
+   "swift (comparative: faster)"
+  ],
+  [
+   "umsetzen",
+   "to put into practice"
+  ],
+  [
+   "dadurch",
+   "as a result, through that"
+  ],
+  [
+   "berichten",
+   "to report"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "empirisch",
+   "empirically, based on data"
+  ],
+  [
+   "schwer",
+   "difficult, with difficulty"
+  ],
+  [
+   "ermitteln",
+   "to find out, to determine"
+  ],
+  [
+   "die Nachricht, -en",
+   "news, message"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "sollen",
+   "should, was supposed to"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "stets",
+   "always"
+  ],
+  [
+   "mitdenken",
+   "to keep in mind"
+  ],
+  [
+   "erstens",
+   "first, firstly"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "stehen",
+   "to be written, to stand"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "zweitens",
+   "second, secondly"
+  ],
+  [
+   "womit",
+   "with what"
+  ],
+  [
+   "vergleichen",
+   "to compare"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "der Maßstab, ¨-e",
+   "yardstick, standard"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "ersetzen",
+   "to replace"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Medienkompetenz",
+   "media literacy"
+  ],
+  [
+   "sie",
+   "they: the questions"
+  ],
+  [
+   "der Anfang, ¨-e",
+   "beginning"
+  ]
+ ],
+ "forms": [
+  [
+   "beginnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erhalten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "weitergeben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "weitergeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "durchkommen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "abhängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abhängen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lehren",
+   "Partizip II",
+   "past participle",
+   [
+    "gelehrt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are taught"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "gelehrt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are taught"
+   ]
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "erzählen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "betreffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umkehren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umkehren",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "andauern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "andauern",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erwähnen",
+   "Partizip II",
+   "past participle",
+   [
+    "erwähnt werden",
+    "Infinitiv Passiv",
+    "passive infinitive",
+    "(without) being mentioned"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "erwähnt werden",
+    "Infinitiv Passiv",
+    "passive infinitive",
+    "(without) being mentioned"
+   ]
+  ],
+  [
+   "beginnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "platzieren",
+   "Partizip II",
+   "past participle",
+   [
+    "platziert werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are placed"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "platziert werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are placed"
+   ]
+  ],
+  [
+   "folgen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erscheinen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "klingen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "betragen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "prägen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zurückgreifen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zurückgreifen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "vermitteln",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "warnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "nennen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "überprüfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "schieben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "tun",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "nennen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausgehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "werden festgehalten",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are recorded"
+   ]
+  ],
+  [
+   "festhalten",
+   "Partizip II",
+   "past participle",
+   [
+    "werden festgehalten",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are recorded"
+   ]
+  ],
+  [
+   "erhöhen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "führen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umsetzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "berichten",
+   "Partizip II",
+   "past participle",
+   [
+    "berichtet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "reporting is done"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "berichtet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "reporting is done"
+   ]
+  ],
+  [
+   "ermitteln",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lesen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitdenken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird verglichen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is compared"
+   ]
+  ],
+  [
+   "vergleichen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird verglichen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is compared"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "ersetzen",
+   "Präsens",
+   "present, plural",
+   0
+  ]
+ ]
+}

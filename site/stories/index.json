@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "s01",
+  "title": "Der verlorene Schlüssel",
+  "level": "B1",
+  "theme": "Alltag",
+  "blurb": "Lena steht abends vor ihrer Tür – ohne Schlüssel. Ein ganz normaler Notfall.",
+  "words": 334,
+  "color": "#ffcb2e",
+  "cover": 4
+ },
+ {
+  "id": "s02",
+  "title": "Brot, das noch warm ist",
+  "level": "B1",
+  "theme": "Essen & Handwerk",
+  "blurb": "Wie aus Mehl, Wasser und Zeit ein Brot wird – und warum die Nacht dabei wichtig ist.",
+  "words": 322,
+  "color": "#ffb067",
+  "cover": 3
+ },
+ {
+  "id": "s03",
+  "title": "Drei Tage in den Bergen",
+  "level": "B1",
+  "theme": "Reisen & Natur",
+  "blurb": "Zwei Freundinnen wandern über eine Alpenroute – und lernen, wie schnell das Wetter entscheidet.",
+  "words": 328,
+  "color": "#8fd3f4",
+  "cover": 5
+ },
+ {
+  "id": "s04",
+  "title": "Der Hund von nebenan",
+  "level": "B1",
+  "theme": "Wohnen & Nachbarschaft",
+  "blurb": "Ein bellender Hund bringt ein Haus gegen sich auf – bis jemand endlich fragt, warum er bellt.",
+  "words": 309,
+  "color": "#a6dc8a",
+  "cover": 5
+ },
+ {
+  "id": "s05",
+  "title": "Warum wir schlafen müssen",
+  "level": "B1",
+  "theme": "Gesundheit & Körper",
+  "blurb": "Was im Kopf passiert, während man nichts tut – und warum kurzer Schlaf teuer ist.",
+  "words": 323,
+  "color": "#b9a7f5",
+  "cover": 3
+ },
+ {
+  "id": "s06",
+  "title": "Das erste Fahrrad",
+  "level": "B1",
+  "theme": "Kindheit & Erinnerung",
+  "blurb": "Ein rotes Rad, ein Vater, der loslässt, und ein Weg, der plötzlich sehr breit wird.",
+  "words": 314,
+  "color": "#ff8f80",
+  "cover": 3
+ },
+ {
+  "id": "s07",
+  "title": "Samstagmorgen auf dem Markt",
+  "level": "B1",
+  "theme": "Einkaufen & Stadt",
+  "blurb": "Zwischen Tomaten, Käse und Kleingeld: warum der Wochenmarkt mehr ist als ein Laden.",
+  "words": 313,
+  "color": "#7fdcb9",
+  "cover": 3
+ },
+ {
+  "id": "s08",
+  "title": "Ein Missverständnis am Telefon",
+  "level": "B1",
+  "theme": "Kommunikation",
+  "blurb": "Zwei Menschen, ein Termin, drei falsche Annahmen – und eine Regel, die alles vermeidet.",
+  "words": 318,
+  "color": "#ffd84d",
+  "cover": 2
+ },
+ {
+  "id": "s09",
+  "title": "Der Zug, der nicht kam",
+  "level": "B1",
+  "theme": "Verkehr & Reisen",
+  "blurb": "Eine Verspätung, ein fremder Mitreisender und ein Abend, der anders endet als geplant.",
+  "words": 328,
+  "color": "#8db4ff",
+  "cover": 3
+ },
+ {
+  "id": "s10",
+  "title": "Ein Garten im Hinterhof",
+  "level": "B1",
+  "theme": "Natur & Jahreszeiten",
+  "blurb": "Aus einer grauen Fläche zwischen Mülltonnen wird über ein Jahr ein grüner Ort.",
+  "words": 308,
+  "color": "#b8dd6a",
+  "cover": 3
+ },
+ {
+  "id": "b11",
+  "title": "Der Führerschein",
+  "level": "B1",
+  "theme": "Verkehr & Lernen",
+  "blurb": "Zwei Prüfungen, ein strenger Fahrlehrer und ein Kreisverkehr, der alles entscheidet.",
+  "words": 314,
+  "color": "#ffa3c4",
+  "cover": 3
+ },
+ {
+  "id": "b12",
+  "title": "Die Kamera meines Großvaters",
+  "level": "B1",
+  "theme": "Fotografie & Erinnerung",
+  "blurb": "Ein alter Apparat ohne Display zwingt zu einer Frage: Ist dieses Bild wirklich nötig?",
+  "words": 334,
+  "color": "#e8bf8f",
+  "cover": 1
+ },
+ {
+  "id": "p01",
+  "title": "Ein Praktikum in der Werkstatt",
+  "level": "B1+",
+  "theme": "Arbeit & Ausbildung",
+  "blurb": "Vier Wochen zwischen Öl und Ordnung – und die Frage, was man eigentlich lernt, wenn man nur zuschaut.",
+  "words": 316,
+  "color": "#ffb347",
+  "cover": 5
+ },
+ {
+  "id": "p02",
+  "title": "Der Fund im Second-Hand-Laden",
+  "level": "B1+",
+  "theme": "Konsum & Wert",
+  "blurb": "Ein Mantel für zwölf Euro, eine überraschende Entdeckung – und eine Entscheidung, die niemand verlangt.",
+  "words": 307,
+  "color": "#7ccf9b",
+  "cover": 1
+ },
+ {
+  "id": "p03",
+  "title": "Die Wette mit dem Aufzug",
+  "level": "B1+",
+  "theme": "Gesundheit & Gewohnheit",
+  "blurb": "Zwei Kollegen streiten über die Treppe. Sechs Wochen später hat sich mehr verändert als erwartet.",
+  "words": 311,
+  "color": "#ffd84d",
+  "cover": 1
+ },
+ {
+  "id": "p04",
+  "title": "Ein Zimmer für ein Jahr",
+  "level": "B1+",
+  "theme": "Wohnen & Zusammenleben",
+  "blurb": "Fünf Leute, ein Bad, ein Putzplan – und eine Regel, die alles einfacher macht.",
+  "words": 306,
+  "color": "#c9a4f2",
+  "cover": 3
+ },
+ {
+  "id": "p05",
+  "title": "Der Kurs, den niemand wollte",
+  "level": "B1+",
+  "theme": "Lernen & Motivation",
+  "blurb": "Ein Pflichtkurs am Freitagnachmittag – und eine Lehrerin, die die Regeln umdreht.",
+  "words": 310,
+  "color": "#7cc4f5",
+  "cover": 2
+ },
+ {
+  "id": "p06",
+  "title": "Das Paket, das dreimal reiste",
+  "level": "B1+",
+  "theme": "Handel & Logistik",
+  "blurb": "Eine Bestellung, drei Zustellversuche und ein System, in dem niemand einen Fehler gemacht hat.",
+  "words": 314,
+  "color": "#f2b38a",
+  "cover": 5
+ },
+ {
+  "id": "p07",
+  "title": "Ein Tag ohne Handy",
+  "level": "B1+",
+  "theme": "Medien & Alltag",
+  "blurb": "Eine Schulklasse legt für 24 Stunden die Geräte weg. Die Protokolle sind aufschlussreicher als erwartet.",
+  "words": 314,
+  "color": "#ff9fb0",
+  "cover": 1
+ },
+ {
+  "id": "p08",
+  "title": "Die Nachbarschaftsküche",
+  "level": "B1+",
+  "theme": "Essen & Gemeinschaft",
+  "blurb": "Dienstags kocht ein Verein für dreißig Leute – aus Gemüse, das sonst weggeworfen würde.",
+  "words": 313,
+  "color": "#a9d86e",
+  "cover": 3
+ },
+ {
+  "id": "p09",
+  "title": "Der Baum vor dem Fenster",
+  "level": "B1+",
+  "theme": "Natur & Konflikt",
+  "blurb": "Eine Linde nimmt Licht, ein Antrag liegt auf dem Tisch, und die Straße ist plötzlich geteilt.",
+  "words": 307,
+  "color": "#8fd0a0",
+  "cover": 1
+ },
+ {
+  "id": "p10",
+  "title": "Zwei Wochen im Ausland",
+  "level": "B1+",
+  "theme": "Reisen & Sprache",
+  "blurb": "Ein Sprachkurs in Wien, drei peinliche Momente und die Einsicht, dass Fehler die Arbeit machen.",
+  "words": 312,
+  "color": "#ffc46b",
+  "cover": 3
+ },
+ {
+  "id": "p11",
+  "title": "Nachtschicht im Supermarkt",
+  "level": "B1+",
+  "theme": "Arbeit & Schicht",
+  "blurb": "Zwischen zweiundzwanzig und sechs Uhr sieht ein Laden völlig anders aus, als die Kundschaft glaubt.",
+  "words": 315,
+  "color": "#93a8f0",
+  "cover": 1
+ },
+ {
+  "id": "p12",
+  "title": "Der Verein, der fast geschlossen hätte",
+  "level": "B1+",
+  "theme": "Sport & Ehrenamt",
+  "blurb": "Ein Turnverein verliert seinen Vorstand. Was danach passiert, überrascht das ganze Dorf.",
+  "words": 314,
+  "color": "#ff9a84",
+  "cover": 4
+ },
+ {
+  "id": "d01",
+  "title": "Samstag, irgendwas mit Plan",
+  "level": "B1+",
+  "theme": "Freundschaft & Alltag",
+  "blurb": "Zwei Freunde versuchen, ein Wochenende zu planen. Es dauert länger als das Wochenende selbst.",
+  "words": 300,
+  "color": "#ffd45e",
+  "cover": 2
+ },
+ {
+  "id": "d03",
+  "title": "Sonntagabend, kurz anrufen",
+  "level": "B1+",
+  "theme": "Familie & Nähe",
+  "blurb": "Ein Anruf bei den Eltern, der eigentlich fünf Minuten dauern sollte.",
+  "words": 313,
+  "color": "#a4a8f5",
+  "cover": 2
+ },
+ {
+  "id": "d04",
+  "title": "Wer hat den Zettel geschrieben?",
+  "level": "B1+",
+  "theme": "Konflikt & Wohnen",
+  "blurb": "Ein Zettel an der Kühlschranktür bringt eine WG an den Rand der Auflösung.",
+  "words": 303,
+  "color": "#86d3c0",
+  "cover": 1
+ },
+ {
+  "id": "d05",
+  "title": "Beim Arzt, dritter Versuch",
+  "level": "B1+",
+  "theme": "Gesundheit & Körper",
+  "blurb": "Ein Schmerz, der nicht weggeht, und ein Arzt, der die richtige Frage stellt.",
+  "words": 314,
+  "color": "#f6a8c0",
+  "cover": 2
+ },
+ {
+  "id": "e03",
+  "title": "Das erste Semester",
+  "level": "B1+",
+  "theme": "Studium & Hochschule",
+  "blurb": "Vorlesung, Seminar, Klausur: wie ein deutsches Studium von innen aussieht.",
+  "words": 315,
+  "color": "#8cc6f2",
+  "cover": 2
+ },
+ {
+  "id": "e07",
+  "title": "Eine Saison in der dritten Liga",
+  "level": "B1+",
+  "theme": "Sport & Verein",
+  "blurb": "Neun Monate, achtunddreißig Spiele und eine Entscheidung am letzten Spieltag.",
+  "words": 309,
+  "color": "#9ad46a",
+  "cover": 5
+ },
+ {
+  "id": "e13",
+  "title": "Sechs Länder, eine Küste",
+  "level": "B1+",
+  "theme": "Geografie & Reisen",
+  "blurb": "Eine Zugfahrt von Norden nach Süden – und was sich unterwegs messbar verändert.",
+  "words": 323,
+  "color": "#7fc8e8",
+  "cover": 1
+ },
+ {
+  "id": "s17",
+  "title": "Der Umzug nach Hamburg",
+  "level": "B2",
+  "theme": "Bürokratie & Alltag",
+  "blurb": "Wohnung gefunden, Job unterschrieben – und dann beginnt der eigentliche Papierkrieg.",
+  "words": 317,
+  "color": "#8cc9f0",
+  "cover": 3
+ },
+ {
+  "id": "w01",
+  "title": "Die Bewerbung mit der Lücke",
+  "level": "B2",
+  "theme": "Beruf & Bewerbung",
+  "blurb": "Drei Jahre fehlen im Lebenslauf. Verstecken oder erklären?",
+  "words": 314,
+  "color": "#f7b267",
+  "cover": 3
+ },
+ {
+  "id": "d02",
+  "title": "Das Vorstellungsgespräch",
+  "level": "B2",
+  "theme": "Beruf & Bewerbung",
+  "blurb": "Vierzig Minuten, drei Fragen und eine Antwort, die ehrlicher ausfällt als geplant.",
+  "words": 300,
+  "color": "#ffc85c",
+  "cover": 2
+ },
+ {
+  "id": "s27",
+  "title": "Das Experiment im Supermarkt",
+  "level": "B2",
+  "theme": "Wirtschaft & Verhalten",
+  "blurb": "Vierundzwanzig Sorten Marmelade locken mehr Kunden an – und verkaufen deutlich weniger.",
+  "words": 312,
+  "color": "#ff97a8",
+  "cover": 1
+ },
+ {
+  "id": "s30",
+  "title": "Warum Werbung wirkt",
+  "level": "B2",
+  "theme": "Marketing & Psychologie",
+  "blurb": "Die meisten Menschen halten sich für immun. Genau darauf ist das System gebaut.",
+  "words": 315,
+  "color": "#ffb27a",
+  "cover": 3
+ },
+ {
+  "id": "e15",
+  "title": "Der Auftrag, den keiner wollte",
+  "level": "B2",
+  "theme": "Arbeit & Verantwortung",
+  "blurb": "Ein Projekt ohne klare Zuständigkeit – und die Frage, wer am Ende unterschreibt.",
+  "words": 314,
+  "color": "#a9b8f7",
+  "cover": 2
+ },
+ {
+  "id": "w02",
+  "title": "Der erste Tag",
+  "level": "B2",
+  "theme": "Arbeit & Regeln",
+  "blurb": "Elf Formulare erklären alles. Nur die blaue Tasse kommt darin nicht vor.",
+  "words": 293,
+  "color": "#8fd0c8",
+  "cover": 3
+ },
+ {
+  "id": "s37",
+  "title": "Das Startup, das scheiterte",
+  "level": "B2",
+  "theme": "Wirtschaft & Arbeit",
+  "blurb": "Vier Gründer, zwei Millionen Kapital, achtzehn Monate – und ein Fehler, der schon im Namen steckte.",
+  "words": 309,
+  "color": "#86d6b4",
+  "cover": 1
+ },
+ {
+  "id": "s34",
+  "title": "Die Kunst des Reparierens",
+  "level": "B2",
+  "theme": "Konsum & Nachhaltigkeit",
+  "blurb": "In Repair-Cafés wird geschraubt, gelötet und diskutiert – über Geräte, die nicht geöffnet werden sollen.",
+  "words": 319,
+  "color": "#ffcf5e",
+  "cover": 1
+ },
+ {
+  "id": "s22",
+  "title": "Warum wir Fehler machen",
+  "level": "B2",
+  "theme": "Psychologie & Denken",
+  "blurb": "Nicht Dummheit erzeugt Fehlurteile, sondern ein Gehirn, das auf Geschwindigkeit optimiert ist.",
+  "words": 308,
+  "color": "#c3a6f3",
+  "cover": 3
+ },
+ {
+  "id": "s25",
+  "title": "Der Roboter im Pflegeheim",
+  "level": "B2",
+  "theme": "Technik & Ethik",
+  "blurb": "Ein Testgerät soll Personal entlasten. Was es tatsächlich verändert, überrascht alle Beteiligten.",
+  "words": 320,
+  "color": "#8fd6e8",
+  "cover": 1
+ },
+ {
+  "id": "e14",
+  "title": "Die Zahl, die niemand prüfte",
+  "level": "B2",
+  "theme": "Statistik & Urteil",
+  "blurb": "Eine falsche Angabe wandert durch Berichte, Reden und Gesetze – und wird dabei wahrer.",
+  "words": 300,
+  "color": "#ffa98f",
+  "cover": 2
+ },
+ {
+  "id": "s20",
+  "title": "Vom Tauschen zum Bezahlen",
+  "level": "B2",
+  "theme": "Geschichte & Wirtschaft",
+  "blurb": "Geld ist keine Erfindung, sondern ein Kompromiss – und Vertrauen ist sein eigentlicher Rohstoff.",
+  "words": 311,
+  "color": "#e9c46a",
+  "cover": 3
+ },
+ {
+  "id": "w03",
+  "title": "Das Protokoll",
+  "level": "B2",
+  "theme": "Arbeit & Besprechung",
+  "blurb": "Sieben Leute reden neunzig Minuten. Was haben sie eigentlich beschlossen?",
+  "words": 288,
+  "color": "#c3b1f0",
+  "cover": 4
+ },
+ {
+  "id": "e08",
+  "title": "Woher das Geld kommt",
+  "level": "B2",
+  "theme": "Wirtschaft & Staat",
+  "blurb": "Steuern, Schulden, Investitionen: wie ein Staatshaushalt tatsächlich funktioniert.",
+  "words": 313,
+  "color": "#9ccf86",
+  "cover": 1
+ },
+ {
+  "id": "e10",
+  "title": "Ankommen dauert länger als die Reise",
+  "level": "B2",
+  "theme": "Migration & Integration",
+  "blurb": "Anerkennung, Sprache, Arbeit: die drei Hürden, an denen Ankommen tatsächlich hängt.",
+  "words": 306,
+  "color": "#ffd076",
+  "cover": 1
+ },
+ {
+  "id": "s16",
+  "title": "Wie ein Gerücht entsteht",
+  "level": "B2",
+  "theme": "Psychologie & Medien",
+  "blurb": "Eine falsche Meldung über eine Schule zeigt, warum Korrekturen selten so weit reisen wie der Irrtum.",
+  "words": 306,
+  "color": "#a7b4fb",
+  "cover": 3
+ },
+ {
+  "id": "e06",
+  "title": "Wie eine Nachricht entsteht",
+  "level": "B2",
+  "theme": "Medien & Journalismus",
+  "blurb": "Zwischen Ereignis und Meldung liegen Entscheidungen, die niemand veröffentlicht.",
+  "words": 331,
+  "color": "#ff9f8f",
+  "cover": 3
+ },
+ {
+  "id": "s33",
+  "title": "Ein Vormittag im Amtsgericht",
+  "level": "B2",
+  "theme": "Recht & Alltag",
+  "blurb": "Drei kleine Fälle hintereinander zeigen, wie Recht im Alltag tatsächlich funktioniert.",
+  "words": 307,
+  "color": "#93d3b8",
+  "cover": 2
+ },
+ {
+  "id": "e04",
+  "title": "Wie eine Wahl funktioniert",
+  "level": "B2",
+  "theme": "Politik & Demokratie",
+  "blurb": "Von der Stimme zur Regierung: die Schritte, die zwischen Wahlzettel und Kanzler liegen.",
+  "words": 312,
+  "color": "#f4b3d0",
+  "cover": 1
+ },
+ {
+  "id": "e05",
+  "title": "Vom Verdacht zum Urteil",
+  "level": "B2",
+  "theme": "Justiz & Verfahren",
+  "blurb": "Was zwischen einer Anzeige und einem Urteil liegt – und warum so wenig davon im Gerichtssaal passiert.",
+  "words": 310,
+  "color": "#a9c4d8",
+  "cover": 3
+ },
+ {
+  "id": "w04",
+  "title": "Bitte um Rückruf",
+  "level": "B2",
+  "theme": "Arbeit & Telefon",
+  "blurb": "Elf Grad in der Wohnung und eine Nummer, der zwei Ziffern fehlen.",
+  "words": 305,
+  "color": "#ffd166",
+  "cover": 1
+ },
+ {
+  "id": "w06",
+  "title": "Der Helm",
+  "level": "B2",
+  "theme": "Arbeit & Sicherheit",
+  "blurb": "Am heißesten Tag des Jahres legt der erfahrenste Mann auf der Baustelle seinen Helm ab.",
+  "words": 310,
+  "color": "#ffb27a",
+  "cover": 1
+ },
+ {
+  "id": "s13",
+  "title": "Der Fälscher",
+  "level": "B2",
+  "theme": "Kunst & Kriminalität",
+  "blurb": "Ein Maler verkauft jahrelang fremde Meisterwerke – bis ihn ein Detail von 1922 verrät.",
+  "words": 313,
+  "color": "#e9b7f0",
+  "cover": 1
+ },
+ {
+  "id": "s11",
+  "title": "Die Erfindung der Currywurst",
+  "level": "B2",
+  "theme": "Kultur & Geschichte",
+  "blurb": "Wie eine Imbissbude im zerstörten Berlin ein Nationalgericht hervorbrachte.",
+  "words": 316,
+  "color": "#ffb14a",
+  "cover": 2
+ },
+ {
+  "id": "s19",
+  "title": "Der letzte Kinobesitzer",
+  "level": "B2",
+  "theme": "Gesellschaft & Wandel",
+  "blurb": "Ein Kino mit 180 Plätzen kämpft gegen Streaming – und findet einen unerwarteten Ausweg.",
+  "words": 315,
+  "color": "#ff8d7a",
+  "cover": 1
+ },
+ {
+  "id": "s18",
+  "title": "Musik im Kopf",
+  "level": "B2",
+  "theme": "Wissenschaft & Musik",
+  "blurb": "Warum ein Lied Erinnerungen zurückbringt, die Worte längst nicht mehr erreichen.",
+  "words": 312,
+  "color": "#93c9ff",
+  "cover": 3
+ },
+ {
+  "id": "s14",
+  "title": "Was mit dem Plastik geschieht",
+  "level": "B2",
+  "theme": "Umwelt & Konsum",
+  "blurb": "Der Weg einer Verpackung von der gelben Tonne bis ins Meer – und wo die Rechnung nicht aufgeht.",
+  "words": 313,
+  "color": "#8fdcc8",
+  "cover": 1
+ },
+ {
+  "id": "s12",
+  "title": "Wenn Städte grün werden",
+  "level": "B2",
+  "theme": "Umwelt & Stadtplanung",
+  "blurb": "Warum Bäume in der Innenstadt keine Dekoration sind, sondern Infrastruktur.",
+  "words": 311,
+  "color": "#a5dc7c",
+  "cover": 1
+ },
+ {
+  "id": "w05",
+  "title": "Die falschen Fliesen",
+  "level": "B2",
+  "theme": "Handwerk & Reklamation",
+  "blurb": "Zwölf Kisten Grau statt Grün. Und in vier Tagen kommen die ersten Gäste.",
+  "words": 275,
+  "color": "#a5c98b",
+  "cover": 1
+ },
+ {
+  "id": "s23",
+  "title": "Ein Dorf ohne Autos",
+  "level": "B2",
+  "theme": "Verkehr & Umwelt",
+  "blurb": "In einem Alpenort ist der Motor seit 1947 verboten. Was das über Gewohnheiten verrät.",
+  "words": 311,
+  "color": "#ffd98a",
+  "cover": 1
+ },
+ {
+  "id": "s24",
+  "title": "Die Erfindung des Kaffeehauses",
+  "level": "B2",
+  "theme": "Geschichte & Kultur",
+  "blurb": "Wie ein Getränk im 17. Jahrhundert einen neuen Ort schuf – und die Öffentlichkeit veränderte.",
+  "words": 317,
+  "color": "#d9b48f",
+  "cover": 3
+ },
+ {
+  "id": "s31",
+  "title": "Der Berg, der Menschen anzieht",
+  "level": "B2",
+  "theme": "Sport & Risiko",
+  "blurb": "Am Matterhorn sterben jedes Jahr Menschen. Warum trotzdem immer mehr hinaufsteigen.",
+  "words": 308,
+  "color": "#9cc8f5",
+  "cover": 3
+ },
+ {
+  "id": "s26",
+  "title": "Wenn eine Sprache verschwindet",
+  "level": "B2",
+  "theme": "Sprache & Gesellschaft",
+  "blurb": "Alle zwei Wochen stirbt eine Sprache. Was dabei verloren geht, lässt sich nicht übersetzen.",
+  "words": 313,
+  "color": "#f7b0a0",
+  "cover": 2
+ },
+ {
+  "id": "s32",
+  "title": "Die Frau, die den Wald zurückholte",
+  "level": "B2",
+  "theme": "Umwelt & Engagement",
+  "blurb": "Eine Lehrerin pflanzt Bäume gegen die Erosion – und stößt auf Widerstand, wo sie ihn nicht erwartet.",
+  "words": 306,
+  "color": "#b5d67a",
+  "cover": 3
+ },
+ {
+  "id": "s28",
+  "title": "Der Fluss, der Rechte bekam",
+  "level": "B2",
+  "theme": "Recht & Umwelt",
+  "blurb": "Neuseeland erklärte einen Fluss zur juristischen Person. Was das praktisch bedeutet.",
+  "words": 311,
+  "color": "#84d3e0",
+  "cover": 1
+ },
+ {
+  "id": "w07",
+  "title": "Dienstags im Büro",
+  "level": "B2",
+  "theme": "Arbeit & Homeoffice",
+  "blurb": "Fünf Leute, fünf Städte und ein Tag, an dem alle da sein sollen.",
+  "words": 284,
+  "color": "#8fb8f0",
+  "cover": 2
+ },
+ {
+  "id": "s15",
+  "title": "Die Bibliothek der ungelesenen Bücher",
+  "level": "B2",
+  "theme": "Literatur & Fiktion",
+  "blurb": "Ein Bibliothekar sammelt Bücher, die nie ausgeliehen wurden. Dann kommt eine Frau mit einer Liste.",
+  "words": 314,
+  "color": "#dcc48a",
+  "cover": 1
+ },
+ {
+  "id": "s29",
+  "title": "Zwei Schwestern und ein Haus",
+  "level": "B2",
+  "theme": "Familie & Konflikt",
+  "blurb": "Ein geerbtes Haus, zwei sehr verschiedene Lebensentwürfe und eine Frist, die niemand setzen will.",
+  "words": 316,
+  "color": "#f4a98c",
+  "cover": 1
+ },
+ {
+  "id": "s39",
+  "title": "Der Chor im Krankenhaus",
+  "level": "B2",
+  "theme": "Gesundheit & Gemeinschaft",
+  "blurb": "Eine Physiotherapeutin gründet einen Chor für Lungenkranke. Die Wirkung überrascht die Ärzte.",
+  "words": 308,
+  "color": "#ffc071",
+  "cover": 3
+ },
+ {
+  "id": "s35",
+  "title": "Der Brief aus dem Jahr 1961",
+  "level": "B2",
+  "theme": "Geschichte & Erinnerung",
+  "blurb": "Beim Ausräumen einer Wohnung findet ein Enkel einen Brief, der nie abgeschickt wurde.",
+  "words": 313,
+  "color": "#f2c6d3",
+  "cover": 1
+ },
+ {
+  "id": "s36",
+  "title": "Wie Gerüche Erinnerungen wecken",
+  "level": "B2",
+  "theme": "Wissenschaft & Sinne",
+  "blurb": "Ein Duft im Treppenhaus kann dreißig Jahre überspringen. Der anatomische Grund ist erstaunlich simpel.",
+  "words": 314,
+  "color": "#c9b6f2",
+  "cover": 2
+ },
+ {
+  "id": "s38",
+  "title": "Wenn das Wasser knapp wird",
+  "level": "B2",
+  "theme": "Ressourcen & Politik",
+  "blurb": "Deutschland gilt als wasserreich. Trotzdem streiten Kommunen inzwischen über Entnahmerechte.",
+  "words": 312,
+  "color": "#8fc9ea",
+  "cover": 1
+ },
+ {
+  "id": "e09",
+  "title": "Die Jahre, über die niemand sprach",
+  "level": "B2",
+  "theme": "Geschichte & Erinnerung",
+  "blurb": "Wie eine Familie und ein Land dieselbe Vergangenheit sehr unterschiedlich behandelten.",
+  "words": 301,
+  "color": "#c4c9d4",
+  "cover": 5
+ },
+ {
+  "id": "s40",
+  "title": "Warum Menschen auswandern",
+  "level": "B2",
+  "theme": "Migration & Gesellschaft",
+  "blurb": "Nicht die Ärmsten wandern aus – und das ist der wichtigste Befund der Forschung.",
+  "words": 311,
+  "color": "#9ad1b0",
+  "cover": 2
+ },
+ {
+  "id": "e11",
+  "title": "Was ein Roman kann",
+  "level": "B2",
+  "theme": "Literatur & Wirkung",
+  "blurb": "Warum erfundene Personen Leser stärker beschäftigen als wahre Berichte.",
+  "words": 329,
+  "color": "#ffb8c6",
+  "cover": 2
+ },
+ {
+  "id": "w08",
+  "title": "Noch einmal lernen",
+  "level": "B2",
+  "theme": "Beruf & Neuanfang",
+  "blurb": "Mit sechsundvierzig sitzt Goran wieder in einer Schulbank, die für ihn zu klein ist.",
+  "words": 310,
+  "color": "#f0a6a6",
+  "cover": 4
+ },
+ {
+  "id": "s21",
+  "title": "Das Zimmer über der Praxis",
+  "level": "B2",
+  "theme": "Spannung & Krimi",
+  "blurb": "Eine Ärztin hört nachts Schritte über sich – obwohl das Stockwerk seit Jahren leer steht.",
+  "words": 306,
+  "color": "#9fb1ff",
+  "cover": 5
+ },
+ {
+  "id": "s46",
+  "title": "Vom Nutzen der Langeweile",
+  "level": "C1",
+  "theme": "Psychologie & Kreativität",
+  "blurb": "Ein unangenehmer Zustand, dessen Verschwinden folgenreicher ist als seine Anwesenheit.",
+  "words": 309,
+  "color": "#ff9a76",
+  "cover": 4
+ },
+ {
+  "id": "s44",
+  "title": "Übersetzen heißt entscheiden",
+  "level": "C1",
+  "theme": "Sprache & Übersetzung",
+  "blurb": "Jede Übersetzung ist eine Interpretation. Maschinen verbergen diese Entscheidungen besonders gut.",
+  "words": 309,
+  "color": "#b3b8f5",
+  "cover": 1
+ },
+ {
+  "id": "w09",
+  "title": "Drei Prozent",
+  "level": "C1",
+  "theme": "Beruf & Verhandeln",
+  "blurb": "Zwei Menschen streiten um drei Prozent und merken spät, dass es um etwas anderes geht.",
+  "words": 322,
+  "color": "#f3c26b",
+  "cover": 1
+ },
+ {
+  "id": "s42",
+  "title": "Das Gedächtnis der Archive",
+  "level": "C1",
+  "theme": "Geschichte & Wissen",
+  "blurb": "Nicht was geschah, sondern was aufgehoben wurde, bestimmt, was als Geschichte erzählbar ist.",
+  "words": 307,
+  "color": "#d8c08a",
+  "cover": 1
+ },
+ {
+  "id": "w10",
+  "title": "Die Folie Nummer neun",
+  "level": "C1",
+  "theme": "Beruf & Zahlen",
+  "blurb": "Eine Kurve zeigt steil nach oben, und nur eine im Raum schaut auf die Achse.",
+  "words": 292,
+  "color": "#8fc7ee",
+  "cover": 1
+ },
+ {
+  "id": "s43",
+  "title": "Der Zufall in der Wissenschaft",
+  "level": "C1",
+  "theme": "Forschung & Erkenntnis",
+  "blurb": "Entdeckungen gelten als planbar. Die Wissenschaftsgeschichte legt eine unbequemere Deutung nahe.",
+  "words": 312,
+  "color": "#9bd5c5",
+  "cover": 3
+ },
+ {
+  "id": "w11",
+  "title": "Das Jahresgespräch",
+  "level": "C1",
+  "theme": "Beruf & Führung",
+  "blurb": "Beide haben sich vorbereitet, nur leider auf zwei verschiedene Gespräche.",
+  "words": 312,
+  "color": "#e6a5d0",
+  "cover": 3
+ },
+ {
+  "id": "s45",
+  "title": "Die Stadt als Organismus",
+  "level": "C1",
+  "theme": "Urbanistik & Systeme",
+  "blurb": "Städte wachsen nach erstaunlich stabilen Skalengesetzen. Was daraus folgt, ist umstritten.",
+  "words": 310,
+  "color": "#f5b87e",
+  "cover": 1
+ },
+ {
+  "id": "w12",
+  "title": "Zwei Büros, eine Tür",
+  "level": "C1",
+  "theme": "Beruf & Konflikte",
+  "blurb": "Wegen einer Tür reden zwei Kollegen seit Monaten nicht mehr, und beide haben gute Gründe.",
+  "words": 313,
+  "color": "#a8d39a",
+  "cover": 1
+ },
+ {
+  "id": "s41",
+  "title": "Die Ökonomie der Aufmerksamkeit",
+  "level": "C1",
+  "theme": "Medien & Ökonomie",
+  "blurb": "Wenn Aufmerksamkeit zur knappen Ressource wird, verschiebt sich der Begriff des Kostenlosen.",
+  "words": 306,
+  "color": "#f2a7c3",
+  "cover": 1
+ },
+ {
+  "id": "c12",
+  "title": "Vom Lesen und Überfliegen",
+  "level": "C1",
+  "theme": "Lesen & Kognition",
+  "blurb": "Auf dem Bildschirm liest fast niemand linear. Was das für das Verstehen bedeutet, ist offener als die Schlagzeilen.",
+  "words": 309,
+  "color": "#8fd6d0",
+  "cover": 1
+ },
+ {
+  "id": "w13",
+  "title": "Die Betriebsvereinbarung",
+  "level": "C1",
+  "theme": "Beruf & Mitbestimmung",
+  "blurb": "Ein Satz über Handys am Abend kostet neun Sitzungen und spart einen ganzen Streit.",
+  "words": 278,
+  "color": "#f59a86",
+  "cover": 1
+ },
+ {
+  "id": "e01",
+  "title": "Was in einer Zelle geschieht",
+  "level": "C1",
+  "theme": "Biologie & Leben",
+  "blurb": "Jede Zelle ist eine chemische Fabrik. Ein Rundgang durch ihre Bestandteile.",
+  "words": 344,
+  "color": "#f7a58f",
+  "cover": 5
+ },
+ {
+  "id": "w14",
+  "title": "Der offene Bildschirm",
+  "level": "C1",
+  "theme": "Beruf & Datenschutz",
+  "blurb": "Nichts wurde gestohlen, niemand war böse, und trotzdem muss jemand die Meldung schreiben.",
+  "words": 308,
+  "color": "#9fd8dc",
+  "cover": 1
+ },
+ {
+  "id": "e12",
+  "title": "Glauben, Zweifeln, Feiern",
+  "level": "C1",
+  "theme": "Religion & Gesellschaft",
+  "blurb": "Wie viel Religion in einer Gesellschaft steckt, die sich für säkular hält.",
+  "words": 322,
+  "color": "#e3c79a",
+  "cover": 5
+ },
+ {
+  "id": "w15",
+  "title": "Stand 14",
+  "level": "C1",
+  "theme": "Beruf & Messe",
+  "blurb": "Drei Tage lang verkauft Pavel eine Pumpe, und am besten gelingt es ihm, als sie nicht läuft.",
+  "words": 316,
+  "color": "#ffd05c",
+  "cover": 2
+ },
+ {
+  "id": "c11",
+  "title": "Die Vermessung des Glücks",
+  "level": "C1",
+  "theme": "Politik & Statistik",
+  "blurb": "Wenn Zufriedenheit zur Kennzahl wird, verschiebt sich, was als politischer Erfolg gilt.",
+  "words": 319,
+  "color": "#ffe08a",
+  "cover": 6
+ },
+ {
+  "id": "w16",
+  "title": "Stets bemüht",
+  "level": "C1",
+  "theme": "Beruf & Arbeitszeugnis",
+  "blurb": "Im Zeugnis steht kein einziges böses Wort, und genau das ist das Problem.",
+  "words": 331,
+  "color": "#c5b5f0",
+  "cover": 1
+ },
+ {
+  "id": "e02",
+  "title": "Warum sich Dinge bewegen",
+  "level": "C1",
+  "theme": "Physik & Messen",
+  "blurb": "Kraft, Ladung, Schwingung: die Größen, mit denen sich Bewegung überhaupt beschreiben lässt.",
+  "words": 332,
+  "color": "#8fb4f7",
+  "cover": 1
+ },
+ {
+  "id": "s47",
+  "title": "Der unsichtbare Ingenieur",
+  "level": "C1",
+  "theme": "Infrastruktur & Politik",
+  "blurb": "Instandhaltung erzeugt keine Bilder. Genau darin liegt ihr politisches Problem.",
+  "words": 311,
+  "color": "#9fc0d4",
+  "cover": 1
+ },
+ {
+  "id": "s48",
+  "title": "Gerechtigkeit und Algorithmen",
+  "level": "C1",
+  "theme": "Technik & Ethik",
+  "blurb": "Mathematisch lassen sich mehrere Fairness-Kriterien nicht gleichzeitig erfüllen. Also muss gewählt werden.",
+  "words": 309,
+  "color": "#b5d67a",
+  "cover": 5
+ },
+ {
+  "id": "s49",
+  "title": "Die Erfindung der Kindheit",
+  "level": "C1",
+  "theme": "Geschichte & Gesellschaft",
+  "blurb": "Kindheit als eigene Lebensphase ist historisch jung – und ihre Grenzen verschieben sich weiter.",
+  "words": 320,
+  "color": "#ffc27a",
+  "cover": 1
+ },
+ {
+  "id": "s50",
+  "title": "Was bleibt, wenn Wissen veraltet",
+  "level": "C1",
+  "theme": "Bildung & Expertise",
+  "blurb": "Wenn Inhalte schnell verfallen, verschiebt sich der Wert einer Ausbildung – aber nicht dorthin, wo man ihn vermutet.",
+  "words": 307,
+  "color": "#cbb0ee",
+  "cover": 6
+ }
+]

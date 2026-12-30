@@ -1,0 +1,1064 @@
+stehen|steht|stand|hat gestanden
+suchen|sucht|suchte|hat gesucht
+finden|findet|fand|hat gefunden
+herausnehmen|nimmt heraus|nahm heraus|hat herausgenommen
+sein|ist|war|ist gewesen
+werden|wird|wurde|ist geworden
+verlieren|verliert|verlor|hat verloren
+hinuntergehen|geht hinunter|ging hinunter|ist hinuntergegangen
+hinaufgehen|geht hinauf|ging hinauf|ist hinaufgegangen
+schauen|schaut|schaute|hat geschaut
+vorbeikommen|kommt vorbei|kam vorbei|ist vorbeigekommen
+fragen|fragt|fragte|hat gefragt
+helfen|hilft|half|hat geholfen
+können|kann|konnte|hat gekonnt
+ablaufen|läuft ab|lief ab|ist abgelaufen
+liegen|liegt|lag|hat gelegen
+überlegen|überlegt|überlegte|hat überlegt
+schwimmen|schwimmt|schwamm|ist geschwommen
+gehen|geht|ging|ist gegangen
+legen|legt|legte|hat gelegt
+fallen|fällt|fiel|ist gefallen
+anrufen|ruft an|rief an|hat angerufen
+rufen|ruft|rief|hat gerufen
+haben|hat|hatte|hat gehabt
+klingeln|klingelt|klingelte|hat geklingelt
+gießen|gießt|goss|hat gegossen
+öffnen|öffnet|öffnete|hat geöffnet
+lachen|lacht|lachte|hat gelacht
+hören|hört|hörte|hat gehört
+sagen|sagt|sagte|hat gesagt
+vergessen|vergisst|vergaß|hat vergessen
+machen|macht|machte|hat gemacht
+setzen|setzt|setzte|hat gesetzt
+gefallen|gefällt|gefiel|hat gefallen
+beschließen|beschließt|beschloss|hat beschlossen
+vorbeigehen|geht vorbei|ging vorbei|ist vorbeigegangen
+einschlafen|schläft ein|schlief ein|ist eingeschlafen
+abholen|holt ab|holte ab|hat abgeholt
+bedanken|bedankt|bedankte|hat bedankt
+kaufen|kauft|kaufte|hat gekauft
+sehen|sieht|sah|hat gesehen
+prüfen|prüft|prüfte|hat geprüft
+zumachen|macht zu|machte zu|hat zugemacht
+arbeiten|arbeitet|arbeitete|hat gearbeitet
+gehören|gehört|gehörte|hat gehört
+zuschreiben|schreibt zu|schrieb zu|hat zugeschrieben
+nachdenken|denkt nach|dachte nach|hat nachgedacht
+stammen|stammt|stammte|hat gestammt
+sanieren|saniert|sanierte|hat saniert
+wandern|wandert|wanderte|ist gewandert
+lassen|lässt|ließ|hat gelassen
+erklären|erklärt|erklärte|hat erklärt
+kennen|kennt|kannte|hat gekannt
+einordnen|ordnet ein|ordnete ein|hat eingeordnet
+versichern|versichert|versicherte|hat versichert
+besitzen|besitzt|besaß|hat besessen
+führen|führt|führte|hat geführt
+fotografieren|fotografiert|fotografierte|hat fotografiert
+beweisen|beweist|bewies|hat bewiesen
+wollen|will|wollte|hat gewollt
+sprechen|spricht|sprach|hat gesprochen
+raten|rät|riet|hat geraten
+unternehmen|unternimmt|unternahm|hat unternommen
+scheinen|scheint|schien|hat geschienen
+fehlen|fehlt|fehlte|hat gefehlt
+beschädigen|beschädigt|beschädigte|hat beschädigt
+bleiben|bleibt|blieb|ist geblieben
+wohnen|wohnt|wohnte|hat gewohnt
+schließen|schließt|schloss|hat geschlossen
+feststellen|stellt fest|stellte fest|hat festgestellt
+anlehnen|lehnt an|lehnte an|hat angelehnt
+eintreten|tritt ein|trat ein|ist eingetreten
+leben|lebt|lebte|hat gelebt
+abbrechen|bricht ab|brach ab|hat abgebrochen
+trauen|traut|traute|hat getraut
+bewegen|bewegt|bewegte|hat bewegt
+glauben|glaubt|glaubte|hat geglaubt
+stören|stört|störte|hat gestört
+erfahren|erfährt|erfuhr|hat erfahren
+erschrecken|erschrickt|erschrak|ist erschrocken
+gelten|gilt|galt|hat gegolten
+vermeiden|vermeidet|vermied|hat vermieden
+begründen|begründet|begründete|hat begründet
+müssen|muss|musste|hat gemusst
+beschreiben|beschreibt|beschrieb|hat beschrieben
+empfinden|empfindet|empfand|hat empfunden
+langweilen|langweilt|langweilte|hat gelangweilt
+erleben|erlebt|erlebte|hat erlebt
+aufladen|lädt auf|lud auf|hat aufgeladen
+behandeln|behandelt|behandelte|hat behandelt
+hindeuten|deutet hin|deutete hin|hat hingedeutet
+erhöhen|erhöht|erhöhte|hat erhöht
+erledigen|erledigt|erledigte|hat erledigt
+binden|bindet|band|hat gebunden
+abschweifen|schweift ab|schweifte ab|ist abgeschweift
+treffen|trifft|traf|hat getroffen
+übergehen|übergeht|überging|hat übergangen
+überdehnen|überdehnt|überdehnte|hat überdehnt
+zerstören|zerstört|zerstörte|hat zerstört
+verschwinden|verschwindet|verschwand|ist verschwunden
+füllen|füllt|füllte|hat gefüllt
+gebrauchen|gebraucht|gebrauchte|hat gebraucht
+unterscheiden|unterscheidet|unterschied|hat unterschieden
+enden|endet|endete|hat geendet
+auftreten|tritt auf|trat auf|ist aufgetreten
+betreffen|betrifft|betraf|hat betroffen
+ausfallen|fällt aus|fiel aus|ist ausgefallen
+genügen|genügt|genügte|hat genügt
+betreiben|betreibt|betrieb|hat betrieben
+ersetzen|ersetzt|ersetzte|hat ersetzt
+verfehlen|verfehlt|verfehlte|hat verfehlt
+aushalten|hält aus|hielt aus|hat ausgehalten
+passen|passt|passte|hat gepasst
+entscheiden|entscheidet|entschied|hat entschieden
+brauchen|braucht|brauchte|hat gebraucht
+schmecken|schmeckt|schmeckte|hat geschmeckt
+bekommen|bekommt|bekam|hat bekommen
+warten|wartet|wartete|hat gewartet
+backen|backt|backte|hat gebacken
+knuspern|knuspert|knusperte|hat geknuspert
+denken|denkt|dachte|hat gedacht
+verändern|verändert|veränderte|hat verändert
+ergeben|ergibt|ergab|hat ergeben
+beginnen|beginnt|begann|hat begonnen
+geben|gibt|gab|hat gegeben
+formen|formt|formte|hat geformt
+wiegen|wiegt|wog|hat gewogen
+aufgehen|geht auf|ging auf|ist aufgegangen
+herausholen|holt heraus|holte heraus|hat herausgeholt
+passieren|passiert|passierte|ist passiert
+riechen|riecht|roch|hat gerochen
+bilden|bildet|bildete|hat gebildet
+essen|isst|aß|hat gegessen
+abkühlen|kühlt ab|kühlte ab|ist abgekühlt
+fahren|fährt|fuhr|ist gefahren
+tragen|trägt|trug|hat getragen
+steigen|steigt|stieg|ist gestiegen
+planen|plant|plante|hat geplant
+herunterladen|lädt herunter|lud herunter|hat heruntergeladen
+schicken|schickt|schickte|hat geschickt
+wissen|weiß|wusste|hat gewusst
+kosten|kostet|kostete|hat gekostet
+warnen|warnt|warnte|hat gewarnt
+erreichen|erreicht|erreichte|hat erreicht
+laufen|läuft|lief|ist gelaufen
+schlagen|schlägt|schlug|hat geschlagen
+sitzen|sitzt|saß|hat gesessen
+trinken|trinkt|trank|hat getrunken
+schlafen|schläft|schlief|hat geschlafen
+erzählen|erzählt|erzählte|hat erzählt
+sollen|soll|sollte|hat gesollt
+ausschalten|schaltet aus|schaltete aus|hat ausgeschaltet
+regnen|regnet|regnete|hat geregnet
+weitergehen|geht weiter|ging weiter|ist weitergegangen
+ankommen|kommt an|kam an|ist angekommen
+bellen|bellt|bellte|hat gebellt
+nerven|nervt|nervte|hat genervt
+schreiben|schreibt|schrieb|hat geschrieben
+anklopfen|klopft an|klopfte an|hat angeklopft
+nachfragen|fragt nach|fragte nach|hat nachgefragt
+fühlen|fühlt|fühlte|hat gefühlt
+wecken|weckt|weckte|hat geweckt
+ansprechen|spricht an|sprach an|hat angesprochen
+mitbringen|bringt mit|brachte mit|hat mitgebracht
+kennenlernen|lernt kennen|lernte kennen|hat kennengelernt
+heißen|heißt|hieß|hat geheißen
+ausführen|führt aus|führte aus|hat ausgeführt
+überraschen|überrascht|überraschte|hat überrascht
+annehmen|nimmt an|nahm an|hat angenommen
+meinen|meint|meinte|hat gemeint
+guttun|tut gut|tat gut|hat gutgetan
+ziehen|zieht|zog|hat gezogen
+lernen|lernt|lernte|hat gelernt
+üben|übt|übte|hat geübt
+grüßen|grüßt|grüßte|hat gegrüßt
+merken|merkt|merkte|hat gemerkt
+hängen|hängt|hing|hat gehangen
+eintragen|trägt ein|trug ein|hat eingetragen
+sortieren|sortiert|sortierte|hat sortiert
+löschen|löscht|löschte|hat gelöscht
+untersuchen|untersucht|untersuchte|hat untersucht
+messen|misst|maß|hat gemessen
+aufzeichnen|zeichnet auf|zeichnete auf|hat aufgezeichnet
+entstehen|entsteht|entstand|ist entstanden
+erinnern|erinnert|erinnerte|hat erinnert
+auswerten|wertet aus|wertete aus|hat ausgewertet
+bestehen|besteht|bestand|hat bestanden
+halten|hält|hielt|hat gehalten
+wiederholen|wiederholt|wiederholte|hat wiederholt
+erholen|erholt|erholte|hat erholt
+reparieren|repariert|reparierte|hat repariert
+ordnen|ordnet|ordnete|hat geordnet
+zeigen|zeigt|zeigte|hat gezeigt
+sinken|sinkt|sank|ist gesunken
+reagieren|reagiert|reagierte|hat reagiert
+leiden|leidet|litt|hat gelitten
+steuern|steuert|steuerte|hat gesteuert
+folgen|folgt|folgte|ist gefolgt
+umstellen|stellt um|stellte um|hat umgestellt
+kommen|kommt|kam|ist gekommen
+empfehlen|empfiehlt|empfahl|hat empfohlen
+lösen|löst|löste|hat gelöst
+beachten|beachtet|beachtete|hat beachtet
+anschauen|schaut an|schaute an|hat angeschaut
+funktionieren|funktioniert|funktionierte|hat funktioniert
+verstehen|versteht|verstand|hat verstanden
+nicken|nickt|nickte|hat genickt
+festhalten|hält fest|hielt fest|hat festgehalten
+herlaufen|läuft her|lief her|ist hergelaufen
+wehtun|tut weh|tat weh|hat wehgetan
+aufsteigen|steigt auf|stieg auf|ist aufgestiegen
+loslassen|lässt los|ließ los|hat losgelassen
+umdrehen|dreht um|drehte um|hat umgedreht
+winken|winkt|winkte|hat gewinkt
+bedeuten|bedeutet|bedeutete|hat bedeutet
+zufahren|fährt zu|fuhr zu|ist zugefahren
+drücken|drückt|drückte|hat gedrückt
+verbinden|verbindet|verband|hat verbunden
+dauern|dauert|dauerte|hat gedauert
+wegwerfen|wirft weg|warf weg|hat weggeworfen
+aufbauen|baut auf|baute auf|hat aufgebaut
+aufstehen|steht auf|stand auf|ist aufgestanden
+kühlen|kühlt|kühlte|hat gekühlt
+vertragen|verträgt|vertrug|hat vertragen
+aufstellen|stellt auf|stellte auf|hat aufgestellt
+abdecken|deckt ab|deckte ab|hat abgedeckt
+stimmen|stimmt|stimmte|hat gestimmt
+zahlen|zahlt|zahlte|hat gezahlt
+wachsen|wächst|wuchs|ist gewachsen
+unterhalten|unterhält|unterhielt|hat unterhalten
+verkaufen|verkauft|verkaufte|hat verkauft
+zubereiten|bereitet zu|bereitete zu|hat zubereitet
+drucken|druckt|druckte|hat gedruckt
+bezahlen|bezahlt|bezahlte|hat bezahlt
+weitergeben|gibt weiter|gab weiter|hat weitergegeben
+abbauen|baut ab|baute ab|hat abgebaut
+fegen|fegt|fegte|hat gefegt
+aussehen|sieht aus|sah aus|hat ausgesehen
+notieren|notiert|notierte|hat notiert
+tun|tut|tat|hat getan
+telefonieren|telefoniert|telefonierte|hat telefoniert
+lesen|liest|las|hat gelesen
+zuhören|hört zu|hörte zu|hat zugehört
+beschweren|beschwert|beschwerte|hat beschwert
+entschuldigen|entschuldigt|entschuldigte|hat entschuldigt
+sparen|spart|sparte|hat gespart
+verhindern|verhindert|verhinderte|hat verhindert
+abfahren|fährt ab|fuhr ab|ist abgefahren
+freigeben|gibt frei|gab frei|hat freigegeben
+stellen|stellt|stellte|hat gestellt
+anstellen|stellt an|stellte an|hat angestellt
+umsteigen|steigt um|stieg um|ist umgestiegen
+wünschen|wünscht|wünschte|hat gewünscht
+pflanzen|pflanzt|pflanzte|hat gepflanzt
+dürfen|darf|durfte|hat gedurft
+zucken|zuckt|zuckte|hat gezuckt
+versuchen|versucht|versuchte|hat versucht
+leihen|leiht|lieh|hat geliehen
+zuschauen|schaut zu|schaute zu|hat zugeschaut
+vorbeibringen|bringt vorbei|brachte vorbei|hat vorbeigebracht
+wegtragen|trägt weg|trug weg|hat weggetragen
+lockern|lockert|lockerte|hat gelockert
+bauen|baut|baute|hat gebaut
+hineinkommen|kommt hinein|kam hinein|ist hineingekommen
+herunterschauen|schaut herunter|schaute herunter|hat heruntergeschaut
+übernehmen|übernimmt|übernahm|hat übernommen
+probieren|probiert|probierte|hat probiert
+schneiden|schneidet|schnitt|hat geschnitten
+klingen|klingt|klang|hat geklungen
+aufräumen|räumt auf|räumte auf|hat aufgeräumt
+bedecken|bedeckt|bedeckte|hat bedeckt
+schützen|schützt|schützte|hat geschützt
+anmelden|meldet an|meldete an|hat angemeldet
+herschieben|schiebt her|schob her|hat hergeschoben
+leichtfallen|fällt leicht|fiel leicht|ist leichtgefallen
+weinen|weint|weinte|hat geweint
+wechseln|wechselt|wechselte|hat gewechselt
+übersehen|übersieht|übersah|hat übersehen
+greifen|greift|griff|hat gegriffen
+beenden|beendet|beendete|hat beendet
+schaffen|schafft|schaffte|hat geschafft
+nehmen|nimmt|nahm|hat genommen
+mitzählen|zählt mit|zählte mit|hat mitgezählt
+blinken|blinkt|blinkte|hat geblinkt
+bremsen|bremst|bremste|hat gebremst
+wirken|wirkt|wirkte|hat gewirkt
+loslachen|lacht los|lachte los|hat losgelacht
+entwickeln|entwickelt|entwickelte|hat entwickelt
+einlegen|legt ein|legte ein|hat eingelegt
+benutzen|benutzt|benutzte|hat benutzt
+heben|hebt|hob|hat gehoben
+verdienen|verdient|verdiente|hat verdient
+rahmen|rahmt|rahmte|hat gerahmt
+mitnehmen|nimmt mit|nahm mit|hat mitgenommen
+zwingen|zwingt|zwang|hat gezwungen
+bringen|bringt|brachte|hat gebracht
+nennen|nennt|nannte|hat genannt
+anfassen|fasst an|fasste an|hat angefasst
+ändern|ändert|änderte|hat geändert
+anreichen|reicht an|reichte an|hat angereicht
+bemerken|bemerkt|bemerkte|hat bemerkt
+schimpfen|schimpft|schimpfte|hat geschimpft
+kleben|klebt|klebte|hat geklebt
+ergänzen|ergänzt|ergänzte|hat ergänzt
+vorstellen|stellt vor|stellte vor|hat vorgestellt
+wiederkommen|kommt wieder|kam wieder|ist wiedergekommen
+wiederfinden|findet wieder|fand wieder|hat wiedergefunden
+landen|landet|landete|ist gelandet
+nähen|näht|nähte|hat genäht
+entdecken|entdeckt|entdeckte|hat entdeckt
+sterben|stirbt|starb|ist gestorben
+abgeben|gibt ab|gab ab|hat abgegeben
+anbieten|bietet an|bot an|hat angeboten
+ablehnen|lehnt ab|lehnte ab|hat abgelehnt
+zurückgeben|gibt zurück|gab zurück|hat zurückgegeben
+wählen|wählt|wählte|hat gewählt
+wetten|wettet|wettete|hat gewettet
+behaupten|behauptet|behauptete|hat behauptet
+dazwischenkommen|kommt dazwischen|kam dazwischen|ist dazwischengekommen
+bitten|bittet|bat|hat gebeten
+kontrollieren|kontrolliert|kontrollierte|hat kontrolliert
+schaden|schadet|schadete|hat geschadet
+gewinnen|gewinnt|gewann|hat gewonnen
+teilen|teilt|teilte|hat geteilt
+abnehmen|nimmt ab|nahm ab|hat abgenommen
+fortsetzen|setzt fort|setzte fort|hat fortgesetzt
+verlangen|verlangt|verlangte|hat verlangt
+unterschreiben|unterschreibt|unterschrieb|hat unterschrieben
+wegräumen|räumt weg|räumte weg|hat weggeräumt
+zurückbleiben|bleibt zurück|blieb zurück|ist zurückgeblieben
+vermuten|vermutet|vermutete|hat vermutet
+formulieren|formuliert|formulierte|hat formuliert
+vereinbaren|vereinbart|vereinbarte|hat vereinbart
+verbieten|verbietet|verbot|hat verboten
+aufhängen|hängt auf|hängte auf|hat aufgehängt
+ausziehen|zieht aus|zog aus|ist ausgezogen
+vermieten|vermietet|vermietete|hat vermietet
+belasten|belastet|belastete|hat belastet
+durchfallen|fällt durch|fiel durch|ist durchgefallen
+einführen|führt ein|führte ein|hat eingeführt
+zählen|zählt|zählte|hat gezählt
+abbiegen|biegt ab|bog ab|ist abgebogen
+einräumen|räumt ein|räumte ein|hat eingeräumt
+korrigieren|korrigiert|korrigierte|hat korrigiert
+ausprobieren|probiert aus|probierte aus|hat ausprobiert
+bestellen|bestellt|bestellte|hat bestellt
+versprechen|verspricht|versprach|hat versprochen
+verlassen|verlässt|verließ|hat verlassen
+nachvollziehen|vollzieht nach|vollzog nach|hat nachvollzogen
+verreisen|verreist|verreiste|ist verreist
+informieren|informiert|informierte|hat informiert
+zustellen|stellt zu|stellte zu|hat zugestellt
+verweisen|verweist|verwies|hat verwiesen
+vorliegen|liegt vor|lag vor|hat vorgelegen
+zurückschicken|schickt zurück|schickte zurück|hat zurückgeschickt
+ausgehen|geht aus|ging aus|ist ausgegangen
+melden|meldet|meldete|hat gemeldet
+handeln|handelt|handelte|hat gehandelt
+teilnehmen|nimmt teil|nahm teil|hat teilgenommen
+mitmachen|macht mit|machte mit|hat mitgemacht
+einbringen|bringt ein|brachte ein|hat eingebracht
+sammeln|sammelt|sammelte|hat gesammelt
+nachlassen|lässt nach|ließ nach|hat nachgelassen
+auftauchen|taucht auf|tauchte auf|ist aufgetaucht
+erwähnen|erwähnt|erwähnte|hat erwähnt
+stattfinden|findet statt|fand statt|hat stattgefunden
+berichten|berichtet|berichtete|hat berichtet
+verpassen|verpasst|verpasste|hat verpasst
+absagen|sagt ab|sagte ab|hat abgesagt
+mitrechnen|rechnet mit|rechnete mit|hat mitgerechnet
+abstellen|stellt ab|stellte ab|hat abgestellt
+beibehalten|behält bei|behielt bei|hat beibehalten
+bewirken|bewirkt|bewirkte|hat bewirkt
+kochen|kocht|kochte|hat gekocht
+bereitstellen|stellt bereit|stellte bereit|hat bereitgestellt
+zusammenkommen|kommt zusammen|kam zusammen|ist zusammengekommen
+zusagen|sagt zu|sagte zu|hat zugesagt
+dazukommen|kommt dazu|kam dazu|ist dazugekommen
+zurückbringen|bringt zurück|brachte zurück|hat zurückgebracht
+besuchen|besucht|besuchte|hat besucht
+festlegen|legt fest|legte fest|hat festgelegt
+betonen|betont|betonte|hat betont
+ansetzen|setzt an|setzte an|hat angesetzt
+werfen|wirft|warf|hat geworfen
+erlauben|erlaubt|erlaubte|hat erlaubt
+bestätigen|bestätigt|bestätigte|hat bestätigt
+unterstützen|unterstützt|unterstützte|hat unterstützt
+einladen|lädt ein|lud ein|hat eingeladen
+entfernen|entfernt|entfernte|hat entfernt
+überzeugen|überzeugt|überzeugte|hat überzeugt
+vermissen|vermisst|vermisste|hat vermisst
+aushängen|hängt aus|hängte aus|hat ausgehängt
+klären|klärt|klärte|hat geklärt
+rechnen|rechnet|rechnete|hat gerechnet
+verabreden|verabredet|verabredete|hat verabredet
+schiefgehen|geht schief|ging schief|ist schiefgegangen
+hinhalten|hält hin|hielt hin|hat hingehalten
+weiterführen|führt weiter|führte weiter|hat weitergeführt
+streichen|streicht|strich|hat gestrichen
+zurückkehren|kehrt zurück|kehrte zurück|ist zurückgekehrt
+einkaufen|kauft ein|kaufte ein|hat eingekauft
+wegorganisieren|organisiert weg|organisierte weg|hat wegorganisiert
+studieren|studiert|studierte|hat studiert
+finanzieren|finanziert|finanzierte|hat finanziert
+hereinkommen|kommt herein|kam herein|ist hereingekommen
+zurücktreten|tritt zurück|trat zurück|ist zurückgetreten
+wegziehen|zieht weg|zog weg|ist weggezogen
+antworten|antwortet|antwortete|hat geantwortet
+verwalten|verwaltet|verwaltete|hat verwaltet
+vorschreiben|schreibt vor|schrieb vor|hat vorgeschrieben
+scheitern|scheitert|scheiterte|ist gescheitert
+einschränken|schränkt ein|schränkte ein|hat eingeschränkt
+einigen|einigt|einigte|hat geeinigt
+einfallen|fällt ein|fiel ein|ist eingefallen
+mitkommen|kommt mit|kam mit|ist mitgekommen
+hassen|hasst|hasste|hat gehasst
+vorschlagen|schlägt vor|schlug vor|hat vorgeschlagen
+schütteln|schüttelt|schüttelte|hat geschüttelt
+diskutieren|diskutiert|diskutierte|hat diskutiert
+zugeben|gibt zu|gab zu|hat zugegeben
+behalten|behält|behielt|hat behalten
+mitessen|isst mit|aß mit|hat mitgegessen
+weiterreden|redet weiter|redete weiter|hat weitergeredet
+auflegen|legt auf|legte auf|hat aufgelegt
+hinfahren|fährt hin|fuhr hin|ist hingefahren
+einhalten|hält ein|hielt ein|hat eingehalten
+putzen|putzt|putzte|hat geputzt
+durchatmen|atmet durch|atmete durch|hat durchgeatmet
+erwidern|erwidert|erwiderte|hat erwidert
+vorkommen|kommt vor|kam vor|ist vorgekommen
+angreifen|greift an|griff an|hat angegriffen
+anrühren|rührt an|rührte an|hat angerührt
+herausstellen|stellt heraus|stellte heraus|hat herausgestellt
+senken|senkt|senkte|hat gesenkt
+spüren|spürt|spürte|hat gespürt
+verschreiben|verschreibt|verschrieb|hat verschrieben
+Sport treiben|treibt Sport|trieb Sport|hat Sport getrieben
+treiben|treibt|trieb|hat getrieben
+zögern|zögert|zögerte|hat gezögert
+aufschreiben|schreibt auf|schrieb auf|hat aufgeschrieben
+trennen|trennt|trennte|hat getrennt
+ablegen|legt ab|legte ab|hat abgelegt
+ärgern|ärgert|ärgerte|hat geärgert
+hingehen|geht hin|ging hin|ist hingegangen
+einschreiben|schreibt ein|schrieb ein|hat eingeschrieben
+abhängen|hängt ab|hing ab|hat abgehangen
+betreuen|betreut|betreute|hat betreut
+beteiligen|beteiligt|beteiligte|hat beteiligt
+reservieren|reserviert|reservierte|hat reserviert
+streiten|streitet|stritt|hat gestritten
+kritisieren|kritisiert|kritisierte|hat kritisiert
+lauten|lautet|lautete|hat gelautet
+durchkommen|kommt durch|kam durch|ist durchgekommen
+spielen|spielt|spielte|hat gespielt
+mittrainieren|trainiert mit|trainierte mit|hat mittrainiert
+schießen|schießt|schoss|hat geschossen
+erzielen|erzielt|erzielte|hat erzielt
+verletzen|verletzt|verletzte|hat verletzt
+rutschen|rutscht|rutschte|ist gerutscht
+fordern|fordert|forderte|hat gefordert
+begreifen|begreift|begriff|hat begriffen
+beschäftigen|beschäftigt|beschäftigte|hat beschäftigt
+zurückkämpfen|kämpft zurück|kämpfte zurück|hat zurückgekämpft
+erweisen|erweist|erwies|hat erwiesen
+erwarten|erwartet|erwartete|hat erwartet
+gelingen|gelingt|gelang|ist gelungen
+kassieren|kassiert|kassierte|hat kassiert
+reichen|reicht|reichte|hat gereicht
+schreien|schreit|schrie|hat geschrien
+retten|rettet|rettete|hat gerettet
+durchsetzen|setzt durch|setzte durch|hat durchgesetzt
+ansteigen|steigt an|stieg an|ist angestiegen
+verlaufen|verläuft|verlief|ist verlaufen
+zurückliegen|liegt zurück|lag zurück|hat zurückgelegen
+bestimmen|bestimmt|bestimmte|hat bestimmt
+ablesen|liest ab|las ab|hat abgelesen
+reden|redet|redete|hat geredet
+dabeihaben|hat dabei|hatte dabei|hat dabeigehabt
+berücksichtigen|berücksichtigt|berücksichtigte|hat berücksichtigt
+buchstabieren|buchstabiert|buchstabierte|hat buchstabiert
+zusammenstellen|stellt zusammen|stellte zusammen|hat zusammengestellt
+freinehmen|nimmt frei|nahm frei|hat freigenommen
+zusammenrechnen|rechnet zusammen|rechnete zusammen|hat zusammengerechnet
+umfassen|umfasst|umfasste|hat umfasst
+ummelden|meldet um|meldete um|hat umgemeldet
+verzögern|verzögert|verzögerte|hat verzögert
+anfühlen|fühlt an|fühlte an|hat angefühlt
+bewerben|bewirbt|bewarb|hat beworben
+ansehen|sieht an|sah an|hat angesehen
+auffallen|fällt auf|fiel auf|ist aufgefallen
+irritieren|irritiert|irritierte|hat irritiert
+mitschreiben|schreibt mit|schrieb mit|hat mitgeschrieben
+beunruhigen|beunruhigt|beunruhigte|hat beunruhigt
+erkundigen|erkundigt|erkundigte|hat erkundigt
+kippen|kippt|kippte|ist gekippt
+aufheben|hebt auf|hob auf|hat aufgehoben
+anziehen|zieht an|zog an|hat angezogen
+umkehren|kehrt um|kehrte um|hat umgekehrt
+erzeugen|erzeugt|erzeugte|hat erzeugt
+erscheinen|erscheint|erschien|ist erschienen
+profitieren|profitiert|profitierte|hat profitiert
+beurteilen|beurteilt|beurteilte|hat beurteilt
+nutzen|nutzt|nutzte|hat genutzt
+anlocken|lockt an|lockte an|hat angelockt
+reduzieren|reduziert|reduzierte|hat reduziert
+beschränken|beschränkt|beschränkte|hat beschränkt
+erleichtern|erleichtert|erleichterte|hat erleichtert
+wegnehmen|nimmt weg|nahm weg|hat weggenommen
+erkennen|erkennt|erkannte|hat erkannt
+bevorzugen|bevorzugt|bevorzugte|hat bevorzugt
+auflösen|löst auf|löste auf|hat aufgelöst
+zielen|zielt|zielte|hat gezielt
+aufzählen|zählt auf|zählte auf|hat aufgezählt
+herstellen|stellt her|stellte her|hat hergestellt
+austauschen|tauscht aus|tauschte aus|hat ausgetauscht
+mögen|mag|mochte|hat gemocht
+verknüpfen|verknüpft|verknüpfte|hat verknüpft
+verschieben|verschiebt|verschob|hat verschoben
+erfassen|erfasst|erfasste|hat erfasst
+optimieren|optimiert|optimierte|hat optimiert
+unterschätzen|unterschätzt|unterschätzte|hat unterschätzt
+widerstehen|widersteht|widerstand|hat widerstanden
+wiedererkennen|erkennt wieder|erkannte wieder|hat wiedererkannt
+erhalten|erhält|erhielt|hat erhalten
+mitteilen|teilt mit|teilte mit|hat mitgeteilt
+verteidigen|verteidigt|verteidigte|hat verteidigt
+vorsehen|sieht vor|sah vor|hat vorgesehen
+leiten|leitet|leitete|hat geleitet
+überbringen|überbringt|überbrachte|hat überbracht
+belohnen|belohnt|belohnte|hat belohnt
+bestrafen|bestraft|bestrafte|hat bestraft
+umsetzen|setzt um|setzte um|hat umgesetzt
+abschließen|schließt ab|schloss ab|hat abgeschlossen
+rausgehen|geht raus|ging raus|ist rausgegangen
+vermitteln|vermittelt|vermittelte|hat vermittelt
+einsammeln|sammelt ein|sammelte ein|hat eingesammelt
+aufbrauchen|braucht auf|brauchte auf|hat aufgebraucht
+erzwingen|erzwingt|erzwang|hat erzwungen
+protokollieren|protokolliert|protokollierte|hat protokolliert
+verfolgen|verfolgt|verfolgte|hat verfolgt
+überprüfen|überprüft|überprüfte|hat überprüft
+investieren|investiert|investierte|hat investiert
+einstellen|stellt ein|stellte ein|hat eingestellt
+buchen|bucht|buchte|hat gebucht
+deuten|deutet|deutete|hat gedeutet
+kündigen|kündigt|kündigte|hat gekündigt
+erschweren|erschwert|erschwerte|hat erschwert
+schrauben|schraubt|schraubte|hat geschraubt
+organisieren|organisiert|organisierte|hat organisiert
+existieren|existiert|existierte|hat existiert
+verkleben|verklebt|verklebte|hat verklebt
+lohnen|lohnt|lohnte|hat gelohnt
+haften|haftet|haftete|hat gehaftet
+verursachen|verursacht|verursachte|hat verursacht
+zeichnen|zeichnet|zeichnete|hat gezeichnet
+zurückgreifen|greift zurück|griff zurück|hat zurückgegriffen
+aktivieren|aktiviert|aktivierte|hat aktiviert
+bewerten|bewertet|bewertete|hat bewertet
+dokumentieren|dokumentiert|dokumentierte|hat dokumentiert
+überschätzen|überschätzt|überschätzte|hat überschätzt
+ignorieren|ignoriert|ignorierte|hat ignoriert
+transportieren|transportiert|transportierte|hat transportiert
+anschaffen|schafft an|schaffte an|hat angeschafft
+entlasten|entlastet|entlastete|hat entlastet
+erproben|erprobt|erprobte|hat erprobt
+erheben|erhebt|erhob|hat erhoben
+dienen|dient|diente|hat gedient
+belegen|belegt|belegte|hat belegt
+fließen|fließt|floss|ist geflossen
+verwenden|verwendet|verwendete|hat verwendet
+verpuffen|verpufft|verpuffte|ist verpufft
+einsparen|spart ein|sparte ein|hat eingespart
+offenlegen|legt offen|legte offen|hat offengelegt
+drehen|dreht|drehte|hat gedreht
+knüpfen|knüpft|knüpfte|hat geknüpft
+angeben|gibt an|gab an|hat angegeben
+beruhen|beruht|beruhte|hat beruht
+bezeichnen|bezeichnet|bezeichnete|hat bezeichnet
+wegfallen|fällt weg|fiel weg|ist weggefallen
+nachrechnen|rechnet nach|rechnete nach|hat nachgerechnet
+abweichen|weicht ab|wich ab|ist abgewichen
+zitieren|zitiert|zitierte|hat zitiert
+verteilen|verteilt|verteilte|hat verteilt
+lügen|lügt|log|hat gelogen
+auskommen|kommt aus|kam aus|ist ausgekommen
+einschätzen|schätzt ein|schätzte ein|hat eingeschätzt
+hinweisen|weist hin|wies hin|hat hingewiesen
+tauschen|tauscht|tauschte|hat getauscht
+vereinfachen|vereinfacht|vereinfachte|hat vereinfacht
+schulden|schuldet|schuldete|hat geschuldet
+ausgleichen|gleicht aus|glich aus|hat ausgeglichen
+verzeichnen|verzeichnet|verzeichnete|hat verzeichnet
+schenken|schenkt|schenkte|hat geschenkt
+betrachten|betrachtet|betrachtete|hat betrachtet
+einlösen|löst ein|löste ein|hat eingelöst
+brechen|bricht|brach|ist gebrochen
+abheben|hebt ab|hob ab|hat abgehoben
+auszahlen|zahlt aus|zahlte aus|hat ausgezahlt
+einsehen|sieht ein|sah ein|hat eingesehen
+begleichen|begleicht|beglich|hat beglichen
+begrenzen|begrenzt|begrenzte|hat begrenzt
+entgegnen|entgegnet|entgegnete|hat entgegnet
+ermöglichen|ermöglicht|ermöglichte|hat ermöglicht
+ausgeben|gibt aus|gab aus|hat ausgegeben
+geschehen|geschieht|geschah|ist geschehen
+verteuern|verteuert|verteuerte|hat verteuert
+einzahlen|zahlt ein|zahlte ein|hat eingezahlt
+beziehen|bezieht|bezog|hat bezogen
+betragen|beträgt|betrug|hat betragen
+kürzen|kürzt|kürzte|hat gekürzt
+vorhaben|hat vor|hatte vor|hat vorgehabt
+mitsteigen|steigt mit|stieg mit|ist mitgestiegen
+zuweisen|weist zu|wies zu|hat zugewiesen
+anerkennen|erkennt an|erkannte an|hat anerkannt
+ausreichen|reicht aus|reichte aus|hat ausgereicht
+vorankommen|kommt voran|kam voran|ist vorangekommen
+benötigen|benötigt|benötigte|hat benötigt
+vorlegen|legt vor|legte vor|hat vorgelegt
+zusammenbrechen|bricht zusammen|brach zusammen|ist zusammengebrochen
+beeinflussen|beeinflusst|beeinflusste|hat beeinflusst
+ausbilden|bildet aus|bildete aus|hat ausgebildet
+rekonstruieren|rekonstruiert|rekonstruierte|hat rekonstruiert
+hinzufügen|fügt hinzu|fügte hinzu|hat hinzugefügt
+aufbewahren|bewahrt auf|bewahrte auf|hat aufbewahrt
+ankündigen|kündigt an|kündigte an|hat angekündigt
+richtigstellen|stellt richtig|stellte richtig|hat richtiggestellt
+verbreiten|verbreitet|verbreitete|hat verbreitet
+auslösen|löst aus|löste aus|hat ausgelöst
+hinzukommen|kommt hinzu|kam hinzu|ist hinzugekommen
+richten|richtet|richtete|hat gerichtet
+verstärken|verstärkt|verstärkte|hat verstärkt
+lehren|lehrt|lehrte|hat gelehrt
+andauern|dauert an|dauerte an|hat angedauert
+platzieren|platziert|platzierte|hat platziert
+prägen|prägt|prägte|hat geprägt
+schieben|schiebt|schob|hat geschoben
+ermitteln|ermittelt|ermittelte|hat ermittelt
+mitdenken|denkt mit|dachte mit|hat mitgedacht
+verhandeln|verhandelt|verhandelte|hat verhandelt
+veranschlagen|veranschlagt|veranschlagte|hat veranschlagt
+zurückhalten|hält zurück|hielt zurück|hat zurückgehalten
+schildern|schildert|schilderte|hat geschildert
+widersprechen|widerspricht|widersprach|hat widersprochen
+erübrigen|erübrigt|erübrigte|hat erübrigt
+veröffentlichen|veröffentlicht|veröffentlichte|hat veröffentlicht
+begleiten|begleitet|begleitete|hat begleitet
+voraussagen|sagt voraus|sagte voraus|hat vorausgesagt
+einziehen|zieht ein|zog ein|ist eingezogen
+mitwirken|wirkt mit|wirkte mit|hat mitgewirkt
+zustimmen|stimmt zu|stimmte zu|hat zugestimmt
+entwerfen|entwirft|entwarf|hat entworfen
+aufnehmen|nimmt auf|nahm auf|hat aufgenommen
+weiterleiten|leitet weiter|leitete weiter|hat weitergeleitet
+dazugehören|gehört dazu|gehörte dazu|hat dazugehört
+zulassen|lässt zu|ließ zu|hat zugelassen
+missverstehen|missversteht|missverstand|hat missverstanden
+freisprechen|spricht frei|sprach frei|hat freigesprochen
+wahren|wahrt|wahrte|hat gewahrt
+verhängen|verhängt|verhängte|hat verhängt
+aussetzen|setzt aus|setzte aus|hat ausgesetzt
+interessieren|interessiert|interessierte|hat interessiert
+durchführen|führt durch|führte durch|hat durchgeführt
+vergleichen|vergleicht|verglich|hat verglichen
+vorlesen|liest vor|las vor|hat vorgelesen
+sorgen|sorgt|sorgte|hat gesorgt
+betreten|betritt|betrat|hat betreten
+malen|malt|malte|hat gemalt
+aussuchen|sucht aus|suchte aus|hat ausgesucht
+aufweisen|weist auf|wies auf|hat aufgewiesen
+erfinden|erfindet|erfand|hat erfunden
+vortäuschen|täuscht vor|täuschte vor|hat vorgetäuscht
+mischen|mischt|mischte|hat gemischt
+auffliegen|fliegt auf|flog auf|ist aufgeflogen
+entsprechen|entspricht|entsprach|hat entsprochen
+weigern|weigert|weigerte|hat geweigert
+klagen|klagt|klagte|hat geklagt
+aufwerfen|wirft auf|warf auf|hat aufgeworfen
+ausmachen|macht aus|machte aus|hat ausgemacht
+weitermalen|malt weiter|malte weiter|hat weitergemalt
+fälschen|fälscht|fälschte|hat gefälscht
+rationieren|rationiert|rationierte|hat rationiert
+vorantreiben|treibt voran|trieb voran|hat vorangetrieben
+liefern|liefert|lieferte|hat geliefert
+gelangen|gelangt|gelangte|ist gelangt
+eintauschen|tauscht ein|tauschte ein|hat eingetauscht
+patentieren|patentiert|patentierte|hat patentiert
+braten|brät|briet|hat gebraten
+sättigen|sättigt|sättigte|hat gesättigt
+abbilden|bildet ab|bildete ab|hat abgebildet
+regionalisieren|regionalisiert|regionalisierte|hat regionalisiert
+verzehren|verzehrt|verzehrte|hat verzehrt
+servieren|serviert|servierte|hat serviert
+zustehen|steht zu|stand zu|hat zugestanden
+aussagen|sagt aus|sagte aus|hat ausgesagt
+überstehen|übersteht|überstand|hat überstanden
+vorhersagen|sagt vorher|sagte vorher|hat vorhergesagt
+ruinieren|ruiniert|ruinierte|hat ruiniert
+abwerfen|wirft ab|warf ab|hat abgeworfen
+aufführen|führt auf|führte auf|hat aufgeführt
+konkurrieren|konkurriert|konkurrierte|hat konkurriert
+konsumieren|konsumiert|konsumierte|hat konsumiert
+besprechen|bespricht|besprach|hat besprochen
+ausbleiben|bleibt aus|blieb aus|ist ausgeblieben
+verübeln|verübelt|verübelte|hat verübelt
+zusammenarbeiten|arbeitet zusammen|arbeitete zusammen|hat zusammengearbeitet
+nachweisen|weist nach|wies nach|hat nachgewiesen
+mitplanen|plant mit|plante mit|hat mitgeplant
+aufsetzen|setzt auf|setzte auf|hat aufgesetzt
+mitsingen|singt mit|sang mit|hat mitgesungen
+speichern|speichert|speicherte|hat gespeichert
+vorgeben|gibt vor|gab vor|hat vorgegeben
+einsetzen|setzt ein|setzte ein|hat eingesetzt
+auswählen|wählt aus|wählte aus|hat ausgewählt
+abstimmen|stimmt ab|stimmte ab|hat abgestimmt
+aufschließen|schließt auf|schloss auf|hat aufgeschlossen
+zurücklegen|legt zurück|legte zurück|hat zurückgelegt
+verarbeiten|verarbeitet|verarbeitete|hat verarbeitet
+verbrennen|verbrennt|verbrannte|hat verbrannt
+recyceln|recycelt|recycelte|hat recycelt
+zerfallen|zerfällt|zerfiel|ist zerfallen
+gestalten|gestaltet|gestaltete|hat gestaltet
+orientieren|orientiert|orientierte|hat orientiert
+verlagern|verlagert|verlagerte|hat verlagert
+verdunsten|verdunstet|verdunstete|ist verdunstet
+aufheizen|heizt auf|heizte auf|hat aufgeheizt
+kümmern|kümmert|kümmerte|hat gekümmert
+überlasten|überlastet|überlastete|hat überlastet
+schädigen|schädigt|schädigte|hat geschädigt
+absterben|stirbt ab|starb ab|ist abgestorben
+bieten|bietet|bot|hat geboten
+umbauen|baut um|baute um|hat umgebaut
+ableiten|leitet ab|leitete ab|hat abgeleitet
+genießen|genießt|genoss|hat genossen
+untersagen|untersagt|untersagte|hat untersagt
+akzeptieren|akzeptiert|akzeptierte|hat akzeptiert
+nachliefern|liefert nach|lieferte nach|hat nachgeliefert
+fürchten|fürchtet|fürchtete|hat gefürchtet
+anpassen|passt an|passte an|hat angepasst
+bündeln|bündelt|bündelte|hat gebündelt
+zunehmen|nimmt zu|nahm zu|hat zugenommen
+nahelegen|legt nahe|legte nahe|hat nahegelegt
+erfordern|erfordert|erforderte|hat erfordert
+verschaffen|verschafft|verschaffte|hat verschafft
+streuen|streut|streute|hat gestreut
+spezialisieren|spezialisiert|spezialisierte|hat spezialisiert
+hervorgehen|geht hervor|ging hervor|ist hervorgegangen
+zurücknehmen|nimmt zurück|nahm zurück|hat zurückgenommen
+ausschließen|schließt aus|schloss aus|hat ausgeschlossen
+wiederkehren|kehrt wieder|kehrte wieder|ist wiedergekehrt
+ausliegen|liegt aus|lag aus|hat ausgelegen
+reißen|reißt|riss|ist gerissen
+abstürzen|stürzt ab|stürzte ab|ist abgestürzt
+abschrecken|schreckt ab|schreckte ab|hat abgeschreckt
+beeinträchtigen|beeinträchtigt|beeinträchtigte|hat beeinträchtigt
+erbringen|erbringt|erbrachte|hat erbracht
+mitdiskutieren|diskutiert mit|diskutierte mit|hat mitdiskutiert
+regulieren|reguliert|regulierte|hat reguliert
+billigen|billigt|billigte|hat gebilligt
+bedrohen|bedroht|bedrohte|hat bedroht
+schwinden|schwindet|schwand|ist geschwunden
+ausstellen|stellt aus|stellte aus|hat ausgestellt
+kodieren|kodiert|kodierte|hat kodiert
+aufwachsen|wächst auf|wuchs auf|ist aufgewachsen
+mitbestimmen|bestimmt mit|bestimmte mit|hat mitbestimmt
+verfügen|verfügt|verfügte|hat verfügt
+bewahren|bewahrt|bewahrte|hat bewahrt
+aufreißen|reißt auf|riss auf|ist aufgerissen
+wegspülen|spült weg|spülte weg|hat weggespült
+versickern|versickert|versickerte|ist versickert
+zurückgehen|geht zurück|ging zurück|ist zurückgegangen
+nachpflanzen|pflanzt nach|pflanzte nach|hat nachgepflanzt
+abfressen|frisst ab|fraß ab|hat abgefressen
+zuordnen|ordnet zu|ordnete zu|hat zugeordnet
+überleben|überlebt|überlebte|hat überlebt
+verabschieden|verabschiedet|verabschiedete|hat verabschiedet
+erregen|erregt|erregte|hat erregt
+vertreten|vertritt|vertrat|hat vertreten
+argumentieren|argumentiert|argumentierte|hat argumentiert
+vorausgehen|geht voraus|ging voraus|ist vorausgegangen
+hinziehen|zieht hin|zog hin|hat hingezogen
+verbessern|verbessert|verbesserte|hat verbessert
+ausleihen|leiht aus|lieh aus|hat ausgeliehen
+berühren|berührt|berührte|hat berührt
+markieren|markiert|markierte|hat markiert
+überspringen|überspringt|übersprang|hat übersprungen
+hinterfragen|hinterfragt|hinterfragte|hat hinterfragt
+aussortieren|sortiert aus|sortierte aus|hat aussortiert
+dulden|duldet|duldete|hat geduldet
+beanspruchen|beansprucht|beanspruchte|hat beansprucht
+heraufholen|holt herauf|holte herauf|hat heraufgeholt
+enthalten|enthält|enthielt|hat enthalten
+beschneiden|beschneidet|beschnitt|hat beschnitten
+erben|erbt|erbte|hat geerbt
+pflegen|pflegt|pflegte|hat gepflegt
+leisten|leistet|leistete|hat geleistet
+erstellen|erstellt|erstellte|hat erstellt
+einbinden|bindet ein|band ein|hat eingebunden
+geraten|gerät|geriet|ist geraten
+vorwerfen|wirft vor|warf vor|hat vorgeworfen
+abnabeln|nabelt ab|nabelte ab|hat abgenabelt
+dagegenhalten|hält dagegen|hielt dagegen|hat dagegengehalten
+zutreffen|trifft zu|traf zu|hat zugetroffen
+weiterhelfen|hilft weiter|half weiter|hat weitergeholfen
+zerlegen|zerlegt|zerlegte|hat zerlegt
+beziffern|beziffert|bezifferte|hat beziffert
+aufbringen|bringt auf|brachte auf|hat aufgebracht
+holen|holt|holte|hat geholt
+feiern|feiert|feierte|hat gefeiert
+gründen|gründet|gründete|hat gegründet
+vorbereiten|bereitet vor|bereitete vor|hat vorbereitet
+schwerfallen|fällt schwer|fiel schwer|ist schwergefallen
+verzichten|verzichtet|verzichtete|hat verzichtet
+singen|singt|sang|hat gesungen
+trainieren|trainiert|trainierte|hat trainiert
+zutrauen|traut zu|traute zu|hat zugetraut
+verschließen|verschließt|verschloss|hat verschlossen
+datieren|datiert|datierte|hat datiert
+abschicken|schickt ab|schickte ab|hat abgeschickt
+stecken|steckt|steckte|hat gesteckt
+entschließen|entschließt|entschloss|hat entschlossen
+überwiegen|überwiegt|überwog|hat überwogen
+benennen|benennt|benannte|hat benannt
+testen|testet|testete|hat getestet
+hervorrufen|ruft hervor|rief hervor|hat hervorgerufen
+schärfen|schärft|schärfte|hat geschärft
+absinken|sinkt ab|sank ab|ist abgesunken
+signalisieren|signalisiert|signalisierte|hat signalisiert
+entnehmen|entnimmt|entnahm|hat entnommen
+verweigern|verweigert|verweigerte|hat verweigert
+beobachten|beobachtet|beobachtete|hat beobachtet
+beantworten|beantwortet|beantwortete|hat beantwortet
+töten|tötet|tötete|hat getötet
+schweigen|schweigt|schwieg|hat geschwiegen
+bewachen|bewacht|bewachte|hat bewacht
+stoßen|stößt|stieß|ist gestoßen
+vernichten|vernichtet|vernichtete|hat vernichtet
+herausfinden|findet heraus|fand heraus|hat herausgefunden
+ertragen|erträgt|ertrug|hat ertragen
+entgegenhalten|hält entgegen|hielt entgegen|hat entgegengehalten
+niederlegen|legt nieder|legte nieder|hat niedergelegt
+vereinen|vereint|vereinte|hat vereint
+auswandern|wandert aus|wanderte aus|ist ausgewandert
+fliehen|flieht|floh|ist geflohen
+vermischen|vermischt|vermischte|hat vermischt
+übersteigen|übersteigt|überstieg|hat überstiegen
+zurückkommen|kommt zurück|kam zurück|ist zurückgekommen
+miterleben|erlebt mit|erlebte mit|hat miterlebt
+fassen|fasst|fasste|hat gefasst
+eignen|eignet|eignete|hat geeignet
+herankommen|kommt heran|kam heran|ist herangekommen
+definieren|definiert|definierte|hat definiert
+quälen|quält|quälte|hat gequält
+klaffen|klafft|klaffte|hat geklafft
+verstecken|versteckt|versteckte|hat versteckt
+weglassen|lässt weg|ließ weg|hat weggelassen
+dahinterstecken|steckt dahinter|steckte dahinter|hat dahintergesteckt
+bereitliegen|liegt bereit|lag bereit|hat bereitgelegen
+voraussetzen|setzt voraus|setzte voraus|hat vorausgesetzt
+zurückstellen|stellt zurück|stellte zurück|hat zurückgestellt
+entgegennehmen|nimmt entgegen|nahm entgegen|hat entgegengenommen
+ausdrucken|druckt aus|druckte aus|hat ausgedruckt
+durchgehen|geht durch|ging durch|ist durchgegangen
+frieren|friert|fror|hat gefroren
+beruhigen|beruhigt|beruhigte|hat beruhigt
+abhören|hört ab|hörte ab|hat abgehört
+vorbeifahren|fährt vorbei|fuhr vorbei|ist vorbeigefahren
+achten|achtet|achtete|hat geachtet
+hinhören|hört hin|hörte hin|hat hingehört
+beibringen|bringt bei|brachte bei|hat beigebracht
+unterbrechen|unterbricht|unterbrach|hat unterbrochen
+murmeln|murmelt|murmelte|hat gemurmelt
+hinausgehen|geht hinaus|ging hinaus|ist hinausgegangen
+aufmachen|macht auf|machte auf|hat aufgemacht
+anfangen|fängt an|fing an|hat angefangen
+einatmen|atmet ein|atmete ein|hat eingeatmet
+vertauschen|vertauscht|vertauschte|hat vertauscht
+wundern|wundert|wunderte|hat gewundert
+abschaffen|schafft ab|schaffte ab|hat abgeschafft
+tippen|tippt|tippte|hat getippt
+hinwerfen|wirft hin|warf hin|hat hingeworfen
+anschließen|schließt an|schloss an|hat angeschlossen
+herausspringen|springt heraus|sprang heraus|ist herausgesprungen
+übertragen|überträgt|übertrug|hat übertragen
+entfallen|entfällt|entfiel|ist entfallen
+umschichten|schichtet um|schichtete um|hat umgeschichtet
+verantworten|verantwortet|verantwortete|hat verantwortet
+rücken|rückt|rückte|ist gerückt
+unterliegen|unterliegt|unterlag|ist unterlegen
+vervielfachen|vervielfacht|vervielfachte|hat vervielfacht
+produzieren|produziert|produzierte|hat produziert
+beheben|behebt|behob|hat behoben
+interpretieren|interpretiert|interpretierte|hat interpretiert
+sichern|sichert|sicherte|hat gesichert
+befinden|befindet|befand|hat befunden
+vollziehen|vollzieht|vollzog|hat vollzogen
+entlehnen|entlehnt|entlehnte|hat entlehnt
+verkürzen|verkürzt|verkürzte|hat verkürzt
+verwerfen|verwirft|verwarf|hat verworfen
+erweitern|erweitert|erweiterte|hat erweitert
+ausschreiben|schreibt aus|schrieb aus|hat ausgeschrieben
+beabsichtigen|beabsichtigt|beabsichtigte|hat beabsichtigt
+begünstigen|begünstigt|begünstigte|hat begünstigt
+begegnen|begegnet|begegnete|ist begegnet
+verdoppeln|verdoppelt|verdoppelte|hat verdoppelt
+anmerken|merkt an|merkte an|hat angemerkt
+stützen|stützt|stützte|hat gestützt
+entstammen|entstammt|entstammte|ist entstammt
+darstellen|stellt dar|stellte dar|hat dargestellt
+entziehen|entzieht|entzog|hat entzogen
+zufallen|fällt zu|fiel zu|ist zugefallen
+abschätzen|schätzt ab|schätzte ab|hat abgeschätzt
+verschenken|verschenkt|verschenkte|hat verschenkt
+anführen|führt an|führte an|hat angeführt
+nachsteuern|steuert nach|steuerte nach|hat nachgesteuert
+koppeln|koppelt|koppelte|hat gekoppelt
+erfolgen|erfolgt|erfolgte|ist erfolgt
+gewichten|gewichtet|gewichtete|hat gewichtet
+unterstellen|unterstellt|unterstellte|hat unterstellt
+verbringen|verbringt|verbrachte|hat verbracht
+zusammenfallen|fällt zusammen|fiel zusammen|ist zusammengefallen
+treten|tritt|trat|ist getreten
+vorgehen|geht vor|ging vor|ist vorgegangen
+widerspiegeln|spiegelt wider|spiegelte wider|hat widergespiegelt
+abschneiden|schneidet ab|schnitt ab|hat abgeschnitten
+durchlaufen|durchläuft|durchlief|hat durchlaufen
+verdrängen|verdrängt|verdrängte|hat verdrängt
+scannen|scannt|scannte|hat gescannt
+entgehen|entgeht|entging|ist entgangen
+anfertigen|fertigt an|fertigte an|hat angefertigt
+aufdecken|deckt auf|deckte auf|hat aufgedeckt
+hinterlassen|hinterlässt|hinterließ|hat hinterlassen
+umgeben|umgibt|umgab|hat umgeben
+hineingelangen|gelangt hinein|gelangte hinein|ist hineingelangt
+hinausgelangen|gelangt hinaus|gelangte hinaus|ist hinausgelangt
+beschleunigen|beschleunigt|beschleunigte|hat beschleunigt
+verbrauchen|verbraucht|verbrauchte|hat verbraucht
+reisen|reist|reiste|ist gereist
+angehören|gehört an|gehörte an|hat angehört
+austreten|tritt aus|trat aus|ist ausgetreten
+strukturieren|strukturiert|strukturierte|hat strukturiert
+gleichstellen|stellt gleich|stellte gleich|hat gleichgestellt
+erfüllen|erfüllt|erfüllte|hat erfüllt
+verengen|verengt|verengte|hat verengt
+abfragen|fragt ab|fragte ab|hat abgefragt
+riskieren|riskiert|riskierte|hat riskiert
+hinauslaufen|läuft hinaus|lief hinaus|ist hinausgelaufen
+zusammenhängen|hängt zusammen|hing zusammen|hat zusammengehangen
+berechnen|berechnet|berechnete|hat berechnet
+übereinstimmen|stimmt überein|stimmte überein|hat übereingestimmt
+addieren|addiert|addierte|hat addiert
+wahrnehmen|nimmt wahr|nahm wahr|hat wahrgenommen
+erhitzen|erhitzt|erhitzte|hat erhitzt
+eröffnen|eröffnet|eröffnete|hat eröffnet
+schwanken|schwankt|schwankte|hat geschwankt
+verschärfen|verschärft|verschärfte|hat verschärft
+bewilligen|bewilligt|bewilligte|hat bewilligt
+aufzehren|zehrt auf|zehrte auf|hat aufgezehrt
+reproduzieren|reproduziert|reproduzierte|hat reproduziert
+kalibrieren|kalibriert|kalibrierte|hat kalibriert
+zurückwerfen|wirft zurück|warf zurück|hat zurückgeworfen
+bestreiten|bestreitet|bestritt|hat bestritten
+überliefern|überliefert|überlieferte|hat überliefert
+herauslösen|löst heraus|löste heraus|hat herausgelöst
+verlängern|verlängert|verlängerte|hat verlängert
+niederschlagen|schlägt nieder|schlug nieder|hat niedergeschlagen
+freihalten|hält frei|hielt frei|hat freigehalten
+erwerben|erwirbt|erwarb|hat erworben
+durcharbeiten|arbeitet durch|arbeitete durch|hat durchgearbeitet
+abzeichnen|zeichnet ab|zeichnete ab|hat abgezeichnet
+verkehren|verkehrt|verkehrte|hat verkehrt
+weiterwirken|wirkt weiter|wirkte weiter|hat weitergewirkt
+anlegen|legt an|legte an|hat angelegt
+beliefern|beliefert|belieferte|hat beliefert
+gegenübersitzen|sitzt gegenüber|saß gegenüber|hat gegenübergesessen
+eingießen|gießt ein|goss ein|hat eingegossen
+nachgeben|gibt nach|gab nach|hat nachgegeben
+entgegenkommen|kommt entgegen|kam entgegen|ist entgegengekommen
+platzen|platzt|platzte|ist geplatzt
+mitgeben|gibt mit|gab mit|hat mitgegeben
+durchstreichen|streicht durch|strich durch|hat durchgestrichen
+gewähren|gewährt|gewährte|hat gewährt
+zurücklehnen|lehnt zurück|lehnte zurück|hat zurückgelehnt
+umpacken|packt um|packte um|hat umgepackt
+ersparen|erspart|ersparte|hat erspart
+austrinken|trinkt aus|trank aus|hat ausgetrunken
+explodieren|explodiert|explodierte|ist explodiert
+befragen|befragt|befragte|hat befragt
+täuschen|täuscht|täuschte|hat getäuscht
+falten|faltet|faltete|hat gefaltet
+ahnen|ahnt|ahnte|hat geahnt
+loben|lobt|lobte|hat gelobt
+räuspern|räuspert|räusperte|hat geräuspert
+zurückweisen|weist zurück|wies zurück|hat zurückgewiesen
+aufhören|hört auf|hörte auf|hat aufgehört
+zurückrufen|ruft zurück|rief zurück|hat zurückgerufen
+zuknallen|knallt zu|knallte zu|hat zugeknallt
+verrechnen|verrechnet|verrechnete|hat verrechnet
+feststecken|steckt fest|steckte fest|hat festgesteckt
+kontaktieren|kontaktiert|kontaktierte|hat kontaktiert
+übersetzen|übersetzt|übersetzte|hat übersetzt
+hinlegen|legt hin|legte hin|hat hingelegt
+seufzen|seufzt|seufzte|hat geseufzt
+stillstehen|steht still|stand still|hat stillgestanden
+einrichten|richtet ein|richtete ein|hat eingerichtet
+sperren|sperrt|sperrte|hat gesperrt
+weitertippen|tippt weiter|tippte weiter|hat weitergetippt
+klopfen|klopft|klopfte|hat geklopft
+beschönigen|beschönigt|beschönigte|hat beschönigt
+reinigen|reinigt|reinigte|hat gereinigt
+hinstellen|stellt hin|stellte hin|hat hingestellt
+verstopfen|verstopft|verstopfte|hat verstopft
+aufgeben|gibt auf|gab auf|hat aufgegeben
+darüberlegen|legt darüber|legte darüber|hat darübergelegt
+aufschrauben|schraubt auf|schraubte auf|hat aufgeschraubt
+hochhalten|hält hoch|hielt hoch|hat hochgehalten
+kaputtgehen|geht kaputt|ging kaputt|ist kaputtgegangen
+versagen|versagt|versagte|hat versagt
+bedauern|bedauert|bedauerte|hat bedauert
+dastehen|steht da|stand da|hat dagestanden
+zurechtlegen|legt zurecht|legte zurecht|hat zurechtgelegt
+berichtigen|berichtigt|berichtigte|hat berichtigt
+zusammensuchen|sucht zusammen|suchte zusammen|hat zusammengesucht
+diktieren|diktiert|diktierte|hat diktiert
+freuen|freut|freute|hat gefreut
+atmen|atmet|atmete|hat geatmet
+ticken|tickt|tickte|hat getickt
+anmachen|macht an|machte an|hat angemacht
+hineingehen|geht hinein|ging hinein|ist hineingegangen
+hineinlassen|lässt hinein|ließ hinein|hat hineingelassen
+hineingehören|gehört hinein|gehörte hinein|hat hineingehört
+vertrauen|vertraut|vertraute|hat vertraut
+flüstern|flüstert|flüsterte|hat geflüstert
+rühren|rührt|rührte|hat gerührt
+leeren|leert|leerte|hat geleert
+stehlen|stiehlt|stahl|hat gestohlen
+bestehlen|bestiehlt|bestahl|hat bestohlen
+abwischen|wischt ab|wischte ab|hat abgewischt
+zittern|zittert|zitterte|hat gezittert
+vibrieren|vibriert|vibrierte|hat vibriert
+verschicken|verschickt|verschickte|hat verschickt
+lächeln|lächelt|lächelte|hat gelächelt
+danken|dankt|dankte|hat gedankt
+duzen|duzt|duzte|hat geduzt
+starren|starrt|starrte|hat gestarrt
+überweisen|überweist|überwies|hat überwiesen
+freistellen|stellt frei|stellte frei|hat freigestellt
+nachschenken|schenkt nach|schenkte nach|hat nachgeschenkt
+umgehen|geht um|ging um|ist umgegangen
+anvertrauen|vertraut an|vertraute an|hat anvertraut
+munkeln|munkelt|munkelte|hat gemunkelt
+kommentieren|kommentiert|kommentierte|hat kommentiert
+wachen|wacht|wachte|hat gewacht
+kauern|kauert|kauerte|hat gekauert
+aufbrechen|bricht auf|brach auf|hat aufgebrochen
+nähern|nähert|näherte|hat genähert
+tasten|tastet|tastete|hat getastet
+beiseiteschaffen|schafft beiseite|schaffte beiseite|hat beiseitegeschafft
+verdächtigen|verdächtigt|verdächtigte|hat verdächtigt
+verschweigen|verschweigt|verschwieg|hat verschwiegen
+stoppen|stoppt|stoppte|hat gestoppt
+zupfen|zupft|zupfte|hat gezupft
+wickeln|wickelt|wickelte|hat gewickelt
+mithören|hört mit|hörte mit|hat mitgehört
+beitragen|trägt bei|trug bei|hat beigetragen

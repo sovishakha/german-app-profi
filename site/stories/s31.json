@@ -1,0 +1,2367 @@
+{
+ "id": "s31",
+ "title": "Der Berg, der Menschen anzieht",
+ "level": "B2",
+ "theme": "Sport & Risiko",
+ "blurb": "Am Matterhorn sterben jedes Jahr Menschen. Warum trotzdem immer mehr hinaufsteigen.",
+ "paragraphs": [
+  {
+   "de": [
+    "Das Matterhorn gilt als der meistfotografierte Berg der {{Welt}}.",
+    "Seit der Erstbesteigung 1865 sind an seinen Flanken über fünfhundert Menschen ums Leben {{gekommen}}.",
+    "Trotzdem versuchen jedes Jahr rund dreitausend Bergsteiger den {{Gipfel}}.",
+    "An guten Tagen im August stehen sie am Hörnligrat in einer regelrechten {{Warteschlange}}."
+   ],
+   "enS": [
+    "The Matterhorn is considered the most photographed mountain in the world.",
+    "Since the first ascent in 1865 more than five hundred people have lost their lives on its flanks.",
+    "Nevertheless around three thousand mountaineers attempt the summit every year.",
+    "On good days in August they stand in a veritable queue on the Hörnli ridge."
+   ],
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "4": 1,
+     "13": 2
+    },
+    {
+     "1": 3
+    },
+    {
+     "5": 4
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     9,
+     7,
+     -11,
+     11,
+     12,
+     13,
+     14,
+     -16,
+     16,
+     17,
+     18,
+     19,
+     19,
+     19
+    ],
+    [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    [
+     13,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     -40,
+     40
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Erstbesteigung endete in einem {{Unglück}}, das den Ruf des Berges begründete.",
+    "Beim Abstieg riss das Seil, und vier Mitglieder der Gruppe {{stürzten}} ab.",
+    "Der Vorfall wurde in ganz Europa {{diskutiert}} und machte den Berg über Nacht bekannt.",
+    "Seither gehört das Risiko zur Erzählung, statt von ihr {{abzuschrecken}}.",
+    "Berichte über den Unfall erschienen in Zeitungen mehrerer {{Länder}}.",
+    "Ein englischer Zeichner verbreitete zusätzlich ein Bild des {{Sturzes}}.",
+    "So entstand ein Ruf, der Besucher anzog, statt sie zu {{warnen}}."
+   ],
+   "enS": [
+    "The first ascent ended in an accident that established the mountain’s reputation.",
+    "On the descent the rope broke and four members of the group fell.",
+    "The incident was discussed all over Europe and made the mountain famous overnight.",
+    "Since then the risk has been part of the story instead of deterring people from it.",
+    "Reports about the accident appeared in newspapers of several countries.",
+    "An English illustrator additionally circulated a picture of the fall.",
+    "In this way a reputation arose that attracted visitors instead of warning them."
+   ],
+   "f": [
+    {
+     "2": 5,
+     "11": 6
+    },
+    {
+     "2": 7,
+     "10": 8,
+     "11": 9
+    },
+    {
+     "2": 10,
+     "6": 11,
+     "8": 12
+    },
+    {
+     "1": 13,
+     "9": 14
+    },
+    {
+     "4": 15
+    },
+    {
+     "3": 16
+    },
+    {
+     "1": 17,
+     "6": 18,
+     "10": 19
+    }
+   ],
+   "w": [
+    [
+     41,
+     10,
+     42,
+     37,
+     43,
+     44,
+     0,
+     27,
+     45,
+     46,
+     6,
+     47
+    ],
+    [
+     48,
+     -50,
+     50,
+     0,
+     51,
+     52,
+     53,
+     54,
+     7,
+     55,
+     56,
+     56
+    ],
+    [
+     4,
+     -58,
+     58,
+     37,
+     59,
+     60,
+     61,
+     52,
+     62,
+     27,
+     6,
+     63,
+     63,
+     64
+    ],
+    [
+     -66,
+     66,
+     0,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     -74
+    ],
+    [
+     74,
+     16,
+     27,
+     75,
+     76,
+     37,
+     77,
+     78,
+     79
+    ],
+    [
+     80,
+     81,
+     82,
+     83,
+     84,
+     80,
+     85,
+     46,
+     86
+    ],
+    [
+     87,
+     88,
+     80,
+     45,
+     89,
+     90,
+     91,
+     70,
+     34,
+     92,
+     93
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die technische Schwierigkeit gilt unter Alpinisten als {{moderat}}.",
+    "Gefährlich ist weniger der Fels als die Kombination aus Höhe, Zeitdruck und {{Steinschlag}}.",
+    "Die meisten Unfälle passieren beim {{Abstieg}}, wenn Konzentration und Kräfte nachlassen.",
+    "Viele unterschätzen zudem, wie stark Erschöpfung das eigene Urteilsvermögen {{beeinträchtigt}}."
+   ],
+   "enS": [
+    "Among alpinists the technical difficulty is regarded as moderate.",
+    "What is dangerous is less the rock than the combination of altitude, time pressure and rockfall.",
+    "Most accidents happen on the descent, when concentration and strength decline.",
+    "Many also underestimate how strongly exhaustion impairs one’s own judgement."
+   ],
+   "f": [
+    {
+     "3": 0
+    },
+    {
+     "1": 20
+    },
+    {
+     "3": 21,
+     "10": 22
+    },
+    {
+     "1": 23,
+     "9": 24
+    }
+   ],
+   "w": [
+    [
+     41,
+     94,
+     95,
+     2,
+     96,
+     97,
+     3,
+     98
+    ],
+    [
+     99,
+     100,
+     101,
+     4,
+     102,
+     3,
+     41,
+     103,
+     104,
+     105,
+     -107,
+     52,
+     -108
+    ],
+    [
+     108,
+     109,
+     75,
+     110,
+     111,
+     49,
+     112,
+     113,
+     52,
+     114,
+     -116
+    ],
+    [
+     116,
+     117,
+     -119,
+     119,
+     120,
+     -122,
+     0,
+     122,
+     -124,
+     -125
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Psychologen erklären die anhaltende Faszination unter anderem mit dem sogenannten {{Gipfelfieber}}.",
+    "Wer viel Geld, Urlaub und Training investiert hat, dreht ungern kurz vor dem Ziel {{um}}.",
+    "Die bereits erbrachten Kosten beeinflussen die Entscheidung, obwohl sie rational keine Rolle spielen {{dürften}}.",
+    "Erfahrene Bergführer setzen deshalb feste Umkehrzeiten, die nicht verhandelbar {{sind}}."
+   ],
+   "enS": [
+    "Psychologists explain the enduring fascination partly with what is called summit fever.",
+    "Anyone who has invested a lot of money, holiday and training is reluctant to turn back shortly before the goal.",
+    "The costs already incurred influence the decision, although rationally they should play no part.",
+    "Experienced mountain guides therefore set fixed turnaround times that are not negotiable."
+   ],
+   "f": [
+    {
+     "1": 25
+    },
+    {
+     "6": 26,
+     "7": 27,
+     "8": 28,
+     "14": 29
+    },
+    {
+     "2": 30,
+     "4": 31,
+     "12": 32,
+     "13": 33
+    },
+    {
+     "0": 34,
+     "2": 35,
+     "9": 36
+    }
+   ],
+   "w": [
+    [
+     125,
+     126,
+     41,
+     -128,
+     128,
+     129,
+     129,
+     130,
+     131,
+     132,
+     -134
+    ],
+    [
+     134,
+     135,
+     136,
+     137,
+     52,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     131,
+     145,
+     141
+    ],
+    [
+     108,
+     146,
+     -148,
+     148,
+     149,
+     41,
+     150,
+     151,
+     34,
+     152,
+     153,
+     154,
+     154,
+     155
+    ],
+    [
+     156,
+     157,
+     158,
+     159,
+     160,
+     161,
+     162,
+     163,
+     164,
+     12
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der wirtschaftliche Rahmen wird selten {{mitdiskutiert}}.",
+    "Eine geführte Besteigung kostet mehrere Tausend Franken und ist Monate im Voraus {{ausgebucht}}.",
+    "Für Bergführer entsteht damit ein Druck, Termine trotz zweifelhafter Bedingungen {{einzuhalten}}.",
+    "Gerade deshalb gelten feste Regeln, die nicht individuell verhandelt werden {{dürfen}}."
+   ],
+   "enS": [
+    "The economic framework is rarely discussed alongside.",
+    "A guided ascent costs several thousand francs and is booked out months in advance.",
+    "For mountain guides this creates pressure to keep appointments despite doubtful conditions.",
+    "It is precisely for that reason that fixed rules apply which may not be negotiated individually."
+   ],
+   "f": [
+    {
+     "3": 37,
+     "5": 38
+    },
+    {
+     "3": 39,
+     "8": 20
+    },
+    {
+     "2": 40,
+     "10": 41
+    },
+    {
+     "2": 42,
+     "8": 43,
+     "9": 44,
+     "10": 45
+    }
+   ],
+   "w": [
+    [
+     4,
+     165,
+     166,
+     167,
+     168,
+     169
+    ],
+    [
+     170,
+     171,
+     172,
+     173,
+     78,
+     174,
+     175,
+     52,
+     100,
+     176,
+     31,
+     -178,
+     178
+    ],
+    [
+     179,
+     157,
+     -89,
+     180,
+     80,
+     181,
+     182,
+     183,
+     -185,
+     185,
+     -187
+    ],
+    [
+     187,
+     159,
+     -189,
+     160,
+     189,
+     162,
+     163,
+     190,
+     191,
+     192,
+     193
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zermatt hat auf die Zahlen mit Aufklärung statt mit Verboten {{reagiert}}.",
+    "Hütten begrenzen die Übernachtungsplätze, was den Andrang indirekt {{steuert}}.",
+    "Ein Verbot wäre schwer durchzusetzen und würde Bergsteiger auf schlechtere Tage {{verlagern}}.",
+    "Wer Risiko regulieren will, muss verstehen, warum Menschen es überhaupt {{suchen}}.",
+    "Verstehen heißt hier nicht {{billigen}}, sondern die Bedingungen ernst nehmen."
+   ],
+   "enS": [
+    "Zermatt has responded to the figures with education instead of bans.",
+    "Huts limit the number of overnight places, which indirectly controls the rush.",
+    "A ban would be hard to enforce and would shift mountaineers to worse days.",
+    "Anyone who wants to regulate risk has to understand why people seek it in the first place.",
+    "Understanding here does not mean approving, but taking the conditions seriously."
+   ],
+   "f": [
+    {
+     "1": 46,
+     "10": 47
+    },
+    {
+     "1": 48,
+     "8": 49
+    },
+    {
+     "2": 50,
+     "4": 51,
+     "6": 52,
+     "11": 53
+    },
+    {
+     "2": 54,
+     "3": 55,
+     "4": 56,
+     "5": 57,
+     "10": 58
+    },
+    {
+     "0": 59,
+     "1": 60,
+     "4": 61,
+     "9": 62
+    }
+   ],
+   "w": [
+    [
+     194,
+     140,
+     195,
+     108,
+     196,
+     130,
+     -198,
+     70,
+     130,
+     198,
+     199
+    ],
+    [
+     200,
+     201,
+     108,
+     202,
+     203,
+     27,
+     -205,
+     205,
+     206
+    ],
+    [
+     80,
+     198,
+     207,
+     208,
+     209,
+     52,
+     210,
+     26,
+     211,
+     212,
+     30,
+     -214
+    ],
+    [
+     134,
+     67,
+     214,
+     215,
+     216,
+     217,
+     218,
+     18,
+     219,
+     220,
+     221
+    ],
+    [
+     217,
+     222,
+     223,
+     163,
+     -225,
+     225,
+     108,
+     185,
+     226,
+     226
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Ausrüstung",
+  "Wetter",
+  "klettern",
+  "Gletscher",
+  "Unfall",
+  "Aussicht"
+ ],
+ "glossary": [
+  [
+   "die Erstbesteigung",
+   "first ascent"
+  ],
+  [
+   "der Gipfel, -",
+   "summit"
+  ],
+  [
+   "der Abstieg",
+   "descent"
+  ],
+  [
+   "der Steinschlag",
+   "rockfall"
+  ],
+  [
+   "die Erschöpfung",
+   "exhaustion"
+  ],
+  [
+   "das Urteilsvermögen",
+   "judgement"
+  ],
+  [
+   "umkehren",
+   "to turn back"
+  ],
+  [
+   "der Andrang",
+   "rush, crowd"
+  ],
+  [
+   "durchsetzen",
+   "to enforce"
+  ],
+  [
+   "beeinträchtigen",
+   "to impair"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wann fand die Erstbesteigung statt?",
+   "o": [
+    "1815",
+    "1900",
+    "1865",
+    "1947"
+   ],
+   "a": 2,
+   "e": "Seitdem starben über fünfhundert Menschen am Berg."
+  },
+  {
+   "q": "Was ist laut Text am Matterhorn besonders gefährlich?",
+   "o": [
+    "Die Kombination aus Höhe, Zeitdruck und Steinschlag.",
+    "Die technische Schwierigkeit des Felsens allein.",
+    "Die große Kälte in den Hütten bei Nacht.",
+    "Die vielen Fotografen auf dem schmalen Grat."
+   ],
+   "a": 0,
+   "e": "Technisch gilt der Berg als moderat."
+  },
+  {
+   "q": "Wann passieren die meisten Unfälle?",
+   "o": [
+    "Beim Aufstieg.",
+    "In der Hütte.",
+    "Auf dem Gipfel.",
+    "Beim Abstieg."
+   ],
+   "a": 3,
+   "e": "Konzentration und Kräfte lassen dann nach."
+  },
+  {
+   "q": "Was beschreibt das „Gipfelfieber“?",
+   "o": [
+    "Die körperliche Reaktion auf die dünne Luft in großer Höhe.",
+    "Die Neigung, wegen bereits investierter Kosten nicht umzukehren.",
+    "Die Begeisterung vieler Menschen für Bilder vom Gipfel.",
+    "Die Angst erfahrener Bergführer vor dem letzten Stück."
+   ],
+   "a": 1,
+   "e": "Bereits erbrachte Kosten beeinflussen die Entscheidung."
+  },
+  {
+   "q": "Wie reagiert Zermatt auf die Zahlen?",
+   "o": [
+    "Mit einem strengen Verbot der Besteigung.",
+    "Mit Aufklärung und begrenzten Hüttenplätzen.",
+    "Mit höheren Preisen und einer Pflichtversicherung.",
+    "Mit größeren Hütten und mehr Bergführern."
+   ],
+   "a": 1,
+   "e": "Ein Verbot wäre schwer durchzusetzen."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum feste Umkehrzeiten sinnvoll sind.",
+   "model": "Feste Umkehrzeiten verhindern, dass man die Entscheidung erst dann trifft, wenn man erschöpft und emotional beteiligt ist. Sie schützen also vor dem Gipfelfieber und den bereits investierten Kosten.",
+   "kw": [
+    "Umkehrzeiten",
+    "verhindern",
+    "erschöpft",
+    "schützen",
+    "Kosten"
+   ]
+  },
+  {
+   "q": "Gehen Sie gern Risiken ein? Begründen Sie in 1–2 Sätzen.",
+   "model": "Ich gehe eher kalkulierte Risiken ein und plane vorher, wann ich abbreche. Ohne eine solche Grenze fällt es mir schwer, im Moment vernünftig zu entscheiden.",
+   "kw": [
+    "Risiken",
+    "plane",
+    "abbreche",
+    "Grenze",
+    "entscheiden"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Seit der Erstbesteigung 1865“ und nicht das Subjekt. Das Verb „sind“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Seit der Erstbesteigung 1865” stands first, not the subject. The verb “sind” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Perfekt",
+     "d": "„sind“ und „gekommen“: Das ist vorbei, aber das Ergebnis zählt noch.",
+     "en": [
+      "Perfect tense (Perfekt)",
+      "“sind” and “gekommen”: this is over, but the result still matters."
+     ]
+    }
+   ],
+   "chunks": [
+    "Seit der Erstbesteigung 1865",
+    "sind",
+    "an seinen Flanken",
+    "über fünfhundert Menschen",
+    "ums Leben",
+    "gekommen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Relativsatz mit „das“",
+     "d": "„das“ gehört zu „einem Unglück“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “das”",
+      "“das” refers to “einem Unglück”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Berges“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Berges”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Erstbesteigung",
+    "endete",
+    "in einem Unglück,",
+    "das den Ruf",
+    "des Berges",
+    "begründete."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "Nach „wenn“ wandert das konjugierte Verb ans Ende: „nachlassen“.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "After “wenn” the conjugated verb moves to the end: “nachlassen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die meisten Unfälle",
+    "passieren",
+    "beim Abstieg,",
+    "wenn Konzentration und Kräfte",
+    "nachlassen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Partizip als Adjektiv",
+     "d": "In „die anhaltende Faszination“ steht ein Partizip vor dem Nomen und bekommt eine Adjektivendung. Es ersetzt einen Relativsatz.",
+     "en": [
+      "Participle as an adjective",
+      "In “die anhaltende Faszination” a participle stands before the noun and takes an adjective ending. It replaces a relative clause."
+     ]
+    }
+   ],
+   "chunks": [
+    "Psychologen",
+    "erklären",
+    "die anhaltende Faszination",
+    "unter anderem",
+    "mit dem sogenannten Gipfelfieber."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Gerade deshalb“ und nicht das Subjekt. Das Verb „gelten“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Gerade deshalb” stands first, not the subject. The verb “gelten” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv mit Modalverb",
+     "d": "Modalverb + Partizip II + werden: „dürfen“ und „verhandelt werden“.",
+     "en": [
+      "Passive with a modal verb",
+      "Modal verb + past participle + werden: “dürfen” and “verhandelt werden”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Gerade deshalb",
+    "gelten feste Regeln,",
+    "die",
+    "nicht individuell",
+    "verhandelt werden",
+    "dürfen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „muss“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “muss”."
+     ]
+    },
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („warum“) leitet den Nebensatz ein, das Verb steht am Ende: „suchen“.",
+     "en": [
+      "Indirect question",
+      "The question word (“warum”) opens the clause and the verb goes to the end: “suchen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer Risiko",
+    "regulieren will,",
+    "muss verstehen,",
+    "warum Menschen",
+    "es überhaupt",
+    "suchen."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Kraft, ¨-e",
+   "strength, force · Kräfte: energy, stamina",
+   "Kräfte"
+  ],
+  [
+   "die Höhe, -n",
+   "height, altitude · in Höhe von: amounting to",
+   "Höhe"
+  ],
+  [
+   "der Rahmen, -",
+   "framework, context · also: frame",
+   "Rahmen"
+  ],
+  [
+   "das Risiko, Risiken",
+   "risk",
+   "Risiko"
+  ],
+  [
+   "tausend",
+   "thousand · mehrere Tausend: several thousand",
+   "Tausend"
+  ],
+  [
+   "beeinflussen",
+   "to influence, affect",
+   "beeinflussen"
+  ],
+  [
+   "der Franken, -",
+   "(Swiss) franc",
+   "Franken"
+  ],
+  [
+   "stürzen",
+   "to fall, plunge · abstürzen: to crash, fall to one's death",
+   "stürzten"
+  ],
+  [
+   "die Kombination, -en",
+   "combination",
+   "Kombination"
+  ],
+  [
+   "die Aufklärung",
+   "education, informing the public · also: the Enlightenment",
+   "Aufklärung"
+  ],
+  [
+   "seither",
+   "since then",
+   "Seither"
+  ]
+ ],
+ "words": [
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Matterhorn",
+   "the Matterhorn"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "meistfotografiert",
+   "most photographed"
+  ],
+  [
+   "der Berg, -e",
+   "mountain"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Welt",
+   "world"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "die Erstbesteigung, -en",
+   "first ascent"
+  ],
+  [
+   "1865",
+   "(the year) 1865"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "die Flanke, -n",
+   "flank, side of a mountain"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "fünfhundert",
+   "five hundred"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "ums Leben kommen",
+   "to die, to lose one’s life"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "versuchen",
+   "to attempt"
+  ],
+  [
+   "jeder",
+   "every, each · neuter"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "rund",
+   "around, about"
+  ],
+  [
+   "dreitausend",
+   "three thousand"
+  ],
+  [
+   "der Bergsteiger, -",
+   "mountaineer, climber"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Gipfel, -",
+   "summit, peak"
+  ],
+  [
+   "gut",
+   "good"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der August",
+   "August"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Hörnligrat",
+   "the usual ridge up the Matterhorn"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "regelrecht",
+   "real, proper"
+  ],
+  [
+   "die Warteschlange, -n",
+   "queue"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "enden",
+   "to end"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "das Unglück, -e",
+   "accident, tragedy"
+  ],
+  [
+   "der Ruf",
+   "reputation"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "begründen",
+   "to establish"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "der Abstieg, -e",
+   "way down, descent"
+  ],
+  [
+   "reißen",
+   "to tear, to snap"
+  ],
+  [
+   "das Seil, -e",
+   "rope"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "das Mitglied, -er",
+   "member"
+  ],
+  [
+   "die Gruppe, -n",
+   "group"
+  ],
+  [
+   "abstürzen",
+   "to fall (from a height)"
+  ],
+  [
+   "der Vorfall, ¨-e",
+   "incident"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "ganz",
+   "all of, whole"
+  ],
+  [
+   "Europa",
+   "Europe"
+  ],
+  [
+   "diskutieren",
+   "to discuss"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "über Nacht",
+   "overnight"
+  ],
+  [
+   "bekannt",
+   "known"
+  ],
+  [
+   "seither",
+   "since then"
+  ],
+  [
+   "gehören zu",
+   "to be part of"
+  ],
+  [
+   "das Risiko, die Risiken",
+   "risk"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Erzählung, -en",
+   "story, account"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "sie",
+   "it · dative of sie"
+  ],
+  [
+   "abschrecken",
+   "to put off, to deter"
+  ],
+  [
+   "der Bericht, -e",
+   "report"
+  ],
+  [
+   "der Unfall, ¨-e",
+   "accident"
+  ],
+  [
+   "erscheinen",
+   "to be published, to appear"
+  ],
+  [
+   "die Zeitung, -en",
+   "newspaper"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "das Land, ¨-er",
+   "country"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "englisch",
+   "English"
+  ],
+  [
+   "der Zeichner, -",
+   "illustrator"
+  ],
+  [
+   "verbreiten",
+   "to spread"
+  ],
+  [
+   "zusätzlich",
+   "additionally, in addition"
+  ],
+  [
+   "das Bild, -er",
+   "picture, image"
+  ],
+  [
+   "der Sturz, ¨-e",
+   "fall"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "der",
+   "which, who · relative pronoun"
+  ],
+  [
+   "der Besucher, -",
+   "visitor"
+  ],
+  [
+   "anziehen",
+   "to attract"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "warnen",
+   "to warn"
+  ],
+  [
+   "technisch",
+   "technical"
+  ],
+  [
+   "die Schwierigkeit, -en",
+   "difficulty"
+  ],
+  [
+   "unter",
+   "among"
+  ],
+  [
+   "der Alpinist, -en",
+   "mountaineer"
+  ],
+  [
+   "moderat",
+   "moderate"
+  ],
+  [
+   "gefährlich",
+   "dangerous"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "der Fels",
+   "rock"
+  ],
+  [
+   "die Kombination, -en",
+   "combination"
+  ],
+  [
+   "aus",
+   "of"
+  ],
+  [
+   "die Höhe, -n",
+   "height, altitude"
+  ],
+  [
+   "der Zeitdruck",
+   "time pressure"
+  ],
+  [
+   "der Steinschlag",
+   "falling rocks"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die meisten",
+   "most"
+  ],
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "die Konzentration",
+   "concentration"
+  ],
+  [
+   "die Kraft, ¨-e",
+   "strength"
+  ],
+  [
+   "nachlassen",
+   "to decrease, to ease off"
+  ],
+  [
+   "viele",
+   "many people"
+  ],
+  [
+   "unterschätzen",
+   "to underestimate"
+  ],
+  [
+   "zudem",
+   "in addition"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "stark",
+   "strong, hard"
+  ],
+  [
+   "die Erschöpfung",
+   "exhaustion"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "das Urteilsvermögen",
+   "judgement, ability to judge"
+  ],
+  [
+   "beeinträchtigen",
+   "to impair"
+  ],
+  [
+   "der Psychologe, -n",
+   "psychologist"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "anhaltend",
+   "lasting, continuing"
+  ],
+  [
+   "die Faszination",
+   "fascination"
+  ],
+  [
+   "unter anderem",
+   "among other things"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "sogenannt",
+   "so-called"
+  ],
+  [
+   "das Gipfelfieber",
+   "summit fever"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "der Urlaub, -e",
+   "holiday"
+  ],
+  [
+   "das Training",
+   "training"
+  ],
+  [
+   "investieren",
+   "to invest"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "umdrehen",
+   "to turn back"
+  ],
+  [
+   "ungern",
+   "unwillingly, reluctantly"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "vor",
+   "before, in front of"
+  ],
+  [
+   "das Ziel, -e",
+   "destination, goal"
+  ],
+  [
+   "bereits",
+   "already"
+  ],
+  [
+   "erbringen",
+   "to provide, to put in"
+  ],
+  [
+   "die Kosten",
+   "costs · plural"
+  ],
+  [
+   "beeinflussen",
+   "to influence"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "obwohl",
+   "although"
+  ],
+  [
+   "rational",
+   "rational(ly)"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "eine Rolle spielen",
+   "to matter, to play a part"
+  ],
+  [
+   "dürfen",
+   "should, ought to · Konjunktiv II"
+  ],
+  [
+   "erfahren",
+   "experienced"
+  ],
+  [
+   "der Bergführer, -",
+   "mountain guide"
+  ],
+  [
+   "setzen",
+   "to set, to fix"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "fest",
+   "fixed, regular"
+  ],
+  [
+   "die Umkehrzeit, -en",
+   "turn-back time"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "verhandelbar",
+   "negotiable"
+  ],
+  [
+   "wirtschaftlich",
+   "economic"
+  ],
+  [
+   "der Rahmen, -",
+   "setting, framework"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "mitdiskutieren",
+   "to include in the discussion"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "geführt",
+   "guided"
+  ],
+  [
+   "die Besteigung, -en",
+   "climb, ascent"
+  ],
+  [
+   "kosten",
+   "to cost"
+  ],
+  [
+   "mehrere tausend",
+   "several thousand"
+  ],
+  [
+   "der Franken, -",
+   "(Swiss) franc"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "im Voraus",
+   "in advance"
+  ],
+  [
+   "ausgebucht",
+   "booked up"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "damit",
+   "with this, as a result"
+  ],
+  [
+   "der Druck",
+   "pressure"
+  ],
+  [
+   "der Termin, -e",
+   "agreed date"
+  ],
+  [
+   "trotz",
+   "despite · with genitive"
+  ],
+  [
+   "zweifelhaft",
+   "doubtful"
+  ],
+  [
+   "die Bedingung, -en",
+   "condition"
+  ],
+  [
+   "einhalten",
+   "to keep, to meet (a deadline)"
+  ],
+  [
+   "gerade",
+   "precisely, just"
+  ],
+  [
+   "gelten",
+   "to apply, to be valid"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "individuell",
+   "individually"
+  ],
+  [
+   "verhandeln",
+   "to negotiate"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "Zermatt",
+   "a village in the Swiss Alps"
+  ],
+  [
+   "auf",
+   "to"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "die Aufklärung",
+   "information, education"
+  ],
+  [
+   "das Verbot, -e",
+   "ban"
+  ],
+  [
+   "reagieren auf",
+   "to react to"
+  ],
+  [
+   "die Hütte, -n",
+   "(mountain) hut"
+  ],
+  [
+   "begrenzen",
+   "to limit"
+  ],
+  [
+   "der Übernachtungsplatz, ¨-e",
+   "place to sleep"
+  ],
+  [
+   "was",
+   "which · refers to the whole clause"
+  ],
+  [
+   "der Andrang",
+   "rush, crowd"
+  ],
+  [
+   "indirekt",
+   "indirect(ly)"
+  ],
+  [
+   "steuern",
+   "to control"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "schwer",
+   "difficult, with difficulty"
+  ],
+  [
+   "durchsetzen",
+   "to enforce"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "verlagern",
+   "to shift"
+  ],
+  [
+   "regulieren",
+   "to regulate"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "verstehen",
+   "to understand"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "suchen",
+   "to look for, to search"
+  ],
+  [
+   "heißen",
+   "to mean"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "billigen",
+   "to approve of"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "ernst nehmen",
+   "to take seriously"
+  ]
+ ],
+ "forms": [
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind gekommen",
+    "Perfekt",
+    "perfect",
+    "have lost their lives"
+   ]
+  ],
+  [
+   "kommen",
+   "Partizip II",
+   "past participle",
+   [
+    "sind gekommen",
+    "Perfekt",
+    "perfect",
+    "have lost their lives"
+   ]
+  ],
+  [
+   "versuchen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "enden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "begründen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "reißen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abstürzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "abstürzen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde diskutiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was discussed"
+   ]
+  ],
+  [
+   "diskutieren",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde diskutiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was discussed"
+   ]
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abschrecken",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "erscheinen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "verbreiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anziehen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "warnen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "passieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "nachlassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "unterschätzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "beeinträchtigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erklären",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "investieren",
+   "Partizip II",
+   "past participle",
+   [
+    "investiert hat",
+    "Perfekt",
+    "perfect",
+    "has invested"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "investiert hat",
+    "Perfekt",
+    "perfect",
+    "has invested"
+   ]
+  ],
+  [
+   "umdrehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umdrehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erbringen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "beeinflussen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "spielen",
+   "Infinitiv",
+   "base form",
+   [
+    "spielen dürften",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "ought not to matter (with keine)"
+   ]
+  ],
+  [
+   "dürfen",
+   "Konjunktiv II",
+   "should, ought to",
+   [
+    "spielen dürften",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "ought not to matter (with keine)"
+   ]
+  ],
+  [
+   "erfahren",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "setzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird mitdiskutiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is included in the discussion"
+   ]
+  ],
+  [
+   "mitdiskutieren",
+   "Partizip II",
+   "past participle",
+   [
+    "wird mitdiskutiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is included in the discussion"
+   ]
+  ],
+  [
+   "kosten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einhalten",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verhandeln",
+   "Partizip II",
+   "past participle",
+   [
+    "verhandelt werden dürfen",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "may be negotiated"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "verhandelt werden dürfen",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "may be negotiated"
+   ]
+  ],
+  [
+   "dürfen",
+   "Infinitiv",
+   "base form",
+   [
+    "verhandelt werden dürfen",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "may be negotiated"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat reagiert",
+    "Perfekt",
+    "perfect",
+    "has reacted"
+   ]
+  ],
+  [
+   "reagieren",
+   "Partizip II",
+   "past participle",
+   [
+    "hat reagiert",
+    "Perfekt",
+    "perfect",
+    "has reacted"
+   ]
+  ],
+  [
+   "begrenzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "steuern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   [
+    "wäre durchzusetzen",
+    "sein + zu + Infinitiv",
+    "can be done",
+    "would be hard to enforce"
+   ]
+  ],
+  [
+   "durchsetzen",
+   "Infinitiv mit zu",
+   "to + verb",
+   [
+    "wäre durchzusetzen",
+    "sein + zu + Infinitiv",
+    "can be done",
+    "would be hard to enforce"
+   ]
+  ],
+  [
+   "werden",
+   "Konjunktiv II",
+   "would",
+   [
+    "würde verlagern",
+    "würde + Infinitiv",
+    "unreal: would do",
+    "would shift"
+   ]
+  ],
+  [
+   "verlagern",
+   "Infinitiv",
+   "base form",
+   [
+    "würde verlagern",
+    "würde + Infinitiv",
+    "unreal: would do",
+    "would shift"
+   ]
+  ],
+  [
+   "regulieren",
+   "Infinitiv",
+   "base form",
+   [
+    "regulieren will",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wants to regulate"
+   ]
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present",
+   [
+    "regulieren will",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wants to regulate"
+   ]
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "muss verstehen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to understand"
+   ]
+  ],
+  [
+   "verstehen",
+   "Infinitiv",
+   "base form",
+   [
+    "muss verstehen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to understand"
+   ]
+  ],
+  [
+   "suchen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verstehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "heißen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "billigen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "nehmen",
+   "Infinitiv",
+   "base form",
+   0
+  ]
+ ]
+}

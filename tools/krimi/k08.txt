@@ -1,0 +1,30 @@
+# k08 | Mit großem Interesse | C1 | Ein Arbeitszeugnis klingt freundlich, und genau das ist das Problem.
+==
+Freigestellt zu sein fühlt sich an wie Urlaub, den man sich nicht ausgesucht hat. = Being suspended feels like a holiday you did not choose.
+Samira saß zwischen ihren Umzugskartons und überlegte, wer ihr Passwort kennen konnte. = Samira sat among her moving boxes and wondered who could know her password.
+Jasper hatte ihr am ersten Tag über die Schulter gesehen. = Jasper had looked over her shoulder on her first day.
+Und jedes neue Passwort ging, wie sie erst jetzt begriff, in Kopie an die Geschäftsleitung. = And every new password, as she only now realised, went in copy to the management.
+==
+Abends stand Renate vor der Tür, eine Flasche Wein in der Hand und eine Personalakte unter dem Mantel. = In the evening Renate was at the door, a bottle of wine in her hand and a personnel file under her coat.
+„Dass ich heute nicht hier war, versteht sich von selbst“, sagte sie. = “That I was not here today goes without saying,” she said.
+In der Akte lag das Zeugnis, mit dem sich Jasper Kühn einst beworben hatte. = In the file was the reference with which Jasper Kühn had once applied.
+Fünf Jahre lang hatte er an der Kasse einer Düsseldorfer Bank gearbeitet. = For five years he had worked at the cash desk of a bank in Düsseldorf.
+==
+„Herr Kühn verfolgte seine Aufgaben mit großem Interesse“, las Samira vor. = “Mr Kühn followed his tasks with great interest,” Samira read out.
+„Er war stets pünktlich und freundlich und trug durch seine Geselligkeit zum guten Betriebsklima bei.“ = “He was always punctual and friendly, and through his sociability he contributed to the good working atmosphere.”
+„Klingt doch nett“, fand sie. = “Sounds nice,” she thought.
+„Nett?“ Renate schenkte nach. „Das ist eine Ohrfeige mit Schleife.“ = “Nice?” Renate topped up the glasses. “That is a slap in the face with a bow on it.”
+==
+Schlechtes dürfe in einem Zeugnis nicht stehen, erklärte sie, folglich müsse man auf das achten, was fehle. = Nothing bad was allowed in a reference, she explained, so one had to pay attention to what was missing.
+Wer Aufgaben mit Interesse verfolge, habe sie jedenfalls nicht erledigt. = Someone who followed tasks with interest had at any rate not completed them.
+„Und bei Leuten, die mit fremdem Geld umgehen, gehört ein ganz bestimmtes Wort hinein“, sagte Renate. „Such es.“ = “And with people who handle other people’s money, one very particular word has to be in there,” said Renate. “Look for it.”
+==
+Samira las das Zeugnis dreimal, dann begriff sie, welches Wort nirgends vorkam. = Samira read the reference three times, then she realised which word did not appear anywhere.
+Ein unbeschriebenes Blatt war Jasper also nicht. = So Jasper was no blank page.
+Das machte ihn verdächtig, wenn auch nicht zwangsläufig zum Dieb. = That made him a suspect, though not necessarily a thief.
+==
+„Jetzt sieh dir an, wer unterschrieben hat“, sagte Renate. = “Now look who signed it,” said Renate.
+Unter dem Zeugnis stand in kleiner Schrift: „Dr. Helene Voss, Leiterin der Filiale“. = Below the reference it said in small print: “Dr Helene Voss, branch manager”.
+Dabei hatte Frau Voss stets behauptet, Jasper erst bei Brandt & Söhne kennengelernt zu haben. = Yet Ms Voss had always claimed to have met Jasper only at Brandt & Sons.
+„Zehn Jahre“, sagte Renate. „So lange lügen die beiden schon.“ = “Ten years,” said Renate. “That is how long the two of them have been lying.”
+K 3.2 | Welches Wort fehlt in Jaspers Zeugnis? | ehrlich ; pünktlich ; freundlich | Bei Berufen mit Geld erwartet man im Zeugnis das Wort „ehrlich“. Fehlt es, ist das eine Warnung. „Pünktlich“ und „freundlich“ stehen dagegen da.

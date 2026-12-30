@@ -1,0 +1,116 @@
+s08 1 | Er hatte den Zettel mit dem Termin zu Hause vergessen und nur geraten. / Die Werkstatt hatte seinen Termin vergessen und deshalb nicht geöffnet. / Er hatte die Tage verwechselt und kam am Dienstag statt am Mittwoch.
+s08 2 | Morgens ist die Werkstatt nie geöffnet. / Sie hatte sich am Telefon versprochen. / Herr Bauer wollte einen späten Termin.
+s08 3 | Er lachte und ging nach Hause. / Er schrieb eine kurze E-Mail. / Er entschuldigte sich sofort höflich.
+s08 4 | Nur Herr Bauer, denn er hat den Tag falsch notiert. / Nur die Mitarbeiterin, denn sie hat sich versprochen. / Niemand, denn es gab ein technisches Problem.
+s08 5 | Immer zu früh kommen. / Nur noch E-Mails schreiben. / Nie mehr telefonieren.
+s09 1 | Der Lokführer war am Morgen krank geworden. / Es gab an diesem Tag zu wenige Fahrgäste. / Auf der Strecke wurde schon lange gebaut.
+s09 2 | Eine Frau mit zwei Kindern. / Zwei junge Männer mit App. / Ihre Schwester aus Leipzig.
+s09 3 | Sie warteten zwei Stunden auf den nächsten Zug. / Sie teilten sich ein Taxi bis nach Leipzig. / Sie fuhren erst am nächsten Morgen weiter.
+s09 4 | Von seiner großen Familie in Halle. / Von einem Urlaub mit dem Zug. / Von seiner Hochzeit in Dresden.
+s09 5 | Nadia kommt so spät an, dass die Feier schon vorbei ist. / Nadia bleibt in Halle und ruft ihre Schwester an. / Nadia kommt pünktlich an, aber die Schwester ist verärgert.
+s10 1 | Dort war ein Parkplatz für alle Bewohner im Haus. / Dort gab es schon einen kleinen Garten mit Bäumen. / Dort spielten jeden Tag viele Kinder aus dem Haus.
+s10 2 | Er war begeistert und half sofort mit. / Er verbot es und rief den Vermieter an. / Er verlangte Geld für die Fläche.
+s10 3 | Zwei Kinder mit eigener Kiste. / Die Studentin aus dem Haus. / Der Hausmeister mit seiner Kanne.
+s10 4 | Dass man im Supermarkt weniger bezahlen musste. / Dass der Hof von oben viel schöner aussah. / Dass die Kinder täglich an der frischen Luft waren.
+s10 5 | Damit niemand mehr Salat stehlen kann. / Damit die Kisten schöner aussehen. / Damit der Apfelbaum schneller wächst.
+s11 1 | Von der Stadtverwaltung als Hilfe für den Wiederaufbau. / Aus einem Großhandel, der schon wieder gut beliefert war. / Von Bauarbeitern, die damit ihr Essen bezahlten.
+s11 2 | Sie schmeckte besser als alles andere in Berlin. / Sie wurde von den Besatzungsmächten stark beworben. / Sie galt als exotisches Gericht aus Indien.
+s11 3 | Sie verriet es niemandem. / Sie verkaufte es einer Firma. / Sie schenkte es der Stadt.
+s11 4 | Darüber, wie scharf die Soße sein soll. / Darüber, wie viel eine Wurst kosten darf. / Darüber, wo das Museum stehen soll.
+s11 5 | Als Zeichen für gutes Essen. / Als Erfolg der Werbung. / Als Folge der Rationierung.
+s12 1 | Weil zu viele Bäume den Wind aufhalten. / Weil Klimaanlagen zu wenig genutzt werden. / Weil alte Leitungen im Boden heiß werden.
+s12 2 | Indem sie ihre Blätter nachts abwerfen. / Indem sie mit den Wurzeln Wärme aufnehmen. / Indem sie den Wind durch die Straßen lenken.
+s12 3 | Sie gelten nur noch als reine Dekoration. / Sie gelten als Gefahr für den Verkehr. / Sie werden nur noch am Stadtrand gepflanzt.
+s12 4 | Wegen Insekten, Regen und zu viel Schatten. / Wegen zu großer Baumgruben und nasser Böden. / Wegen Abgasen, Lärm und vieler Bauarbeiten.
+s12 5 | Eine Stadt, die ihr Wasser aus dem Meer gewinnt. / Eine Stadt, in der keine Autos mehr fahren dürfen. / Eine Stadt, die Regenwasser schnell in Flüsse leitet.
+s13 1 | Er kopierte nur Bilder von lebenden Künstlern. / Er verkaufte alles unter seinem eigenen Namen. / Er malte viel schneller als andere Fälscher.
+s13 2 | Als Werbung für eine Ausstellung über die zwanziger Jahre. / Als Vorlage für ein besonders teures Gemälde. / Als persönliches Geschenk für die wichtigsten Käufer.
+s13 3 | Durch eine Signatur, die falsch geschrieben war. / Durch einen Zeugen, der ihn beim Malen sah. / Durch einen Rahmen, der zu neu aussah.
+s13 4 | Weil neue Leinwände nach dem Krieg fehlten. / Um beim Material möglichst viel Geld zu sparen. / Weil Farbe auf alten Stoffen besser hält.
+s13 5 | Ob Museen genug Geld für Kunst haben. / Wie man historische Farben herstellt. / Warum Fälscher so selten bestraft werden.
+s14 1 | Mit starken Magneten nach ihrem Gewicht. / Von Hand nach Farbe und Größe der Verpackung. / In Wasserbädern nach ihrem Alter.
+s14 2 | Neues Plastik ist gesetzlich vorgeschrieben. / Recyceltes Granulat ist immer giftig. / Neues Plastik lässt sich leichter sortieren.
+s14 3 | Folien dünner als fünf Millimeter. / Ein besonders leichter Werkstoff. / Kunststoff, der sich im Wasser löst.
+s14 4 | Als wichtigste Maßnahme. / Als einfach und billig. / Als bereits abgeschlossen.
+s14 5 | Sie verbietet alle Verpackungen aus Plastik. / Sie senkt den Preis für neues Erdöl. / Sie bezahlt das Sammeln im offenen Meer.
+s15 1 | Handschriften aus privaten Sammlungen. / Bücher mit beschädigtem Rücken. / Zeitungen der letzten vierzig Jahre.
+s15 2 | Ungelesene Bücher würden mit der Zeit immer wertvoller. / Das Gesetz verbiete den Verkauf alter Bücher. / Für die Leser im Haus seien diese Bücher zu schwierig.
+s15 3 | Wenn er sie jede Woche im Katalog einträgt. / Wenn die Leser sie jederzeit besuchen dürfen. / Wenn er einmal im Jahr alles verkauft.
+s15 4 | Sie schrieb für ihr Studium eine Arbeit darüber. / Sie wollte die alten Ausgaben teuer verkaufen. / Herr Falk hatte sie in einem Brief darum gebeten.
+s15 5 | Er gibt seine Sammlung im Keller auf. / Er stellt alle Bücher offen ins Regal. / Er schreibt eine Geschichte der Bibliothek.
+s16 1 | Mit einer bewussten Lüge, die jemand schaden soll. / Mit einer offiziellen Meldung, die zu spät kommt. / Mit einem Zeitungsartikel, den niemand geprüft hat.
+s16 2 | An der Schule hatte es eine Bedrohung gegeben. / Ein Schüler hatte sich im Unterricht schwer verletzt. / Die Schule war wegen eines Fehlers geschlossen.
+s16 3 | Sie sind kürzer und einfacher. / Sie stehen oft in Zeitungen. / Sie werden technisch bevorzugt.
+s16 4 | Ein technischer Fehler, bei dem Nachrichten in einer Chatgruppe doppelt ankommen. / Die Gewohnheit, jede Nachricht zuerst von einer Behörde bestätigen zu lassen. / Ein Fehler, den Redaktionen nach einer Korrektur öffentlich bestätigen müssen.
+s16 5 | Die Falschmeldung möglichst oft wörtlich wiederholen. / Schweigen, bis sich niemand mehr daran erinnert. / Alle Nachrichten mit dem Gerücht sofort löschen.
+s17 1 | Der Transport seiner Möbel. / Die Arbeit in der neuen Firma. / Die Sprache in seinem Stadtteil.
+s17 2 | Sie wollten weniger Miete bezahlen als verlangt. / Sie kamen erst nach der Besichtigung an. / Sie hatten keine Stelle in Hamburg.
+s17 3 | Die Kaution erst nach dem Einzug zu bezahlen. / Den Vertrag nur einmal genau zu lesen. / Lieber noch eine andere Wohnung zu suchen.
+s17 4 | Er meldete sich einfach online an. / Er zahlte eine Gebühr für die Eile. / Er bat seinen Kollegen um Hilfe.
+s17 5 | Für den Umzug eine große Firma zu beauftragen. / Immer erst eine Wohnung mit Möbeln zu mieten. / Die Unterlagen nach jeder Besichtigung neu zu ordnen.
+s18 1 | Nur das Sprachzentrum ist dabei wirklich aktiv. / Das Gehirn ruht sich dabei vollständig aus. / Es funktioniert nur bei geübten Musikern.
+s18 2 | Sie erkennen durch Musik alle Angehörigen wieder. / Sie reagieren auf Musik überhaupt nicht mehr. / Sie lehnen Kopfhörer meistens ab.
+s18 3 | Sie werden im Alltag jeden Tag wiederholt. / Sie liegen nur im Zentrum für die Sprache. / Sie sind viel kürzer als andere Erinnerungen.
+s18 4 | Zwischen 15 und 25 Jahren hört man körperlich am besten. / Nach etwa 25 Minuten wirkt Musik in der Therapie am stärksten. / Die lauteste Stelle eines Liedes bleibt am längsten im Kopf.
+s18 5 | Wenn sie ständig im Hintergrund läuft. / Wenn alle dasselbe ruhige Stück hören. / Wenn sie laut genug und klassisch ist.
+s19 2 | Die Stadt verlangte einen Umbau des Saals. / Er wollte mehr als 180 Plätze einbauen. / Der Verkauf von Popcorn lohnte sich nicht.
+s19 3 | Durch einen großen Kredit seiner Bank. / Durch das Geld seiner Tochter. / Durch den Verkauf der alten Filme.
+s19 4 | Mit einem viel größeren Angebot an Filmen. / Mit niedrigeren Preisen als im Internet. / Mit einer noch besseren Technik.
+s19 5 | Er ist sicher, dass es weitergeht. / Er sucht schon einen Käufer. / Er will noch im Februar schließen.
+s20 1 | Als vollständig richtig. / Als nur für Europa gültig. / Als reine Erfindung.
+s20 2 | Weil Metall in dieser Zeit besonders billig geworden war. / Weil man auf Tontafeln nicht mehr genug Platz hatte. / Weil Handwerker nicht mehr mit Gerste bezahlt werden wollten.
+s20 3 | Das Bild des Herrschers darauf. / Der hohe Wert des Metalls. / Dass sie schwer zu fälschen ist.
+s20 4 | Als Münzen aus Metall zu schwer und zu knapp wurden. / Sofort nach seiner Erfindung in ganz Europa. / Als die Hyperinflation der zwanziger Jahre vorbei war.
+s20 5 | Wie viel eine Währung im Ausland wert ist. / Dass es keine Schulden mehr geben kann. / Dass Vertrauen keine Rolle mehr spielt.
+s21 1 | Auf den alten Aufzug. / Auf die Nachbarn. / Auf Einbrecher.
+s21 2 | Er habe die Wohnung gerade vermietet. / Er höre die Schritte selbst auch. / Er werde sofort die Polizei rufen.
+s21 3 | Sie ging hinein und suchte alle Räume ab. / Sie schloss die Tür ab und wartete. / Sie rief laut nach dem Eigentümer.
+s21 4 | Ein ehemaliger Mieter ohne Arbeit. / Der Eigentümer des Hauses selbst. / Ein Patient aus ihrer Praxis.
+s21 5 | Er arbeitete tagsüber in einer Werkstatt. / Er suchte nachts nach dem Schlüssel. / Er hatte Angst vor seinem Onkel.
+s22 1 | Durch einen Mangel an Ausbildung und Erfahrung. / Durch reine Unaufmerksamkeit bei leichten Aufgaben. / Durch den Wunsch, immer besonders genau zu sein.
+s22 2 | Dass man an alten Meinungen gern festhält. / Dass man sich Zahlen schlechter merkt als Bilder. / Dass faire Angebote zu besseren Ergebnissen führen.
+s22 3 | Weil sich die Statistik danach ändert. / Weil Fachleute ausdrücklich davor warnen. / Weil sie dann mehr Zeit zum Nachdenken haben.
+s22 5 | Mit genug Willenskraft kann man alle Fehler vermeiden. / Zeitdruck macht Entscheidungen meistens sogar besser. / Nur Fachleute mit viel Erfahrung machen keine Fehler.
+s23 2 | Aus Sorge um das Klima. / Wegen eines schweren Unfalls. / Weil es keine Straßen gab.
+s23 3 | Autos dürfen nur nachts ins Dorf fahren. / Bewohner tragen alles selbst vom Bahnhof. / Läden bekommen nur einmal pro Woche Waren.
+s23 4 | Die nötige Technik gibt es in anderen Ländern nicht. / Andere Orte dürfen Autos per Gesetz nicht verbieten. / Die Bewohner sind mit den Elektrofahrzeugen unzufrieden.
+s23 5 | Verbote allein verändern das Verhalten am schnellsten. / Elektrofahrzeuge lösen alle Probleme eines Ortes. / Gewohnheiten lassen sich praktisch nie verändern.
+s24 1 | Der Geschmack des Kaffees. / Die Kleidung der Gäste. / Das Essen, das es gab.
+s24 2 | Weil dort Professoren für einen Penny Vorlesungen hielten. / Weil arme Studenten dort für wenig Geld arbeiteten. / Weil die Häuser direkt neben den Universitäten lagen.
+s24 3 | Das erste Kaffeehaus der Stadt wurde eröffnet. / Ehefrauen schrieben eine Petition gegen den Kaffee. / Die Versicherung Lloyd’s verbot den Handel mit Kaffee.
+s24 4 | Weil der König es am Ende doch verbieten ließ. / Weil Kaffee für viele Menschen zu teuer wurde. / Weil die Gäste lieber wieder ins Wirtshaus gingen.
+s24 5 | Verbote verhindern neue Orte des Austauschs fast immer sehr schnell. / Neue Plattformen haben mit den alten Kaffeehäusern nichts gemeinsam. / Öffentliche Gespräche entstehen nur dort, wo Zeitungen billig sind.
+s25 1 | Um nachts die Zimmer der Bewohner zu überwachen. / Um die Flure ohne Personal zu reinigen. / Um die Bewohner am Nachmittag zu unterhalten.
+s25 2 | Einheitlich ablehnend: Alle empfanden das Gerät als kalten Ersatz. / Begeistert: Fast alle wollten einen eigenen Roboter für ihr Zimmer. / Gleichgültig: Die meisten bemerkten das neue Gerät im Flur gar nicht.
+s25 3 | Sie floss fast ganz in Gespräche mit den Bewohnern. / Sie wurde durch kürzere Arbeitszeiten ausgeglichen. / Sie wurde vom Team nie gemessen.
+s25 4 | Zwischen teuren Geräten mit viel Technik und billigen, die schnell kaputtgehen. / Zwischen Bewohnern, die Technik mögen, und solchen, die sie ablehnen. / Zwischen Aufgaben der Leitung und Aufgaben, die das Personal übernimmt.
+s25 5 | Solche Geräte in Pflegeheimen ganz zu verbieten. / Den Bewohnern vorher einen Namen vorzuschlagen. / Zuerst die Angehörigen abstimmen zu lassen.
+s26 1 | Wenn sie nur wenige tausend Sprecher hat. / Wenn es kein Wörterbuch von ihr gibt. / Wenn sie nicht geschrieben wird.
+s26 2 | Dass manche Sprachen kaum Wörter für Pflanzen haben. / Dass kleine Sprachen besonders leicht zu lernen sind. / Dass eine Sprache ohne Schrift schnell verschwindet.
+s26 3 | Durch Verbote, die ein Staat plötzlich beschließt. / Durch Sprecher, die ihre Sprache auf einmal ablehnen. / Durch Wörterbücher, die viel zu spät erscheinen.
+s26 4 | Es hatte immer sehr viele Sprecher. / Es war nie im Alltag verschwunden. / Es wurde nur in Archiven bewahrt.
+s26 5 | Wortlisten sind meistens ungenau und zu kurz. / Sprecher dürfen bei der Aufnahme nie mitreden. / Aufnahmen in Archiven kosten zu viel Geld.
+s27 1 | Er zog weniger Menschen an, verkaufte aber mehr. / Er zog mehr Menschen an und verkaufte auch mehr. / Er hatte überhaupt keinen Effekt auf die Kunden.
+s27 2 | Fast jeder Zweite. / Etwa jeder Zehnte. / Etwa jeder Dreißigste.
+s27 3 | An einem großen Stand sieht man die Preise nicht mehr richtig. / Wer zu viele Sorten probiert, hat danach keinen Hunger mehr. / Die Kunden glauben, dass eine große Auswahl schlechter schmeckt.
+s27 4 | Wenn alle Preise gleich hoch sind. / Wenn die Unterschiede sehr klein sind. / Wenn man möglichst viel Zeit hat.
+s27 5 | Die Zahl der Produkte radikal verringern. / Alle Preise in einem Regal angleichen. / Immer möglichst viele Optionen zeigen.
+s28 1 | Den eines Nationalparks. / Den eines Weltkulturerbes. / Den von Staatseigentum.
+s28 2 | Ein Gericht, das jedes Jahr neu gewählt wird. / Der Staat allein, ohne die Māori zu fragen. / Ein Unternehmen, das den Fluss gekauft hat.
+s28 3 | Ihr Eigentum. / Eine Ressource. / Eine Grenze.
+s28 4 | Anwohner bekommen automatisch Geld, sobald das Wasser verschmutzt ist. / Der Fluss darf von Schiffen und Booten nicht mehr befahren werden. / Vor Gericht muss nun jeder beweisen, dass er persönlich betroffen ist.
+s28 5 | Von der Länge des Flusses. / Von der Meinung der Touristen. / Von der Zahl der Anwohner.
+s29 1 | Sie brauchte dringend Geld für einen Kredit. / Die Mutter hatte es im Testament so verlangt. / Das Haus war alt und kaum noch bewohnbar.
+s29 2 | Sie hatte das Haus auf eigene Kosten renoviert. / Sie hatte in Lissabon gelebt und gearbeitet. / Sie hatte das Testament selbst geschrieben.
+s29 3 | Weil beide falsch waren. / Weil sie viel zu spät kamen. / Weil die Notarin sie verbot.
+s29 4 | Sie entschied den Streit zugunsten von Katrin. / Sie schlug den schnellen Verkauf des Hauses vor. / Sie schrieb das Testament der Mutter noch einmal neu.
+s29 5 | Das Haus wurde an Fremde verkauft. / Beide Schwestern zogen gemeinsam ein. / Der Streit dauert bis heute an.
+s30 1 | Menschen mögen Werbung, kaufen die Produkte aber fast nie. / Werbung wird immer teurer, wirkt aber immer schwächer. / Marken sind zwar bekannt, werden aber im Laden übersehen.
+s30 2 | Darauf, mit guten Argumenten zu überzeugen. / Darauf, über Inhaltsstoffe zu informieren. / Darauf, die Preise der Konkurrenz zu senken.
+s30 3 | Werbung wirkt nur, wenn man sie mag. / Lustige Werbung bleibt am längsten im Kopf. / Zu viel Werbung macht jede Marke unbeliebt.
+s30 4 | Mit Argumenten. / Mit langen Texten. / Mit Preisvergleichen.
+s30 5 | Misstrauen gegenüber jeder einzelnen Anzeige. / Einkäufe, die man nur noch im Internet macht. / Marken, die man schon seit langem kennt.
+s31 2 | Die technische Schwierigkeit des Felsens allein. / Die große Kälte in den Hütten bei Nacht. / Die vielen Fotografen auf dem schmalen Grat.
+s31 3 | Beim Aufstieg. / In der Hütte. / Auf dem Gipfel.
+s31 4 | Die körperliche Reaktion auf die dünne Luft in großer Höhe. / Die Begeisterung vieler Menschen für Bilder vom Gipfel. / Die Angst erfahrener Bergführer vor dem letzten Stück.
+s31 5 | Mit einem strengen Verbot der Besteigung. / Mit höheren Preisen und einer Pflichtversicherung. / Mit größeren Hütten und mehr Bergführern.

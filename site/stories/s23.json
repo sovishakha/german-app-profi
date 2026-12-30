@@ -1,0 +1,2309 @@
+{
+ "id": "s23",
+ "title": "Ein Dorf ohne Autos",
+ "level": "B2",
+ "theme": "Verkehr & Umwelt",
+ "blurb": "In einem Alpenort ist der Motor seit 1947 verboten. Was das über Gewohnheiten verrät.",
+ "paragraphs": [
+  {
+   "de": [
+    "Wer in den Schweizer Ort Zermatt fahren will, muss den Wagen fünf Kilometer vorher {{stehen}} lassen.",
+    "Seit 1947 sind benzinbetriebene Fahrzeuge im Dorf {{untersagt}}.",
+    "Wer ankommt, steigt in einen Zug und legt den Rest der Strecke ohne eigenes Auto {{zurück}}.",
+    "Innerorts fahren ausschließlich kleine Elektrofahrzeuge mit begrenzter {{Geschwindigkeit}}."
+   ],
+   "enS": [
+    "Anyone who wants to drive to the Swiss village of Zermatt has to leave the car five kilometres before.",
+    "Since 1947 petrol-driven vehicles have been prohibited in the village.",
+    "Whoever arrives gets on a train and covers the rest of the route without their own car.",
+    "Within the village only small electric vehicles with limited speed are driven."
+   ],
+   "f": [
+    {
+     "6": 0,
+     "7": 1,
+     "8": 2,
+     "14": 3,
+     "15": 4
+    },
+    {
+     "2": 5,
+     "7": 6
+    },
+    {
+     "1": 7,
+     "2": 8,
+     "7": 9,
+     "15": 10
+    },
+    {
+     "1": 11
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     9,
+     10,
+     11,
+     12,
+     13,
+     13
+    ],
+    [
+     14,
+     15,
+     16,
+     -18,
+     18,
+     19,
+     20,
+     -22
+    ],
+    [
+     0,
+     22,
+     23,
+     1,
+     24,
+     25,
+     26,
+     -28,
+     2,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     27
+    ],
+    [
+     -35,
+     6,
+     -36,
+     36,
+     37,
+     38,
+     39,
+     40
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Anreise selbst ist Teil des {{Konzepts}}.",
+    "In Täsch, dem Ort davor, stehen mehrstöckige {{Parkhäuser}} für mehrere Tausend Fahrzeuge.",
+    "Von dort fährt alle zwanzig Minuten ein Pendelzug, dessen Fahrplan auf die Hotels {{abgestimmt}} ist.",
+    "Wer ankommt, hat den Verzicht bereits {{akzeptiert}}, bevor er das Dorf betritt.",
+    "Für Gäste bedeutet das eine Umstellung, die nur wenige {{stört}}.",
+    "Gepäck wird von den Hotels am Bahnhof {{abgeholt}} und nachgeliefert.",
+    "Wer diesen Ablauf einmal erlebt hat, empfindet ihn selten als {{Einschränkung}}."
+   ],
+   "enS": [
+    "The journey itself is part of the concept.",
+    "In Täsch, the village before it, there are multi-storey car parks for several thousand vehicles.",
+    "From there a shuttle train runs every twenty minutes, whose timetable is coordinated with the hotels.",
+    "Whoever arrives has already accepted the renunciation before entering the village.",
+    "For guests this means an adjustment that only a few find annoying.",
+    "Luggage is collected by the hotels at the station and delivered afterwards.",
+    "Anyone who has once experienced this procedure rarely perceives it as a restriction."
+   ],
+   "f": [
+    {
+     "3": 12
+    },
+    {
+     "5": 13
+    },
+    {
+     "2": 14,
+     "13": 15,
+     "14": 16
+    },
+    {
+     "1": 7,
+     "2": 17,
+     "6": 18,
+     "11": 19
+    },
+    {
+     "2": 20,
+     "9": 21
+    },
+    {
+     "1": 22,
+     "7": 23,
+     "9": 24
+    },
+    {
+     "4": 25,
+     "5": 26,
+     "6": 27
+    }
+   ],
+   "w": [
+    [
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ],
+    [
+     1,
+     48,
+     49,
+     4,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     18
+    ],
+    [
+     57,
+     58,
+     6,
+     59,
+     60,
+     61,
+     62,
+     -64,
+     64,
+     65,
+     66,
+     67,
+     68,
+     -70,
+     44
+    ],
+    [
+     0,
+     22,
+     70,
+     2,
+     -72,
+     72,
+     73,
+     74,
+     75,
+     76,
+     20,
+     77
+    ],
+    [
+     54,
+     78,
+     79,
+     76,
+     80,
+     -82,
+     82,
+     83,
+     84,
+     85
+    ],
+    [
+     86,
+     87,
+     88,
+     89,
+     68,
+     90,
+     91,
+     92,
+     26,
+     -94
+    ],
+    [
+     0,
+     94,
+     -96,
+     96,
+     97,
+     70,
+     -99,
+     99,
+     100,
+     101,
+     102
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das Verbot entstand nicht aus ökologischer {{Überzeugung}}, sondern aus wirtschaftlichem Kalkül.",
+    "Man fürchtete, Lärm und Abgase könnten den Ruf des Kurorts {{beschädigen}}.",
+    "Erst Jahrzehnte später wurde daraus ein Argument für {{Klimaschutz}}.",
+    "Dass eine Maßnahme im Nachhinein anders begründet wird, ist in der Verkehrspolitik keine {{Seltenheit}}."
+   ],
+   "enS": [
+    "The ban did not arise from ecological conviction but from economic calculation.",
+    "It was feared that noise and exhaust fumes might damage the reputation of the resort.",
+    "Only decades later did this turn into an argument for climate protection.",
+    "That a measure is justified differently in hindsight is no rarity in transport policy."
+   ],
+   "f": [
+    {
+     "2": 28
+    },
+    {
+     "1": 29,
+     "5": 30,
+     "10": 31
+    },
+    {
+     "3": 32
+    },
+    {
+     "6": 33,
+     "7": 34,
+     "8": 12
+    }
+   ],
+   "w": [
+    [
+     76,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     106,
+     110,
+     -112
+    ],
+    [
+     112,
+     113,
+     114,
+     26,
+     115,
+     116,
+     2,
+     117,
+     46,
+     -119,
+     119
+    ],
+    [
+     120,
+     121,
+     122,
+     123,
+     124,
+     62,
+     125,
+     54,
+     126
+    ],
+    [
+     127,
+     80,
+     128,
+     19,
+     -130,
+     130,
+     -132,
+     87,
+     44,
+     1,
+     29,
+     132,
+     133,
+     134
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Alltag im Dorf funktioniert, weil sich die Wege dem Verzicht {{angepasst}} haben.",
+    "Läden liefern mit kleinen Wagen, Hotels holen Gäste am Bahnhof {{ab}}, Baustellen planen Transporte gebündelt.",
+    "Was zunächst als Einschränkung erscheint, hat die räumliche Struktur des Ortes dauerhaft {{geprägt}}.",
+    "Ein Dorf ohne Autos sieht anders aus als eines, in dem Autos nur selten {{fahren}}."
+   ],
+   "enS": [
+    "Everyday life in the village works because the routes have adapted to the renunciation.",
+    "Shops deliver with small vehicles, hotels collect guests at the station, building sites plan transports in bundled form.",
+    "What at first appears as a restriction has permanently shaped the spatial structure of the place.",
+    "A village without cars looks different from one in which cars merely drive rarely."
+   ],
+   "f": [
+    {
+     "4": 35,
+     "11": 36,
+     "12": 37
+    },
+    {
+     "1": 38,
+     "6": 39,
+     "10": 40,
+     "12": 41,
+     "14": 42
+    },
+    {
+     "4": 43,
+     "5": 44,
+     "12": 45
+    },
+    {
+     "4": 46,
+     "6": 47,
+     "14": 11
+    }
+   ],
+   "w": [
+    [
+     135,
+     136,
+     19,
+     20,
+     137,
+     138,
+     139,
+     67,
+     140,
+     49,
+     71,
+     141,
+     142
+    ],
+    [
+     143,
+     144,
+     38,
+     36,
+     9,
+     68,
+     92,
+     78,
+     90,
+     91,
+     92,
+     145,
+     146,
+     147,
+     -149
+    ],
+    [
+     149,
+     150,
+     101,
+     102,
+     -152,
+     70,
+     41,
+     -153,
+     153,
+     46,
+     154,
+     155,
+     -157
+    ],
+    [
+     62,
+     20,
+     31,
+     33,
+     157,
+     130,
+     157,
+     101,
+     158,
+     1,
+     49,
+     33,
+     83,
+     100,
+     6
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nicht alles funktioniert {{reibungslos}}.",
+    "Die Elektrofahrzeuge sind zwar leise, aber im engen Ortskern für Fußgänger schlecht {{hörbar}}.",
+    "Zudem hat ihre Zahl über die Jahrzehnte deutlich {{zugenommen}}.",
+    "Der Ort diskutiert daher inzwischen über Regeln für jene Fahrzeuge, die das Verbot einst ersetzen {{sollten}}."
+   ],
+   "enS": [
+    "Not everything works smoothly.",
+    "The electric vehicles are quiet, but in the narrow village centre they are hard for pedestrians to hear.",
+    "Moreover their number has increased markedly over the decades.",
+    "The village is therefore now discussing rules for those very vehicles that were once meant to replace the ban."
+   ],
+   "f": [
+    {
+     "2": 35
+    },
+    {
+     "2": 48
+    },
+    {
+     "1": 49,
+     "8": 50
+    },
+    {
+     "2": 51,
+     "14": 52,
+     "15": 53
+    }
+   ],
+   "w": [
+    [
+     105,
+     159,
+     137,
+     -161
+    ],
+    [
+     67,
+     37,
+     16,
+     -162,
+     162,
+     163,
+     19,
+     164,
+     -166,
+     54,
+     166,
+     167,
+     168
+    ],
+    [
+     -170,
+     70,
+     170,
+     171,
+     172,
+     67,
+     121,
+     173,
+     174
+    ],
+    [
+     135,
+     4,
+     175,
+     176,
+     177,
+     172,
+     178,
+     54,
+     179,
+     18,
+     67,
+     76,
+     103,
+     -181,
+     181,
+     182
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Übertragbar ist das Modell nur {{begrenzt}}.",
+    "Zermatt ist klein, wohlhabend und lebt vom {{Tourismus}}.",
+    "Dennoch zeigt der Ort, dass Gewohnheiten sich verschieben, sobald die Infrastruktur eine andere Wahl {{nahelegt}}.",
+    "Nicht Verbote allein verändern Verhalten, sondern die Frage, welche Option am wenigsten Aufwand {{erfordert}}."
+   ],
+   "enS": [
+    "The model can only be transferred to a limited extent.",
+    "Zermatt is small, wealthy and lives from tourism.",
+    "Nevertheless the place shows that habits shift as soon as the infrastructure suggests a different choice.",
+    "It is not bans alone that change behaviour, but the question of which option requires the least effort."
+   ],
+   "f": [
+    {
+     "1": 12
+    },
+    {
+     "1": 12,
+     "5": 54
+    },
+    {
+     "1": 55,
+     "7": 56,
+     "14": 57
+    },
+    {
+     "3": 58,
+     "13": 59
+    }
+   ],
+   "w": [
+    [
+     -184,
+     44,
+     76,
+     184,
+     83,
+     185
+    ],
+    [
+     5,
+     44,
+     36,
+     186,
+     26,
+     187,
+     188,
+     189
+    ],
+    [
+     190,
+     191,
+     135,
+     4,
+     192,
+     193,
+     139,
+     -195,
+     195,
+     41,
+     196,
+     80,
+     197,
+     198,
+     -200
+    ],
+    [
+     105,
+     103,
+     200,
+     201,
+     202,
+     109,
+     41,
+     203,
+     204,
+     205,
+     90,
+     206,
+     -208,
+     -209
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Fahrrad",
+  "Umleitung",
+  "Parkplatz",
+  "verbieten",
+  "Bewohner",
+  "Ausnahme"
+ ],
+ "glossary": [
+  [
+   "untersagen",
+   "to prohibit"
+  ],
+  [
+   "der Kurort, -e",
+   "spa resort"
+  ],
+  [
+   "das Kalkül",
+   "calculation"
+  ],
+  [
+   "der Verzicht",
+   "renunciation, doing without"
+  ],
+  [
+   "sich anpassen an",
+   "to adapt to"
+  ],
+  [
+   "prägen",
+   "to shape"
+  ],
+  [
+   "übertragbar",
+   "transferable"
+  ],
+  [
+   "nahelegen",
+   "to suggest"
+  ],
+  [
+   "der Aufwand",
+   "effort, expenditure"
+  ],
+  [
+   "im Nachhinein",
+   "in hindsight"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Seit wann sind Benzinfahrzeuge in Zermatt verboten?",
+   "o": [
+    "Seit 2005.",
+    "Seit 1947.",
+    "Seit der Gründung des Orts.",
+    "Seit 1975."
+   ],
+   "a": 1,
+   "e": "Das Verbot besteht seit 1947."
+  },
+  {
+   "q": "Aus welchem Grund wurde das Verbot ursprünglich eingeführt?",
+   "o": [
+    "Aus Sorge um das Klima.",
+    "Wegen eines schweren Unfalls.",
+    "Weil es keine Straßen gab.",
+    "Aus wirtschaftlichem Kalkül."
+   ],
+   "a": 3,
+   "e": "Man fürchtete um den Ruf des Kurorts."
+  },
+  {
+   "q": "Wie funktioniert der Alltag im Dorf?",
+   "o": [
+    "Autos dürfen nur nachts ins Dorf fahren.",
+    "Bewohner tragen alles selbst vom Bahnhof.",
+    "Kleine Elektrofahrzeuge und gebündelte Transporte.",
+    "Läden bekommen nur einmal pro Woche Waren."
+   ],
+   "a": 2,
+   "e": "Läden liefern mit kleinen Wagen, Transporte werden gebündelt geplant."
+  },
+  {
+   "q": "Warum ist das Modell nur begrenzt übertragbar?",
+   "o": [
+    "Zermatt ist klein, wohlhabend und tourismusabhängig.",
+    "Die nötige Technik gibt es in anderen Ländern nicht.",
+    "Andere Orte dürfen Autos per Gesetz nicht verbieten.",
+    "Die Bewohner sind mit den Elektrofahrzeugen unzufrieden."
+   ],
+   "a": 0,
+   "e": "Diese besonderen Bedingungen nennt der letzte Abschnitt."
+  },
+  {
+   "q": "Welche allgemeine Schlussfolgerung zieht der Text?",
+   "o": [
+    "Verhalten folgt der Option mit dem geringsten Aufwand.",
+    "Verbote allein verändern das Verhalten am schnellsten.",
+    "Elektrofahrzeuge lösen alle Probleme eines Ortes.",
+    "Gewohnheiten lassen sich praktisch nie verändern."
+   ],
+   "a": 0,
+   "e": "Infrastruktur verschiebt Gewohnheiten stärker als Appelle."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum das Autoverbot in Zermatt funktioniert.",
+   "model": "Das Verbot funktioniert, weil sich die gesamte Infrastruktur daran angepasst hat. Läden, Hotels und Baustellen organisieren ihre Transporte so, dass niemand ein eigenes Auto braucht.",
+   "kw": [
+    "funktioniert",
+    "weil",
+    "Infrastruktur",
+    "angepasst",
+    "Transporte"
+   ]
+  },
+  {
+   "q": "Was müsste sich ändern, damit Sie öfter ohne Auto unterwegs wären? 1–2 Sätze.",
+   "model": "Ich würde häufiger auf das Auto verzichten, wenn Busse öfter führen und die Wege zur Haltestelle kürzer wären. Solange die Fahrt mit dem Auto weniger Aufwand bedeutet, ändert sich mein Verhalten kaum.",
+   "kw": [
+    "verzichten",
+    "wenn",
+    "öfter",
+    "solange",
+    "Aufwand"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „muss“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “muss”."
+     ]
+    },
+    {
+     "t": "Modalverb im Nebensatz",
+     "d": "Im Nebensatz steht das Modalverb ganz am Ende, nach dem Infinitiv: „fahren will“.",
+     "en": [
+      "Modal verb in a subordinate clause",
+      "In a subordinate clause the modal verb comes last, after the infinitive: “fahren will”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer",
+    "in den Schweizer Ort Zermatt",
+    "fahren will,",
+    "muss den Wagen",
+    "fünf Kilometer vorher",
+    "stehen lassen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „hat“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “hat”."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „bevor“",
+     "d": "Nach „bevor“ wandert das konjugierte Verb ans Ende: „betritt“.",
+     "en": [
+      "Subordinate clause with “bevor”",
+      "After “bevor” the conjugated verb moves to the end: “betritt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer ankommt,",
+    "hat den Verzicht",
+    "bereits akzeptiert,",
+    "bevor er",
+    "das Dorf",
+    "betritt."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Indirekte Rede: „könnten“",
+     "d": "Der Konjunktiv I sähe hier aus wie die normale Form. Deshalb nimmt man den Konjunktiv II.",
+     "en": [
+      "Reported speech: “könnten”",
+      "The Konjunktiv I would look like the normal form here. That is why German uses the Konjunktiv II."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Kurorts“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Kurorts”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Man fürchtete,",
+    "Lärm und Abgase",
+    "könnten",
+    "den Ruf",
+    "des Kurorts",
+    "beschädigen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „was“",
+     "d": "„Was“ heißt hier: alles, was. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „hat“.",
+     "en": [
+      "A clause as the subject: “was”",
+      "“Was” here means “whatever”. The whole clause is the subject, and the verb follows at once: “hat”."
+     ]
+    },
+    {
+     "t": "Perfekt",
+     "d": "„hat“ und „geprägt“: Das ist vorbei, aber das Ergebnis zählt noch.",
+     "en": [
+      "Perfect tense (Perfekt)",
+      "“hat” and “geprägt”: this is over, but the result still matters."
+     ]
+    }
+   ],
+   "chunks": [
+    "Was zunächst",
+    "als Einschränkung erscheint,",
+    "hat",
+    "die räumliche Struktur",
+    "des Ortes",
+    "dauerhaft geprägt."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „jene Fahrzeuge“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “jene Fahrzeuge”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Modalverb im Nebensatz",
+     "d": "Im Nebensatz steht das Modalverb ganz am Ende, nach dem Infinitiv: „ersetzen sollten“.",
+     "en": [
+      "Modal verb in a subordinate clause",
+      "In a subordinate clause the modal verb comes last, after the infinitive: “ersetzen sollten”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Der Ort",
+    "diskutiert daher inzwischen",
+    "über Regeln",
+    "für jene Fahrzeuge,",
+    "die das Verbot",
+    "einst ersetzen sollten."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Dennoch“ und nicht das Subjekt. Das Verb „zeigt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Dennoch” stands first, not the subject. The verb “zeigt” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „verschieben“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “verschieben”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Dennoch",
+    "zeigt der Ort,",
+    "dass Gewohnheiten",
+    "sich verschieben,",
+    "sobald die Infrastruktur",
+    "eine andere Wahl",
+    "nahelegt."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "dessen",
+   "whose, of which (masculine/neuter relative)",
+   "dessen"
+  ],
+  [
+   "daher",
+   "from there · as a conjunction: therefore, hence",
+   "daher"
+  ],
+  [
+   "verändern",
+   "to change, alter · sich verändern: to change",
+   "verändern"
+  ],
+  [
+   "erleben",
+   "to experience, live through",
+   "erlebt"
+  ],
+  [
+   "zunehmen",
+   "to increase, grow · of a person: to put on weight",
+   "zugenommen"
+  ],
+  [
+   "die Maßnahme, -n",
+   "measure, step (taken by an authority)",
+   "Maßnahme"
+  ],
+  [
+   "die Geschwindigkeit, -en",
+   "speed, velocity",
+   "Geschwindigkeit"
+  ],
+  [
+   "einst",
+   "once, formerly · also: one day (in future)",
+   "einst"
+  ],
+  [
+   "das Fahrzeug, -e",
+   "vehicle",
+   "Fahrzeuge"
+  ],
+  [
+   "akzeptieren",
+   "to accept",
+   "akzeptiert"
+  ],
+  [
+   "der Transport, -e",
+   "transport, haulage",
+   "Transporte"
+  ],
+  [
+   "der Tourismus",
+   "tourism",
+   "Tourismus"
+  ]
+ ],
+ "words": [
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "Schweizer",
+   "Swiss"
+  ],
+  [
+   "der Ort, -e",
+   "place"
+  ],
+  [
+   "Zermatt",
+   "a village in the Swiss Alps"
+  ],
+  [
+   "fahren",
+   "to go (by vehicle), to drive, to ride"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "der Wagen, -",
+   "car, van"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "der Kilometer, -",
+   "kilometre"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "stehen lassen",
+   "to leave (standing), to leave behind"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "1947",
+   "(the year) 1947"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "benzinbetrieben",
+   "petrol-driven"
+  ],
+  [
+   "das Fahrzeug, -e",
+   "vehicle"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Dorf, ¨-er",
+   "village"
+  ],
+  [
+   "untersagen",
+   "to prohibit"
+  ],
+  [
+   "ankommen",
+   "to arrive"
+  ],
+  [
+   "steigen",
+   "to climb"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Zug, ¨-e",
+   "train"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "zurücklegen",
+   "to cover (a distance)"
+  ],
+  [
+   "der Rest, -e",
+   "rest; plural: leftovers"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Strecke, -n",
+   "route"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "das Auto, -s",
+   "car"
+  ],
+  [
+   "innerorts",
+   "within the village or town"
+  ],
+  [
+   "ausschließlich",
+   "exclusively, only"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "das Elektrofahrzeug, -e",
+   "electric vehicle"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "begrenzt",
+   "limited"
+  ],
+  [
+   "die Geschwindigkeit, -en",
+   "speed"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Anreise",
+   "journey there"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "das Konzept, -e",
+   "concept"
+  ],
+  [
+   "Täsch",
+   "a village below Zermatt"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "davor",
+   "before that"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "mehrstöckig",
+   "multi-storey"
+  ],
+  [
+   "das Parkhaus, ¨-er",
+   "multi-storey car park"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "mehrere tausend",
+   "several thousand"
+  ],
+  [
+   "von",
+   "from"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Pendelzug, ¨-e",
+   "shuttle train"
+  ],
+  [
+   "dessen",
+   "whose"
+  ],
+  [
+   "der Fahrplan, ¨-e",
+   "timetable"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "das Hotel, -s",
+   "hotel"
+  ],
+  [
+   "abstimmen auf",
+   "to match to, to tailor to"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "der Verzicht",
+   "doing without"
+  ],
+  [
+   "bereits",
+   "already"
+  ],
+  [
+   "akzeptieren",
+   "to accept"
+  ],
+  [
+   "bevor",
+   "before"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "betreten",
+   "to enter"
+  ],
+  [
+   "der Gast, ¨-e",
+   "guest"
+  ],
+  [
+   "bedeuten",
+   "to mean"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Umstellung, -en",
+   "changeover, switch"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "wenige",
+   "few"
+  ],
+  [
+   "stören",
+   "to bother, to disturb"
+  ],
+  [
+   "das Gepäck",
+   "luggage"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Bahnhof, ¨-e",
+   "station"
+  ],
+  [
+   "abholen",
+   "to pick up, to collect"
+  ],
+  [
+   "nachliefern",
+   "to deliver later"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Ablauf, ¨-e",
+   "sequence of events, process"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "erleben",
+   "to experience"
+  ],
+  [
+   "empfinden als",
+   "to feel something to be"
+  ],
+  [
+   "er",
+   "it"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "die Einschränkung, -en",
+   "restriction, limitation"
+  ],
+  [
+   "das Verbot, -e",
+   "ban"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "aus",
+   "out of, for (a reason)"
+  ],
+  [
+   "ökologisch",
+   "ecological"
+  ],
+  [
+   "die Überzeugung, -en",
+   "conviction, belief"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "wirtschaftlich",
+   "economic"
+  ],
+  [
+   "das Kalkül",
+   "calculation, careful thinking"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "fürchten",
+   "to fear"
+  ],
+  [
+   "der Lärm",
+   "noise"
+  ],
+  [
+   "das Abgas, -e",
+   "exhaust fumes"
+  ],
+  [
+   "können",
+   "could"
+  ],
+  [
+   "der Ruf",
+   "reputation"
+  ],
+  [
+   "der Kurort, -e",
+   "health resort"
+  ],
+  [
+   "beschädigen",
+   "to damage"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "das Jahrzehnt, -e",
+   "decade"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "daraus",
+   "out of it, from this"
+  ],
+  [
+   "das Argument, -e",
+   "argument, reason"
+  ],
+  [
+   "der Klimaschutz",
+   "climate protection"
+  ],
+  [
+   "dass",
+   "the fact that"
+  ],
+  [
+   "die Maßnahme, -n",
+   "measure"
+  ],
+  [
+   "im Nachhinein",
+   "afterwards, with hindsight"
+  ],
+  [
+   "anders",
+   "differently, different"
+  ],
+  [
+   "begründen",
+   "to justify, to give reasons for"
+  ],
+  [
+   "die Verkehrspolitik",
+   "transport policy"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Seltenheit, -en",
+   "rarity"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Alltag",
+   "everyday life"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "der Weg, -e",
+   "way, path"
+  ],
+  [
+   "anpassen",
+   "to adapt"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "der Laden, ¨-",
+   "shop"
+  ],
+  [
+   "liefern",
+   "to deliver"
+  ],
+  [
+   "die Baustelle, -n",
+   "construction site"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "der Transport, -e",
+   "transport"
+  ],
+  [
+   "bündeln",
+   "to combine, to bundle"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "erscheinen",
+   "to appear"
+  ],
+  [
+   "räumlich",
+   "spatial, physical"
+  ],
+  [
+   "die Struktur, -en",
+   "structure"
+  ],
+  [
+   "der Ort, -e",
+   "place, village"
+  ],
+  [
+   "dauerhaft",
+   "permanent(ly)"
+  ],
+  [
+   "prägen",
+   "to shape"
+  ],
+  [
+   "aussehen",
+   "to look (a certain way)"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "reibungslos",
+   "smoothly, without problems"
+  ],
+  [
+   "zwar … aber",
+   "admittedly … but"
+  ],
+  [
+   "leise",
+   "quiet"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "eng",
+   "narrow"
+  ],
+  [
+   "der Ortskern, -e",
+   "centre of a village"
+  ],
+  [
+   "der Fußgänger, -",
+   "pedestrian"
+  ],
+  [
+   "schlecht",
+   "bad(ly)"
+  ],
+  [
+   "hörbar",
+   "audible"
+  ],
+  [
+   "zudem",
+   "in addition"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "zunehmen",
+   "to increase"
+  ],
+  [
+   "diskutieren",
+   "to discuss"
+  ],
+  [
+   "daher",
+   "therefore, that is why"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "jene",
+   "those"
+  ],
+  [
+   "einst",
+   "once, in the past"
+  ],
+  [
+   "ersetzen",
+   "to replace"
+  ],
+  [
+   "sollen",
+   "should, were supposed to"
+  ],
+  [
+   "übertragbar",
+   "transferable"
+  ],
+  [
+   "das Modell, -e",
+   "model"
+  ],
+  [
+   "begrenzt",
+   "limited, to a limited extent"
+  ],
+  [
+   "wohlhabend",
+   "wealthy"
+  ],
+  [
+   "leben",
+   "to live"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "der Tourismus",
+   "tourism"
+  ],
+  [
+   "dennoch",
+   "nevertheless"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "die Gewohnheit, -en",
+   "habit"
+  ],
+  [
+   "verschieben",
+   "to move, to shift"
+  ],
+  [
+   "sobald",
+   "as soon as"
+  ],
+  [
+   "die Infrastruktur, -en",
+   "infrastructure"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "die Wahl, -en",
+   "choice"
+  ],
+  [
+   "nahelegen",
+   "to suggest, to make seem natural"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "verändern",
+   "to change"
+  ],
+  [
+   "das Verhalten",
+   "behaviour"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "die Option, -en",
+   "option"
+  ],
+  [
+   "am wenigsten",
+   "the least"
+  ],
+  [
+   "der Aufwand",
+   "effort, expense"
+  ],
+  [
+   "erfordern",
+   "to require"
+  ]
+ ],
+ "forms": [
+  [
+   "fahren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "muss lassen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to leave"
+   ]
+  ],
+  [
+   "stehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   [
+    "muss lassen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to leave"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind untersagt",
+    "Zustandspassiv",
+    "passive, a state",
+    "have been prohibited"
+   ]
+  ],
+  [
+   "untersagen",
+   "Partizip II",
+   "past participle",
+   [
+    "sind untersagt",
+    "Zustandspassiv",
+    "passive, a state",
+    "have been prohibited"
+   ]
+  ],
+  [
+   "ankommen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "steigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zurücklegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zurücklegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "fahren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "fahren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abstimmen",
+   "Partizip II",
+   "past participle",
+   [
+    "abgestimmt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is matched"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "abgestimmt ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is matched"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat akzeptiert",
+    "Perfekt",
+    "perfect",
+    "has accepted"
+   ]
+  ],
+  [
+   "akzeptieren",
+   "Partizip II",
+   "past participle",
+   [
+    "hat akzeptiert",
+    "Perfekt",
+    "perfect",
+    "has accepted"
+   ]
+  ],
+  [
+   "betreten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bedeuten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird abgeholt nachgeliefert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is collected and delivered"
+   ]
+  ],
+  [
+   "abholen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird abgeholt nachgeliefert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is collected and delivered"
+   ]
+  ],
+  [
+   "nachliefern",
+   "Partizip II",
+   "past participle",
+   [
+    "wird abgeholt nachgeliefert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is collected and delivered"
+   ]
+  ],
+  [
+   "erleben",
+   "Partizip II",
+   "past participle",
+   [
+    "erlebt hat",
+    "Perfekt",
+    "perfect",
+    "has experienced"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "erlebt hat",
+    "Perfekt",
+    "perfect",
+    "has experienced"
+   ]
+  ],
+  [
+   "empfinden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fürchten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Konjunktiv II",
+   "could",
+   [
+    "könnten beschädigen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could damage"
+   ]
+  ],
+  [
+   "beschädigen",
+   "Infinitiv",
+   "base form",
+   [
+    "könnten beschädigen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could damage"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "begründen",
+   "Partizip II",
+   "past participle",
+   [
+    "begründet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is justified"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "begründet wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is justified"
+   ]
+  ],
+  [
+   "funktionieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anpassen",
+   "Partizip II",
+   "past participle",
+   [
+    "angepasst haben",
+    "Perfekt",
+    "perfect",
+    "have adapted"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "angepasst haben",
+    "Perfekt",
+    "perfect",
+    "have adapted"
+   ]
+  ],
+  [
+   "liefern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "abholen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "abholen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "planen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bündeln",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "erscheinen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat geprägt",
+    "Perfekt",
+    "perfect",
+    "has shaped"
+   ]
+  ],
+  [
+   "prägen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat geprägt",
+    "Perfekt",
+    "perfect",
+    "has shaped"
+   ]
+  ],
+  [
+   "aussehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aussehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat zugenommen",
+    "Perfekt",
+    "perfect",
+    "has increased"
+   ]
+  ],
+  [
+   "zunehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat zugenommen",
+    "Perfekt",
+    "perfect",
+    "has increased"
+   ]
+  ],
+  [
+   "diskutieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ersetzen",
+   "Infinitiv",
+   "base form",
+   [
+    "ersetzen sollten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "were supposed to replace"
+   ]
+  ],
+  [
+   "sollen",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "ersetzen sollten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "were supposed to replace"
+   ]
+  ],
+  [
+   "leben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zeigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verschieben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "nahelegen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "verändern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "erfordern",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

@@ -1,0 +1,1306 @@
+# verb | rest of the sentence | English: infinitive/present/past + rest   (optional 4th field: subject de=en; default Er=He)
+sein | zu Hause | be/is/was + at home
+stehen | vor der Tür | stand/stands/stood + at the door
+suchen | den Schlüssel | look/looks/looked + for the key
+finden | den Schlüssel | find/finds/found + the key
+herausnehmen | die Stifte | take/takes/took + the pens out
+werden | müde | get/gets/got + tired
+verlieren | den Schlüssel | lose/loses/lost + the key
+haben | Zeit | have/has/had + time
+hinuntergehen | die Treppe | go/goes/went + down the stairs
+schauen | aus dem Fenster | look/looks/looked + out of the window
+vorbeikommen | am Abend | come/comes/came + round in the evening
+fragen | die Nachbarin | ask/asks/asked + the neighbour
+helfen | der Nachbarin | help/helps/helped + the neighbour
+können | das | be able to do/can do/could do + that
+ablaufen | im Mai | expire/expires/expired + in May | Der Vertrag=The contract
+liegen | im Bett | lie/lies/lay + in bed
+überlegen | lange | think/thinks/thought + for a long time
+schwimmen | im See | swim/swims/swam + in the lake
+gehen | nach Hause | go/goes/went + home
+legen | das Buch auf den Tisch | put/puts/put + the book on the table
+fallen | vom Stuhl | fall/falls/fell + off the chair
+anrufen | die Mutter | call/calls/called + his mother
+klingeln | an der Tür | ring/rings/rang + the doorbell
+gießen | die Blumen | water/waters/watered + the flowers
+öffnen | das Fenster | open/opens/opened + the window
+lachen | laut | laugh/laughs/laughed + loudly
+hören | Musik | listen/listens/listened + to music
+sagen | die Wahrheit | tell/tells/told + the truth
+vergessen | den Termin | forget/forgets/forgot + the appointment
+machen | einen Fehler | make/makes/made + a mistake
+setzen | sich an den Tisch | sit/sits/sat + down at the table
+gefallen | den Kindern | please/pleases/pleased + the children | Der Film=The film
+beschließen | das sofort | decide/decides/decided + that at once
+vorbeigehen | am Haus | walk/walks/walked + past the house
+einschlafen | sofort | fall/falls/fell + asleep at once
+abholen | das Paket | collect/collects/collected + the parcel
+bedanken | sich bei der Nachbarin | thank/thanks/thanked + the neighbour
+kaufen | Brot | buy/buys/bought + bread
+sehen | einen Vogel | see/sees/saw + a bird
+prüfen | die Rechnung | check/checks/checked + the bill
+zumachen | die Tür | close/closes/closed + the door
+arbeiten | im Büro | work/works/worked + in the office
+gehören | der Familie | belong/belongs/belonged + to the family | Das Haus=The house
+zuschreiben | ihr den Erfolg | attribute/attributes/attributed + the success to her
+nachdenken | über die Frage | think/thinks/thought + about the question
+stammen | aus Polen | come/comes/came + from Poland
+sanieren | das alte Haus | renovate/renovates/renovated + the old house
+wandern | in den Bergen | hike/hikes/hiked + in the mountains
+erklären | die Regel | explain/explains/explained + the rule
+lassen | das Auto zu Hause | leave/leaves/left + the car at home
+kennen | den Weg | know/knows/knew + the way
+einordnen | die Bilder | sort/sorts/sorted + the pictures
+versichern | ihr das | assure/assures/assured + her of that
+besitzen | ein Boot | own/owns/owned + a boat
+führen | ein Gespräch | have/has/had + a conversation
+fotografieren | den Garten | photograph/photographs/photographed + the garden
+beweisen | das Gegenteil | prove/proves/proved + the opposite
+wollen | das nicht | not want/doesn't want/didn't want + that
+sprechen | mit der Ärztin | speak/speaks/spoke + to the doctor
+raten | ihr zur Vorsicht | advise/advises/advised + her to be careful
+unternehmen | etwas | do/does/did + something about it
+scheinen | hell | shine/shines/shone + brightly | Die Sonne=The sun
+fehlen | im Kurs | be/is/was + absent from the course
+beschädigen | das Auto | damage/damages/damaged + the car
+bleiben | zu Hause | stay/stays/stayed + at home
+wohnen | in Berlin | live/lives/lived + in Berlin
+schließen | das Fenster | close/closes/closed + the window
+hinaufgehen | die Treppe | go/goes/went + up the stairs
+feststellen | einen Fehler | notice/notices/noticed + a mistake
+anlehnen | das Rad an die Wand | lean/leans/leaned + the bike against the wall
+eintreten | leise | enter/enters/entered + quietly
+rufen | um Hilfe | call/calls/called + for help
+leben | allein | live/lives/lived + alone
+abbrechen | das Studium | drop/drops/dropped + out of university
+trauen | dem Mann nicht | not trust/doesn't trust/didn't trust + the man
+bewegen | den Arm | move/moves/moved + his arm
+glauben | der Zeugin | believe/believes/believed + the witness
+stören | die Nachbarn | disturb/disturbs/disturbed + the neighbours
+erfahren | die Wahrheit | find/finds/found + out the truth
+erschrecken | vor dem Hund | be/is/was + startled by the dog
+gelten | als Experte | be/is/was + considered an expert
+vermeiden | den Streit | avoid/avoids/avoided + the argument
+begründen | die Entscheidung | justify/justifies/justified + the decision
+müssen | nach Hause | have to go/has to go/had to go + home
+beschreiben | das Bild | describe/describes/described + the picture
+empfinden | Freude | feel/feels/felt + joy
+langweilen | die Gäste | bore/bores/bored + the guests
+entscheiden | das allein | decide/decides/decided + that alone
+erleben | ein Abenteuer | have/has/had + an adventure
+aufladen | das Handy | charge/charges/charged + the phone
+behandeln | den Patienten | treat/treats/treated + the patient
+hindeuten | auf einen Fehler | point/points/pointed + to a mistake | Das Ergebnis=The result
+erhöhen | den Preis | raise/raises/raised + the price
+erledigen | die Arbeit | get/gets/got + the work done
+binden | die Schuhe | tie/ties/tied + his shoes
+abschweifen | vom Thema | stray/strays/strayed + from the topic
+treffen | eine Freundin | meet/meets/met + a friend
+übergehen | die Frage | pass/passes/passed + over the question
+überdehnen | den Muskel | overstretch/overstretches/overstretched + the muscle
+zerstören | die Brücke | destroy/destroys/destroyed + the bridge | Der Sturm=The storm
+verschwinden | im Nebel | disappear/disappears/disappeared + into the fog
+füllen | das Glas | fill/fills/filled + the glass
+gebrauchen | das Wort oft | use/uses/used + the word often
+unterscheiden | zwei Arten | distinguish/distinguishes/distinguished + two kinds
+enden | um acht Uhr | end/ends/ended + at eight | Der Kurs=The course
+passen | gut | fit/fits/fitted + well | Die Jacke=The jacket
+auftreten | oft | occur/occurs/occurred + often | Der Fehler=The error
+betreffen | alle | affect/affects/affected + everybody | Die Regel=The rule
+ausfallen | heute | be/is/was + cancelled today | Der Kurs=The course
+genügen | völlig | be/is/was + quite enough | Eine Pause=One break
+betreiben | ein Café | run/runs/ran + a café
+ersetzen | das alte Gerät | replace/replaces/replaced + the old device
+verfehlen | das Ziel | miss/misses/missed + the target
+aushalten | den Lärm | put/puts/put + up with the noise
+achten auf | auf die Stufe | mind/minds/minded + the step
+sich anstrengen | sehr | make/makes/made + a big effort
+auffordern | sie zum Tanz | ask/asks/asked + her to dance
+aufpassen auf | auf die Kinder | look/looks/looked + after the children
+sich aufregen über | über den Lärm | get/gets/got + upset about the noise
+ausfüllen | das Formular | fill/fills/filled + in the form
+ausreichen | für alle | be/is/was + enough for everybody | Das Essen=The food
+sich ausruhen | auf dem Sofa | rest/rests/rested + on the sofa
+beantragen | einen Pass | apply/applies/applied + for a passport
+sich beeilen | am Morgen | hurry/hurries/hurried + in the morning
+begrüßen | die Gäste | greet/greets/greeted + the guests
+beleidigen | den Nachbarn | insult/insults/insulted + the neighbour
+sich bemühen um | um eine Wohnung | try/tries/tried + to get a flat
+beruhigen | das Kind | calm/calms/calmed + the child down
+besorgen | Getränke | get/gets/got + some drinks
+betrügen | seinen Partner | cheat/cheats/cheated + his partner
+entlassen | zwei Mitarbeiter | dismiss/dismisses/dismissed + two employees
+sich erkälten | im Winter | catch/catches/caught + a cold in winter
+sich ernähren von | von Gemüse | live/lives/lived + on vegetables
+erziehen | zwei Kinder | raise/raises/raised + two children
+fördern | junge Künstler | support/supports/supported + young artists
+genehmigen | den Urlaub | approve/approves/approved + the holiday
+sich gewöhnen an | an den Lärm | get/gets/got + used to the noise
+loben | das Team | praise/praises/praised + the team
+nützen | den Kunden | be/is/was + of use to the customers | Der Plan=The plan
+schätzen | ihre Hilfe | appreciate/appreciates/appreciated + her help
+stehlen | ein Fahrrad | steal/steals/stole + a bicycle
+überreden | seinen Bruder | persuade/persuades/persuaded + his brother
+umgehen mit | gut mit Kritik | handle/handles/handled + criticism well
+unterbrechen | die Sitzung | interrupt/interrupts/interrupted + the meeting
+versäumen | den Termin | miss/misses/missed + the appointment
+verwechseln | die Namen | mix/mixes/mixed + up the names
+verzeihen | seinem Freund | forgive/forgives/forgave + his friend
+zweifeln an | an der Lösung | doubt/doubts/doubted + the solution
+sich auskennen mit | mit Autos | know/knows/knew + a lot about cars
+jemanden abhalten von | sie von der Arbeit | keep/keeps/kept + her from her work
+ablenken | die Kollegin | distract/distracts/distracted + his colleague
+ausgrenzen | niemanden | exclude nobody/excludes nobody/excluded nobody
+ausnutzen | ihre Hilfe | take/takes/took + advantage of her help
+bedauern | den Fehler | regret/regrets/regretted + the mistake
+beeindrucken | das Publikum | impress/impresses/impressed + the audience
+beherrschen | drei Sprachen | speak/speaks/spoke + three languages fluently
+beibringen | ihr das Schwimmen | teach/teaches/taught + her to swim
+sich bewähren | im Alltag | prove/proves/proved + its worth in everyday life | Die Regel=The rule
+bewältigen | die Aufgabe | manage/manages/managed + the task
+einschränken | den Verkehr | restrict/restricts/restricted + traffic | Die Stadt=The city
+erteilen | die Erlaubnis | give/gives/gave + permission
+faszinieren | die Kinder | fascinate/fascinates/fascinated + the children
+konfrontieren mit | sie mit den Fakten | confront/confronts/confronted + her with the facts
+loswerden | das alte Sofa | get/gets/got + rid of the old sofa
+sicherstellen | die Qualität | ensure/ensures/ensured + the quality
+überfordern | die Schüler | overwhelm/overwhelms/overwhelmed + the pupils
+unterbringen | die Gäste im Hotel | put/puts/put + the guests up in a hotel
+vernachlässigen | seine Freunde | neglect/neglects/neglected + his friends
+verschwenden | viel Wasser | waste/wastes/wasted + a lot of water
+zufriedenstellen | alle Kunden | satisfy/satisfies/satisfied + all the customers
+absolvieren | ein Praktikum | complete/completes/completed + an internship
+ausüben | den Beruf gern | enjoy/enjoys/enjoyed + practising the profession
+hinterfragen | die Regel | question/questions/questioned + the rule
+relativieren | die Kritik | put/puts/put + the criticism into perspective
+bemängeln | die Qualität | criticise/criticises/criticised + the quality
+untermauern | seine These | back/backs/backed + up his thesis
+plädieren für | für eine Pause | argue/argues/argued + for a break
+etwas in Kauf nehmen | den langen Weg | accept/accepts/accepted + the long journey
+etwas außer Acht lassen | die Kosten | disregard/disregards/disregarded + the costs
+etwas infrage stellen | den Plan | call/calls/called + the plan into question
+etwas unter Beweis stellen | sein Können | prove/proves/proved + his ability
+zur Debatte stehen | nicht | not be/is not/was not + up for debate | Der Plan=The plan
+brauchen | Hilfe | need/needs/needed + help
+schmecken | gut | taste/tastes/tasted + good | Das Brot=The bread
+bekommen | einen Brief | get/gets/got + a letter
+warten | auf den Bus | wait/waits/waited + for the bus
+backen | Brot | bake/bakes/baked + bread
+knuspern | leise | crackle/crackles/crackled + softly | Die Kruste=The crust
+denken | an den Urlaub | think/thinks/thought + about the holiday
+verändern | den Plan | change/changes/changed + the plan
+ergeben | große Löcher | produce/produces/produced + big holes | Der Teig=The dough
+beginnen | die Arbeit früh | begin/begins/began + work early
+geben | ihr das Buch | give/gives/gave + her the book
+formen | das Brot | shape/shapes/shaped + the bread
+wiegen | ein Kilo | weigh/weighs/weighed + one kilo | Das Brot=The bread
+aufgehen | im Ofen | rise/rises/rose + in the oven | Das Brot=The bread
+herausholen | das Brot | take/takes/took + the bread out
+passieren | oft | happen/happens/happened + often | Das=That
+riechen | nach Kaffee | smell/smells/smelled + of coffee | Es=It
+bilden | einen Kreis | form/forms/formed + a circle | Die Gruppe=The group
+essen | einen Apfel | eat/eats/ate + an apple
+abkühlen | langsam | cool/cools/cooled + down slowly | Das Brot=The bread
+fahren | mit dem Zug | go/goes/went + by train
+tragen | einen Rucksack | carry/carries/carried + a backpack
+steigen | auf den Berg | climb/climbs/climbed + the mountain
+planen | eine Reise | plan/plans/planned + a trip
+herunterladen | eine App | download/downloads/downloaded + an app
+schicken | eine Nachricht | send/sends/sent + a message
+wissen | die Antwort | know/knows/knew + the answer
+kosten | zehn Euro | cost/costs/cost + ten euros | Das Ticket=The ticket
+warnen | sie vor dem Wetter | warn/warns/warned + her about the weather
+erreichen | die Hütte | reach/reaches/reached + the hut
+laufen | nach Hause | walk/walks/walked + home
+schlagen | gegen das Fenster | beat/beats/beat + against the window | Der Regen=The rain
+sitzen | am Tisch | sit/sits/sat + at the table
+trinken | Tee | drink/drinks/drank + tea
+schlafen | acht Stunden | sleep/sleeps/slept + for eight hours
+erzählen | eine Geschichte | tell/tells/told + a story
+sollen | zum Arzt | be supposed to go/is supposed to go/was supposed to go + to the doctor
+ausschalten | das Licht | switch/switches/switched + the light off
+regnen | stark | rain/rains/rained + heavily | Es=It
+weitergehen | allein | go/goes/went + on alone
+ankommen | um acht Uhr | arrive/arrives/arrived + at eight
+bellen | laut | bark/barks/barked + loudly | Der Hund=The dog
+nerven | die Nachbarn | annoy/annoys/annoyed + the neighbours
+schreiben | einen Brief | write/writes/wrote + a letter
+anklopfen | leise | knock/knocks/knocked + quietly
+nachfragen | noch einmal | ask/asks/asked + again
+fühlen | sich gut | feel/feels/felt + good
+wecken | das Kind | wake/wakes/woke + the child
+ansprechen | das Problem | bring/brings/brought + up the problem
+mitbringen | einen Kuchen | bring/brings/brought + a cake along
+kennenlernen | die Nachbarin | get/gets/got + to know the neighbour
+heißen | Paul | be/is/was + called Paul
+ausführen | den Hund | take/takes/took + the dog for a walk
+überraschen | seine Freundin | surprise/surprises/surprised + his girlfriend
+annehmen | die Hilfe | accept/accepts/accepted + the help
+meinen | das ernst | mean/means/meant + that seriously
+guttun | dem Rücken | do/does/did + the back good | Der Spaziergang=The walk
+ziehen | an der Leine | pull/pulls/pulled + on the lead | Der Hund=The dog
+lernen | Deutsch | learn/learns/learned + German
+üben | jeden Tag | practise/practises/practised + every day
+grüßen | die Nachbarn | greet/greets/greeted + the neighbours
+merken | den Unterschied | notice/notices/noticed + the difference
+hängen | an der Wand | hang/hangs/hung + on the wall | Das Bild=The picture
+eintragen | sich in die Liste | put/puts/put + his name on the list
+sortieren | die Fotos | sort/sorts/sorted + the photos
+löschen | das Foto | delete/deletes/deleted + the photo
+untersuchen | den Fall | investigate/investigates/investigated + the case
+messen | den Puls | measure/measures/measured + the pulse
+aufzeichnen | das Gespräch | record/records/recorded + the conversation
+entstehen | langsam | come/comes/came + about slowly | Ein Bild=A picture
+erinnern | sich an den Traum | remember/remembers/remembered + the dream
+auswerten | die Daten | analyse/analyses/analysed + the data
+bestehen | die Prüfung | pass/passes/passed + the exam
+halten | das Seil | hold/holds/held + the rope
+wiederholen | den Satz | repeat/repeats/repeated + the sentence
+erholen | sich am Meer | recover/recovers/recovered + at the seaside
+reparieren | das Auto | repair/repairs/repaired + the car
+ordnen | die Papiere | put/puts/put + the papers in order
+zeigen | ihr das Bild | show/shows/showed + her the picture
+sinken | schnell | fall/falls/fell + quickly | Der Preis=The price
+reagieren | sofort | react/reacts/reacted + at once
+leiden | unter dem Lärm | suffer/suffers/suffered + from the noise
+steuern | das Boot | steer/steers/steered + the boat
+folgen | dem Weg | follow/follows/followed + the path
+umstellen | sich schnell | adapt/adapts/adapted + quickly
+kommen | aus dem Haus | come/comes/came + out of the house
+empfehlen | das Buch | recommend/recommends/recommended + the book
+lösen | das Problem | solve/solves/solved + the problem
+beachten | die Regel | follow/follows/followed + the rule
+anschauen | das Bild | look/looks/looked + at the picture
+funktionieren | gut | work/works/worked + well | Das Gerät=The device
+verstehen | die Frage | understand/understands/understood + the question
+nicken | kurz | nod/nods/nodded + briefly
+festhalten | den Sattel | hold/holds/held + the saddle tight
+herlaufen | neben dem Rad | run/runs/ran + along beside the bike
+wehtun | sehr | hurt/hurts/hurt + a lot | Das Knie=The knee
+aufsteigen | wieder | get/gets/got + on again
+loslassen | das Seil | let/lets/let + go of the rope
+umdrehen | sich schnell | turn/turns/turned + round quickly
+winken | am Fenster | wave/waves/waved + at the window
+bedeuten | viel | mean/means/meant + a lot | Das=That
+zufahren | auf die Hecke | ride/rides/rode + towards the hedge
+drücken | den Knopf | press/presses/pressed + the button
+verbinden | das Knie | bandage/bandages/bandaged + the knee
+dauern | zwei Stunden | take/takes/took + two hours | Die Fahrt=The journey
+wegwerfen | den Zettel | throw/throws/threw + the note away
+aufbauen | den Stand | set/sets/set + up the stall
+aufstehen | um sechs Uhr | get/gets/got + up at six
+kühlen | den Käse | refrigerate/refrigerates/refrigerated + the cheese
+vertragen | keine Milch | tolerate no/tolerates no/tolerated no + milk
+aufstellen | die Waage | set/sets/set + up the scales
+abdecken | den Tisch | cover/covers/covered + the table
+stimmen | genau | be/is/was + exactly right | Die Zahl=The number
+zahlen | zehn Euro | pay/pays/paid + ten euros
+wachsen | schnell | grow/grows/grew + fast | Die Pflanze=The plant
+unterhalten | sich mit ihr | chat/chats/chatted + with her
+verkaufen | Käse | sell/sells/sold + cheese
+zubereiten | das Essen | prepare/prepares/prepared + the food
+drucken | eine Karte | print/prints/printed + a card
+bezahlen | die Rechnung | pay/pays/paid + the bill
+weitergeben | das Obst | pass/passes/passed + on the fruit
+abbauen | das Zelt | take/takes/took + down the tent
+fegen | den Boden | sweep/sweeps/swept + the floor
+aussehen | müde | look/looks/looked + tired
+notieren | den Termin | note/notes/noted + down the appointment
+tun | viel | do/does/did + a lot
+telefonieren | mit der Werkstatt | talk/talks/talked + to the garage on the phone
+lesen | ein Buch | read/reads/read + a book
+zuhören | der Lehrerin | listen/listens/listened + to the teacher
+beschweren | sich über das Essen | complain/complains/complained + about the food
+entschuldigen | sich bei ihr | apologise/apologises/apologised + to her
+sparen | Geld | save/saves/saved + money
+verhindern | den Unfall | prevent/prevents/prevented + the accident
+abfahren | um neun Uhr | leave/leaves/left + at nine | Der Zug=The train
+freigeben | die Strecke | reopen/reopens/reopened + the line
+stellen | das Glas auf den Tisch | put/puts/put + the glass on the table
+anstellen | sich an der Kasse | join/joins/joined + the queue at the till
+umsteigen | in Halle | change/changes/changed + trains in Halle
+wünschen | ihr viel Glück | wish/wishes/wished + her good luck
+pflanzen | einen Baum | plant/plants/planted + a tree
+dürfen | das | be allowed to do/is allowed to do/was allowed to do + that
+zucken | mit den Schultern | shrug/shrugs/shrugged + his shoulders
+versuchen | das noch einmal | try/tries/tried + that again
+leihen | sich ein Buch | borrow/borrows/borrowed + a book
+zuschauen | den Kindern | watch/watches/watched + the children
+vorbeibringen | eine Schaufel | bring/brings/brought + a shovel round
+wegtragen | die Steine | carry/carries/carried + the stones away
+lockern | die Erde | loosen/loosens/loosened + the soil
+bauen | ein Haus | build/builds/built + a house
+hineinkommen | ohne Schlüssel | get/gets/got + in without a key
+herunterschauen | vom Balkon | look/looks/looked + down from the balcony
+übernehmen | die Aufgabe | take/takes/took + on the task
+probieren | den Käse | try/tries/tried + the cheese
+schneiden | das Brot | cut/cuts/cut + the bread
+klingen | streng | sound/sounds/sounded + strict | Die Regel=The rule
+aufräumen | das Zimmer | tidy/tidies/tidied + the room
+bedecken | die Erde | cover/covers/covered + the soil | Der Schnee=The snow
+schützen | die Pflanzen | protect/protects/protected + the plants
+anmelden | sich für den Kurs | sign/signs/signed + up for the course
+herschieben | die Arbeit vor sich | keep/keeps/kept + putting the work off
+leichtfallen | ihr | be/is/was + easy for her | Die Prüfung=The exam
+weinen | leise | cry/cries/cried + quietly
+wechseln | die Schule | change/changes/changed + schools
+übersehen | das Schild | overlook/overlooks/overlooked + the sign
+greifen | nach dem Glas | reach/reaches/reached + for the glass
+beenden | das Gespräch | end/ends/ended + the conversation
+schaffen | es allein | manage/manages/managed + it alone
+nehmen | den Bus | take/takes/took + the bus
+mitzählen | laut | count/counts/counted + along aloud
+blinken | zu spät | signal/signals/signalled + too late
+bremsen | rechtzeitig | brake/brakes/braked + in time
+wirken | müde | seem/seems/seemed + tired
+loslachen | laut | burst/bursts/burst + out laughing loudly
+entwickeln | den Film | develop/develops/developed + the film
+einlegen | einen Film | load/loads/loaded + a film
+benutzen | das Handy | use/uses/used + the phone
+heben | die Kiste | lift/lifts/lifted + the box
+verdienen | eine Pause | deserve/deserves/deserved + a break
+rahmen | das Foto | frame/frames/framed + the photo
+mitnehmen | die Kamera | take/takes/took + the camera along
+zwingen | ihn zu einer Pause | force/forces/forced + him to take a break | Der Arzt=The doctor
+bringen | ihr einen Tee | bring/brings/brought + her a tea
+nennen | den Preis | name/names/named + the price
+anfassen | das Werkzeug | touch/touches/touched + the tool
+ändern | den Plan | change/changes/changed + the plan
+anreichen | das Werkzeug | hand over/hands over/handed over + the tool
+bemerken | den Fehler | notice/notices/noticed + the mistake
+schimpfen | über den Lärm | grumble/grumbles/grumbled + about the noise
+kleben | einen Zettel an die Tür | stick/sticks/stuck + a note on the door
+ergänzen | eine Spalte | add/adds/added + a column
+vorstellen | den neuen Kollegen | introduce/introduces/introduced + the new colleague
+wiederkommen | am Montag | come back/comes back/came back + on Monday
+wiederfinden | den Schlüssel | find/finds/found + the key again
+landen | im Müll | end up/ends up/ended up + in the rubbish
+nähen | einen Mantel | sew/sews/sewed + a coat
+entdecken | einen Fehler | discover/discovers/discovered + a mistake
+sterben | im Winter | die/dies/died + in winter
+abgeben | das Paket | hand in/hands in/handed in + the parcel
+anbieten | einen Kaffee | offer/offers/offered + a coffee
+ablehnen | das Angebot | turn down/turns down/turned down + the offer
+zurückgeben | das Buch | give back/gives back/gave back + the book
+wählen | die Treppe | choose/chooses/chose + the stairs
+wetten | um eine Kiste Wasser | bet/bets/bet + a crate of water
+behaupten | das Gegenteil | claim/claims/claimed + the opposite
+dazwischenkommen | immer | come up/comes up/came up + every time | Etwas=Something
+bitten | um Hilfe | ask/asks/asked + for help
+kontrollieren | die Liste | check/checks/checked + the list
+schaden | dem Verein | harm/harms/harmed + the club
+gewinnen | die Wette | win/wins/won + the bet
+teilen | die Kosten | share/shares/shared + the costs
+abnehmen | den Zettel | take down/takes down/took down + the note
+fortsetzen | das Gespräch | continue/continues/continued + the conversation
+verlangen | eine Kaution | demand/demands/demanded + a deposit
+unterschreiben | den Vertrag | sign/signs/signed + the contract
+wegräumen | die Teller | put away/puts away/put away + the plates
+zurückbleiben | allein | stay behind/stays behind/stayed behind + alone
+vermuten | einen Fehler | suspect/suspects/suspected + a mistake
+formulieren | die Frage höflich | word/words/worded + the question politely
+vereinbaren | eine Regel | agree on/agrees on/agreed on + a rule
+verbieten | das Rauchen | forbid/forbids/forbade + smoking
+aufhängen | den Plan | put up/puts up/put up + the plan
+ausziehen | im Februar | move out/moves out/moved out + in February
+vermieten | das Zimmer | rent out/rents out/rented out + the room
+belasten | den Haushalt | burden/burdens/burdened + the household
+durchfallen | bei der Prüfung | fail/fails/failed + the exam
+einführen | eine neue Regel | introduce/introduces/introduced + a new rule
+zählen | die Punkte | count/counts/counted + the points
+abbiegen | nach links | turn/turns/turned + left
+einräumen | einen Fehler | admit/admits/admitted + a mistake
+korrigieren | die Klausur | correct/corrects/corrected + the exam
+ausprobieren | das Rezept | try out/tries out/tried out + the recipe
+bestellen | eine Lampe | order/orders/ordered + a lamp
+versprechen | eine schnelle Lieferung | promise/promises/promised + a quick delivery
+verlassen | das Haus | leave/leaves/left + the house
+nachvollziehen | den Weg | trace/traces/traced + the route
+verreisen | für zwei Wochen | go away/goes away/went away + for two weeks
+informieren | die Nachbarn | inform/informs/informed + the neighbours
+zustellen | das Paket | deliver/delivers/delivered + the parcel
+verweisen | auf die Regeln | refer/refers/referred + to the rules
+vorliegen | im Büro | be/is/was + available in the office | Der Bericht=The report
+zurückschicken | das Paket | send back/sends back/sent back + the parcel
+ausgehen | von einem Fehler | assume/assumes/assumed + there was a mistake
+melden | den Schaden | report/reports/reported + the damage
+handeln | nach den Regeln | act/acts/acted + according to the rules
+teilnehmen | am Kurs | take part/takes part/took part + in the course
+mitmachen | beim Versuch | join in/joins in/joined in + with the experiment
+einbringen | einen Vorschlag | put forward/puts forward/put forward + a proposal
+sammeln | die Handys | collect/collects/collected + the phones
+nachlassen | am Abend | ease off/eases off/eased off + in the evening | Der Regen=The rain
+auftauchen | um acht | turn up/turns up/turned up + at eight
+erwähnen | das Problem | mention/mentions/mentioned + the problem
+stattfinden | im Hof | take place/takes place/took place + in the courtyard | Das Treffen=The meeting
+berichten | von der Reise | report/reports/reported + on the trip
+verpassen | den Bus | miss/misses/missed + the bus
+absagen | den Termin | cancel/cancels/cancelled + the appointment
+mitrechnen | die Kinder | include/includes/included + the children in the count
+abstellen | den Ton | switch off/switches off/switched off + the sound
+beibehalten | die Regel | keep/keeps/kept + the rule
+bewirken | viel | achieve/achieves/achieved + a lot
+kochen | eine Suppe | cook/cooks/cooked + a soup
+bereitstellen | das Gemüse | provide/provides/provided + the vegetables
+zusammenkommen | am Dienstag | come together/comes together/came together + on Tuesday | Die Gruppe=The group
+zusagen | sofort | agree/agrees/agreed + at once
+dazukommen | später | join in/joins in/joined in + later
+zurückbringen | die Kisten | bring back/brings back/brought back + the crates
+besuchen | einen Kurs | attend/attends/attended + a course
+festlegen | den Termin | fix/fixes/fixed + the date
+betonen | das erste Wort | stress/stresses/stressed + the first word
+ansetzen | beim Preis | start/starts/started + with the price
+werfen | den Ball | throw/throws/threw + the ball
+erlauben | das Parken | allow/allows/allowed + parking
+bestätigen | den Termin | confirm/confirms/confirmed + the appointment
+unterstützen | den Verein | support/supports/supported + the club
+einladen | die Nachbarn | invite/invites/invited + the neighbours
+entfernen | den Zettel | remove/removes/removed + the note
+überzeugen | die Gruppe | convince/convinces/convinced + the group
+vermissen | den Baum | miss/misses/missed + the tree
+aushängen | den Plan | put up/puts up/put up + the plan
+klären | die Frage | clear up/clears up/cleared up + the question
+rechnen | im Kopf | do/does/did + sums in the head
+verabreden | ein Zeichen | agree on/agrees on/agreed on + a sign
+schiefgehen | am Ende | go wrong/goes wrong/went wrong + in the end | Der Plan=The plan
+hinhalten | einen Schein | hold out/holds out/held out + a banknote
+weiterführen | das Heft | continue/continues/continued + the notebook
+streichen | den Satz | cross out/crosses out/crossed out + the sentence
+zurückkehren | nach Hause | return/returns/returned + home
+einkaufen | am Abend | go shopping/goes shopping/went shopping + in the evening
+wegorganisieren | das Problem | organise away/organises away/organised away + the problem
+studieren | in Wien | study/studies/studied + in Vienna
+finanzieren | die Miete | pay for/pays for/paid for + the rent
+hereinkommen | durch die Tür | come in/comes in/came in + through the door
+zurücktreten | im Frühjahr | resign/resigns/resigned + in the spring
+wegziehen | im Sommer | move away/moves away/moved away + in summer
+antworten | auf die Frage | answer/answers/answered + the question
+verwalten | die Schlüssel | look after/looks after/looked after + the keys
+vorschreiben | die Regeln | lay down/lays down/laid down + the rules
+scheitern | an der Prüfung | fail/fails/failed + the exam
+einigen | sich auf einen Preis | agree/agrees/agreed + on a price
+einfallen | dem Kind | occur to/occurs to/occurred to + the child | Eine Lösung=A solution
+mitkommen | ins Kino | come along/comes along/came along + to the cinema
+hassen | Listen | hate/hates/hated + lists
+vorschlagen | einen Ausflug | suggest/suggests/suggested + a trip
+schütteln | den Kopf | shake/shakes/shook + his head
+diskutieren | über die Miete | have a discussion/has a discussion/had a discussion + about the rent
+zugeben | den Fehler | admit/admits/admitted + the mistake
+behalten | das Geheimnis | keep/keeps/kept + the secret
+mitessen | am Sonntag | join us for a meal/joins us for a meal/joined us for a meal + on Sunday
+weiterreden | über Politik | go on talking/goes on talking/went on talking + about politics
+auflegen | nach dem Gespräch | hang up/hangs up/hung up + after the call
+hinfahren | am Samstag | drive there/drives there/drove there + on Saturday
+einhalten | das Versprechen | keep/keeps/kept + the promise
+putzen | das Bad | clean/cleans/cleaned + the bathroom
+durchatmen | vor der Prüfung | take a deep breath/takes a deep breath/took a deep breath + before the exam
+erwidern | kein Wort | reply/replies/replied + nothing at all
+vorkommen | bei jedem | happen/happens/happened + to everyone | Ein Fehler=A mistake
+angreifen | den Gegner | attack/attacks/attacked + the opponent
+anrühren | das Essen | touch/touches/touched + the food
+herausstellen | sich am Ende | come out/comes out/came out + in the end | Die Wahrheit=The truth
+senken | den Preis | lower/lowers/lowered + the price
+spüren | den Wind | feel/feels/felt + the wind
+verschreiben | eine Salbe | prescribe/prescribes/prescribed + an ointment
+Sport treiben | jeden Tag | do sport/does sport/did sport + every day
+treiben | viel Sport | do/does/did + a lot of sport
+zögern | einen Moment | hesitate/hesitates/hesitated + for a moment
+aufschreiben | die Nummer | write down/writes down/wrote down + the number
+trennen | den Müll | separate/separates/separated + the rubbish
+ablegen | den Mantel | take off/takes off/took off + his coat
+ärgern | sich über das Wetter | be annoyed/is annoyed/was annoyed + about the weather
+hingehen | am Montag | go there/goes there/went there + on Monday
+einschreiben | sich an der Universität | enrol/enrols/enrolled + at the university
+abhängen | vom Wetter | depend/depends/depended + on the weather | Der Ausflug=The trip
+betreuen | die Studenten | look after/looks after/looked after + the students
+beteiligen | sich am Gespräch | take part/takes part/took part + in the conversation
+reservieren | einen Tisch | reserve/reserves/reserved + a table
+streiten | über das Geld | argue/argues/argued + about the money
+kritisieren | die Regel | criticise/criticises/criticised + the rule
+lauten | anders | be/is/was + different | Der Text=The text
+durchkommen | ohne Hilfe | get through/gets through/got through + without help
+spielen | Fußball | play/plays/played + football
+mittrainieren | seit Montag | train with the team/trains with the team/trained with the team + since Monday
+schießen | ein Tor | score/scores/scored + a goal
+erzielen | zwei Tore | score/scores/scored + two goals
+verletzen | sich beim Sport | get hurt/gets hurt/got hurt + doing sport
+rutschen | auf dem Eis | slip/slips/slipped + on the ice
+fordern | mehr Geld | demand/demands/demanded + more money
+begreifen | das Problem | grasp/grasps/grasped + the problem
+beschäftigen | zehn Leute | employ/employs/employed + ten people
+zurückkämpfen | sich ins Spiel | fight his way back/fights his way back/fought his way back + into the game
+erweisen | sich als Fehler | turn out/turns out/turned out + to be a mistake | Der Plan=The plan
+erwarten | einen Anruf | expect/expects/expected + a call
+gelingen | beim ersten Mal | succeed/succeeds/succeeded + the first time | Der Versuch=The attempt
+kassieren | das Geld | collect/collects/collected + the money
+reichen | für alle | be enough/is enough/was enough + for everyone | Das Essen=The food
+schreien | vor Freude | shout/shouts/shouted + for joy
+retten | den Hund | save/saves/saved + the dog
+durchsetzen | sich überall | become established/becomes established/became established + everywhere | Die Regel=The rule
+ansteigen | langsam | rise/rises/rose + slowly | Die Temperatur=The temperature
+verlaufen | durch das Tal | run/runs/ran + through the valley | Die Grenze=The border
+zurückliegen | lange | be/is/was + long ago | Der Krieg=The war
+bestimmen | die Regeln | set/sets/set + the rules
+ablesen | die Temperatur | read off/reads off/read off + the temperature
+reden | mit der Nachbarin | talk/talks/talked + to the neighbour
+# ---- B2, batch 1
+dabeihaben | den Ausweis | have/has/had + the ID card on him
+berücksichtigen | alle Wünsche | consider/considers/considered + every wish
+buchstabieren | den Namen | spell/spells/spelt + the name
+zusammenstellen | eine Liste | put together/puts together/put together + a list
+freinehmen | den Freitag | take/takes/took + Friday off
+zusammenrechnen | die Kosten | add up/adds up/added up + the costs
+umfassen | vierzehn Seiten | have/has/had + fourteen pages | Der Vertrag=The contract
+ummelden | das Auto | re-register/re-registers/re-registered + the car
+verzögern | den Umzug | delay/delays/delayed + the move | Der Fehler=The mistake
+anfühlen | sich weich | feel/feels/felt + soft | Der Stoff=The fabric
+bewerben | sich um eine Stelle | apply/applies/applied + for a job
+ansehen | sich die Wohnung | look/looks/looked + at the flat
+auffallen | der Chefin sofort | be noticed/is noticed/was noticed + by the boss at once | Der Fehler=The mistake
+irritieren | die Kunden | confuse/confuses/confused + the customers | Das Schild=The sign
+mitschreiben | in jeder Sitzung | take/takes/took + notes in every meeting
+beunruhigen | die Eltern | worry/worries/worried + the parents | Die Nachricht=The news
+erkundigen | sich nach dem Preis | ask/asks/asked + about the price
+kippen | am Nachmittag | turn/turns/turned + in the afternoon | Die Stimmung=The mood
+aufheben | die Rechnung | keep/keeps/kept + the receipt
+anziehen | viele Besucher | attract/attracts/attracted + many visitors | Das Museum=The museum
+umkehren | sich im Winter | reverse/reverses/reversed + in winter | Der Trend=The trend
+erzeugen | viel Strom | produce/produces/produced + a lot of electricity | Die Anlage=The plant
+erscheinen | jeden Montag | come out/comes out/came out + every Monday | Die Zeitung=The paper
+profitieren | von dem neuen Vertrag | benefit/benefits/benefited + from the new contract
+beurteilen | die Arbeit fair | judge/judges/judged + the work fairly
+nutzen | die Pause zum Lesen | use/uses/used + the break to read
+anlocken | viele Kunden | attract/attracts/attracted + many customers | Der Rabatt=The discount
+reduzieren | die Kosten | reduce/reduces/reduced + the costs
+beschränken | die Auswahl | limit/limits/limited + the choice
+erleichtern | die Arbeit | make/makes/made + the work easier | Die Liste=The list
+wegnehmen | dem Kind das Handy | take/takes/took + the phone away from the child
+erkennen | das Problem sofort | recognise/recognises/recognised + the problem at once
+bevorzugen | kurze E-Mails | prefer/prefers/preferred + short emails
+auflösen | das Konto | close/closes/closed + the account
+zielen | auf junge Leute | be aimed/is aimed/was aimed + at young people | Die Werbung=The advert
+aufzählen | drei Gründe | list/lists/listed + three reasons
+herstellen | Möbel aus Holz | make/makes/made + wooden furniture
+austauschen | die Batterie | replace/replaces/replaced + the battery
+mögen | seine Kollegen | like/likes/liked + his colleagues
+verknüpfen | zwei Ideen | link/links/linked + two ideas
+verschieben | den Termin | postpone/postpones/postponed + the appointment
+erfassen | alle Daten | record/records/recorded + all the data | Das Programm=The program
+optimieren | den Zeitplan | optimise/optimises/optimised + the schedule
+unterschätzen | die Kosten | underestimate/underestimates/underestimated + the costs
+widerstehen | der Schokolade | resist/resists/resisted + the chocolate
+wiedererkennen | die Stimme | recognise/recognises/recognised + the voice
+erhalten | eine Antwort | receive/receives/received + an answer
+mitteilen | dem Team das Ergebnis | tell/tells/told + the team the result
+verteidigen | seine Meinung | defend/defends/defended + his opinion
+vorsehen | eine Pause | include/includes/included + a break | Der Plan=The plan
+leiten | das Projekt | lead/leads/led + the project
+überbringen | die gute Nachricht | deliver/delivers/delivered + the good news
+belohnen | den Hund | reward/rewards/rewarded + the dog
+bestrafen | niemanden | punish/punishes/punished + nobody
+umsetzen | den Plan | carry out/carries out/carried out + the plan
+abschließen | den Kurs | complete/completes/completed + the course
+rausgehen | jeden Abend | go/goes/went + out every evening
+vermitteln | Wohnungen | arrange/arranges/arranged + flats | Die Agentur=The agency
+einsammeln | das Geld | collect/collects/collected + the money
+aufbrauchen | die Milch | use up/uses up/used up + the milk
+erzwingen | eine Entscheidung | force/forces/forced + a decision
+protokollieren | die Sitzung | take/takes/took + the minutes of the meeting
+verfolgen | die Nachrichten | follow/follows/followed + the news
+überprüfen | die Adresse | check/checks/checked + the address
+investieren | viel Zeit | invest/invests/invested + a lot of time
+einstellen | zwei neue Leute | hire/hires/hired + two new people | Die Firma=The company
+buchen | den Flug | book/books/booked + the flight
+deuten | das Schweigen als Nein | interpret/interprets/interpreted + the silence as a no
+kündigen | den Vertrag | cancel/cancels/cancelled + the contract
+erschweren | die Suche | make/makes/made + the search harder | Der Nebel=The fog
+# Work words, batch 1
+sich krankmelden | bei der Chefin | call/calls/called + in sick to the boss
+zurückrufen | die Kundin | call/calls/called + the customer back
+weiterleiten | die Nachricht | forward/forwards/forwarded + the message
+einarbeiten | den neuen Kollegen | train/trains/trained + the new colleague
+beauftragen | eine andere Firma | hire/hires/hired + a different company
+kalkulieren | die Kosten | calculate/calculates/calculated + the costs
+einreichen | den Antrag | submit/submits/submitted + the application
+delegieren | die Aufgabe | delegate/delegates/delegated + the task
+aushandeln | ein besseres Gehalt | negotiate/negotiates/negotiated + a better salary
+veranlassen | eine Prüfung | arrange/arranges/arranged + for an inspection
+erörtern | die Frage | discuss/discusses/discussed + the question
+priorisieren | die Aufträge | prioritise/prioritises/prioritised + the jobs
+abwägen | die Risiken | weigh/weighs/weighed + up the risks
+sich abstimmen mit | mit dem Vertrieb | coordinate/coordinates/coordinated + with the sales department
+in die Wege leiten | die Reparatur | set/sets/set + the repair in motion
+Bezug nehmen auf | auf das Schreiben | refer/refers/referred + to the letter
+Rücksprache halten mit | mit der Technik | check/checks/checked + with the technical team
+zur Verfügung stellen | ein Fahrrad | provide/provides/provided + a bicycle
+# B2, batch 2
+schrauben | die Lampe an die Wand | screw/screws/screwed + the lamp to the wall
+organisieren | das Sommerfest | organise/organises/organised + the summer party
+existieren | nur auf dem Papier | exist/exists/existed + only on paper | Der Plan=The plan
+verkleben | die Teile | glue/glues/glued + the parts together
+lohnen | sich in jedem Fall | be/is/was + worth it in any case | Die Reparatur=The repair
+haften | für den Schaden | be/is/was + liable for the damage
+verursachen | einen Unfall | cause/causes/caused + an accident
+zeichnen | einen Plan | draw/draws/drew + a plan
+zurückgreifen | auf alte Kontakte | fall/falls/fell + back on old contacts
+aktivieren | die Karte | activate/activates/activated + the card
+bewerten | die Ergebnisse | assess/assesses/assessed + the results
+dokumentieren | jeden Schritt | document/documents/documented + every step
+überschätzen | die eigene Kraft | overestimate/overestimates/overestimated + his own strength
+ignorieren | die Warnung | ignore/ignores/ignored + the warning
+transportieren | die Möbel | transport/transports/transported + the furniture
+anschaffen | einen neuen Drucker | buy/buys/bought + a new printer
+entlasten | die Kollegin | take/takes/took + some work off the colleague
+erproben | das neue Gerät | test/tests/tested + the new device
+erheben | die Daten | collect/collects/collected + the data
+dienen | als Lager | serve/serves/served + as a storeroom | Der Raum=The room
+belegen | die Ausgaben | prove/proves/proved + the expenses
+fließen | ins Tal | flow/flows/flowed + into the valley | Der Fluss=The river
+verwenden | nur frisches Obst | use/uses/used + only fresh fruit
+verpuffen | ohne Wirkung | fizzle/fizzles/fizzled + out without effect | Die Aktion=The campaign
+einsparen | viel Energie | save/saves/saved + a lot of energy
+offenlegen | die Zahlen | disclose/discloses/disclosed + the figures
+drehen | sich im Kreis | turn/turns/turned + in circles
+knüpfen | neue Kontakte | make/makes/made + new contacts
+angeben | die Adresse | state/states/stated + the address
+beruhen | auf einem Irrtum | be/is/was + based on a mistake | Die Zahl=The figure
+bezeichnen | den Plan als Fehler | call/calls/called + the plan a mistake
+wegfallen | im Sommer | be/is/was + dropped in summer | Der Kurs=The course
+nachrechnen | die Summe | check/checks/checked + the total
+abweichen | vom Plan | deviate/deviates/deviated + from the plan
+zitieren | die Quelle | quote/quotes/quoted + the source
+verteilen | sich auf zwei Räume | be/is/was + spread across two rooms | Die Gruppe=The group
+lügen | aus Angst | lie/lies/lied + out of fear
+auskommen | ohne Auto | manage/manages/managed + without a car
+einschätzen | das Risiko | assess/assesses/assessed + the risk
+hinweisen | auf den Fehler | point/points/pointed + out the mistake
+tauschen | den Platz | swap/swaps/swapped + places
+vereinfachen | das Formular | simplify/simplifies/simplified + the form
+schulden | dem Bruder Geld | owe/owes/owed + his brother money
+ausgleichen | das Konto | balance/balances/balanced + the account
+verzeichnen | jeden Eingang | record/records/recorded + every receipt
+schenken | dem Kind ein Buch | give/gives/gave + the child a book
+betrachten | das Bild | look/looks/looked + at the picture
+einlösen | den Gutschein | redeem/redeems/redeemed + the voucher
+brechen | nach zwei Jahren | break/breaks/broke + after two years | Der Griff=The handle
+abheben | hundert Euro | withdraw/withdraws/withdrew + a hundred euros
+auszahlen | den Gewinn | pay/pays/paid + out the winnings
+einsehen | die Akten | inspect/inspects/inspected + the files
+begleichen | die Rechnung | settle/settles/settled + the bill
+begrenzen | die Kosten | limit/limits/limited + the costs
+entgegnen | kein Wort | reply/replies/replied + not a word
+ermöglichen | ein neues Leben | make/makes/made + a new life possible | Die Hilfe=The help
+ausgeben | zu viel Geld | spend/spends/spent + too much money
+geschehen | über Nacht | happen/happens/happened + overnight | Das=That
+verteuern | jede Reise | make/makes/made + every journey more expensive | Die Steuer=The tax
+einzahlen | fünfzig Euro | pay/pays/paid + in fifty euros
+beziehen | eine kleine Rente | receive/receives/received + a small pension
+betragen | acht Prozent | amount/amounts/amounted + to eight per cent | Der Rabatt=The discount
+kürzen | den Text | shorten/shortens/shortened + the text
+vorhaben | etwas Besonderes | plan/plans/planned + something special
+mitsteigen | mit den Preisen | rise/rises/rose + along with prices | Der Lohn=The wage
+# Common words, batch 1
+verstecken | das Geschenk | hide/hides/hid + the present
+aufwachen | um sechs | wake/wakes/woke + up at six
+herausfinden | die Wahrheit | find/finds/found + out the truth
+durchführen | einen Test | carry/carries/carried + out a test
+erläutern | die Regel | explain/explains/explained + the rule
+anwenden | die neue Methode | use/uses/used + the new method
+zusammenfassen | den Artikel | summarise/summarises/summarised + the article
+steigern | das Tempo | increase/increases/increased + the speed
+garantieren | einen festen Preis | guarantee/guarantees/guaranteed + a fixed price
+überwinden | die Angst | overcome/overcomes/overcame + the fear
+voraussetzen | viel Erfahrung | require/requires/required + a lot of experience | Die Stelle=The job
+bestreiten | die Tat | deny/denies/denied + the crime
+erarbeiten | einen Vorschlag | work/works/worked + out a proposal
+rechtfertigen | den hohen Preis | justify/justifies/justified + the high price
+anstreben | eine Lösung | aim/aims/aimed + for a solution
+beinhalten | das Frühstück | include/includes/included + breakfast | Der Preis=The price
+gewähren | einen Rabatt | grant/grants/granted + a discount
+resultieren aus | aus einem Fehler | result/results/resulted + from a mistake | Der Schaden=The damage
+ableiten | eine Regel | derive/derives/derived + a rule
+# B2, batch 3
+zuweisen | dem Gast ein Zimmer | assign/assigns/assigned + the guest a room
+anerkennen | den Abschluss | recognise/recognises/recognised + the qualification | Die Behörde=The authority
+vorankommen | nur langsam | make/makes/made + only slow progress
+benötigen | mehr Zeit | need/needs/needed + more time
+vorlegen | den Ausweis | show/shows/showed + the ID card
+zusammenbrechen | nach einer Stunde | collapse/collapses/collapsed + after an hour | Das Netz=The network
+beeinflussen | die Entscheidung | influence/influences/influenced + the decision
+ausbilden | junge Leute | train/trains/trained + young people
+rekonstruieren | den Unfall | reconstruct/reconstructs/reconstructed + the accident
+hinzufügen | etwas Salz | add/adds/added + a little salt
+aufbewahren | alle Briefe | keep/keeps/kept + all the letters
+ankündigen | den Besuch | announce/announces/announced + the visit
+richtigstellen | die Meldung | correct/corrects/corrected + the report
+verbreiten | sich sehr schnell | spread/spreads/spread + very fast | Das Gerücht=The rumour
+auslösen | den Alarm | set/sets/set + off the alarm | Der Rauch=The smoke
+hinzukommen | erst später | join/joins/joined + only later
+richten | sich an Anfänger | be/is/was + aimed at beginners | Der Kurs=The course
+verstärken | den Druck | increase/increases/increased + the pressure
+lehren | an einer Universität | teach/teaches/taught + at a university
+andauern | bis zum Abend | continue/continues/continued + until evening | Der Regen=The rain
+platzieren | die Lampe am Fenster | place/places/placed + the lamp by the window
+prägen | das ganze Dorf | shape/shapes/shaped + the whole village | Die Fabrik=The factory
+schieben | den Kinderwagen | push/pushes/pushed + the pram
+ermitteln | den genauen Wert | determine/determines/determined + the exact value
+mitdenken | bei jeder Aufgabe | think/thinks/thought + ahead with every task
+verhandeln | über den Preis | negotiate/negotiates/negotiated + about the price
+veranschlagen | zwei Tage für die Arbeit | allow/allows/allowed + two days for the work
+zurückhalten | die Zahlung | hold/holds/held + back the payment
+schildern | den Unfall | describe/describes/described + the accident
+widersprechen | der Chefin | contradict/contradicts/contradicted + the boss
+erübrigen | eine lange Diskussion | make/makes/made + a long discussion unnecessary | Der Brief=The letter
+veröffentlichen | einen Roman | publish/publishes/published + a novel
+begleiten | die Oma zum Arzt | accompany/accompanies/accompanied + Grandma to the doctor
+voraussagen | das Ergebnis | predict/predicts/predicted + the result
+einziehen | in die neue Wohnung | move/moves/moved + into the new flat
+mitwirken | an dem Projekt | take/takes/took + part in the project
+zustimmen | dem Vorschlag | agree/agrees/agreed + to the proposal
+entwerfen | ein Haus | design/designs/designed + a house
+aufnehmen | die Bestellung | take/takes/took + down the order
+dazugehören | seit gestern | belong/belongs/belonged + to the group since yesterday
+zulassen | keine Fehler | allow/allows/allowed + no mistakes
+missverstehen | die Frage | misunderstand/misunderstands/misunderstood + the question
+freisprechen | den Angeklagten | acquit/acquits/acquitted + the accused | Das Gericht=The court
+wahren | die Ruhe | keep/keeps/kept + calm
+verhängen | eine hohe Strafe | impose/imposes/imposed + a heavy sentence | Das Gericht=The court
+aussetzen | das Training | suspend/suspends/suspended + the training
+interessieren | sich für alte Autos | be/is/was + interested in old cars
+vergleichen | die Preise | compare/compares/compared + the prices
+vorlesen | dem Kind eine Geschichte | read/reads/read + the child a story
+sorgen | für gute Laune | put/puts/put + everybody in a good mood
+betreten | den Raum | enter/enters/entered + the room
+ausscheiden | aus der Firma | leave/leaves/left + the company
+übergeben | der Kollegin die Akten | hand/hands/handed + the files over to the colleague
+sich qualifizieren für | für das Finale | qualify/qualifies/qualified + for the final
+einbeziehen | das ganze Team | involve/involves/involved + the whole team
+verdeutlichen | das Problem | make/makes/made + the problem clear | Das Beispiel=The example
+motivieren | die Mannschaft | motivate/motivates/motivated + the team
+übertreiben | immer ein wenig | always exaggerate/always exaggerates/always exaggerated + a little
+kommentieren | die Zahlen | comment/comments/commented + on the figures
+demonstrieren | für mehr Lohn | demonstrate/demonstrates/demonstrated + for higher pay
+staunen | über den Preis | be/is/was + amazed at the price
+ausweichen | dem Radfahrer | dodge/dodges/dodged + the cyclist
+eingreifen | erst spät | step/steps/stepped + in only late | Die Polizei=The police
+bevorstehen | kurz | be/is/was + about to happen | Die Prüfung=The exam
+kommunizieren | offen mit dem Team | communicate/communicates/communicated + openly with the team
+blockieren | die Einfahrt | block/blocks/blocked + the entrance | Ein Lkw=A lorry
+mitbekommen | jedes Gespräch | overhear/overhears/overheard + every conversation
+gewährleisten | die Sicherheit | ensure/ensures/ensured + security | Das System=The system
+einleiten | eine Prüfung | start/starts/started + an inspection | Das Amt=The office
+erbringen | den Nachweis | provide/provides/provided + the proof
+heranziehen | die alten Akten | consult/consults/consulted + the old files
+entfallen | ab heute | be/is/was + cancelled from today | Die Gebühr=The fee
+skizzieren | den Plan | outline/outlines/outlined + the plan
+besagen | das Gegenteil | say/says/said + the opposite | Die Regel=The rule
+# B2, batch 4
+malen | ein Bild | paint/paints/painted + a picture
+aussuchen | ein Geschenk | pick/picks/picked + a present
+aufweisen | einen Fehler | have/has/had + a mistake in it | Der Text=The text
+erfinden | eine Geschichte | invent/invents/invented + a story
+vortäuschen | eine Krankheit | fake/fakes/faked + an illness
+mischen | die Karten | shuffle/shuffles/shuffled + the cards
+auffliegen | nach einem Jahr | be/is/was + found out after a year | Der Betrug=The fraud
+entsprechen | den Regeln | comply/complies/complied + with the rules | Das Gerät=The device
+weigern | sich, zu unterschreiben | refuse/refuses/refused + to sign
+klagen | gegen die Kündigung | go/goes/went + to court against the dismissal
+aufwerfen | neue Fragen | raise/raises/raised + new questions | Der Fall=The case
+ausmachen | das Licht | turn/turns/turned + off the light
+weitermalen | trotz der Kälte | go/goes/went + on painting despite the cold
+fälschen | die Unterschrift | forge/forges/forged + the signature
+rationieren | das Wasser | ration/rations/rationed + the water | Die Stadt=The city
+vorantreiben | das Projekt | push/pushes/pushed + the project forward
+liefern | die Möbel | deliver/delivers/delivered + the furniture
+gelangen | in den Garten | get/gets/got + into the garden | Das Wasser=The water
+eintauschen | den Gutschein | exchange/exchanges/exchanged + the voucher
+patentieren | die Idee | patent/patents/patented + the idea | Das Amt=The office
+braten | Fisch in Butter | fry/fries/fried + fish in butter
+sättigen | für Stunden | keep/keeps/kept + you full for hours | Die Suppe=The soup
+abbilden | das ganze Haus | show/shows/showed + the whole house | Das Foto=The photo
+regionalisieren | die Werbung | regionalise/regionalises/regionalised + the advertising | Die Firma=The company
+verzehren | das Brot im Stehen | eat/eats/ate + the bread standing up
+servieren | den Kaffee | serve/serves/served + the coffee
+zustehen | allen Mitarbeitern | be/is/was + due to all employees | Der Urlaub=The holiday
+aussagen | vor Gericht | testify/testifies/testified + in court
+überstehen | die Krise | survive/survives/survived + the crisis | Die Firma=The company
+vorhersagen | das Ergebnis | predict/predicts/predicted + the result
+ruinieren | den Teppich | ruin/ruins/ruined + the carpet
+abwerfen | kaum Gewinn | make/makes/made + hardly any profit | Das Geschäft=The shop
+aufführen | alle Namen | list/lists/listed + all the names | Die Tabelle=The table
+konkurrieren | mit großen Firmen | compete/competes/competed + with big companies
+konsumieren | zu viele Nachrichten | consume/consumes/consumed + too much news
+besprechen | den Plan mit dem Team | discuss/discusses/discussed + the plan with the team
+ausbleiben | wieder | fail/fails/failed + to come again | Der Erfolg=Success
+verübeln | ihr den Witz | hold/holds/held + the joke against her
+zusammenarbeiten | mit einer Schule | work/works/worked + together with a school
+nachweisen | den Fehler | prove/proves/proved + the mistake
+mitplanen | die Feier | help/helps/helped + plan the party
+aufsetzen | die Brille | put/puts/put + on the glasses
+mitsingen | jedes Lied | sing/sings/sang + along to every song
+speichern | die Datei | save/saves/saved + the file
+vorgeben | das Tempo | set/sets/set + the pace
+einsetzen | neue Maschinen | use/uses/used + new machines | Der Betrieb=The company
+auswählen | drei Bewerber | select/selects/selected + three applicants
+abstimmen | den Termin mit allen | agree/agrees/agreed + the date with everybody
+aufschließen | die Tür | unlock/unlocks/unlocked + the door
+zurücklegen | zehn Kilometer | cover/covers/covered + ten kilometres
+verarbeiten | altes Holz | process/processes/processed + old wood
+verbrennen | die alten Briefe | burn/burns/burned + the old letters
+recyceln | altes Papier | recycle/recycles/recycled + old paper
+zerfallen | langsam | fall/falls/fell + slowly apart | Das Haus=The house
+gestalten | die Webseite | design/designs/designed + the website
+orientieren | sich am Kirchturm | use/uses/used + the church tower to find the way
+verlagern | die Produktion | relocate/relocates/relocated + production | Die Firma=The company
+verdunsten | in der Sonne | evaporate/evaporates/evaporated + in the sun | Das Wasser=The water
+aufheizen | den Raum | heat/heats/heated + up the room | Die Sonne=The sun
+kümmern | sich um den Hund | look/looks/looked + after the dog
+überlasten | das Netz | overload/overloads/overloaded + the network | Der Verkehr=The traffic
+schädigen | die Bäume | damage/damages/damaged + the trees | Das Salz=The salt
+absterben | im Winter | die/dies/died + off in winter | Die Pflanze=The plant
+bieten | guten Service | offer/offers/offered + good service | Das Hotel=The hotel
+umbauen | das alte Kino | convert/converts/converted + the old cinema
+genießen | die Ruhe | enjoy/enjoys/enjoyed + the peace and quiet
+tippen | eine lange Nachricht | type/types/typed + a long message
+protestieren | gegen den Plan | protest/protests/protested + against the plan
+kombinieren | Arbeit und Reisen | combine/combines/combined + work and travel
+hervorheben | den wichtigsten Punkt | highlight/highlights/highlighted + the most important point
+gestehen | den Fehler | confess/confesses/confessed + the mistake
+weiterentwickeln | die Software | develop/develops/developed + the software further
+aufschieben | den Anruf | put/puts/put + off the call
+erlangen | einen Abschluss | gain/gains/gained + a qualification
+aufgreifen | die Idee | take/takes/took + up the idea
+charakterisieren | die Zeit gut | characterise/characterises/characterised + the period well | Der Roman=The novel
+vermindern | den Lärm | reduce/reduces/reduced + the noise | Der Filter=The filter
+verzichten auf | auf Zucker | go/goes/went + without sugar
+sich auswirken auf | auf den Preis | affect/affects/affected + the price | Der Streik=The strike
+untersagen | das Rauchen im Büro | prohibit/prohibits/prohibited + smoking in the office | Die Firma=The company
+akzeptieren | das Angebot | accept/accepts/accepted + the offer
+nachliefern | die fehlenden Teile | deliver/delivers/delivered + the missing parts later | Die Firma=The company
+fürchten | die Konkurrenz | fear/fears/feared + the competition | Der Händler=The dealer
+anpassen | den Plan | adapt/adapts/adapted + the plan
+bündeln | die Aufträge | combine/combines/combined + the orders
+zunehmen | deutlich | increase/increases/increased + noticeably | Der Verkehr=The traffic
+nahelegen | eine andere Lösung | suggest/suggests/suggested + a different solution | Die Studie=The study
+erfordern | viel Geduld | require/requires/required + a lot of patience | Die Arbeit=The work
+verschaffen | dem Team mehr Zeit | get/gets/got + the team more time
+streuen | Salz auf den Weg | spread/spreads/spread + salt on the path
+spezialisieren | sich auf alte Uhren | specialise/specialises/specialised + in old clocks
+hervorgehen | aus einem Streit | emerge/emerges/emerged + from a dispute | Der Verein=The association
+zurücknehmen | die defekte Lampe | take/takes/took + the faulty lamp back | Der Laden=The shop
+ausschließen | einen Fehler | rule/rules/ruled + out a mistake
+wiederkehren | jedes Jahr | come/comes/came + back every year | Das Problem=The problem
+ausliegen | im Wartezimmer | be/is/was + laid out in the waiting room | Die Zeitung=The newspaper
+reißen | bei der Arbeit | tear/tears/tore + during work | Das Seil=The rope
+abstürzen | mitten in der Präsentation | crash/crashes/crashed + in the middle of the presentation | Das Programm=The program
+abschrecken | viele Kunden | put/puts/put + off many customers | Der Preis=The price
+beeinträchtigen | die Konzentration | impair/impairs/impaired + concentration | Der Lärm=The noise
+mitdiskutieren | bei jedem Thema | join/joins/joined + in the discussion on every topic
+regulieren | die Temperatur | regulate/regulates/regulated + the temperature | Das Gerät=The device
+billigen | den Vorschlag | approve/approves/approved + of the suggestion
+bedrohen | viele Arbeitsplätze | threaten/threatens/threatened + many jobs | Die Krise=The crisis
+schwinden | langsam | fade/fades/faded + slowly | Das Vertrauen=The trust
+ausstellen | eine Rechnung | issue/issues/issued + an invoice
+kodieren | die Daten | encode/encodes/encoded + the data | Das Programm=The program
+aufwachsen | auf dem Land | grow/grows/grew + up in the country
+mitbestimmen | über die Arbeitszeiten | have/has/had + a say in the working hours | Der Betriebsrat=The works council
+verfügen | über viel Erfahrung | have/has/had + a lot of experience
+bewahren | die Ruhe | keep/keeps/kept + calm
+aufreißen | das Paket | tear/tears/tore + open the parcel
+wegspülen | den Sand | wash/washes/washed + the sand away | Das Wasser=The water
+versickern | im Boden | seep/seeps/seeped + into the ground | Der Regen=The rain
+zurückgehen | um zehn Prozent | drop/drops/dropped + by ten per cent | Der Umsatz=The turnover
+nachpflanzen | zwei Bäume | replant/replants/replanted + two trees
+abfressen | die jungen Blätter | eat/eats/ate + the young leaves | Die Ziege=The goat
+zuordnen | die Belege den Kosten | assign/assigns/assigned + the receipts to the costs
+überleben | den harten Winter | survive/survives/survived + the hard winter | Die Pflanze=The plant
+verabschieden | ein neues Gesetz | pass/passes/passed + a new law | Das Parlament=The parliament
+erregen | viel Aufmerksamkeit | attract/attracts/attracted + a lot of attention | Der Film=The film
+vertreten | die kranke Kollegin | stand/stands/stood + in for the colleague who is ill
+argumentieren | sehr sachlich | argue/argues/argued + very objectively
+vorausgehen | der Entscheidung | come/comes/came + before the decision | Ein langes Gespräch=A long conversation
+hinziehen | sich über Monate | drag/drags/dragged + on for months | Der Umbau=The renovation
+verbessern | den Ablauf | improve/improves/improved + the process
+beheben | die Störung | fix/fixes/fixed + the fault
+speichern unter | die Datei unter „Neu“ | save/saves/saved + the file under “Neu”
+verladen | die Kisten | load/loads/loaded + the crates
+montieren | das Regal | put/puts/put + up the shelf
+entgegenkommen | dem Kunden | meet/meets/met + the customer halfway | Die Firma=The company
+nachhaken | nach einer Woche | follow/follows/followed + up after a week
+durchstellen | den Anruf | put/puts/put + the call through
+überwachen | die Temperatur | monitor/monitors/monitored + the temperature | Das Gerät=The device
+desinfizieren | die Hände | disinfect/disinfects/disinfected + the hands
+anregen | eine kurze Pause | suggest/suggests/suggested + a short break
+ausbauen | das Netz | expand/expands/expanded + the network | Die Stadt=The city
+überlassen | die Entscheidung dem Team | leave/leaves/left + the decision to the team
+registrieren | jeden Besucher | register/registers/registered + every visitor
+werben für | für mehr Sicherheit | promote/promotes/promoted + more safety | Das Plakat=The poster
+errichten | ein neues Lager | build/builds/built + a new warehouse | Die Firma=The company
+decken | die Kosten | cover/covers/covered + the costs | Der Preis=The price
+aufrufen | die nächste Nummer | call/calls/called + the next number
+die Zuständigkeit klären | vor dem Start | settle/settles/settled + responsibility before the start | Das Team=The team
+das Wort ergreifen | nach der Pause | begin/begins/began + to speak after the break
+etwas zur Sprache bringen | das Problem | bring/brings/brought + up the problem
+auf den Punkt bringen | die Kritik | put/puts/put + the criticism in a nutshell
+etablieren | neue Regeln | establish/establishes/established + new rules | Die Chefin=The boss
+bestrebt sein | um Ordnung | be/is/was + keen on order
+infrage kommen | für die Stelle | be/is/was + an option for the job
+ausleihen | ein Buch | borrow/borrows/borrowed + a book
+berühren | den heißen Herd | touch/touches/touched + the hot cooker
+markieren | die wichtigen Wörter | mark/marks/marked + the important words
+überspringen | eine Seite | skip/skips/skipped + a page
+aussortieren | alte Kleidung | sort/sorts/sorted + out old clothes
+dulden | keine Ausnahme | tolerate/tolerates/tolerated + no exception | Die Chefin=The boss
+beanspruchen | viel Platz | take/takes/took + up a lot of space | Der Schrank=The cupboard
+heraufholen | die Kisten aus dem Keller | bring/brings/brought + the boxes up from the basement
+enthalten | viel Zucker | contain/contains/contained + a lot of sugar | Der Saft=The juice
+beschneiden | die Bäume im Garten | trim/trims/trimmed + the trees in the garden
+erben | ein kleines Haus | inherit/inherits/inherited + a small house
+pflegen | den kranken Vater | care/cares/cared + for the sick father
+leisten | gute Arbeit | do/does/did + good work | Das Team=The team
+erstellen | einen Plan | draw/draws/drew + up a plan
+einbinden | die neuen Kollegen | involve/involves/involved + the new colleagues
+geraten | in einen Stau | get/gets/got + into a traffic jam
+vorwerfen | dem Kollegen einen Fehler | accuse/accuses/accused + the colleague of a mistake
+abnabeln | sich vom Elternhaus | cut/cuts/cut + the cord with his parents’ home
+dagegenhalten | mit guten Argumenten | argue/argues/argued + back with good arguments
+zutreffen | auf alle Fälle | apply/applies/applied + to all cases | Die Regel=The rule
+weiterhelfen | dem Kunden | help/helps/helped + the customer
+zerlegen | das Regal in Einzelteile | take/takes/took + the shelf apart
+beziffern | den Schaden genau | put/puts/put + an exact figure on the damage | Die Firma=The company
+aufbringen | das Geld für die Reise | raise/raises/raised + the money for the trip
+holen | frisches Brot | fetch/fetches/fetched + fresh bread
+feiern | den Geburtstag | celebrate/celebrates/celebrated + the birthday
+gründen | eine Firma | found/founds/founded + a company
+vorbereiten | die Besprechung | prepare/prepares/prepared + the meeting
+schwerfallen | dem Schüler | be/is/was + hard for the pupil | Die Aufgabe=The task
+verzichten | auf Fleisch | go/goes/went + without meat
+singen | ein altes Lied | sing/sings/sang + an old song
+trainieren | zweimal pro Woche | train/trains/trained + twice a week
+zutrauen | sich die Prüfung | believe/believes/believed + he can pass the exam
+verschließen | die Tür | lock/locks/locked + the door
+datieren | den Brief auf den 1. Mai | date/dates/dated + the letter 1 May
+abschicken | die Bewerbung | send/sends/sent + off the application
+stecken | im Schloss | be/is/was + in the lock | Der Schlüssel=The key
+entschließen | sich zum Umzug | decide/decides/decided + to move house
+überwiegen | deutlich | outweigh/outweighs/outweighed + the rest clearly | Der Vorteil=The advantage
+benennen | das Problem klar | name/names/named + the problem clearly
+testen | das neue Gerät | test/tests/tested + the new device
+hervorrufen | starke Schmerzen | cause/causes/caused + severe pain | Die Krankheit=The illness
+schärfen | das Messer | sharpen/sharpens/sharpened + the knife
+absinken | in der Nacht | drop/drops/dropped + during the night | Die Temperatur=The temperature
+signalisieren | Interesse | signal/signals/signalled + interest | Der Kunde=The customer
+entnehmen | eine Probe | take/takes/took + a sample
+verweigern | die Unterschrift | refuse/refuses/refused + to sign
+beobachten | die Vögel | watch/watches/watched + the birds
+beantworten | alle Fragen | answer/answers/answered + all the questions
+töten | viele Bienen | kill/kills/killed + many bees | Das Gift=The poison
+schweigen | den ganzen Abend | stay/stays/stayed + silent the whole evening
+bewachen | den Eingang | guard/guards/guarded + the entrance
+stoßen | auf ein Problem | come/comes/came + across a problem
+vernichten | alte Akten | destroy/destroys/destroyed + old files
+ertragen | den Lärm kaum | barely bear/barely bears/barely bore + the noise
+entgegenhalten | dem Chef ein Argument | put/puts/put + an argument to the boss
+niederlegen | sein Amt | resign/resigns/resigned + from his post
+vereinen | zwei Berufe | combine/combines/combined + two professions
+auswandern | nach Kanada | emigrate/emigrates/emigrated + to Canada
+fliehen | vor dem Krieg | flee/flees/fled + from the war
+vermischen | Arbeit und Freizeit | mix/mixes/mixed + work and leisure
+übersteigen | das Budget | exceed/exceeds/exceeded + the budget | Der Preis=The price
+zurückkommen | aus dem Urlaub | come/comes/came + back from holiday
+miterleben | das Ende der Mauer | live/lives/lived + through the end of the Wall
+fassen | einen Entschluss | make/makes/made + a decision
+eignen | sich als Lehrer | be/is/was + suited to being a teacher
+herankommen | an die Daten | get/gets/got + at the data
+definieren | klare Ziele | define/defines/defined + clear goals
+quälen | sich durch das Buch | struggle/struggles/struggled + through the book
+vergrößern | das Foto | enlarge/enlarges/enlarged + the photo
+sich versammeln | vor dem Rathaus | gather/gathers/gathered + in front of the town hall | Die Gruppe=The group
+umwandeln | die Datei | convert/converts/converted + the file
+senden | die Unterlagen | send/sends/sent + the documents
+einschalten | das Licht | switch/switches/switched + on the light
+erkranken | an Grippe | fall/falls/fell + ill with flu
+feststehen | seit gestern | be/is/was + fixed since yesterday | Der Termin=The date
+andeuten | ein Problem | hint/hints/hinted + at a problem
+wischen | den Boden | mop/mops/mopped + the floor
+einbauen | das Ersatzteil | fit/fits/fitted + the spare part
+stabilisieren | den Tisch | stabilise/stabilises/stabilised + the table
+anbringen | ein Schild | put/puts/put + up a sign
+das Protokoll führen | in der Sitzung | take/takes/took + the minutes in the meeting
+die Verspätung melden | im Büro | report/reports/reported + being late to the office
+die Bestellung aufnehmen | am Tisch | take/takes/took + the order at the table | Der Kellner=The waiter
+fortfahren | mit dem Vortrag | continue/continues/continued + with the talk
+sich einlassen auf | auf den Vorschlag | go/goes/went + along with the suggestion
+agieren | sehr vorsichtig | act/acts/acted + very carefully
+entfalten | sein Talent | develop/develops/developed + his talent
+berechtigen zu | zum Eintritt | entitle/entitles/entitled + you to enter | Die Karte=The ticket
+reflektieren | die eigene Arbeit | reflect/reflects/reflected + on his own work
+anfallen | bei jeder Reise | arise/arises/arose + with every trip | Die Gebühr=The fee
+anmerken | etwas zum Zeitplan | make/makes/made + a remark on the schedule
+eindringen | in den Keller | get/gets/got + into the cellar | Das Wasser=The water
+zulegen | um drei Prozent | grow/grows/grew + by three per cent | Der Umsatz=The turnover
+sich annähern | der Lösung | get/gets/got + closer to the solution | Das Team=The team
+klaffen | zwischen den Zähnen | gape/gapes/gaped + between the teeth | Die Lücke=The gap
+weglassen | den Zucker | leave/leaves/left + out the sugar
+dahinterstecken | meistens | be/is/was + mostly behind it | Der Chef=The boss
+bereitliegen | am Empfang | be/is/was + ready at reception | Der Schlüssel=The key
+zurückstellen | die Tasse | put/puts/put + the mug back
+entgegennehmen | das Paket | accept/accepts/accepted + the parcel
+ausdrucken | die Liste | print/prints/printed + out the list
+durchgehen | die Liste | go/goes/went + through the list
+frieren | ohne Mantel | feel/feels/felt + cold without a coat
+abhören | die Nachrichten | check/checks/checked + the messages
+vorbeifahren | am Bahnhof | drive/drives/drove + past the station
+achten | auf den Verkehr | watch/watches/watched + the traffic
+hinhören | genau | listen/listens/listened + closely
+jemanden verbinden mit | den Kunden mit der Chefin | put/puts/put + the customer through to the boss | Er=He
+in der Leitung bleiben | noch eine Minute | hold/holds/held + the line for another minute
+ausrichten | dem Chef Grüße | pass/passes/passed + on greetings to the boss
+sich verwählen | schon wieder | dial/dials/dialled + the wrong number again
+vertagen | die Sitzung | adjourn/adjourns/adjourned + the meeting | Die Leiterin=The head
+das Wort haben | als Erster | have/has/had + the floor first
+zuständig sein | für die Technik | be/is/was + responsible for the equipment
+in Kopie setzen | den Chef | copy/copies/copied + the boss in
+murmeln | einen Namen | murmur/murmurs/murmured + a name
+hinausgehen | auf den Balkon | go/goes/went + out onto the balcony
+aufmachen | das Fenster | open/opens/opened + the window
+anfangen | mit der Arbeit | start/starts/started + work
+einatmen | tief | breathe/breathes/breathed + in deeply
+vertauschen | zwei Pakete | mix/mixes/mixed + up two parcels
+abschaffen | eine alte Regel | abolish/abolishes/abolished + an old rule
+hinwerfen | alles | give/gives/gave + it all up
+anschließen | die Lampe | connect/connects/connected + the lamp
+herausspringen | schon wieder | blow/blows/blew + yet again | Die Sicherung=The fuse
+wundern | sich über den Preis | be/is/was + surprised at the price
+beanstanden | die Rechnung | object/objects/objected + to the bill
+erstatten | dem Kunden den Preis | refund/refunds/refunded + the price to the customer
+bedienen | die Maschine | operate/operates/operated + the machine
+in Betrieb nehmen | die neue Anlage | put/puts/put + the new plant into operation
+die Störung beheben | in einer Stunde | fix/fixes/fixed + the fault in an hour
+mobil arbeiten | zwei Tage pro Woche | work/works/worked + remotely two days a week
+bewilligen | den Antrag | approve/approves/approved + the application | Die Agentur=The agency
+sich umorientieren | beruflich | change/changes/changed + direction professionally
+übertragen | das Spiel | broadcast/broadcasts/broadcast + the match
+umschichten | das Holz | restack/restacks/restacked + the wood
+verantworten | die Entscheidung | take/takes/took + responsibility for the decision
+rücken | den Stuhl ans Fenster | move/moves/moved + the chair to the window
+unterliegen | der Schweigepflicht | be/is/was + bound to secrecy
+vervielfachen | den Umsatz | multiply/multiplies/multiplied + sales | Die Firma=The company
+produzieren | Möbel | produce/produces/produced + furniture | Die Firma=The company
+interpretieren | das Gedicht | interpret/interprets/interpreted + the poem
+sichern | die Daten | back/backs/backed + up the data
+befinden | über den Antrag | decide/decides/decided + on the application | Das Gericht=The court
+vollziehen | den letzten Schritt | carry/carries/carried + out the last step
+entlehnen | ein Wort aus dem Englischen | borrow/borrows/borrowed + a word from English
+verkürzen | die Wartezeit | shorten/shortens/shortened + the waiting time
+verwerfen | den ersten Plan | reject/rejects/rejected + the first plan
+erweitern | das Angebot | expand/expands/expanded + the range | Der Laden=The shop
+ausschreiben | eine Stelle | advertise/advertises/advertised + a job | Die Firma=The company
+beabsichtigen | einen Umzug | intend/intends/intended + to move
+begünstigen | große Betriebe | favour/favours/favoured + big businesses | Das Gesetz=The law
+begegnen | der Nachbarin im Park | meet/meets/met + the neighbour in the park
+verdoppeln | den Preis | double/doubles/doubled + the price
+stützen | die alte Mauer | support/supports/supported + the old wall | Der Balken=The beam
+entstammen | einer großen Familie | come/comes/came + from a big family
+darstellen | ein Problem | present/presents/presented + a problem | Der Lärm=The noise
+entziehen | dem Fahrer den Führerschein | take/takes/took + the driver’s licence away | Der Richter=The judge
+zufallen | der Tochter | go/goes/went + to the daughter | Das Haus=The house
+abschätzen | die Kosten | estimate/estimates/estimated + the costs
+verschenken | alte Bücher | give/gives/gave + away old books
+anführen | drei Gründe | give/gives/gave + three reasons
+nachsteuern | bei Bedarf | make/makes/made + adjustments when needed
+koppeln | den Lohn an die Leistung | link/links/linked + pay to performance
+erfolgen | per Post | take/takes/took + place by post | Die Lieferung=Delivery
+gewichten | die Antworten | weight/weights/weighted + the answers
+unterstellen | dem Kollegen böse Absicht | accuse/accuses/accused + the colleague of bad intentions
+verbringen | den Sommer am Meer | spend/spends/spent + the summer by the sea
+zusammenfallen | mit den Ferien | coincide/coincides/coincided + with the holidays | Das Fest=The festival
+treten | ans Fenster | step/steps/stepped + to the window
+etwas in Erwägung ziehen | einen Umzug | consider/considers/considered + a move
+Stellung nehmen | zu dem Vorwurf | comment/comments/commented + on the accusation
+etwas zur Kenntnis nehmen | die Kritik | take/takes/took + note of the criticism
+auf etwas zurückkommen | auf das Angebot | come/comes/came + back to the offer
+darlegen | die Gründe | set/sets/set + out the reasons
+ausloten | die Möglichkeiten | explore/explores/explored + the possibilities
+vorgehen | Schritt für Schritt | proceed/proceeds/proceeded + step by step
+widerspiegeln | die Stimmung im Team | reflect/reflects/reflected + the mood in the team | Die Umfrage=The survey
+abschneiden | bei der Prüfung gut | do/does/did + well in the exam
+durchlaufen | alle Abteilungen | go/goes/went + through all the departments
+verdrängen | den Ärger | push/pushes/pushed + the trouble out of mind
+scannen | den Vertrag | scan/scans/scanned + the contract
+entgehen | ihr nicht | not escape/does not escape/did not escape + her notice | Der Fehler=The mistake
+anfertigen | eine Zeichnung | make/makes/made + a drawing
+aufdecken | den Betrug | uncover/uncovers/uncovered + the fraud
+hinterlassen | eine Nachricht | leave/leaves/left + a message
+umgeben | das Haus | surround/surrounds/surrounded + the house | Ein Garten=A garden
+hineingelangen | ohne Karte nicht | not get/does not get/did not get + in without a card
+hinausgelangen | durch das Fenster | get/gets/got + out through the window
+beschleunigen | das Verfahren | speed/speeds/sped + up the procedure
+verbrauchen | viel Strom | use/uses/used + a lot of electricity | Die Maschine=The machine
+reisen | nach Wien | travel/travels/travelled + to Vienna
+angehören | dem Betriebsrat | belong/belongs/belonged + to the works council
+austreten | aus dem Verein | leave/leaves/left + the club
+strukturieren | den Bericht | structure/structures/structured + the report
+gleichstellen | die beiden Gruppen | put/puts/put + the two groups on an equal footing | Das Gesetz=The law
+erfüllen | alle Bedingungen | meet/meets/met + all the conditions
+verengen | den Blick | narrow/narrows/narrowed + the view | Die Zahl=The figure
+abfragen | den Kontostand | check/checks/checked + the account balance
+riskieren | seinen Ruf | risk/risks/risked + his reputation
+hinauslaufen | auf einen Streit | amount/amounts/amounted + to a quarrel | Das=That
+zusammenhängen | mit dem Wetter | be/is/was + connected with the weather | Das=That
+berechnen | die Kosten | calculate/calculates/calculated + the costs
+übereinstimmen | mit dem Original | match/matches/matched + the original | Die Kopie=The copy
+addieren | die Beträge | add/adds/added + up the amounts
+wahrnehmen | jedes Geräusch | perceive/perceives/perceived + every noise
+erhitzen | das Wasser | heat/heats/heated + the water
+eröffnen | ein Geschäft | open/opens/opened + a shop
+schwanken | stark | vary/varies/varied + a lot | Der Preis=The price
+verschärfen | die Regeln | tighten/tightens/tightened + the rules | Die Firma=The company
+aufzehren | den ganzen Gewinn | eat/eats/ate + up the whole profit | Die Miete=The rent
+reproduzieren | das Ergebnis | reproduce/reproduces/reproduced + the result
+kalibrieren | die Waage | calibrate/calibrates/calibrated + the scales
+zurückwerfen | den Ball | throw/throws/threw + the ball back
+überliefern | die alten Lieder | hand/hands/handed + down the old songs | Das Dorf=The village
+herauslösen | die Schrauben | take/takes/took + the screws out
+verlängern | den Vertrag | extend/extends/extended + the contract
+niederschlagen | sich in den Zahlen | be/is/was + reflected in the figures | Das=That
+freihalten | den Fluchtweg | keep/keeps/kept + the escape route clear
+erwerben | ein Zertifikat | acquire/acquires/acquired + a certificate
+durcharbeiten | das ganze Handbuch | work/works/worked + through the whole manual
+abzeichnen | sich deutlich | begin/begins/began + to show clearly | Die Lösung=The solution
+verkehren | die Aussage ins Gegenteil | turn/turns/turned + the statement into its opposite
+weiterwirken | noch lange | go/goes/went + on having an effect for a long time | Der Streit=The quarrel
+anlegen | einen strengen Maßstab | apply/applies/applied + a strict standard
+versorgen | die Gäste mit Wasser | supply/supplies/supplied + the guests with water
+verringern | das Risiko | reduce/reduces/reduced + the risk
+ausstatten | das Büro mit Lampen | equip/equips/equipped + the office with lamps
+implizieren | einen Vorwurf | imply/implies/implied + an accusation | Die Frage=The question
+widerlegen | die These | refute/refutes/refuted + the theory
+beimessen | dem Titel wenig Bedeutung | attach/attaches/attached + little importance to the title
+beliefern | drei Restaurants | supply/supplies/supplied + three restaurants
+gegenübersitzen | dem neuen Kollegen | sit/sits/sat + opposite the new colleague
+eingießen | dem Gast Tee | pour/pours/poured + the guest some tea
+nachgeben | nach langem Streit | give/gives/gave + in after a long quarrel
+platzen | an der Wand | burst/bursts/burst + on the wall | Der Ballon=The balloon
+mitgeben | dem Kind ein Brot | give/gives/gave + the child a sandwich to take along
+durchstreichen | das falsche Wort | cross/crosses/crossed + out the wrong word
+zurücklehnen | sich entspannt | lean/leans/leaned + back, relaxed
+umpacken | die Ware in kleine Kisten | repack/repacks/repacked + the goods into small boxes
+ersparen | uns viel Arbeit | save/saves/saved + us a lot of work | Das Programm=The program
+austrinken | den Tee | finish/finishes/finished + the tea
+explodieren | im Sommer | shoot/shoots/shot + up in summer | Der Preis=The price
+befragen | alle Mitarbeiter | survey/surveys/surveyed + all employees
+täuschen | sich in dem Datum | be/is/was + mistaken about the date
+falten | den Brief | fold/folds/folded + the letter
+ahnen | nichts von der Überraschung | suspect/suspects/suspected + nothing about the surprise
+räuspern | sich vor der Rede | clear/clears/cleared + her throat before the speech
+zurückweisen | den Vorwurf | reject/rejects/rejected + the accusation
+aufhören | mit dem Rauchen | stop/stops/stopped + smoking
+zuknallen | die Tür | slam/slams/slammed + the door
+verrechnen | sich um hundert Euro | miscalculate/miscalculates/miscalculated + by a hundred euros
+feststecken | im Stau | be/is/was + stuck in the traffic jam | Der Bus=The bus
+kontaktieren | die Versicherung | contact/contacts/contacted + the insurance company
+übersetzen | den Vertrag ins Englische | translate/translates/translated + the contract into English
+hinlegen | das Buch | put/puts/put + the book down
+seufzen | über die Rechnung | sigh/sighs/sighed + over the bill
+stillstehen | seit gestern | be/is/was + at a standstill since yesterday | Die Maschine=The machine
+einrichten | ein neues Büro | set/sets/set + up a new office
+sperren | die Karte | block/blocks/blocked + the card | Die Bank=The bank
+weitertippen | ohne Pause | go/goes/went + on typing without a break
+klopfen | an die Tür | knock/knocks/knocked + at the door
+beschönigen | die schlechten Zahlen | gloss/glosses/glossed + over the bad figures
+reinigen | die Maschine | clean/cleans/cleaned + the machine
+hinstellen | zwei Gläser | put/puts/put + out two glasses
+verstopfen | den Abfluss | block/blocks/blocked + the drain | Das Papier=The paper
+aufgeben | den Plan | give/gives/gave + up the plan
+darüberlegen | ein Tuch | put/puts/put + a cloth over it
+aufschrauben | das Gerät | unscrew/unscrews/unscrewed + the device
+hochhalten | den Ausweis | hold/holds/held + up the identity card
+kaputtgehen | nach einem Jahr | break/breaks/broke + after a year | Das Gerät=The device
+versagen | im letzten Moment | fail/fails/failed + at the last moment | Die Technik=The technology
+dastehen | ohne Geld | be/is/was + left standing there without money
+zurechtlegen | sich eine Antwort | prepare/prepares/prepared + an answer
+berichtigen | die Adresse | correct/corrects/corrected + the address
+zusammensuchen | alle Unterlagen | gather/gathers/gathered + all the documents together
+diktieren | einen Brief | dictate/dictates/dictated + a letter
+präsentieren | den neuen Plan | present/presents/presented + the new plan
+ausdrücken | den Dank des Teams | express/expresses/expressed + the team’s thanks
+begeistern | das Publikum | inspire/inspires/inspired + the audience | Die Rede=The speech
+integrieren | neue Kollegen ins Team | integrate/integrates/integrated + new colleagues into the team
+kennzeichnen | die Kartons | label/labels/labelled + the boxes
+aufhalten | den ganzen Verkehr | hold/holds/held + up all the traffic | Der Unfall=The accident
+stoppen | die Maschine | stop/stops/stopped + the machine
+analysieren | die Fehler | analyse/analyses/analysed + the mistakes
+sich ausbreiten | im ganzen Haus | spread/spreads/spread + throughout the building | Das Gerücht=The rumour
+empfangen | die Gäste | welcome/welcomes/welcomed + the guests
+überschreiten | die Frist | exceed/exceeds/exceeded + the time limit
+basieren auf | auf wahren Ereignissen | be/is/was + based on true events | Der Film=The film
+bekämpfen | das Feuer | fight/fights/fought + the fire
+sich beklagen über | über den Lärm | complain/complains/complained + about the noise
+abwarten | das Ergebnis | wait/waits/waited + for the result
+schlucken | die Tablette | swallow/swallows/swallowed + the tablet
+eingehen auf | auf die Frage | respond/responds/responded + to the question
+drohen | mit einer Klage | threaten/threatens/threatened + legal action
+angehen | das Problem | tackle/tackles/tackled + the problem
+drängen auf | auf eine Antwort | press/presses/pressed + for an answer
+zukommen | dem Team | fall/falls/fell + to the team | Eine große Rolle=A big role
+verbergen | die Wahrheit | hide/hides/hid + the truth
+absehen von | von einer Strafe | refrain/refrains/refrained + from a penalty
+befürchten | einen Verlust | fear/fears/feared + a loss
+sich widmen | der neuen Aufgabe | devote/devotes/devoted + himself to the new task
+identifizieren | die Ursache | identify/identifies/identified + the cause
+vergeben | den Auftrag an eine Firma | award/awards/awarded + the contract to a company | Die Stadt=The city
+auszeichnen | den besten Betrieb | give/gives/gave + an award to the best company | Die Jury=The jury
+ergreifen | strenge Maßnahmen | take/takes/took + strict measures
+verbleiben | im Betrieb | remain/remains/remained + in the company
+dominieren | den Markt | dominate/dominates/dominated + the market | Der Konzern=The group
+mangeln an | an Zeit | be/is/was + a lack of time | Es=There
+verkünden | das Ergebnis | announce/announces/announced + the result
+hemmen | das Wachstum | hamper/hampers/hampered + growth | Die Steuer=The tax
+verdanken | den Erfolg seinem Team | owe/owes/owed + the success to his team
+neigen zu | zu Übertreibungen | tend/tends/tended + to exaggerate
+nachgehen | der Beschwerde | look/looks/looked + into the complaint
+aufzeigen | mehrere Schwächen | point/points/pointed + out several weaknesses | Der Bericht=The report
+erleiden | einen Unfall | suffer/suffers/suffered + an accident
+freisetzen | viel Energie | release/releases/released + a lot of energy | Die Reaktion=The reaction
+sich aneignen | neues Wissen | acquire/acquires/acquired + new knowledge
+vernetzen | die Standorte | connect/connects/connected + the sites
+hinzuziehen | eine Fachfrau | consult/consults/consulted + an expert
+freuen | sich auf den Urlaub | look/looks/looked + forward to the holiday
+atmen | ruhig | breathe/breathes/breathed + calmly
+ticken | laut | tick/ticks/ticked + loudly | Die Uhr=The clock
+anmachen | das Licht | switch/switches/switched + the light on
+hineingehen | leise | go/goes/went + in quietly
+hineinlassen | den Hund | let/lets/let + the dog in
+hineingehören | nicht | not belong/does not belong/did not belong + in there | Das Wort=The word
+vertrauen | der Kollegin | trust/trusts/trusted + the colleague
+flüstern | ein Wort | whisper/whispers/whispered + a word
+rühren | in der Suppe | stir/stirs/stirred + the soup
+leeren | den Briefkasten | empty/empties/emptied + the letterbox
+bestehlen | die Nachbarn | steal/steals/stole + from the neighbours
+abwischen | den Tisch | wipe/wipes/wiped + the table
+zittern | vor Kälte | tremble/trembles/trembled + with cold
+vibrieren | leise | vibrate/vibrates/vibrated + quietly | Das Handy=The phone
+verschicken | eine E-Mail | send/sends/sent + an e-mail
+lächeln | freundlich | smile/smiles/smiled + in a friendly way
+danken | der Nachbarin | thank/thanks/thanked + the neighbour
+duzen | den Chef | say/says/said + “du” to the boss
+starren | auf den Bildschirm | stare/stares/stared + at the screen
+überweisen | das Geld | transfer/transfers/transferred + the money
+freistellen | die Mitarbeiterin | suspend/suspends/suspended + the employee
+nachschenken | den Wein | pour/pours/poured + more wine
+umgehen | mit Geld | deal/deals/dealt + with money
+anvertrauen | ihr ein Geheimnis | confide/confides/confided + a secret to her
+munkeln | im Flur | whisper/whispers/whispered + rumours in the corridor
+wachen | die ganze Nacht | keep/keeps/kept + watch all night
+kauern | unter dem Tisch | crouch/crouches/crouched + under the table
+aufbrechen | die Tür | break/breaks/broke + the door open
+nähern | sich dem Haus | approach/approaches/approached + the house
+tasten | nach dem Schalter | feel/feels/felt + for the switch
+beiseiteschaffen | das Geld | put/puts/put + the money aside secretly
+verdächtigen | den Nachbarn | suspect/suspects/suspected + the neighbour
+verschweigen | den Fehler | keep/keeps/kept + the mistake secret
+zupfen | an der Jacke | pluck/plucks/plucked + at the jacket
+wickeln | das Glas in Papier | wrap/wraps/wrapped + the glass in paper
+mithören | am Telefon | listen/listens/listened + in on the phone
+beitragen | zum Erfolg | contribute/contributes/contributed + to the success

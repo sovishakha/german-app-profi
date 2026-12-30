@@ -1,0 +1,64 @@
+# w15 | Stand 14 | C1 | Beruf & Messe | Drei Tage lang verkauft Pavel eine Pumpe, und am besten gelingt es ihm, als sie nicht läuft.
+==
+Stand 14 lag genau zwischen den Toiletten und dem {{Notausgang}}. = Stand 14 was exactly between the toilets and the emergency exit.
+„Da kommt wenigstens jeder einmal {{vorbei}}“, hatte die Chefin gesagt. = “At least everybody passes by there once,” the boss had said.
+Pavel Novák baute die Pumpe auf, ein blaues Gerät, kaum größer als ein {{Brotkasten}}. = Pavel Novák set up the pump, a blue device hardly bigger than a bread bin.
+Sie konnte Wasser reinigen, ohne {{Strom}} zu brauchen, was man ihr leider nicht ansah. = It could clean water without needing electricity, which unfortunately you could not tell by looking at it.
+==
+Am ersten Tag sagte er {{hundertmal}} denselben Satz. = On the first day he said the same sentence a hundred times.
+„Unsere innovative Lösung optimiert die {{Wasseraufbereitung}} im Außenbereich.“ = “Our innovative solution optimises outdoor water treatment.”
+Die Leute nickten, nahmen einen {{Kugelschreiber}} und gingen weiter. = People nodded, took a ballpoint pen and walked on.
+Gegen Abend fragte ein {{Mädchen}}, was das blaue Ding eigentlich mache. = Towards evening a girl asked what the blue thing actually did.
+„Es macht aus {{schmutzigem}} Wasser sauberes“, sagte Pavel und hörte sich selbst zum ersten Mal zu. = “It turns dirty water into clean water,” said Pavel and listened to himself for the first time.
+„Sagen Sie das doch gleich“, meinte das Mädchen und nahm {{zwei}} Kugelschreiber. = “Why don’t you say so right away,” said the girl and took two pens.
+==
+Am zweiten Tag stellte er zwei {{Gläser}} hin, ein trübes und ein klares. = On the second day he put out two glasses, one cloudy and one clear.
+Nun blieben die Leute stehen, und einige {{tranken}} sogar. = Now people stopped, and some even drank.
+Eine Frau in {{Wanderschuhen}} stellte Fragen, die nicht im Prospekt beantwortet wurden. = A woman in hiking boots asked questions that were not answered in the brochure.
+Was passiere, wenn der Filter {{verstopft}}, wer ihn wechsle und was er koste? = What happened if the filter got blocked, who changed it and what did it cost?
+Pavel antwortete, so gut er konnte, und notierte, was er nicht {{wusste}}. = Pavel answered as well as he could and noted down what he did not know.
+==
+Am dritten Tag gab die Pumpe um elf Uhr den {{Geist}} auf. = On the third day the pump gave up the ghost at eleven o’clock.
+Ausgerechnet da kam die Frau in den Wanderschuhen {{zurück}}, und zwar mit drei Kollegen. = Just then the woman in the hiking boots came back, and with three colleagues.
+Pavel hätte das {{Tuch}} darüberlegen und von einer Pause sprechen können. = Pavel could have put the cloth over it and talked about a break.
+Stattdessen {{schraubte}} er das Gerät vor ihren Augen auf. = Instead he unscrewed the device in front of their eyes.
+„Der Filter ist {{verstopft}}“, sagte er, „drei Tage Messewasser, das schafft selbst sie nicht.“ = “The filter is blocked,” he said, “three days of trade fair water, not even she can manage that.”
+==
+Der Wechsel dauerte vier {{Minuten}}, und die Frau sah dabei auf ihre Uhr. = Changing it took four minutes, and the woman looked at her watch while he did it.
+„Ohne {{Werkzeug}}?“, fragte sie, und Pavel hielt eine Münze hoch. = “Without tools?” she asked, and Pavel held up a coin.
+Sie betreibe vierzig Berghütten, sagte sie, und dort gehe {{ständig}} etwas kaputt. = She ran forty mountain huts, she said, and something was always breaking down there.
+Ein Gerät, das nie versagt, glaube sie {{niemandem}}. = A device that never fails, she would not believe anybody about that.
+Eines, das ein Hüttenwirt mit einer {{Münze}} reparieren könne, sei etwas anderes. = One that a hut keeper could repair with a coin was a different matter.
+==
+Auf der Rückfahrt schrieb Pavel den {{Bericht}} für seine Chefin. = On the way back Pavel wrote the report for his boss.
+Unter „Standlage“ trug er ein: {{hervorragend}}. = Under “location of the stand” he entered: excellent.
+Unter „Besondere {{Vorkommnisse}}“ stand: Pumpe ausgefallen, vierzig Stück verkauft. = Under “special incidents” it said: pump broke down, forty units sold.
+Übrig geblieben waren {{neunhundert}} Kugelschreiber. = Nine hundred pens were left over.
+X Rabatt, Vertrag, Kaffee, Plakat, Kunde, Werbung
+G die Messe, -n=trade fair ; der Stand, ¨-e=stand ; der Prospekt, -e=brochure ; der Notausgang, ¨-e=emergency exit ; die Wasseraufbereitung=water treatment ; trüb=cloudy, murky ; verstopfen=to block, to clog ; den Geist aufgeben=to give up the ghost, to break down ; betreiben=to run, to operate ; das Vorkommnis, -se=incident
+Q Warum hört am ersten Tag niemand richtig zu? | Pavel spricht zu leise. ; Pavels Satz ist kompliziert und sagt wenig. ; Die Pumpe ist kaputt. ; Der Stand ist geschlossen. | 2 | „Innovative Lösung“: Niemand versteht, was das Gerät tut.
+Q Wer hilft Pavel, besser zu erklären? | Seine Chefin. ; Ein Konkurrent. ; Ein Mädchen mit einer einfachen Frage. ; Die Frau in Wanderschuhen. | 3 | Danach sagt er: Aus schmutzigem Wasser wird sauberes.
+Q Was tut Pavel, als die Pumpe ausfällt? | Er öffnet sie vor den Besuchern. ; Er legt ein Tuch darüber. ; Er ruft die Chefin an. ; Er macht Pause. | 1 | Er zeigt offen, was kaputt ist.
+Q Was überzeugt die Frau? | Der niedrige Preis. ; Die blaue Farbe. ; Dass das Gerät nie versagt. ; Dass man es leicht selbst reparieren kann. | 4 | Eine Münze und vier Minuten genügen.
+Q Was ist an Pavels Bericht komisch? | Er enthält keine Zahlen. ; Er schreibt nur über Kaffee. ; Ausfall und Erfolg stehen in einer Zeile. ; Er ist auf Tschechisch. | 3 | Pumpe ausgefallen, vierzig Stück verkauft.
+W Erklären Sie in 1–2 Sätzen, warum gerade der Ausfall der Pumpe zum Erfolg geführt hat. | Gerade weil die Pumpe ausfiel, konnte Pavel zeigen, wie schnell sie sich reparieren lässt. Für die Betreiberin der Berghütten war das wichtiger als jedes Versprechen. | Gerade weil ; reparieren lässt ; wichtiger als
+W Schreiben Sie der Frau, die sich für vierzig Pumpen interessiert: Bedanken Sie sich, fassen Sie das Gespräch zusammen, beantworten Sie eine offene Frage und schlagen Sie den nächsten Schritt vor. | Sehr geehrte Frau Gruber, herzlichen Dank für Ihren Besuch an unserem Stand und die vielen genauen Fragen. Wie besprochen suchen Sie für Ihre vierzig Hütten ein Gerät, das ohne Strom arbeitet und sich vor Ort reparieren lässt. Offen geblieben war, wie lange ein Filter hält: Bei normaler Nutzung sind es etwa sechs Monate, ein Ersatzfilter kostet achtzehn Euro. Gern stellen wir Ihnen zwei Geräte für einen Monat kostenlos zum Testen zur Verfügung. Danach könnten wir in Ruhe über Mengen und Preise sprechen. Wäre Ihnen eine Lieferung in der kommenden Woche recht? Mit freundlichen Grüßen | Wie besprochen ; Offen geblieben ; zur Verfügung ; Danach ; Wäre | Herzlichen Dank für … ; Wie besprochen … ; Offen geblieben war noch die Frage, … ; Gern stellen wir Ihnen … zur Verfügung. ; Als nächsten Schritt schlage ich vor, …
+B 0 3 Sie konnte / Wasser reinigen, / ohne / Strom / zu brauchen, / was / man ihr leider / nicht ansah. | rel | Relativsatz mit „was“ | „was“ bezieht sich auf den ganzen Satz davor.
+B 1 3 Gegen Abend / fragte / ein Mädchen, / was / das blaue Ding / eigentlich / mache. | ki | Indirekte Frage | In der indirekten Frage steht das Verb am Ende, hier im Konjunktiv I.
+B 2 2 Eine Frau / in Wanderschuhen / stellte Fragen, / die / nicht im Prospekt / beantwortet / wurden. | rel | Relativsatz im Passiv | „die“ meint die Fragen, deshalb Plural: wurden.
+B 3 2 Pavel / hätte / das Tuch / darüberlegen / und von einer Pause / sprechen / können. | kii | hätte … können | So wäre es möglich gewesen, aber er hat es nicht getan.
+B 4 3 Ein Gerät, / das / nie / versagt, / glaube sie / niemandem. | vorfeld | Objekt am Satzanfang | jemandem etwas glauben: Das „Etwas“ steht hier vorn und wird betont.
+B 5 3 Übrig / geblieben / waren / neunhundert / Kugelschreiber. | vorfeld | Partizip am Satzanfang | Das Partizip steht vorn, die Pointe kommt am Schluss.
+C ansehen=here: to tell by looking=ansah ; optimieren=to optimise=optimiert ; notieren=to note down=notierte ; ausgerechnet=of all people / times, just=Ausgerechnet ; stattdessen=instead=Stattdessen ; versagen=to fail=versagt ; ständig=constantly=ständig ; ausfallen=to break down, to fail=ausgefallen
+T call | Sprachnachricht von Frau Gruber | Guten Tag, Herr Novák, hier spricht Gruber von den Berghütten Oberland. Meine Kollegen sind einverstanden, wir möchten vierzig Pumpen bestellen. Zwölf davon bräuchten wir allerdings schon vor dem 15. Mai, weil dann die ersten Hütten öffnen. Der Rest hat Zeit bis Ende Juni. Dazu bitte pro Gerät zwei Ersatzfilter. Eine Frage noch: Gibt es die Anleitung auch auf Italienisch? Zwei unserer Wirte kommen aus Südtirol. Schicken Sie mir das Angebot bitte per E-Mail, telefonisch bin ich diese Woche schlecht zu erreichen.
+Kundin: Frau {{Gruber;Huber;Graber}}, Berghütten Oberland
+Bestellung: {{40;14;44}} Pumpen
+Erste Lieferung: {{12;20;2}} Stück vor dem {{15. Mai;5. Mai;15. Juni}}
+Rest: bis Ende {{Juni;Juli;Mai}}
+Zubehör: {{80;40;12}} Ersatzfilter
+Klären: Anleitung auf {{Italienisch;Tschechisch;Englisch}}
+Angebot {{per E-Mail;telefonisch;per Post}} schicken
+V Stellen Sie ein Produkt vor, das Ihren Alltag wirklich verbessert hat. | Was es ist und was es kann ; Wie Ihr Alltag vorher aussah ; Nachteile oder Grenzen ; Wem Sie es empfehlen würden | Ich möchte Ihnen heute … vorstellen. ; Bevor ich … hatte, musste ich … ; Einen Nachteil möchte ich nicht verschweigen: … ; Empfehlen würde ich es allen, die … | Ich möchte Ihnen heute etwas ganz Einfaches vorstellen: meinen Fahrradanhänger. Er trägt vierzig Kilo und lässt sich in einer Minute zusammenklappen. Bevor ich ihn hatte, musste ich für jeden Einkauf das Auto nehmen und lange einen Parkplatz suchen. Einen Nachteil möchte ich nicht verschweigen: Bei Regen wird alles nass, und bergauf merkt man das Gewicht. Empfehlen würde ich ihn allen, die in der Stadt wohnen und keine Lust auf Staus haben. Gern beantworte ich jetzt Ihre Fragen.
+N Ist das nicht einfach zu teuer? | Auf den ersten Blick schon. Rechnet man aber Benzin und Parkgebühren dagegen, hatte ich das Geld nach einem Jahr wieder heraus.
+N Was würden Sie an dem Produkt ändern? | Ich würde einen festen Deckel ergänzen, damit die Sachen trocken bleiben. Alles andere gefällt mir so, wie es ist.
+L Ihre Firma hat für die nächste Messe nur Geld für eine Sache: einen besseren Platz oder einen Film über das Produkt. | Wir nehmen den besseren Platz. Ein guter Platz ist alles. | Da bin ich nur teilweise deiner Meinung. ; Die Erfahrung hat gezeigt, dass … ; Ließe sich beides verbinden, indem … ? ; Dann halten wir fest, dass … | Da bin ich nur teilweise deiner Meinung. Die Erfahrung hat gezeigt, dass die Leute stehen bleiben, wenn sie etwas ausprobieren können. Einen Film können wir danach das ganze Jahr zeigen. Ließe sich beides verbinden, indem wir mit dem Handy selbst einen kurzen Film drehen? Dann bliebe Geld für einen etwas besseren Platz. Halten wir fest, dass ich nach den Preisen frage und du einen Entwurf für den Film machst.

@@ -1,0 +1,2417 @@
+{
+ "id": "e01",
+ "title": "Was in einer Zelle geschieht",
+ "level": "C1",
+ "theme": "Biologie & Leben",
+ "blurb": "Jede Zelle ist eine chemische Fabrik. Ein Rundgang durch ihre Bestandteile.",
+ "paragraphs": [
+  {
+   "de": [
+    "Der Körper eines Menschen besteht aus etwa dreißig Billionen {{Zellen}}.",
+    "Jede von ihnen ist von einer {{Membran}} umgeben, die entscheidet, was hinein- und hinausgelangt.",
+    "Im Inneren schwimmen Moleküle, die aus den immer gleichen chemischen {{Elementen}} aufgebaut sind.",
+    "Kohlenstoff, Sauerstoff, Wasserstoff und Stickstoff bilden zusammen den größten {{Bestandteil}} aller organischen Substanz.",
+    "Organische Chemie heißt deshalb schlicht die Chemie der {{Kohlenstoffverbindungen}}.",
+    "Beim Atmen nimmt der Körper Sauerstoff auf und gibt {{Kohlenstoffdioxid}} wieder ab."
+   ],
+   "enS": [
+    "A human body consists of about thirty trillion cells.",
+    "Each of them is surrounded by a membrane which decides what gets in and out.",
+    "Inside float molecules built from the same chemical elements throughout.",
+    "Carbon, oxygen, hydrogen and nitrogen together make up the largest component of all organic matter.",
+    "Organic chemistry is therefore simply the chemistry of carbon compounds.",
+    "In breathing, the body takes in oxygen and gives carbon dioxide back out."
+   ],
+   "f": [
+    {
+     "4": 0
+    },
+    {
+     "3": 1,
+     "7": 2,
+     "9": 3,
+     "11": 4,
+     "13": 5
+    },
+    {
+     "2": 6,
+     "11": 7,
+     "12": 8
+    },
+    {
+     "5": 9
+    },
+    {
+     "2": 10
+    },
+    {
+     "2": 11,
+     "6": 12,
+     "8": 13,
+     "11": 14
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     10,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     -22
+    ],
+    [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    [
+     -36,
+     36,
+     -38,
+     20,
+     -39,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    [
+     45,
+     47,
+     48,
+     49,
+     50,
+     51,
+     47,
+     52,
+     -54
+    ],
+    [
+     54,
+     55,
+     56,
+     0,
+     1,
+     36,
+     56,
+     20,
+     57,
+     58,
+     59,
+     57
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die wichtigsten Werkzeuge der Zelle sind {{Proteine}}.",
+    "Sie entstehen, indem einzelne Aminosäuren in einer bestimmten Reihenfolge verknüpft {{werden}}.",
+    "Welche Reihenfolge das ist, steht in den {{Genen}}, die auf den Chromosomen liegen.",
+    "Ein einziger Fehler in dieser Abfolge kann die Funktion des fertigen Proteins vollständig {{zerstören}}."
+   ],
+   "enS": [
+    "The cell’s most important tools are proteins.",
+    "They arise when individual amino acids are linked in a particular order.",
+    "Which order that is, is set down in the genes, which lie on the chromosomes.",
+    "A single error in this sequence can completely destroy the function of the finished protein."
+   ],
+   "f": [
+    {
+     "5": 15
+    },
+    {
+     "1": 16,
+     "9": 17,
+     "10": 18
+    },
+    {
+     "3": 19,
+     "4": 20,
+     "12": 21
+    },
+    {
+     "6": 22,
+     "13": 23
+    }
+   ],
+   "w": [
+    [
+     60,
+     61,
+     62,
+     63,
+     8,
+     34,
+     64
+    ],
+    [
+     65,
+     66,
+     67,
+     68,
+     -70,
+     70,
+     13,
+     71,
+     72,
+     73,
+     74
+    ],
+    [
+     75,
+     72,
+     76,
+     12,
+     77,
+     70,
+     28,
+     78,
+     26,
+     79,
+     28,
+     80,
+     81
+    ],
+    [
+     82,
+     83,
+     84,
+     70,
+     85,
+     86,
+     87,
+     51,
+     88,
+     89,
+     90,
+     64,
+     91,
+     92
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein besonderer Typ von Protein sind die {{Enzyme}}.",
+    "Sie beschleunigen chemische Reaktionen, ohne dabei selbst verbraucht zu {{werden}}.",
+    "Ohne sie liefen viele Vorgänge im Körper so langsam ab, dass sie praktisch nicht {{stattfänden}}.",
+    "Die Verdauung, die Atmung und der gesamte Stoffwechsel beruhen auf dieser {{Beschleunigung}}.",
+    "Ob eine Lösung sauer oder basisch reagiert, entscheidet über sehr viele biologische {{Vorgänge}}.",
+    "Schon eine kleine Verschiebung des Wertes kann Enzyme dauerhaft {{unbrauchbar}} machen."
+   ],
+   "enS": [
+    "A particular type of protein are the enzymes.",
+    "They speed up chemical reactions without themselves being consumed.",
+    "Without them many processes in the body would run so slowly that they would practically not take place at all.",
+    "Digestion, respiration and the whole metabolism rest on this acceleration.",
+    "Whether a solution reacts as an acid or a base determines a great many biological processes.",
+    "Even a small shift in the value can render enzymes permanently useless."
+   ],
+   "en": "A particular type of protein are the enzymes. They speed up chemical reactions without themselves being consumed. Without them many processes in the body would run so slowly that they would practically not take place at all. Digestion, respiration and the whole metabolism rest on this acceleration. Whether a solution reacts as an acid or a base determines a great many biological processes. Even a small shift in the value can render enzymes permanently useless.",
+   "f": [
+    {
+     "5": 15
+    },
+    {
+     "1": 24,
+     "7": 25,
+     "9": 26
+    },
+    {
+     "2": 27,
+     "9": 28,
+     "14": 29
+    },
+    {
+     "8": 30
+    },
+    {
+     "6": 31,
+     "7": 3
+    },
+    {
+     "6": 32,
+     "10": 33
+    }
+   ],
+   "w": [
+    [
+     82,
+     93,
+     94,
+     10,
+     64,
+     34,
+     60,
+     95
+    ],
+    [
+     65,
+     96,
+     31,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103
+    ],
+    [
+     98,
+     104,
+     105,
+     106,
+     107,
+     22,
+     1,
+     108,
+     109,
+     105,
+     110,
+     65,
+     111,
+     112,
+     113
+    ],
+    [
+     51,
+     -115,
+     51,
+     115,
+     20,
+     0,
+     116,
+     -118,
+     118,
+     118,
+     85,
+     119
+    ],
+    [
+     120,
+     121,
+     122,
+     123,
+     124,
+     -126,
+     126,
+     127,
+     127,
+     128,
+     106,
+     129,
+     107
+    ],
+    [
+     130,
+     121,
+     131,
+     132,
+     89,
+     133,
+     87,
+     95,
+     134,
+     135,
+     136
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Damit eine Zelle weiß, was der Rest des Körpers gerade {{tut}}, braucht sie Signale.",
+    "Hormone reisen durch die Gefäße und binden an {{Rezeptoren}} auf der Zelloberfläche.",
+    "Erst dieses Andocken löst im Inneren eine Kette weiterer Reaktionen {{aus}}.",
+    "Man kann sich das Prinzip wie einen Schlüssel vorstellen, der nur in ein einziges Schloss {{passt}}."
+   ],
+   "enS": [
+    "So that a cell knows what the rest of the body is currently doing, it needs signals.",
+    "Hormones travel through the vessels and bind to receptors on the cell surface.",
+    "Only this docking triggers a chain of further reactions inside.",
+    "One can picture the principle as a key that fits only a single lock."
+   ],
+   "f": [
+    {
+     "3": 34,
+     "10": 35,
+     "11": 36
+    },
+    {
+     "1": 37,
+     "6": 38
+    },
+    {
+     "3": 39,
+     "10": 40
+    },
+    {
+     "1": 41,
+     "8": 42,
+     "15": 43
+    }
+   ],
+   "w": [
+    [
+     137,
+     121,
+     8,
+     138,
+     18,
+     0,
+     139,
+     89,
+     1,
+     140,
+     141,
+     142,
+     143,
+     144
+    ],
+    [
+     145,
+     146,
+     147,
+     60,
+     -149,
+     20,
+     149,
+     149,
+     150,
+     79,
+     151,
+     152
+    ],
+    [
+     153,
+     85,
+     -155,
+     155,
+     22,
+     23,
+     121,
+     156,
+     157,
+     97,
+     155
+    ],
+    [
+     158,
+     87,
+     159,
+     76,
+     160,
+     161,
+     162,
+     163,
+     159,
+     164,
+     165,
+     70,
+     82,
+     83,
+     166,
+     167
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Viren funktionieren nach einer beunruhigend einfachen {{Logik}}.",
+    "Sie besitzen selbst keinen Stoffwechsel und bestehen im Kern nur aus Erbmaterial und einer {{Hülle}}.",
+    "Gelangt ein Virus in eine Zelle, zwingt es deren Apparat, weitere Viren zu {{produzieren}}.",
+    "Ob man solche Gebilde überhaupt als lebendig bezeichnen soll, ist unter Biologen bis heute {{umstritten}}."
+   ],
+   "enS": [
+    "Viruses work according to a disturbingly simple logic.",
+    "They possess no metabolism of their own and consist at their core only of genetic material and a shell.",
+    "If a virus gets into a cell, it forces the cell’s apparatus to produce further viruses.",
+    "Whether such structures should be called living at all is still disputed among biologists today."
+   ],
+   "en": "Viruses work according to a disturbingly simple logic. They possess no metabolism of their own and consist at their core only of genetic material and a shell. If a virus gets into a cell, it forces the cell’s apparatus to produce further viruses. Whether such structures should be called living at all is still disputed among biologists today.",
+   "f": [
+    {
+     "1": 44
+    },
+    {
+     "1": 45,
+     "6": 46
+    },
+    {
+     "0": 47,
+     "6": 48,
+     "13": 49
+    },
+    {
+     "7": 50,
+     "8": 51,
+     "9": 19
+    }
+   ],
+   "w": [
+    [
+     168,
+     169,
+     170,
+     13,
+     171,
+     172,
+     173
+    ],
+    [
+     65,
+     174,
+     100,
+     175,
+     117,
+     20,
+     4,
+     22,
+     176,
+     165,
+     4,
+     -178,
+     20,
+     13,
+     -179
+    ],
+    [
+     179,
+     82,
+     168,
+     70,
+     121,
+     8,
+     180,
+     181,
+     182,
+     183,
+     184,
+     168,
+     102,
+     185
+    ],
+    [
+     120,
+     158,
+     186,
+     -188,
+     188,
+     189,
+     190,
+     189,
+     191,
+     12,
+     192,
+     193,
+     194,
+     194,
+     195
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Vitamine sind Stoffe, die der Körper braucht, aber nicht selbst in ausreichender Menge herstellen {{kann}}.",
+    "Sie müssen deshalb über die Nahrung aufgenommen und im Gewebe verteilt {{werden}}.",
+    "Nieren und Leber sorgen anschließend dafür, dass Überschüsse den Körper wieder {{verlassen}}.",
+    "Was von außen wie ein einzelner Organismus aussieht, ist in Wahrheit ein sehr genau geregeltes {{Gleichgewicht}}."
+   ],
+   "enS": [
+    "Vitamins are substances that the body needs but cannot itself produce in sufficient quantity.",
+    "They must therefore be taken in through food and distributed in the tissue.",
+    "Kidneys and liver then ensure that surpluses leave the body again.",
+    "What looks from outside like a single organism is in truth a very precisely regulated equilibrium."
+   ],
+   "f": [
+    {
+     "1": 15,
+     "6": 36,
+     "13": 52,
+     "14": 53
+    },
+    {
+     "1": 54,
+     "6": 55,
+     "10": 56,
+     "11": 57
+    },
+    {
+     "3": 58,
+     "11": 59
+    },
+    {
+     "7": 60,
+     "8": 19
+    }
+   ],
+   "w": [
+    [
+     196,
+     34,
+     197,
+     198,
+     0,
+     1,
+     142,
+     199,
+     112,
+     200,
+     70,
+     201,
+     202,
+     203,
+     87
+    ],
+    [
+     65,
+     204,
+     49,
+     205,
+     51,
+     206,
+     207,
+     20,
+     22,
+     -209,
+     209,
+     103
+    ],
+    [
+     210,
+     20,
+     211,
+     212,
+     213,
+     214,
+     110,
+     215,
+     41,
+     1,
+     59,
+     216
+    ],
+    [
+     18,
+     217,
+     217,
+     161,
+     82,
+     68,
+     218,
+     219,
+     12,
+     70,
+     220,
+     82,
+     128,
+     221,
+     222,
+     223
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Organ",
+  "Knochen",
+  "Nerv",
+  "Kern",
+  "Wasser",
+  "Fett"
+ ],
+ "glossary": [
+  [
+   "die Zelle, -n",
+   "cell"
+  ],
+  [
+   "die Membran, -en",
+   "membrane"
+  ],
+  [
+   "der Bestandteil, -e",
+   "component, constituent"
+  ],
+  [
+   "die Aminosäure, -n",
+   "amino acid"
+  ],
+  [
+   "das Chromosom, -en",
+   "chromosome"
+  ],
+  [
+   "das Enzym, -e",
+   "enzyme"
+  ],
+  [
+   "der Stoffwechsel",
+   "metabolism"
+  ],
+  [
+   "das Gefäß, -e",
+   "vessel"
+  ],
+  [
+   "der Rezeptor, -en",
+   "receptor"
+  ],
+  [
+   "das Gewebe, -",
+   "tissue"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was entscheidet, was in eine Zelle hinein- und hinausgelangt?",
+   "o": [
+    "Der Zellkern.",
+    "Die Enzyme.",
+    "Die Gene.",
+    "Die Membran."
+   ],
+   "a": 3,
+   "e": "Jede Zelle ist von einer Membran umgeben."
+  },
+  {
+   "q": "Wo steht die Reihenfolge der Aminosäuren?",
+   "o": [
+    "In den Enzymen, die alles beschleunigen.",
+    "In den Genen auf den Chromosomen.",
+    "In der Membran, die die Zelle umgibt.",
+    "In den Hormonen aus dem Blut."
+   ],
+   "a": 1,
+   "e": "Ein Fehler in dieser Abfolge kann das Protein unbrauchbar machen."
+  },
+  {
+   "q": "Was leisten Enzyme?",
+   "o": [
+    "Sie beschleunigen Reaktionen, ohne verbraucht zu werden.",
+    "Sie speichern Energie und geben sie bei Bedarf wieder ab.",
+    "Sie bringen Sauerstoff von der Lunge in die Zellen.",
+    "Sie bilden die Hülle, die jede Zelle umgibt."
+   ],
+   "a": 0,
+   "e": "Verdauung, Atmung und Stoffwechsel beruhen darauf."
+  },
+  {
+   "q": "Wie wirken Hormone auf eine Zelle?",
+   "o": [
+    "Sie dringen in den Zellkern ein und verändern die Gene.",
+    "Sie liefern der Zelle Energie für ihre Reaktionen.",
+    "Sie binden an Rezeptoren auf der Oberfläche.",
+    "Sie bauen im Inneren neue Proteine zusammen."
+   ],
+   "a": 2,
+   "e": "Das Bild ist ein Schlüssel, der nur in ein Schloss passt."
+  },
+  {
+   "q": "Warum ist umstritten, ob Viren leben?",
+   "o": [
+    "Sie enthalten überhaupt kein Erbmaterial.",
+    "Sie kommen nur in Tieren und nie in Pflanzen vor.",
+    "Sie haben keinen eigenen Stoffwechsel.",
+    "Sie sterben außerhalb des Körpers sofort ab."
+   ],
+   "a": 2,
+   "e": "Sie bestehen im Kern nur aus Erbmaterial und einer Hülle."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erläutern Sie in 1–2 Sätzen, warum ein Fehler in einem Gen Folgen haben kann.",
+   "model": "Die Gene legen fest, in welcher Reihenfolge die Aminosäuren verknüpft werden. Stimmt diese Abfolge nicht, kann das fertige Protein seine Funktion vollständig verlieren.",
+   "kw": [
+    "Gene",
+    "Reihenfolge",
+    "Aminosäuren",
+    "Abfolge",
+    "Funktion"
+   ]
+  },
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, was ein Virus in einer Zelle tut.",
+   "model": "Ein Virus besitzt keinen eigenen Stoffwechsel und besteht nur aus Erbmaterial und einer Hülle. Gelangt es in eine Zelle, zwingt es deren Apparat dazu, weitere Viren zu produzieren.",
+   "kw": [
+    "Stoffwechsel",
+    "Erbmaterial",
+    "Hülle",
+    "zwingt",
+    "produzieren"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Im Inneren“ und nicht das Subjekt. Das Verb „schwimmen“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Im Inneren” stands first, not the subject. The verb “schwimmen” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Zustand mit „sein“",
+     "d": "„aufgebaut“ mit „sind“ beschreibt einen Zustand, also das Ergebnis. Für den Vorgang nimmt man „werden“.",
+     "en": [
+      "A state with “sein”",
+      "“aufgebaut” with “sind” describes a state, the result. For the action itself German uses “werden”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Im Inneren",
+    "schwimmen Moleküle,",
+    "die",
+    "aus den immer gleichen chemischen Elementen",
+    "aufgebaut",
+    "sind."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz mit „indem“",
+     "d": "Nach „indem“ wandert das konjugierte Verb ans Ende: „werden“.",
+     "en": [
+      "Subordinate clause with “indem”",
+      "After “indem” the conjugated verb moves to the end: “werden”."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „werden“ und „verknüpft“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “werden” and “verknüpft”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie entstehen,",
+    "indem",
+    "einzelne Aminosäuren",
+    "in einer bestimmten Reihenfolge",
+    "verknüpft",
+    "werden."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Konjunktiv II: „liefen … ab, stattfänden“",
+     "d": "Das ist nicht wirklich so, sondern nur vorgestellt oder möglich.",
+     "en": [
+      "Konjunktiv II: “liefen … ab, stattfänden”",
+      "This is not real, only imagined or possible."
+     ]
+    },
+    {
+     "t": "so …, dass",
+     "d": "„so“ steht vor dem Adjektiv, der dass-Satz nennt die Folge. Das Verb steht am Ende.",
+     "en": [
+      "so …, dass (so … that)",
+      "“so” comes before the adjective and the dass-clause gives the result. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ohne sie",
+    "liefen viele Vorgänge",
+    "im Körper",
+    "so langsam ab,",
+    "dass sie praktisch",
+    "nicht stattfänden."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 5,
+   "notes": [
+    {
+     "t": "Satzklammer mit „kann“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „kann“ und „machen“.",
+     "en": [
+      "Sentence frame with “kann”",
+      "The modal verb is in second position, the infinitive right at the end: “kann” and “machen”."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Wertes“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Wertes”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Schon eine kleine Verschiebung",
+    "des Wertes",
+    "kann Enzyme",
+    "dauerhaft",
+    "unbrauchbar machen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "sich etwas vorstellen",
+     "d": "Hier steht „sich“ im Dativ, weil es noch ein Objekt im Akkusativ gibt: Ich … mir etwas.",
+     "en": [
+      "sich etwas vorstellen",
+      "“sich” is in the dative here, because there is also an object in the accusative: Ich … mir etwas."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „der“",
+     "d": "„der“ gehört zu „einen Schlüssel“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “der”",
+      "“der” refers to “einen Schlüssel”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Man kann sich",
+    "das Prinzip",
+    "wie einen Schlüssel",
+    "vorstellen,",
+    "der nur",
+    "in ein einziges Schloss",
+    "passt."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Passiv mit Modalverb",
+     "d": "Modalverb + Partizip II + werden: „müssen“ und „aufgenommen … verteilt werden“.",
+     "en": [
+      "Passive with a modal verb",
+      "Modal verb + past participle + werden: “müssen” and “aufgenommen … verteilt werden”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie müssen",
+    "deshalb",
+    "über die Nahrung aufgenommen",
+    "und im Gewebe",
+    "verteilt werden."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "bezeichnen",
+   "to call, designate · bezeichnen als: to describe as",
+   "bezeichnen"
+  ],
+  [
+   "sorgen",
+   "to worry · sorgen für: to see to it, ensure",
+   "sorgen"
+  ],
+  [
+   "das Molekül, -e",
+   "molecule",
+   "Moleküle"
+  ],
+  [
+   "das Element, -e",
+   "element · in chemistry: chemical element",
+   "Elementen"
+  ],
+  [
+   "das Protein, -e",
+   "protein",
+   "Proteine"
+  ],
+  [
+   "organisch",
+   "organic · in chemistry: carbon-based",
+   "organischen"
+  ],
+  [
+   "die Wahrheit, -en",
+   "truth · in Wahrheit: in reality",
+   "Wahrheit"
+  ],
+  [
+   "das Gleichgewicht",
+   "balance, equilibrium",
+   "Gleichgewicht"
+  ],
+  [
+   "das Gen, -e",
+   "gene",
+   "Genen"
+  ],
+  [
+   "das Kohlenstoffdioxid",
+   "carbon dioxide",
+   "Kohlenstoffdioxid"
+  ],
+  [
+   "lebendig",
+   "alive, living · also: lively, vivid",
+   "lebendig"
+  ],
+  [
+   "das Hormon, -e",
+   "hormone",
+   "Hormone"
+  ],
+  [
+   "biologisch",
+   "biological · also: organic (of food)",
+   "biologische"
+  ],
+  [
+   "der Sauerstoff",
+   "oxygen",
+   "Sauerstoff"
+  ],
+  [
+   "das Vitamin, -e",
+   "vitamin",
+   "Vitamine"
+  ],
+  [
+   "die Niere, -n",
+   "kidney",
+   "Nieren"
+  ],
+  [
+   "das Virus, Viren",
+   "virus",
+   "Virus"
+  ]
+ ],
+ "words": [
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Körper, -",
+   "body"
+  ],
+  [
+   "ein",
+   "of a · genitive"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "bestehen aus",
+   "to consist of"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "die Billion, -en",
+   "trillion (a million millions)"
+  ],
+  [
+   "die Zelle, -n",
+   "cell"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "sie",
+   "them · dative of sie (plural)"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Membran, -en",
+   "membrane"
+  ],
+  [
+   "umgeben",
+   "to surround"
+  ],
+  [
+   "die",
+   "which · feminine"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "hineingelangen",
+   "to get in"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "hinausgelangen",
+   "to get out"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Innere",
+   "the inside"
+  ],
+  [
+   "schwimmen",
+   "to swim, to float"
+  ],
+  [
+   "das Molekül, -e",
+   "molecule"
+  ],
+  [
+   "die",
+   "which · plural"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "gleich",
+   "equal, same"
+  ],
+  [
+   "chemisch",
+   "chemical"
+  ],
+  [
+   "das Element, -e",
+   "element"
+  ],
+  [
+   "aufbauen",
+   "to build, to construct"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "der Kohlenstoff",
+   "carbon"
+  ],
+  [
+   "der Sauerstoff",
+   "oxygen"
+  ],
+  [
+   "der Wasserstoff",
+   "hydrogen"
+  ],
+  [
+   "der Stickstoff",
+   "nitrogen"
+  ],
+  [
+   "bilden",
+   "to form"
+  ],
+  [
+   "zusammen",
+   "together"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "groß",
+   "big (superlative: biggest)"
+  ],
+  [
+   "der Bestandteil, -e",
+   "component, part"
+  ],
+  [
+   "alle",
+   "of all · genitive"
+  ],
+  [
+   "organisch",
+   "organic"
+  ],
+  [
+   "die Substanz, -en",
+   "substance"
+  ],
+  [
+   "die Chemie",
+   "chemistry"
+  ],
+  [
+   "heißen",
+   "to be called"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "schlicht",
+   "simply"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "die Kohlenstoffverbindung, -en",
+   "carbon compound"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "das Atmen",
+   "breathing"
+  ],
+  [
+   "aufnehmen",
+   "to take in"
+  ],
+  [
+   "abgeben",
+   "to give off"
+  ],
+  [
+   "das Kohlenstoffdioxid",
+   "carbon dioxide"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "wichtig",
+   "important · wichtigste: most important"
+  ],
+  [
+   "das Werkzeug, -e",
+   "tool"
+  ],
+  [
+   "die",
+   "of the · genitive feminine"
+  ],
+  [
+   "das Protein, -e",
+   "protein"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "indem",
+   "by (doing)"
+  ],
+  [
+   "einzeln",
+   "single, individual"
+  ],
+  [
+   "die Aminosäure, -n",
+   "amino acid"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "bestimmt",
+   "certain, particular"
+  ],
+  [
+   "die Reihenfolge, -n",
+   "order, sequence"
+  ],
+  [
+   "verknüpfen",
+   "to link"
+  ],
+  [
+   "werden",
+   "are · forms the passive"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "stehen",
+   "to be written"
+  ],
+  [
+   "das Gen, -e",
+   "gene"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "das Chromosom, -en",
+   "chromosome"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "einzig",
+   "single, only"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "die Abfolge, -n",
+   "sequence"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "die Funktion, -en",
+   "function"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "fertig",
+   "finished"
+  ],
+  [
+   "vollständig",
+   "complete, completely"
+  ],
+  [
+   "zerstören",
+   "to destroy"
+  ],
+  [
+   "besonderer",
+   "special, particular"
+  ],
+  [
+   "der Typ, -en",
+   "type"
+  ],
+  [
+   "das Enzym, -e",
+   "enzyme"
+  ],
+  [
+   "beschleunigen",
+   "to speed up"
+  ],
+  [
+   "die Reaktion, -en",
+   "reaction"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "selbst",
+   "themselves"
+  ],
+  [
+   "verbrauchen",
+   "to use up"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "werden",
+   "to be · forms the passive"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "ablaufen",
+   "to happen, to proceed"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "der Vorgang, ¨-e",
+   "process"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "langsam",
+   "slowly"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "praktisch",
+   "practically, in practice"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "stattfinden",
+   "to take place"
+  ],
+  [
+   "die Verdauung",
+   "digestion"
+  ],
+  [
+   "die Atmung",
+   "breathing, respiration"
+  ],
+  [
+   "gesamt",
+   "whole, entire"
+  ],
+  [
+   "der Stoffwechsel",
+   "metabolism"
+  ],
+  [
+   "beruhen auf",
+   "to be based on"
+  ],
+  [
+   "die Beschleunigung, -en",
+   "acceleration"
+  ],
+  [
+   "ob",
+   "whether"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Lösung, -en",
+   "solution (liquid)"
+  ],
+  [
+   "sauer",
+   "acidic, sour"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "basisch",
+   "alkaline"
+  ],
+  [
+   "reagieren",
+   "to react"
+  ],
+  [
+   "entscheiden über",
+   "to decide"
+  ],
+  [
+   "sehr",
+   "very"
+  ],
+  [
+   "biologisch",
+   "biological"
+  ],
+  [
+   "schon",
+   "even, already"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "die Verschiebung, -en",
+   "shift"
+  ],
+  [
+   "der Wert, -e",
+   "value"
+  ],
+  [
+   "dauerhaft",
+   "permanent(ly)"
+  ],
+  [
+   "unbrauchbar",
+   "useless"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "damit",
+   "so that"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "der Rest, -e",
+   "rest"
+  ],
+  [
+   "gerade",
+   "just now, at the moment"
+  ],
+  [
+   "tun",
+   "to do"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "sie",
+   "it (die Zelle)"
+  ],
+  [
+   "das Signal, -e",
+   "signal"
+  ],
+  [
+   "das Hormon, -e",
+   "hormone"
+  ],
+  [
+   "reisen",
+   "to travel"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "das Gefäß, -e",
+   "vessel (here: blood vessel)"
+  ],
+  [
+   "binden an",
+   "to bind to"
+  ],
+  [
+   "der Rezeptor, -en",
+   "receptor"
+  ],
+  [
+   "die",
+   "the · feminine, dative"
+  ],
+  [
+   "die Zelloberfläche, -n",
+   "cell surface"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "das Andocken",
+   "docking"
+  ],
+  [
+   "auslösen",
+   "to trigger"
+  ],
+  [
+   "die Kette, -n",
+   "chain"
+  ],
+  [
+   "weitere",
+   "further"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sich vorstellen",
+   "to imagine"
+  ],
+  [
+   "das Prinzip, -ien",
+   "principle"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Schlüssel, -",
+   "key"
+  ],
+  [
+   "der",
+   "which · masculine"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "das Schloss, ¨-er",
+   "lock; castle"
+  ],
+  [
+   "passen",
+   "to fit"
+  ],
+  [
+   "das Virus, Viren",
+   "virus"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "nach",
+   "according to"
+  ],
+  [
+   "beunruhigend",
+   "disturbingly, worrying"
+  ],
+  [
+   "einfach",
+   "simple"
+  ],
+  [
+   "die Logik",
+   "logic"
+  ],
+  [
+   "besitzen",
+   "to own, to have"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Kern, -e",
+   "core"
+  ],
+  [
+   "das Erbmaterial",
+   "genetic material"
+  ],
+  [
+   "die Hülle, -n",
+   "shell, cover"
+  ],
+  [
+   "gelangen",
+   "to get (somewhere)"
+  ],
+  [
+   "zwingen",
+   "to force"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "deren",
+   "its (of the cell)"
+  ],
+  [
+   "der Apparat, -e",
+   "machinery, apparatus"
+  ],
+  [
+   "weiter",
+   "further, more"
+  ],
+  [
+   "produzieren",
+   "to produce"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "das Gebilde, -",
+   "structure, thing"
+  ],
+  [
+   "überhaupt",
+   "at all"
+  ],
+  [
+   "bezeichnen als",
+   "to describe as, to call"
+  ],
+  [
+   "lebendig",
+   "alive"
+  ],
+  [
+   "sollen",
+   "should, is supposed to"
+  ],
+  [
+   "unter",
+   "among"
+  ],
+  [
+   "der Biologe, -n",
+   "biologist"
+  ],
+  [
+   "bis heute",
+   "to this day"
+  ],
+  [
+   "umstritten",
+   "disputed, controversial"
+  ],
+  [
+   "das Vitamin, -e",
+   "vitamin"
+  ],
+  [
+   "der Stoff, -e",
+   "substance, material"
+  ],
+  [
+   "die",
+   "which · plural, object"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "selbst",
+   "itself"
+  ],
+  [
+   "ausreichend",
+   "sufficient"
+  ],
+  [
+   "die Menge, -n",
+   "amount, quantity"
+  ],
+  [
+   "herstellen",
+   "to produce, to create"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "über",
+   "via, through"
+  ],
+  [
+   "die Nahrung",
+   "food"
+  ],
+  [
+   "aufnehmen",
+   "to take in, to include"
+  ],
+  [
+   "das Gewebe, -",
+   "tissue"
+  ],
+  [
+   "verteilen",
+   "to distribute"
+  ],
+  [
+   "die Niere, -n",
+   "kidney"
+  ],
+  [
+   "die Leber, -n",
+   "liver"
+  ],
+  [
+   "sorgen für",
+   "to make sure, to see to"
+  ],
+  [
+   "anschließend",
+   "afterwards"
+  ],
+  [
+   "sorgen für",
+   "to make sure, to see to it"
+  ],
+  [
+   "der Überschuss, ¨-e",
+   "surplus"
+  ],
+  [
+   "verlassen",
+   "to leave"
+  ],
+  [
+   "von außen",
+   "from the outside"
+  ],
+  [
+   "der Organismus, die Organismen",
+   "organism"
+  ],
+  [
+   "aussehen",
+   "to look"
+  ],
+  [
+   "die Wahrheit, -en",
+   "truth"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "geregelt",
+   "regulated"
+  ],
+  [
+   "das Gleichgewicht",
+   "balance, equilibrium"
+  ]
+ ],
+ "forms": [
+  [
+   "bestehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist umgeben",
+    "Zustandspassiv",
+    "passive, a state",
+    "is surrounded"
+   ]
+  ],
+  [
+   "umgeben",
+   "Partizip II",
+   "past participle",
+   [
+    "ist umgeben",
+    "Zustandspassiv",
+    "passive, a state",
+    "is surrounded"
+   ]
+  ],
+  [
+   "entscheiden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hineingelangen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hinausgelangen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "schwimmen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "aufbauen",
+   "Partizip II",
+   "past participle",
+   [
+    "aufgebaut sind",
+    "Zustandspassiv",
+    "passive, a state",
+    "are built up"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "aufgebaut sind",
+    "Zustandspassiv",
+    "passive, a state",
+    "are built up"
+   ]
+  ],
+  [
+   "bilden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "heißen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufnehmen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufnehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "abgeben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abgeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verknüpfen",
+   "Partizip II",
+   "past participle",
+   [
+    "verknüpft werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are linked"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "verknüpft werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are linked"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann zerstören",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can destroy"
+   ]
+  ],
+  [
+   "zerstören",
+   "Infinitiv",
+   "base form",
+   [
+    "kann zerstören",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can destroy"
+   ]
+  ],
+  [
+   "beschleunigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verbrauchen",
+   "Partizip II",
+   "past participle",
+   [
+    "verbraucht werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "to be used up"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "verbraucht werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "to be used up"
+   ]
+  ],
+  [
+   "ablaufen",
+   "Konjunktiv II",
+   "would happen",
+   0
+  ],
+  [
+   "ablaufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "stattfinden",
+   "Konjunktiv II",
+   "would take place",
+   0
+  ],
+  [
+   "beruhen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "reagieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann machen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can make"
+   ]
+  ],
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   [
+    "kann machen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can make"
+   ]
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "tun",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "reisen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "binden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "auslösen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "auslösen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann vorstellen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can imagine"
+   ]
+  ],
+  [
+   "vorstellen",
+   "Infinitiv",
+   "base form",
+   [
+    "kann vorstellen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can imagine"
+   ]
+  ],
+  [
+   "passen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "funktionieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "besitzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bestehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "gelangen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zwingen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "produzieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bezeichnen",
+   "Infinitiv",
+   "base form",
+   [
+    "bezeichnen soll",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "should describe"
+   ]
+  ],
+  [
+   "sollen",
+   "Präsens",
+   "present",
+   [
+    "bezeichnen soll",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "should describe"
+   ]
+  ],
+  [
+   "herstellen",
+   "Infinitiv",
+   "base form",
+   [
+    "herstellen kann",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can produce"
+   ]
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "herstellen kann",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can produce"
+   ]
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present, plural",
+   [
+    "müssen aufgenommen verteilt werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "must be taken in and distributed"
+   ]
+  ],
+  [
+   "aufnehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "müssen aufgenommen verteilt werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "must be taken in and distributed"
+   ]
+  ],
+  [
+   "verteilen",
+   "Partizip II",
+   "past participle",
+   [
+    "müssen aufgenommen verteilt werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "must be taken in and distributed"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "müssen aufgenommen verteilt werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "must be taken in and distributed"
+   ]
+  ],
+  [
+   "sorgen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verlassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "aussehen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ]
+ ]
+}

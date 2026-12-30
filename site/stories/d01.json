@@ -1,0 +1,2135 @@
+{
+ "id": "d01",
+ "title": "Samstag, irgendwas mit Plan",
+ "level": "B1+",
+ "theme": "Freundschaft & Alltag",
+ "blurb": "Zwei Freunde versuchen, ein Wochenende zu planen. Es dauert länger als das Wochenende selbst.",
+ "paragraphs": [
+  {
+   "de": [
+    "„Und, was machen wir am Samstag?“, fragte Yannick und legte das Handy auf den {{Tisch}}.",
+    "„Keine Ahnung“, sagte Marie. „Irgendwas mit {{draußen}}, wenn das Wetter hält.“",
+    "„Wieso denn immer draußen? Letztes Mal sind wir vier Stunden {{gelaufen}}.“",
+    "„Das war deine Idee, nicht {{meine}}.“",
+    "„Naja“, sagte er. „Vielleicht {{stimmt}} das.“",
+    "„Und bitte nichts, wofür man um sechs Uhr {{aufstehen}} muss.“",
+    "„Das schränkt die Auswahl schon mal deutlich {{ein}}.“"
+   ],
+   "en": "\"So, what are we doing on Saturday?\" asked Yannick and put his phone on the table. \"No idea,\" said Marie. \"Something outdoors, if the weather holds.\" \"Why does it always have to be outdoors? Last time we walked for four hours.\" \"That was your idea, not mine.\" \"Well,\" he said. \"Maybe that’s true.\" \"And please nothing you have to get up at six for.\" \"That already narrows the choice down considerably.\"",
+   "enS": [
+    "\"So, what are we doing on Saturday?\" asked Yannick and put his phone on the table.",
+    "\"No idea,\" said Marie. \"Something outdoors, if the weather holds.\"",
+    "\"Why does it always have to be outdoors? Last time we walked for four hours.\"",
+    "\"That was your idea, not mine.\"",
+    "\"Well,\" he said. \"Maybe that’s true.\"",
+    "\"And please nothing you have to get up at six for.\"",
+    "\"That already narrows the choice down considerably.\""
+   ],
+   "f": [
+    {
+     "2": 0,
+     "6": 1,
+     "9": 2
+    },
+    {
+     "2": 3,
+     "10": 4
+    },
+    {
+     "6": 5,
+     "10": 6
+    },
+    {
+     "1": 7
+    },
+    {
+     "1": 3,
+     "4": 8
+    },
+    {
+     "8": 9,
+     "9": 10
+    },
+    {
+     "1": 11,
+     "7": 12
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     0,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     9,
+     21,
+     22
+    ],
+    [
+     23,
+     24,
+     25,
+     19,
+     26,
+     27,
+     28,
+     3,
+     29,
+     30,
+     31
+    ],
+    [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    [
+     38,
+     15,
+     39,
+     40,
+     41,
+     32
+    ],
+    [
+     0,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    [
+     32,
+     -52,
+     52,
+     53,
+     54,
+     54,
+     55,
+     51
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie einigten sich zunächst auf einen {{Ausflug}} an den See.",
+    "Zwei Minuten später fiel Marie ein, dass am Samstag ihre Cousine zu Besuch {{kommt}}.",
+    "„Die kann doch einfach {{mitkommen}}“, sagte Yannick.",
+    "„Sie hasst Wasser. Und Wandern. Und eigentlich alles, was draußen {{stattfindet}}.“",
+    "„Okay. Dann eben {{nicht}} der See.“"
+   ],
+   "en": "At first they agreed on a trip to the lake. Two minutes later Marie remembered that her cousin is visiting on Saturday. \"She can just come along,\" said Yannick. \"She hates water. And hiking. And basically everything that takes place outdoors.\" \"Okay. Then not the lake, then.\"",
+   "enS": [
+    "At first they agreed on a trip to the lake.",
+    "Two minutes later Marie remembered that her cousin is visiting on Saturday.",
+    "\"She can just come along,\" said Yannick.",
+    "\"She hates water. And hiking. And basically everything that takes place outdoors.\"",
+    "\"Okay. Then not the lake, then.\""
+   ],
+   "f": [
+    {
+     "1": 13
+    },
+    {
+     "3": 14,
+     "5": 15,
+     "13": 16
+    },
+    {
+     "1": 17,
+     "4": 18,
+     "5": 3
+    },
+    {
+     "1": 19,
+     "10": 20
+    },
+    {}
+   ],
+   "w": [
+    [
+     56,
+     -58,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     12,
+     64
+    ],
+    [
+     65,
+     66,
+     67,
+     68,
+     16,
+     68,
+     69,
+     4,
+     5,
+     70,
+     71,
+     72,
+     72,
+     73
+    ],
+    [
+     74,
+     75,
+     76,
+     77,
+     78,
+     15,
+     7
+    ],
+    [
+     79,
+     80,
+     81,
+     0,
+     82,
+     0,
+     83,
+     84,
+     1,
+     19,
+     85
+    ],
+    [
+     86,
+     87,
+     88,
+     36,
+     89,
+     64
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Kino?“, schlug Yannick {{vor}}.",
+    "„Im Sommer? Ehrlich?“ Marie schüttelte den {{Kopf}}.",
+    "„Wieso nicht. Da ist es {{kühl}}, und deine Cousine muss nichts sagen.“",
+    "„Das ist ja das {{Problem}}. Ich sehe sie einmal im Jahr.“",
+    "„Ach so“, sagte Yannick. „Das hättest du auch früher sagen {{können}}.“"
+   ],
+   "en": "\"Cinema?\" Yannick suggested. \"In summer? Really?\" Marie shook her head. \"Why not. It’s cool there, and your cousin doesn’t have to say anything.\" \"That’s exactly the problem. I see her once a year.\" \"Oh, I see,\" said Yannick. \"You could have said that earlier.\"",
+   "enS": [
+    "\"Cinema?\" Yannick suggested.",
+    "\"In summer? Really?\" Marie shook her head.",
+    "\"Why not. It’s cool there, and your cousin doesn’t have to say anything.\"",
+    "\"That’s exactly the problem. I see her once a year.\"",
+    "\"Oh, I see,\" said Yannick. \"You could have said that earlier.\""
+   ],
+   "f": [
+    {
+     "1": 21,
+     "3": 22
+    },
+    {
+     "4": 23
+    },
+    {
+     "3": 24,
+     "9": 25,
+     "11": 26
+    },
+    {
+     "1": 24,
+     "6": 27
+    },
+    {
+     "2": 3,
+     "5": 28,
+     "9": 29,
+     "10": 30
+    }
+   ],
+   "w": [
+    [
+     90,
+     91,
+     7,
+     91
+    ],
+    [
+     92,
+     93,
+     94,
+     16,
+     95,
+     12,
+     96
+    ],
+    [
+     23,
+     36,
+     97,
+     98,
+     99,
+     100,
+     0,
+     34,
+     71,
+     50,
+     43,
+     15
+    ],
+    [
+     32,
+     98,
+     101,
+     9,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108
+    ],
+    [
+     109,
+     109,
+     15,
+     7,
+     32,
+     110,
+     111,
+     112,
+     113,
+     15,
+     75
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nach zehn Minuten hatten sie eine {{Liste}} mit sieben Vorschlägen.",
+    "Sechs davon waren spontan wieder {{gestrichen}} worden.",
+    "„Wir sind wirklich unglaublich schlecht in so {{etwas}}“, sagte Yannick.",
+    "„Wir sind gut darin, Sachen {{abzulehnen}}“, sagte Marie. „Das ist etwas anderes.“",
+    "Beide lachten, und für einen Moment war das Thema {{egal}}."
+   ],
+   "en": "After ten minutes they had a list with seven suggestions. Six of them had been spontaneously crossed out again. \"We are really unbelievably bad at this sort of thing,\" said Yannick. \"We are good at rejecting things,\" said Marie. \"That is something else.\" Both laughed, and for a moment the subject did not matter.",
+   "enS": [
+    "After ten minutes they had a list with seven suggestions.",
+    "Six of them had been spontaneously crossed out again.",
+    "\"We are really unbelievably bad at this sort of thing,\" said Yannick.",
+    "\"We are good at rejecting things,\" said Marie. \"That is something else.\"",
+    "Both laughed, and for a moment the subject did not matter."
+   ],
+   "f": [
+    {
+     "3": 31
+    },
+    {
+     "2": 32,
+     "5": 33,
+     "6": 34
+    },
+    {
+     "1": 35,
+     "8": 3
+    },
+    {
+     "1": 35,
+     "5": 36,
+     "6": 3,
+     "9": 24
+    },
+    {
+     "1": 37,
+     "6": 7
+    }
+   ],
+   "w": [
+    [
+     114,
+     115,
+     66,
+     116,
+     56,
+     117,
+     118,
+     18,
+     119,
+     120
+    ],
+    [
+     47,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126
+    ],
+    [
+     3,
+     28,
+     127,
+     128,
+     129,
+     130,
+     131,
+     131,
+     15,
+     7
+    ],
+    [
+     3,
+     28,
+     132,
+     133,
+     134,
+     135,
+     15,
+     16,
+     32,
+     98,
+     136,
+     136
+    ],
+    [
+     137,
+     138,
+     0,
+     139,
+     61,
+     140,
+     33,
+     9,
+     141,
+     142
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Ende schlug die Cousine selbst etwas {{vor}}, per Sprachnachricht.",
+    "Sie wolle kochen, und zwar für alle {{drei}}, bei Marie zu Hause.",
+    "„Wozu haben wir eigentlich zwei Stunden {{diskutiert}}?“, fragte Yannick.",
+    "„Damit wir uns hinterher besser {{fühlen}}“, sagte Marie.",
+    "„Das ergibt sozusagen {{Sinn}}“, gab er zu."
+   ],
+   "enS": [
+    "In the end the cousin suggested something herself, by voice message.",
+    "She wanted to cook, and for all three of them, at Marie’s place.",
+    "\"What did we actually spend two hours discussing for?\" asked Yannick.",
+    "\"So that we feel better afterwards,\" said Marie.",
+    "\"That makes sense, in a manner of speaking,\" he admitted."
+   ],
+   "f": [
+    {
+     "2": 21,
+     "7": 22
+    },
+    {
+     "1": 38,
+     "2": 39
+    },
+    {
+     "1": 40,
+     "6": 41,
+     "7": 1
+    },
+    {
+     "5": 42,
+     "6": 3
+    },
+    {
+     "1": 43,
+     "4": 44,
+     "6": 45
+    }
+   ],
+   "w": [
+    [
+     143,
+     144,
+     91,
+     52,
+     71,
+     145,
+     146,
+     91,
+     147,
+     148
+    ],
+    [
+     79,
+     149,
+     150,
+     151,
+     151,
+     139,
+     152,
+     153,
+     154,
+     16,
+     155,
+     155
+    ],
+    [
+     156,
+     157,
+     3,
+     83,
+     65,
+     30,
+     158,
+     6,
+     7
+    ],
+    [
+     159,
+     3,
+     160,
+     -162,
+     162,
+     163,
+     15,
+     16
+    ],
+    [
+     32,
+     164,
+     -166,
+     164,
+     -167,
+     39,
+     166
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Samstag war dann ziemlich {{locker}}.",
+    "Es gab zu viel Essen, und niemand musste irgendwohin {{gehen}}.",
+    "Die Cousine erzählte zwei Stunden lang von ihrer neuen {{Wohnung}}.",
+    "„Nächstes Mal fragen wir gleich {{sie}}“, sagte Yannick beim Abwasch.",
+    "„Nächstes Mal“, sagte Marie, „planen wir extra gar {{nichts}}.“"
+   ],
+   "enS": [
+    "Saturday then turned out to be pretty relaxed.",
+    "There was too much food, and nobody had to go anywhere.",
+    "The cousin talked for two hours about her new flat.",
+    "\"Next time we’ll just ask her straight away,\" said Yannick while washing up.",
+    "\"Next time,\" said Marie, \"we’ll deliberately plan nothing at all.\""
+   ],
+   "f": [
+    {
+     "2": 7
+    },
+    {
+     "1": 46,
+     "7": 47,
+     "9": 48
+    },
+    {
+     "2": 49
+    },
+    {
+     "2": 50,
+     "6": 3
+    },
+    {
+     "2": 3,
+     "4": 51
+    }
+   ],
+   "w": [
+    [
+     89,
+     5,
+     33,
+     87,
+     167,
+     168
+    ],
+    [
+     99,
+     169,
+     170,
+     171,
+     172,
+     0,
+     173,
+     174,
+     175,
+     176
+    ],
+    [
+     52,
+     71,
+     177,
+     65,
+     30,
+     178,
+     179,
+     180,
+     181,
+     182
+    ],
+    [
+     183,
+     27,
+     6,
+     3,
+     184,
+     105,
+     15,
+     7,
+     185,
+     186
+    ],
+    [
+     183,
+     27,
+     15,
+     16,
+     187,
+     3,
+     188,
+     189,
+     189
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Termin",
+  "Wetter",
+  "müde",
+  "Auto",
+  "Antwort",
+  "Woche"
+ ],
+ "glossary": [
+  [
+   "die Ahnung, -en",
+   "idea, notion · keine Ahnung: no idea"
+  ],
+  [
+   "der Ausflug, ¨-e",
+   "trip, outing"
+  ],
+  [
+   "mitkommen",
+   "to come along"
+  ],
+  [
+   "stattfinden",
+   "to take place"
+  ],
+  [
+   "streichen",
+   "to cross out, cancel"
+  ],
+  [
+   "ablehnen",
+   "to reject, turn down"
+  ],
+  [
+   "zugeben",
+   "to admit"
+  ],
+  [
+   "der Abwasch",
+   "the washing-up"
+  ],
+  [
+   "irgendwohin",
+   "(to) somewhere or other"
+  ],
+  [
+   "hinterher",
+   "afterwards"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum wurde der See als Ziel verworfen?",
+   "o": [
+    "Yannick war dort letztes Mal vier Stunden gelaufen.",
+    "Der Wetterbericht hatte Regen angekündigt.",
+    "Maries Cousine mag nichts, was draußen stattfindet.",
+    "Man hätte schon um sechs Uhr aufstehen müssen."
+   ],
+   "a": 2,
+   "e": "Sie hasst Wasser, Wandern und alles Draußen."
+  },
+  {
+   "q": "Was war Maries Einwand gegen das Kino?",
+   "o": [
+    "Im Sommer geht man nicht ins Kino, und sie sieht die Cousine nur einmal im Jahr.",
+    "Es ist ihr zu teuer, und den Film hat sie schon gesehen.",
+    "Ihre Cousine mag keine Filme und schläft im Kino immer ein.",
+    "Das Kino ist zu weit weg, und Yannick hat kein Auto."
+   ],
+   "a": 0,
+   "e": "„Das ist ja das Problem. Ich sehe sie einmal im Jahr.“"
+  },
+  {
+   "q": "Wie viele Vorschläge blieben von der Liste übrig?",
+   "o": [
+    "Sieben.",
+    "Sechs.",
+    "Keiner.",
+    "Einer."
+   ],
+   "a": 3,
+   "e": "Sechs von sieben wurden wieder gestrichen."
+  },
+  {
+   "q": "Wer löste das Problem am Ende?",
+   "o": [
+    "Marie mit einer langen Liste.",
+    "Die Cousine per Sprachnachricht.",
+    "Yannick mit seiner Idee vom Kino.",
+    "Niemand, das Treffen fiel aus."
+   ],
+   "a": 1,
+   "e": "Sie schlug vor, für alle drei zu kochen."
+  },
+  {
+   "q": "Was sagt Marie über den Sinn der langen Diskussion?",
+   "o": [
+    "Sie war nötig, um alle Vorschläge zu prüfen.",
+    "Damit sie sich hinterher besser fühlen.",
+    "Sie war allein Yannicks Schuld.",
+    "Sie hat allen dreien viel Zeit gespart."
+   ],
+   "a": 1,
+   "e": "Eine ironische Antwort – geplant wurde am Ende nichts."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie in 1–2 Sätzen zusammen, wie der Samstag am Ende aussah.",
+   "model": "Die Cousine schlug vor, bei Marie zu kochen, und alle drei blieben zu Hause. Der Tag war locker, und niemand musste irgendwohin gehen.",
+   "kw": [
+    "schlug vor",
+    "kochen",
+    "blieben",
+    "locker",
+    "irgendwohin"
+   ]
+  },
+  {
+   "q": "Wie planen Sie mit Freunden? 1–2 Sätze.",
+   "model": "Bei uns schlägt meistens eine Person etwas vor, und die anderen sagen einfach zu. Lange Diskussionen führen bei uns eher dazu, dass am Ende gar nichts stattfindet.",
+   "kw": [
+    "schlägt vor",
+    "sagen zu",
+    "Diskussionen",
+    "dazu",
+    "stattfindet"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "Nach „wenn“ wandert das konjugierte Verb ans Ende: „hält“.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "After “wenn” the conjugated verb moves to the end: “hält”."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Keine Ahnung“,",
+    "sagte Marie.",
+    "„Irgendwas",
+    "mit draußen,",
+    "wenn das Wetter",
+    "hält.“"
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Trennbares Verb: einfallen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „fiel … ein“.",
+     "en": [
+      "Separable verb: einfallen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “fiel … ein”."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „kommt“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “kommt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Zwei Minuten später",
+    "fiel Marie ein,",
+    "dass am Samstag",
+    "ihre Cousine",
+    "zu Besuch kommt."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Satzklammer mit „muss“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „muss“ und „sagen“.",
+     "en": [
+      "Sentence frame with “muss”",
+      "The modal verb is in second position, the infinitive right at the end: “muss” and “sagen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Wieso nicht.",
+    "Da ist es kühl,",
+    "und deine Cousine",
+    "muss nichts",
+    "sagen.“"
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Nach zehn Minuten“ und nicht das Subjekt. Das Verb „hatten“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Nach zehn Minuten” stands first, not the subject. The verb “hatten” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nach zehn Minuten",
+    "hatten sie",
+    "eine Liste",
+    "mit sieben Vorschlägen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Am Ende“ und nicht das Subjekt. Das Verb „schlug“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Am Ende” stands first, not the subject. The verb “schlug” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Trennbares Verb: vorschlagen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „schlug … vor“.",
+     "en": [
+      "Separable verb: vorschlagen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “schlug … vor”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Am Ende",
+    "schlug",
+    "die Cousine selbst",
+    "etwas vor,",
+    "per Sprachnachricht."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Satzklammer mit „musste“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „musste“ und „gehen“.",
+     "en": [
+      "Sentence frame with “musste”",
+      "The modal verb is in second position, the infinitive right at the end: “musste” and “gehen”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Es gab",
+    "zu viel Essen,",
+    "und niemand",
+    "musste",
+    "irgendwohin gehen."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "eben",
+   "just, exactly · as a particle: well then, in that case",
+   "eben"
+  ],
+  [
+   "ach",
+   "oh, ah · ach so: oh, I see",
+   "Ach"
+  ],
+  [
+   "okay",
+   "okay, all right",
+   "Okay"
+  ],
+  [
+   "wieso",
+   "why, how come — more colloquial than warum",
+   "Wieso"
+  ],
+  [
+   "sozusagen",
+   "so to speak, in a manner of speaking",
+   "sozusagen"
+  ],
+  [
+   "naja",
+   "well … — hedges or concedes something",
+   "Naja"
+  ],
+  [
+   "unglaublich",
+   "unbelievable · adverbially: incredibly",
+   "unglaublich"
+  ],
+  [
+   "wozu",
+   "what for, to what end",
+   "Wozu"
+  ],
+  [
+   "spontan",
+   "spontaneous · adverbially: on the spur of the moment",
+   "spontan"
+  ],
+  [
+   "hassen",
+   "to hate",
+   "hasst"
+  ],
+  [
+   "extra",
+   "specially, on purpose · also: separately",
+   "extra"
+  ],
+  [
+   "locker",
+   "loose, slack · of an atmosphere: relaxed, easy-going",
+   "locker"
+  ]
+ ],
+ "words": [
+  [
+   "und",
+   "and"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Samstag, -e",
+   "Saturday"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Yannick",
+   "a first name"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "keine Ahnung",
+   "no idea"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "Marie",
+   "a first name"
+  ],
+  [
+   "irgendwas",
+   "something or other"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "draußen",
+   "outside"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "das Wetter",
+   "weather"
+  ],
+  [
+   "halten",
+   "to last, to stay the same"
+  ],
+  [
+   "wieso",
+   "why"
+  ],
+  [
+   "denn",
+   "then · makes a question friendlier"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "laufen",
+   "to walk"
+  ],
+  [
+   "das",
+   "that"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "dein",
+   "your"
+  ],
+  [
+   "die Idee, -n",
+   "idea"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "mein",
+   "mine"
+  ],
+  [
+   "naja",
+   "well, oh well"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "vielleicht",
+   "maybe, perhaps"
+  ],
+  [
+   "stimmen",
+   "to be right, to be true"
+  ],
+  [
+   "bitte",
+   "please"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "wofür",
+   "for which, for what"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "die Uhr, -en",
+   "o'clock; clock"
+  ],
+  [
+   "aufstehen",
+   "to get up"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "einschränken",
+   "to limit"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Auswahl",
+   "choice"
+  ],
+  [
+   "schon mal",
+   "for a start"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "sich einigen (auf)",
+   "to agree (on)"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "sich einigen auf",
+   "on · sich einigen auf"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Ausflug, ¨-e",
+   "trip, outing"
+  ],
+  [
+   "an",
+   "to"
+  ],
+  [
+   "der See, -n",
+   "lake"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "jemandem einfallen",
+   "to occur to somebody"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Cousine, -n",
+   "cousin (f.)"
+  ],
+  [
+   "zu Besuch",
+   "for a visit"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "die",
+   "she, that one · spoken German"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "doch",
+   "surely, after all · stresses the point"
+  ],
+  [
+   "einfach",
+   "simply, just"
+  ],
+  [
+   "mitkommen",
+   "to come along"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "hassen",
+   "to hate"
+  ],
+  [
+   "das Wasser",
+   "water"
+  ],
+  [
+   "das Wandern",
+   "hiking"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "stattfinden",
+   "to take place"
+  ],
+  [
+   "okay",
+   "okay"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "eben",
+   "just, simply · nothing else is possible"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "das Kino, -s",
+   "cinema"
+  ],
+  [
+   "vorschlagen",
+   "to suggest"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Sommer, -",
+   "summer"
+  ],
+  [
+   "ehrlich",
+   "honest, really?"
+  ],
+  [
+   "schütteln",
+   "to shake"
+  ],
+  [
+   "der Kopf, ¨-e",
+   "head"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "kühl",
+   "cool"
+  ],
+  [
+   "ja",
+   "exactly, you know · both know it"
+  ],
+  [
+   "das Problem, -e",
+   "problem"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "sie",
+   "her · accusative"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "in",
+   "a, per · im Jahr"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "ach so",
+   "oh, I see"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "früh",
+   "early · früher: earlier"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "sieben",
+   "seven"
+  ],
+  [
+   "der Vorschlag, ¨-e",
+   "suggestion"
+  ],
+  [
+   "davon",
+   "of them · da + von"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "spontan",
+   "spontaneously"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "streichen",
+   "to cross out"
+  ],
+  [
+   "werden",
+   "been · passive"
+  ],
+  [
+   "wirklich",
+   "really"
+  ],
+  [
+   "unglaublich",
+   "unbelievably"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "so etwas",
+   "something like this"
+  ],
+  [
+   "gut",
+   "good, well"
+  ],
+  [
+   "gut sein in",
+   "at it · da + in"
+  ],
+  [
+   "die Sache, -n",
+   "thing; plural: belongings"
+  ],
+  [
+   "ablehnen",
+   "to reject, to refuse"
+  ],
+  [
+   "etwas anderes",
+   "something different"
+  ],
+  [
+   "beide",
+   "both"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "der Moment, -e",
+   "moment"
+  ],
+  [
+   "das Thema, Themen",
+   "topic, subject"
+  ],
+  [
+   "egal",
+   "all the same, not important"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "per",
+   "by, via"
+  ],
+  [
+   "die Sprachnachricht, -en",
+   "voice message"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "kochen",
+   "to cook"
+  ],
+  [
+   "und zwar",
+   "to be precise"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "bei",
+   "at (somebody's home)"
+  ],
+  [
+   "zu Hause",
+   "at home"
+  ],
+  [
+   "wozu",
+   "what for"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "diskutieren",
+   "to discuss"
+  ],
+  [
+   "damit",
+   "so that"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "hinterher",
+   "afterwards"
+  ],
+  [
+   "gut",
+   "good · besser: better"
+  ],
+  [
+   "sich fühlen",
+   "to feel"
+  ],
+  [
+   "Sinn ergeben",
+   "to make sense"
+  ],
+  [
+   "sozusagen",
+   "so to speak"
+  ],
+  [
+   "zugeben",
+   "to admit"
+  ],
+  [
+   "ziemlich",
+   "quite, fairly"
+  ],
+  [
+   "locker",
+   "relaxed"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "das Essen",
+   "food, meal"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "irgendwohin",
+   "anywhere, somewhere"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "von",
+   "about"
+  ],
+  [
+   "ihr",
+   "her · dative feminine"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "die Wohnung, -en",
+   "flat"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "gleich",
+   "straight away"
+  ],
+  [
+   "bei",
+   "while, during · bei + dem"
+  ],
+  [
+   "der Abwasch",
+   "washing-up"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "extra",
+   "on purpose, specially"
+  ],
+  [
+   "gar nichts",
+   "nothing at all"
+  ]
+ ],
+ "forms": [
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind gelaufen",
+    "Perfekt",
+    "present perfect",
+    "walked"
+   ]
+  ],
+  [
+   "laufen",
+   "Partizip II",
+   "past participle",
+   [
+    "sind gelaufen",
+    "Perfekt",
+    "present perfect",
+    "walked"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stimmen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufstehen",
+   "Infinitiv",
+   "base form",
+   [
+    "aufstehen muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "have to get up"
+   ]
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "aufstehen muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "have to get up"
+   ]
+  ],
+  [
+   "einschränken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einschränken",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "einigen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "einfallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einfallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann mitkommen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can come along"
+   ]
+  ],
+  [
+   "mitkommen",
+   "Infinitiv",
+   "base form",
+   [
+    "kann mitkommen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can come along"
+   ]
+  ],
+  [
+   "hassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stattfinden",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "vorschlagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorschlagen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "schütteln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sehen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have, du",
+   [
+    "hättest sagen können",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "could have said"
+   ]
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   [
+    "hättest sagen können",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "could have said"
+   ]
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   [
+    "hättest sagen können",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "could have said"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "waren gestrichen worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been crossed out"
+   ]
+  ],
+  [
+   "streichen",
+   "Partizip II",
+   "past participle",
+   [
+    "waren gestrichen worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been crossed out"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle in the passive",
+   [
+    "waren gestrichen worden",
+    "Passiv im Plusquamperfekt",
+    "passive, past perfect",
+    "had been crossed out"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ablehnen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "wollen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "wolle kochen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to cook"
+   ]
+  ],
+  [
+   "kochen",
+   "Infinitiv",
+   "base form",
+   [
+    "wolle kochen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to cook"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   [
+    "haben diskutiert",
+    "Perfekt",
+    "present perfect",
+    "have discussed"
+   ]
+  ],
+  [
+   "diskutieren",
+   "Partizip II",
+   "past participle",
+   [
+    "haben diskutiert",
+    "Perfekt",
+    "present perfect",
+    "have discussed"
+   ]
+  ],
+  [
+   "fühlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ergeben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zugeben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zugeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   [
+    "musste gehen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to go"
+   ]
+  ],
+  [
+   "gehen",
+   "Infinitiv",
+   "base form",
+   [
+    "musste gehen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to go"
+   ]
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "planen",
+   "Präsens",
+   "present, plural",
+   0
+  ]
+ ]
+}

@@ -1,0 +1,113 @@
+# Texts for the level tests. "@ level | read or hear | title", then the text (one paragraph per line), then "? question | right ; wrong ; wrong | why".
+@ B1 | read | Nachricht von der Hausverwaltung
+Liebe Mieterinnen und Mieter, am Dienstag, dem 14. Mai, wird im ganzen Haus das Wasser abgestellt, weil wir ein altes Rohr im Keller austauschen müssen. Die Arbeiten beginnen um 8 Uhr und dauern voraussichtlich bis 13 Uhr.
+Bitte füllen Sie am Abend vorher genug Wasser in Töpfe oder Flaschen. Waschmaschinen dürfen in dieser Zeit nicht laufen. Öffnen Sie danach zuerst den Wasserhahn im Bad und lassen Sie das Wasser zwei Minuten laufen, denn am Anfang kann es braun aussehen. Das ist nicht gefährlich.
+Der Techniker muss außerdem kurz in die Wohnungen im Erdgeschoss. Wenn Sie dort wohnen und nicht zu Hause sein können, geben Sie Ihren Schlüssel bitte bis Montag bei Herrn Kaya im ersten Stock ab.
+? Warum gibt es am 14. Mai kein Wasser? | Ein Rohr wird erneuert. ; Im Keller steht Wasser. ; Die Mieter haben nicht bezahlt. | „austauschen“ heißt: Das alte Rohr kommt weg, ein neues kommt hinein.
+? Was soll man schon am Montagabend tun? | Wasser für den Vormittag bereitstellen ; die Waschmaschine reparieren ; das Wasser zwei Minuten laufen lassen | „am Abend vorher“ ist der Montagabend.
+? Was kann nach den Arbeiten passieren? | Das Wasser hat kurz eine andere Farbe. ; Das Wasser macht krank. ; Das Wasser bleibt kalt. | Es kann am Anfang braun aussehen, ist aber nicht gefährlich.
+? Wer muss vielleicht einen Schlüssel abgeben? | Leute, die ganz unten wohnen ; alle Mieter im Haus ; nur Herr Kaya | Der Techniker muss nur in die Wohnungen im Erdgeschoss.
+@ B1 | hear | Nachricht auf dem Anrufbeantworter
+Guten Tag, Frau Sommer, hier ist Marek Nowak von der Fahrschule am Markt.
+Es geht um Ihre Fahrstunde morgen um halb vier.
+Leider ist unser Auto in der Werkstatt, deshalb müssen wir den Termin verschieben.
+Ich könnte Ihnen Donnerstag um neun oder Freitag um fünfzehn Uhr anbieten.
+Rufen Sie mich bitte heute noch bis achtzehn Uhr zurück, danach ist das Büro geschlossen.
+Bringen Sie zur nächsten Stunde bitte auch Ihre Brille mit, die haben Sie letztes Mal vergessen.
+? Warum ruft Herr Nowak an? | Die Fahrstunde kann morgen nicht stattfinden. ; Frau Sommer hat die Prüfung bestanden. ; Frau Sommer hat nicht bezahlt. | Das Auto ist in der Werkstatt, also muss der Termin verschoben werden.
+? Wann soll Frau Sommer antworten? | heute vor sechs Uhr abends ; morgen um halb vier ; am Freitag | „bis achtzehn Uhr“ heißt: vor sechs Uhr abends.
+? Was hat Frau Sommer beim letzten Mal nicht dabeigehabt? | ihre Brille ; ihren Ausweis ; ihr Handy | „die haben Sie letztes Mal vergessen“ bezieht sich auf die Brille.
+@ B1 | read | Aushang im Pausenraum
+Liebe Kolleginnen und Kollegen, unsere Kantine wird ab September von einer neuen Firma geführt. Dann gibt es jeden Tag zwei warme Gerichte, eins davon ohne Fleisch. Ein Essen kostet 6,50 Euro, Auszubildende zahlen die Hälfte.
+Neu ist auch, dass man nicht mehr bar bezahlen kann. Sie laden Geld auf Ihren Mitarbeiterausweis. Das geht am Automaten neben dem Eingang.
+Wer an einem Tag nicht in der Kantine essen möchte, muss sich nicht abmelden. Wenn Sie aber mit mehr als sechs Personen kommen, sagen Sie bitte einen Tag vorher Bescheid, damit wir Tische reservieren können.
+? Was ändert sich im September? | Eine andere Firma kocht. ; Die Kantine schließt. ; Es gibt nur noch kalte Speisen. | Die Kantine „wird von einer neuen Firma geführt“.
+? Wie viel bezahlt eine Auszubildende? | 3,25 Euro ; 6,50 Euro ; nichts | Auszubildende zahlen die Hälfte von 6,50 Euro.
+? Wie bezahlt man in Zukunft? | mit dem Mitarbeiterausweis ; mit Münzen und Scheinen ; am Ende des Monats | Bar geht nicht mehr. Man lädt Geld auf den Ausweis.
+? Wer soll sich vorher melden? | eine Gruppe von acht Leuten ; jeder, der nicht kommt ; alle, die kein Fleisch essen | „mit mehr als sechs Personen“: Dann werden Tische reserviert.
+@ B1 | hear | Durchsage im Zug
+Meine Damen und Herren, willkommen im Regionalexpress nach Würzburg.
+Wegen einer Baustelle hält dieser Zug heute nicht in Lohr.
+Wenn Sie nach Lohr fahren möchten, steigen Sie bitte in Gemünden aus.
+Dort wartet vor dem Bahnhof ein Bus auf Sie.
+Ihre Fahrkarte gilt auch im Bus.
+In Würzburg kommen wir mit etwa zehn Minuten Verspätung an.
+Die Anschlüsse nach Nürnberg und nach Bamberg warten auf Sie.
+? Was ist heute anders? | Der Zug lässt eine Station aus. ; Der Zug fährt nur bis Gemünden. ; Alle Fahrgäste müssen in den Bus. | Der Zug „hält heute nicht in Lohr“, fährt aber bis Würzburg.
+? Was braucht man für den Bus? | nur die Fahrkarte, die man schon hat ; eine neue Fahrkarte ; eine Reservierung | „Ihre Fahrkarte gilt auch im Bus.“
+? Was erfährt man über die Weiterfahrt nach Nürnberg? | Man erreicht den Zug trotz Verspätung. ; Der Zug ist schon weg. ; Er fällt heute aus. | Die Anschlüsse warten auf die Fahrgäste.
+@ B2 | read | Vier Tage arbeiten, fünf Tage bezahlt?
+Seit Jahresbeginn testet ein Maschinenbauer aus Bielefeld die Viertagewoche. Die Beschäftigten arbeiten freitags nicht mehr, bekommen aber denselben Lohn. Dafür wurden Besprechungen gekürzt und feste Zeiten eingeführt, in denen niemand angerufen werden darf.
+Nach sechs Monaten fällt die Bilanz gemischt aus. In der Verwaltung ist die Zahl der Krankheitstage deutlich gesunken, und offene Stellen lassen sich leichter besetzen. In der Produktion dagegen kam es anfangs zu Engpässen, weil sich Maschinen nicht schneller drehen, nur weil Menschen konzentrierter arbeiten. Erst als ein Schichtplan mit wechselnden freien Tagen eingeführt wurde, entspannte sich die Lage.
+Die Geschäftsführung will das Modell verlängern, vorausgesetzt, die Liefertermine werden weiterhin eingehalten. Der Betriebsrat begrüßt das, warnt jedoch davor, dass sich dieselbe Arbeit in weniger Zeit auf Dauer als Belastung erweisen könnte.
+? Was gilt für den Lohn während des Tests? | Er bleibt trotz weniger Stunden gleich. ; Er sinkt um ein Fünftel. ; Er hängt von der Leistung ab. | „denselben Lohn“ bei vier Tagen.
+? Warum gab es in der Produktion zuerst Probleme? | Maschinen lassen sich nicht beschleunigen wie Büroarbeit. ; Viele Beschäftigte wurden krank. ; Niemand wollte freitags frei haben. | Der Text sagt, dass sich Maschinen nicht schneller drehen, wenn Menschen konzentrierter arbeiten.
+? Unter welcher Bedingung geht das Modell weiter? | Kunden müssen pünktlich beliefert werden. ; Der Betriebsrat muss zustimmen. ; Es müssen neue Leute eingestellt werden. | „vorausgesetzt, die Liefertermine werden weiterhin eingehalten“
+? Wie steht der Betriebsrat dazu? | Er ist dafür, sieht aber ein Risiko. ; Er lehnt den Versuch ab. ; Er fordert mehr Lohn. | „begrüßt das, warnt jedoch davor“: Zustimmung mit einer Einschränkung.
+@ B2 | hear | Anruf eines Kunden
+Guten Tag, Brückner hier, von der Firma Brückner und Söhne.
+Ich hatte bei Ihnen am dritten März vierzig Bürostühle bestellt, zugesagt war die Lieferung für letzte Woche.
+Gestern sind nun tatsächlich Stühle gekommen, allerdings nur fünfundzwanzig, und bei dreien fehlen die Rollen.
+Ehrlich gesagt hätte ich erwartet, dass mich jemand vorher informiert.
+Die fehlenden fünfzehn brauche ich spätestens bis zum zwölften, weil dann unser neues Büro eröffnet wird.
+Die Rollen können Sie mir einfach zuschicken, die Stühle müssen dafür nicht abgeholt werden.
+Sollte das nicht klappen, sähe ich mich gezwungen, die restliche Bestellung zu stornieren.
+? Worüber ärgert sich Herr Brückner besonders? | Niemand hat ihm Bescheid gegeben. ; Die Stühle waren zu teuer. ; Die Farbe ist falsch. | „hätte ich erwartet, dass mich jemand vorher informiert“: Das ist nicht passiert.
+? Was soll mit den drei beschädigten Stühlen passieren? | Er bekommt die Teile per Post. ; Sie werden abgeholt und ersetzt. ; Er schickt sie zurück. | Die Rollen sollen zugeschickt werden, die Stühle bleiben da.
+? Was passiert, wenn die Lieferung nicht rechtzeitig kommt? | Er nimmt die übrigen Stühle nicht mehr. ; Er verschiebt die Eröffnung. ; Er verlangt einen Rabatt. | „die restliche Bestellung zu stornieren“
+@ B2 | read | Regeln für das Arbeiten von unterwegs
+Ab dem ersten Oktober dürfen Mitarbeitende bis zu zwanzig Tage im Jahr aus dem europäischen Ausland arbeiten. Ein Anspruch darauf besteht nicht. Der Antrag muss mindestens vier Wochen vor der Abreise bei der Personalabteilung eingehen und von der Teamleitung unterstützt werden.
+Vertrauliche Unterlagen in Papierform dürfen nicht mitgenommen werden. In öffentlichen Netzen, etwa im Café oder am Flughafen, ist die Verbindung über das firmeneigene Netzwerk Pflicht. Wer seinen Laptop verliert, meldet dies unverzüglich, auch nachts und am Wochenende.
+Für Reisekosten und Unterkunft kommt das Unternehmen nicht auf, da es sich nicht um Dienstreisen handelt. Wird jemand im Ausland krank, gelten dieselben Regeln wie zu Hause: Die Krankmeldung erfolgt am ersten Tag.
+? Kann man sich auf die zwanzig Tage verlassen? | Nein, sie müssen genehmigt werden. ; Ja, jeder hat ein Recht darauf. ; Ja, aber nur im Oktober. | „Ein Anspruch darauf besteht nicht.“
+? Was gilt für Dokumente auf Papier? | Vertrauliches bleibt im Büro. ; Man muss sie im Hotel einschließen. ; Man darf nur Kopien mitnehmen. | Vertrauliche Unterlagen dürfen nicht mitgenommen werden.
+? Was muss man tun, wenn der Laptop weg ist? | sofort Bescheid geben, egal wann ; bis Montag warten ; zuerst zur Polizei gehen | „unverzüglich, auch nachts und am Wochenende“
+? Wer bezahlt das Hotel? | die Mitarbeitenden selbst ; das Unternehmen ; die Personalabteilung zur Hälfte | „kommt das Unternehmen nicht auf“ heißt: Es bezahlt nicht.
+@ B2 | hear | Radiobeitrag über Reparaturen
+Immer mehr Städte eröffnen sogenannte Reparaturcafés, in denen Freiwillige kaputte Geräte wieder zum Laufen bringen.
+Anders als in einer Werkstatt gibt man sein Gerät dort nicht einfach ab, sondern repariert es gemeinsam.
+In Kassel etwa werden rund zwei Drittel der mitgebrachten Geräte gerettet, am häufigsten Kaffeemaschinen.
+Bezahlen muss man nur die Ersatzteile, über eine Spende freut sich der Verein trotzdem.
+Kritik kommt vereinzelt vom Handwerk, das um Aufträge fürchtet.
+Die Leiterin hält dagegen, dass viele dieser Geräte sonst im Müll gelandet wären und nicht in der Werkstatt.
+? Was ist in einem Reparaturcafé anders als in der Werkstatt? | Die Besucher arbeiten selbst mit. ; Es gibt eine Garantie. ; Man wartet länger. | Man „repariert es gemeinsam“.
+? Welche Kosten entstehen den Besuchern? | nur die für neue Teile ; ein fester Eintritt ; der Lohn der Helfer | Eine Spende ist freiwillig, zahlen muss man nur Ersatzteile.
+? Wie antwortet die Leiterin auf die Kritik? | Die Geräte wären sonst weggeworfen worden. ; Das Handwerk sei zu teuer. ; Die Werkstätten hätten genug zu tun. | „sonst im Müll gelandet wären und nicht in der Werkstatt“
+@ C1 | read | Vermerk der Geschäftsleitung
+Die Zusammenlegung der Standorte Fulda und Hanau war mit erheblichen Erwartungen verbunden. Ein Jahr später zeigt sich, dass die angestrebten Einsparungen zwar erzielt wurden, allerdings zu einem Preis, der in den ursprünglichen Berechnungen nicht auftauchte. Von den 64 Beschäftigten aus Fulda haben 19 das Unternehmen verlassen, darunter überproportional viele mit langjähriger Erfahrung.
+Das damit verlorene Wissen ließ sich nur teilweise ersetzen. Reklamationen nahmen im zweiten Halbjahr um ein Viertel zu, was sich mit der Einarbeitung neuer Kräfte allein nicht erklären lässt. Vielmehr deutet einiges darauf hin, dass Zuständigkeiten nach dem Umzug nicht hinreichend geklärt waren.
+Wir empfehlen daher, von der geplanten Verlagerung des Standorts Gießen vorerst abzusehen, bis die Ursachen der Qualitätsprobleme aufgearbeitet sind. Sollte an dem Vorhaben dennoch festgehalten werden, wäre zumindest ein Übergabezeitraum von sechs Monaten einzuplanen.
+? Wie bewertet der Vermerk die Einsparungen? | Sie wurden erreicht, hatten aber unerwartete Folgen. ; Sie sind ausgeblieben. ; Sie fielen höher aus als berechnet. | „zwar erzielt … allerdings zu einem Preis, der … nicht auftauchte“
+? Was wird über die 19 Beschäftigten gesagt? | Besonders Erfahrene sind gegangen. ; Ihnen wurde gekündigt. ; Sie arbeiten jetzt in Hanau. | „überproportional viele mit langjähriger Erfahrung“
+? Worauf führt der Text die Reklamationen vor allem zurück? | auf unklare Verantwortung ; auf schlecht ausgebildete neue Kräfte ; auf veraltete Maschinen | „Vielmehr deutet einiges darauf hin, dass Zuständigkeiten … nicht hinreichend geklärt waren.“
+? Was rät der Vermerk für Gießen? | den Umzug zunächst nicht durchzuführen ; den Umzug zu beschleunigen ; den Standort endgültig zu schließen | „vorerst abzusehen“ heißt: erst einmal nicht tun.
+@ C1 | hear | Auszug aus einer Teamsitzung
+Bevor wir zum nächsten Punkt kommen, möchte ich kurz auf die Rückmeldung von Herrn Falk eingehen.
+Er hat angemerkt, der Bericht sei zu spät bei ihm eingegangen, und damit hat er nicht ganz unrecht.
+Allerdings lagen uns die Zahlen aus dem Vertrieb erst am Vorabend vor, insofern hätten wir gar nicht früher liefern können.
+Mir geht es nicht darum, jemandem den Schwarzen Peter zuzuschieben.
+Ich würde nur gern vermeiden, dass wir im nächsten Quartal wieder an derselben Stelle stehen.
+Mein Vorschlag wäre deshalb, dass der Vertrieb seine Daten künftig drei Tage vor Abgabeschluss bereitstellt.
+Falls das nicht zu machen ist, müssten wir den Abgabetermin selbst infrage stellen.
+? Wie reagiert die Sprecherin auf die Kritik von Herrn Falk? | Sie gibt ihm teilweise recht. ; Sie weist sie vollständig zurück. ; Sie entschuldigt sich ohne Einschränkung. | „damit hat er nicht ganz unrecht. Allerdings …“
+? Was meint sie mit dem „Schwarzen Peter“? | Sie will niemandem die Schuld geben. ; Sie sucht die verantwortliche Person. ; Sie möchte das Thema beenden. | „jemandem den Schwarzen Peter zuschieben“ heißt: jemandem die Schuld geben.
+? Was schlägt sie als Erstes vor? | Der Vertrieb soll seine Zahlen früher schicken. ; Der Bericht soll kürzer werden. ; Der Termin soll sofort verschoben werden. | Der Termin wird erst infrage gestellt, falls ihr Vorschlag nicht möglich ist.
+@ C1 | read | Kommentar: Die Tücken des Lobs
+Kaum ein Ratgeber für Führungskräfte kommt ohne den Hinweis aus, man möge mehr loben. Dagegen ist zunächst wenig einzuwenden. Wer nie hört, was gelungen ist, verliert über kurz oder lang die Lust, sich anzustrengen.
+Bei näherem Hinsehen ist die Sache allerdings vertrackter. Lob setzt voraus, dass jemand sich das Urteil anmaßt, und verfestigt damit gerade jene Rangordnung, die moderne Unternehmen angeblich überwinden wollen. Wird es zudem mit der Gießkanne verteilt, nutzt es sich ab: Was allen gilt, meint niemanden.
+Gefragt wäre stattdessen Interesse. Eine Vorgesetzte, die wissen will, wie eine Lösung zustande gekommen ist, zeigt mehr Wertschätzung als eine, die im Vorbeigehen „super“ ruft. Das kostet freilich Zeit, und womöglich erklärt sich daraus, weshalb das schnelle Lob so beliebt ist.
+? Welche Haltung hat der Text zum Loben grundsätzlich? | Es ist sinnvoll, hat aber problematische Seiten. ; Es ist überflüssig. ; Es sollte häufiger geschehen. | Zuerst „wenig einzuwenden“, dann „vertrackter“.
+? Was wird am Lob von oben kritisiert? | Es bestätigt die Hierarchie. ; Es kommt meistens zu spät. ; Es macht die Leute übermütig. | „verfestigt damit gerade jene Rangordnung“
+? Was bedeutet „mit der Gießkanne verteilt“? | Alle bekommen gleich viel, ohne Unterschied. ; Nur wenige bekommen etwas. ; Es wird heimlich verteilt. | „Was allen gilt, meint niemanden.“
+? Warum ist das schnelle Lob laut Text so beliebt? | Echtes Interesse ist aufwendiger. ; Mitarbeitende verlangen es. ; Ratgeber verbieten Fragen. | „Das kostet freilich Zeit“: Interesse ist aufwendiger als ein kurzes „super“.
+@ C1 | hear | Interview mit einer Personalerin
+Frau Doktor Reimann, Sie raten Bewerbern davon ab, im Gespräch ungefragt über ihre Schwächen zu sprechen, warum?
+Weil es leicht den Eindruck erweckt, man wolle einer unangenehmen Frage zuvorkommen.
+Viel aufschlussreicher finde ich, wenn jemand schildert, wie er mit einem Fehler umgegangen ist.
+Dabei kommt es mir weniger auf den Fehler an als darauf, was danach geschah.
+Auswendig gelernte Antworten erkennt man übrigens sofort, sie klingen glatt und führen zu nichts.
+Und was die Frage nach dem Gehalt betrifft, so sollte man sie weder als Erstes stellen noch sich scheuen, eine konkrete Zahl zu nennen.
+Wer herumdruckst, wirkt nicht bescheiden, sondern schlecht vorbereitet.
+? Was findet Frau Reimann an einem Fehler interessant? | wie jemand darauf reagiert hat ; wie groß der Schaden war ; wer daran schuld war | „weniger auf den Fehler an als darauf, was danach geschah“
+? Was hält sie von vorbereiteten Standardantworten? | Sie bringen im Gespräch nicht weiter. ; Sie geben Sicherheit. ; Sie zeigen Fleiß. | „sie klingen glatt und führen zu nichts“
+? Was empfiehlt sie beim Thema Gehalt? | eine genaue Summe zu nennen ; das Thema zu vermeiden ; gleich zu Beginn danach zu fragen | „weder als Erstes stellen noch sich scheuen, eine konkrete Zahl zu nennen“

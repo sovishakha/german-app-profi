@@ -1,0 +1,32 @@
+# k05 | Einer nach dem anderen | B1+ | Kommissarin Demir stellt kurze Fragen und bekommt eine sehr genaue Antwort.
+==
+Am Montag kam die Polizei. = On Monday the police came.
+Kommissarin Aylin Demir trank ihren Kaffee schwarz und stellte kurze Fragen. = Inspector Aylin Demir drank her coffee black and asked short questions.
+Einer nach dem anderen musste zu ihr in den Besprechungsraum. = One after the other had to go to her in the meeting room.
+Im Flur wurde so leise geflüstert, dass man jedes Wort verstand. = In the corridor people whispered so quietly that you could understand every word.
+==
+„Es war Ines, das ist doch klar“, sagte Frau Voss. „Sie war wütend auf die Firma.“ = “It was Ines, that’s obvious,” said Ms Voss. “She was furious with the company.”
+„Woher wissen Sie, dass sie wütend war?“, fragte die Kommissarin. = “How do you know that she was furious?” asked the inspector.
+Frau Voss öffnete den Mund und schloss ihn wieder. = Ms Voss opened her mouth and closed it again.
+==
+Dann war Tomasz an der Reihe. = Then it was Tomasz’s turn.
+„Ich habe am Samstag den ganzen Abend am Eingang gestanden“, erzählte er. „Es gibt nur diese eine Tür.“ = “On Saturday I stood at the entrance all evening,” he said. “There is only this one door.”
+„Und Frau Albrecht?“ = “And Ms Albrecht?”
+„Ich hätte sie gesehen, wenn sie da gewesen wäre“, sagte Tomasz. = “I would have seen her if she had been there,” said Tomasz.
+==
+Die Kommissarin legte die weiße Karte neben den Kalender von Ines. = The inspector put the white card next to Ines’s calendar.
+Im Kalender waren die Buchstaben klein und schief. = In the calendar the letters were small and crooked.
+Auf der Karte waren sie groß, rund und mit einem Füller geschrieben. = On the card they were big, round and written with a fountain pen.
+„Hier schreibt doch jeder mit Kugelschreiber“, sagte Samira. = “But everybody here writes with a ballpoint pen,” said Samira.
+==
+„Jemand möchte, dass wir Frau Albrecht suchen“, sagte die Kommissarin. = “Somebody wants us to look for Ms Albrecht,” said the inspector.
+„Dann suchen wir nämlich nicht nach ihm.“ = “Because then we are not looking for him.”
+„Und wo ist Ines wirklich?“, fragte Samira. = “And where is Ines really?” asked Samira.
+„Wenn ich das wüsste, wäre ich nicht mehr hier.“ = “If I knew that, I would no longer be here.”
+==
+Am Abend wartete Samira allein auf den Bus, als ihr Handy vibrierte. = In the evening Samira was waiting for the bus alone when her mobile vibrated.
+Die Nummer war unbekannt. = The number was unknown.
+„Fragen Sie nicht so laut nach mir. Jemand hört mit.“ = “Don’t ask about me so loudly. Somebody is listening.”
+Dann kam noch eine Nachricht. = Then another message came.
+„Morgen um sechs, Café am Bahnhof. Kommen Sie allein. Ines“ = “Tomorrow at six, café at the station. Come alone. Ines”
+K 2.3 | Was sagt Tomasz über Ines? | Sie war am Samstag nicht auf dem Fest. ; Er hat sie am Eingang gesehen. ; Er weiß es nicht, weil er nicht aufgepasst hat. | „Ich hätte sie gesehen, wenn sie da gewesen wäre“: Der Konjunktiv II der Vergangenheit sagt, was nicht passiert ist. Sie war nicht da, also hat er sie nicht gesehen.

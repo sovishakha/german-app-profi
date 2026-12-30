@@ -1,0 +1,1487 @@
+{
+ "id": "k09",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Zu fünft saßen sie im Archiv, zwischen Akten, die älter waren als Samira.",
+    "„Verdächtige haben wir genug“, stellte Kommissarin Demir fest. „Was uns fehlt, ist jemand, der einen Fehler macht.“",
+    "Also beschlossen sie, ein Gerücht in die Welt zu setzen, genauer gesagt drei.",
+    "Das Reden übernahm Renate, denn darin war sie unschlagbar."
+   ],
+   "enS": [
+    "The five of them were sitting in the archive, among files that were older than Samira.",
+    "“We have enough suspects,” Inspector Demir stated. “What we lack is somebody who makes a mistake.”",
+    "So they decided to start a rumour, or to be more precise, three.",
+    "Renate took over the talking, because in that she was unbeatable."
+   ],
+   "en": "The five of them were sitting in the archive, among files that were older than Samira. “We have enough suspects,” Inspector Demir stated. “What we lack is somebody who makes a mistake.” So they decided to start a rumour, or to be more precise, three. Renate took over the talking, because in that she was unbeatable.",
+   "f": [
+    {
+     "2": 0,
+     "10": 1
+    },
+    {
+     "1": 2,
+     "4": 3,
+     "7": 4,
+     "10": 5,
+     "11": 6,
+     "16": 7
+    },
+    {
+     "1": 8,
+     "9": 9
+    },
+    {
+     "2": 10,
+     "6": 11
+    }
+   ],
+   "w": [
+    [
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     -13,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     16,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    [
+     28,
+     29,
+     30,
+     31,
+     -33,
+     32,
+     7,
+     32,
+     33,
+     32,
+     34,
+     34,
+     35
+    ],
+    [
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     2,
+     -44
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jasper erzählte sie beiläufig, es sei eine Kopie des Plans aufgetaucht, sie liege im Archiv.",
+    "Frau Voss vertraute sie an, die Kopie befinde sich in der Werkstatt.",
+    "Dem Chef hingegen sagte sie, man habe sie am Empfang versteckt, im Topf ihres Kaktus.",
+    "Jeder der drei kannte somit genau ein Versteck."
+   ],
+   "enS": [
+    "She casually told Jasper that a copy of the plan had turned up and was in the archive.",
+    "She confided to Ms Voss that the copy was in the workshop.",
+    "The boss, on the other hand, she told that it had been hidden at reception, in the pot of her cactus.",
+    "So each of the three knew exactly one hiding place."
+   ],
+   "en": "She casually told Jasper that a copy of the plan had turned up and was in the archive. She confided to Ms Voss that the copy was in the workshop. The boss, on the other hand, she told that it had been hidden at reception, in the pot of her cactus. So each of the three knew exactly one hiding place.",
+   "f": [
+    {
+     "1": 12,
+     "5": 13,
+     "10": 14,
+     "12": 15
+    },
+    {
+     "2": 16,
+     "4": 17,
+     "7": 18
+    },
+    {
+     "3": 19,
+     "6": 20,
+     "10": 21
+    },
+    {
+     "3": 22
+    }
+   ],
+   "w": [
+    [
+     44,
+     45,
+     2,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     3,
+     4
+    ],
+    [
+     56,
+     57,
+     -59,
+     2,
+     58,
+     59,
+     50,
+     60,
+     60,
+     61,
+     62,
+     63
+    ],
+    [
+     64,
+     65,
+     -67,
+     67,
+     2,
+     68,
+     13,
+     54,
+     69,
+     70,
+     71,
+     3,
+     72,
+     73,
+     74
+    ],
+    [
+     75,
+     24,
+     35,
+     76,
+     77,
+     78,
+     31,
+     -80
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am nächsten Morgen holte Samira angeblich nur ihre Sachen ab und stand mit allen dreien im Aufzug.",
+    "„Man munkelt, der Plan sei wieder da“, sagte Jasper.",
+    "„Gerüchte kommentiere ich grundsätzlich nicht“, entgegnete Frau Voss.",
+    "„Hoffentlich kommt heute niemand auf die Idee, die Blumen zu gießen“, murmelte Herr Brandt."
+   ],
+   "enS": [
+    "The next morning Samira was supposedly only collecting her things and stood in the lift with all three of them.",
+    "“Rumour has it that the plan is back,” said Jasper.",
+    "“I never comment on rumours as a matter of principle,” replied Ms Voss.",
+    "“Let’s hope nobody has the idea of watering the flowers today,” murmured Mr Brandt."
+   ],
+   "en": "The next morning Samira was supposedly only collecting her things and stood in the lift with all three of them. “Rumour has it that the plan is back,” said Jasper. “I never comment on rumours as a matter of principle,” replied Ms Voss. “Let’s hope nobody has the idea of watering the flowers today,” murmured Mr Brandt.",
+   "f": [
+    {
+     "3": 23,
+     "9": 24,
+     "11": 25
+    },
+    {
+     "1": 26,
+     "4": 27,
+     "7": 19
+    },
+    {
+     "1": 28,
+     "5": 29
+    },
+    {
+     "1": 30,
+     "10": 31,
+     "11": 32
+    }
+   ],
+   "w": [
+    [
+     80,
+     81,
+     82,
+     83,
+     11,
+     84,
+     85,
+     86,
+     87,
+     83,
+     88,
+     89,
+     90,
+     91,
+     92,
+     3,
+     93
+    ],
+    [
+     94,
+     -96,
+     24,
+     52,
+     48,
+     96,
+     96,
+     67,
+     44
+    ],
+    [
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     56,
+     57
+    ],
+    [
+     103,
+     104,
+     105,
+     106,
+     104,
+     107,
+     104,
+     107,
+     108,
+     33,
+     109,
+     110,
+     111,
+     112
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Gegen Abend leerte sich das Gebäude.",
+    "Ines wachte im Archiv, Tomasz in der Werkstatt, und Samira kauerte mit der Kommissarin hinter der Theke am Empfang.",
+    "Stundenlang war nichts zu hören als das Summen des Getränkeautomaten."
+   ],
+   "enS": [
+    "Towards evening the building emptied.",
+    "Ines kept watch in the archive, Tomasz in the workshop, and Samira crouched with the inspector behind the counter at reception.",
+    "For hours nothing could be heard but the humming of the drinks machine."
+   ],
+   "en": "Towards evening the building emptied. Ines kept watch in the archive, Tomasz in the workshop, and Samira crouched with the inspector behind the counter at reception. For hours nothing could be heard but the humming of the drinks machine.",
+   "f": [
+    {
+     "2": 33
+    },
+    {
+     "1": 34,
+     "10": 35
+    },
+    {
+     "1": 11,
+     "4": 36
+    }
+   ],
+   "w": [
+    [
+     113,
+     113,
+     114,
+     114,
+     115,
+     116
+    ],
+    [
+     117,
+     -119,
+     3,
+     4,
+     119,
+     61,
+     62,
+     63,
+     88,
+     11,
+     -121,
+     90,
+     62,
+     17,
+     121,
+     62,
+     -123,
+     69,
+     70
+    ],
+    [
+     123,
+     42,
+     124,
+     33,
+     125,
+     124,
+     115,
+     126,
+     51,
+     127
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Kurz vor Mitternacht ging die Eingangstür auf, nicht aufgebrochen, sondern aufgeschlossen.",
+    "Schritte näherten sich, ruhig und ohne Taschenlampe, als kenne hier jemand jeden Zentimeter.",
+    "Eine Hand tastete nach dem Kaktus.",
+    "„Au!“"
+   ],
+   "enS": [
+    "Shortly before midnight the entrance door opened, not broken open but unlocked.",
+    "Footsteps approached, calmly and without a torch, as if somebody knew every centimetre here.",
+    "A hand felt for the cactus.",
+    "“Ouch!”"
+   ],
+   "en": "Shortly before midnight the entrance door opened, not broken open but unlocked. Footsteps approached, calmly and without a torch, as if somebody knew every centimetre here. A hand felt for the cactus. “Ouch!”",
+   "f": [
+    {
+     "3": 37,
+     "6": 38,
+     "8": 39,
+     "10": 40
+    },
+    {
+     "1": 41,
+     "8": 42
+    },
+    {
+     "2": 43
+    },
+    {}
+   ],
+   "w": [
+    [
+     128,
+     128,
+     129,
+     130,
+     59,
+     131,
+     130,
+     101,
+     -133,
+     133,
+     134
+    ],
+    [
+     135,
+     -137,
+     136,
+     137,
+     88,
+     138,
+     139,
+     140,
+     141,
+     142,
+     23,
+     143,
+     144
+    ],
+    [
+     49,
+     145,
+     -147,
+     146,
+     147,
+     74
+    ],
+    [
+     148
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Kommissarin machte Licht.",
+    "Vor ihnen stand weder Jasper Kühn noch Frau Dr. Voss.",
+    "Mit einem Stachel im Daumen stand dort der Mann, dem die Firma gehörte.",
+    "„Guten Abend, Herr Brandt“, sagte Samira."
+   ],
+   "enS": [
+    "The inspector switched on the light.",
+    "Before them stood neither Jasper Kühn nor Dr Voss.",
+    "There, with a spine in his thumb, stood the man who owned the company.",
+    "“Good evening, Mr Brandt,” said Samira."
+   ],
+   "en": "The inspector switched on the light. Before them stood neither Jasper Kühn nor Dr Voss. There, with a spine in his thumb, stood the man who owned the company. “Good evening, Mr Brandt,” said Samira.",
+   "f": [
+    {
+     "2": 44
+    },
+    {
+     "2": 25
+    },
+    {
+     "5": 25,
+     "12": 45
+    },
+    {
+     "4": 19
+    }
+   ],
+   "w": [
+    [
+     59,
+     17,
+     149,
+     149
+    ],
+    [
+     150,
+     151,
+     89,
+     152,
+     44,
+     153,
+     152,
+     56,
+     154,
+     57
+    ],
+    [
+     90,
+     155,
+     -157,
+     3,
+     157,
+     89,
+     158,
+     24,
+     159,
+     160,
+     59,
+     161,
+     162
+    ],
+    [
+     163,
+     163,
+     111,
+     112,
+     67,
+     11
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Drei Gerüchte",
+ "level": "C1",
+ "blurb": "Renate darf endlich tun, was sie am besten kann: tratschen.",
+ "clue": {
+  "at": [
+   2,
+   3
+  ],
+  "q": "Wer hat sich schon im Aufzug verraten?",
+  "o": [
+   "Herr Brandt, weil er an die Blumen denkt.",
+   "Jasper, weil er vom Plan gehört hat.",
+   "Frau Voss, weil sie nichts sagen will."
+  ],
+  "x": "Nur dem Chef wurde der Blumentopf genannt. Wer sich plötzlich Sorgen um das Gießen macht, denkt an den Kaktus."
+ },
+ "words": [
+  [
+   "zu fünft",
+   "five of them, in a group of five"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Archiv, -e",
+   "archive"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "die Akte, -n",
+   "file, record"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "alt",
+   "old (comparative: older)"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "der/die Verdächtige, -n",
+   "suspect"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "genug",
+   "enough"
+  ],
+  [
+   "feststellen",
+   "to state, to notice"
+  ],
+  [
+   "die Kommissarin, -nen",
+   "(police) inspector (f.)"
+  ],
+  [
+   "Demir",
+   "a surname"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "beschließen",
+   "to decide, to resolve"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "ein Gerücht in die Welt setzen",
+   "to start a rumour"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "genauer gesagt",
+   "or rather, more precisely"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "das Reden",
+   "(the) talking"
+  ],
+  [
+   "übernehmen",
+   "to take over"
+  ],
+  [
+   "Renate",
+   "a first name"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "darin",
+   "in it · da + in"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "unschlagbar",
+   "unbeatable"
+  ],
+  [
+   "Jasper",
+   "a first name"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "beiläufig",
+   "casually, in passing"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Kopie, -n",
+   "copy"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Plan, ¨-e",
+   "plan"
+  ],
+  [
+   "auftauchen",
+   "to turn up, to appear"
+  ],
+  [
+   "sie",
+   "it (the copy)"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Voss",
+   "a surname"
+  ],
+  [
+   "jemandem etwas anvertrauen",
+   "to confide something to somebody"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "sich befinden",
+   "to be located"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Werkstatt, ¨-en",
+   "workshop"
+  ],
+  [
+   "der",
+   "the · dative masculine"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "hingegen",
+   "on the other hand"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "am",
+   "at the · an + dem"
+  ],
+  [
+   "der Empfang",
+   "reception desk"
+  ],
+  [
+   "verstecken",
+   "to hide"
+  ],
+  [
+   "der Topf, ¨-e",
+   "pot"
+  ],
+  [
+   "ihr",
+   "her · genitive"
+  ],
+  [
+   "der Kaktus, Kakteen",
+   "cactus"
+  ],
+  [
+   "jeder",
+   "everyone, everybody"
+  ],
+  [
+   "kennen",
+   "to know (a person, a place)"
+  ],
+  [
+   "somit",
+   "thus, therefore"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "das Versteck, -e",
+   "hiding place"
+  ],
+  [
+   "am",
+   "in the (morning) · an + dem"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "abholen",
+   "to pick up, to collect"
+  ],
+  [
+   "angeblich",
+   "allegedly"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Sache, -n",
+   "thing"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "alle",
+   "all"
+  ],
+  [
+   "drei",
+   "three · dative"
+  ],
+  [
+   "der Aufzug, ¨-e",
+   "lift"
+  ],
+  [
+   "man",
+   "one, people"
+  ],
+  [
+   "munkeln",
+   "to whisper rumours"
+  ],
+  [
+   "wieder da",
+   "back (again)"
+  ],
+  [
+   "das Gerücht, -e",
+   "rumour"
+  ],
+  [
+   "kommentieren",
+   "to comment on"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "grundsätzlich",
+   "in principle, as a rule"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "entgegnen",
+   "to reply"
+  ],
+  [
+   "hoffentlich",
+   "hopefully, I hope"
+  ],
+  [
+   "auf eine Idee kommen",
+   "to have an idea"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Blume, -n",
+   "flower"
+  ],
+  [
+   "gießen",
+   "to water (plants)"
+  ],
+  [
+   "murmeln",
+   "to mutter, to murmur"
+  ],
+  [
+   "Herr (title)",
+   "Mr"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "gegen Abend",
+   "towards evening"
+  ],
+  [
+   "sich leeren",
+   "to empty"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Gebäude, -",
+   "building"
+  ],
+  [
+   "Ines",
+   "a first name"
+  ],
+  [
+   "wachen",
+   "to keep watch"
+  ],
+  [
+   "Tomasz",
+   "a first name"
+  ],
+  [
+   "kauern",
+   "to crouch"
+  ],
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "die Theke, -n",
+   "counter"
+  ],
+  [
+   "stundenlang",
+   "for hours"
+  ],
+  [
+   "nichts als",
+   "nothing but"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "das Summen",
+   "humming"
+  ],
+  [
+   "der Getränkeautomat, -en",
+   "drinks machine"
+  ],
+  [
+   "kurz vor",
+   "shortly before"
+  ],
+  [
+   "die Mitternacht",
+   "midnight"
+  ],
+  [
+   "aufgehen",
+   "to open"
+  ],
+  [
+   "die Eingangstür, -en",
+   "entrance door"
+  ],
+  [
+   "aufbrechen",
+   "to break open"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "aufschließen",
+   "to unlock"
+  ],
+  [
+   "der Schritt, -e",
+   "(foot)step"
+  ],
+  [
+   "sich nähern",
+   "to approach"
+  ],
+  [
+   "ruhig",
+   "quiet, calm"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "die Taschenlampe, -n",
+   "torch"
+  ],
+  [
+   "als",
+   "as if"
+  ],
+  [
+   "kennen",
+   "to know (a person or thing)"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Zentimeter, -",
+   "centimetre"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "tasten nach",
+   "to feel for"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "au!",
+   "ouch!"
+  ],
+  [
+   "Licht machen",
+   "to switch on the light"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "sie",
+   "them · dative of sie (plural)"
+  ],
+  [
+   "weder … noch",
+   "neither … nor"
+  ],
+  [
+   "Kühn",
+   "a surname"
+  ],
+  [
+   "Dr. (Doktor)",
+   "doctor, Dr"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Stachel, -n",
+   "spine, thorn"
+  ],
+  [
+   "der Daumen, -",
+   "thumb"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "der Mann, ¨-er",
+   "man"
+  ],
+  [
+   "dem",
+   "whom, here: who (owned)"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "gehören",
+   "to belong to · with dative"
+  ],
+  [
+   "guten Abend",
+   "good evening"
+  ]
+ ],
+ "forms": [
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "feststellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "feststellen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "beschließen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "setzen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "übernehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei aufgetaucht",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "has turned up (she says)"
+   ]
+  ],
+  [
+   "auftauchen",
+   "Partizip II",
+   "past participle",
+   [
+    "sei aufgetaucht",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "has turned up (she says)"
+   ]
+  ],
+  [
+   "liegen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "anvertrauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anvertrauen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "befinden",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe versteckt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "has hidden (she says)"
+   ]
+  ],
+  [
+   "verstecken",
+   "Partizip II",
+   "past participle",
+   [
+    "habe versteckt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "has hidden (she says)"
+   ]
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abholen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abholen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "munkeln",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "kommentieren",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "entgegnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gießen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "murmeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "leeren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kauern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hören",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "aufgehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "aufbrechen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "aufschließen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "nähern",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kennen",
+   "Konjunktiv I",
+   "as if somebody knew",
+   0
+  ],
+  [
+   "tasten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehören",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

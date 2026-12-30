@@ -1,0 +1,1340 @@
+{
+ "id": "k03",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am nächsten Morgen suchte Samira im Computer nach der Elster GmbH.",
+    "Jeden Monat hatte die Firma eine Rechnung für „Beratung“ geschickt.",
+    "Jede Rechnung war genau 9.800 Euro hoch.",
+    "Ab 10.000 Euro müssen bei Brandt & Söhne zwei Personen unterschreiben."
+   ],
+   "enS": [
+    "The next morning Samira searched the computer for Elster GmbH.",
+    "Every month the company had sent an invoice for “consulting”.",
+    "Each invoice was for exactly 9,800 euros.",
+    "From 10,000 euros two people have to sign at Brandt & Sons."
+   ],
+   "en": "The next morning Samira searched the computer for Elster GmbH. Every month the company had sent an invoice for “consulting”. Each invoice was for exactly 9,800 euros. From 10,000 euros two people have to sign at Brandt & Sons.",
+   "f": [
+    {
+     "3": 0
+    },
+    {
+     "2": 1,
+     "9": 2
+    },
+    {
+     "2": 3
+    },
+    {
+     "3": 4,
+     "9": 5
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     3,
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     -19,
+     19
+    ],
+    [
+     20,
+     16,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    [
+     26,
+     27,
+     24,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     -35
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Kaffeeküche traf sie Jasper Kühn aus dem Vertrieb.",
+    "Er trug ein teures Hemd und kannte immer das Neueste.",
+    "„Frau Voss und der Chef haben gestern wieder gestritten“, flüsterte er.",
+    "„Man konnte es bis in den Flur hören.“"
+   ],
+   "enS": [
+    "In the coffee kitchen she met Jasper Kühn from sales.",
+    "He wore an expensive shirt and always knew the latest news.",
+    "“Ms Voss and the boss had another argument yesterday,” he whispered.",
+    "“You could hear it out in the corridor.”"
+   ],
+   "en": "In the coffee kitchen she met Jasper Kühn from sales. He wore an expensive shirt and always knew the latest news. “Ms Voss and the boss had another argument yesterday,” he whispered. “You could hear it out in the corridor.”",
+   "f": [
+    {
+     "3": 6
+    },
+    {
+     "1": 7,
+     "6": 8
+    },
+    {
+     "5": 9,
+     "8": 10,
+     "9": 11
+    },
+    {
+     "1": 12,
+     "7": 13
+    }
+   ],
+   "w": [
+    [
+     35,
+     7,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     -44
+    ],
+    [
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53
+    ],
+    [
+     54,
+     55,
+     49,
+     56,
+     57,
+     12,
+     58,
+     59,
+     -61,
+     -62,
+     44
+    ],
+    [
+     62,
+     63,
+     64,
+     65,
+     35,
+     66,
+     -68,
+     68
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Kennst du die Elster GmbH?“, fragte Samira.",
+    "Jasper rührte in seinem Kaffee.",
+    "„Nie gehört“, sagte er. „Und außerdem bezahlen wir die seit März nicht mehr.“",
+    "Dann schaute er auf die Uhr und hatte es plötzlich eilig."
+   ],
+   "enS": [
+    "“Do you know Elster GmbH?” asked Samira.",
+    "Jasper stirred his coffee.",
+    "“Never heard of it,” he said. “And besides, we haven’t been paying them since March.”",
+    "Then he looked at his watch and was suddenly in a hurry."
+   ],
+   "en": "“Do you know Elster GmbH?” asked Samira. Jasper stirred his coffee. “Never heard of it,” he said. “And besides, we haven’t been paying them since March.” Then he looked at his watch and was suddenly in a hurry.",
+   "f": [
+    {
+     "0": 14,
+     "5": 15
+    },
+    {
+     "1": 16
+    },
+    {
+     "1": 17,
+     "2": 18,
+     "6": 19
+    },
+    {
+     "1": 20,
+     "7": 21
+    }
+   ],
+   "w": [
+    [
+     69,
+     70,
+     13,
+     8,
+     9,
+     71,
+     4
+    ],
+    [
+     39,
+     -73,
+     72,
+     73,
+     74
+    ],
+    [
+     75,
+     68,
+     76,
+     44,
+     49,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     83
+    ],
+    [
+     84,
+     85,
+     44,
+     86,
+     13,
+     87,
+     49,
+     -89,
+     88,
+     89,
+     88
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Mittagspause fuhr Samira zu der Adresse auf der Rechnung.",
+    "Dort gab es kein Büro, sondern einen Waschsalon mit acht Waschmaschinen.",
+    "„Eine Firma? Hier?“, lachte der Besitzer.",
+    "„Das ist nur ein Briefkasten. Den leert jemand jeden Freitag.“"
+   ],
+   "enS": [
+    "In her lunch break Samira went to the address on the invoice.",
+    "There was no office there but a launderette with eight washing machines.",
+    "“A company? Here?” laughed the owner.",
+    "“It’s only a letterbox. Somebody empties it every Friday.”"
+   ],
+   "en": "In her lunch break Samira went to the address on the invoice. There was no office there but a launderette with eight washing machines. “A company? Here?” laughed the owner. “It’s only a letterbox. Somebody empties it every Friday.”",
+   "f": [
+    {
+     "3": 22
+    },
+    {
+     "1": 23
+    },
+    {
+     "3": 24
+    },
+    {
+     "1": 25,
+     "6": 26
+    }
+   ],
+   "w": [
+    [
+     35,
+     7,
+     90,
+     91,
+     4,
+     92,
+     7,
+     93,
+     94,
+     7,
+     16
+    ],
+    [
+     95,
+     96,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104
+    ],
+    [
+     15,
+     14,
+     105,
+     106,
+     56,
+     107
+    ],
+    [
+     108,
+     109,
+     110,
+     46,
+     111,
+     112,
+     -114,
+     114,
+     10,
+     115
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zurück im Büro holte Samira den Ordner mit den Rechnungen aus dem Schrank.",
+    "Eine Elster ist ein Vogel, dachte sie.",
+    "Man sagt, dass Elstern glänzende Dinge stehlen.",
+    "Jemand in dieser Firma hatte Humor."
+   ],
+   "enS": [
+    "Back in the office Samira took the folder with the invoices out of the cupboard.",
+    "An “Elster” (magpie) is a bird, she thought.",
+    "They say that magpies steal shiny things.",
+    "Somebody in this company had a sense of humour."
+   ],
+   "en": "Back in the office Samira took the folder with the invoices out of the cupboard. An “Elster” (magpie) is a bird, she thought. They say that magpies steal shiny things. Somebody in this company had a sense of humour.",
+   "f": [
+    {
+     "3": 27
+    },
+    {
+     "2": 25,
+     "5": 28
+    },
+    {
+     "1": 29,
+     "6": 30
+    },
+    {
+     "4": 21
+    }
+   ],
+   "w": [
+    [
+     116,
+     5,
+     98,
+     117,
+     4,
+     66,
+     118,
+     102,
+     119,
+     16,
+     41,
+     42,
+     120
+    ],
+    [
+     15,
+     8,
+     109,
+     46,
+     121,
+     122,
+     38
+    ],
+    [
+     62,
+     76,
+     123,
+     124,
+     -126,
+     126,
+     -128
+    ],
+    [
+     114,
+     35,
+     128,
+     14,
+     129,
+     130
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Unten auf der ersten Rechnung stand eine Unterschrift.",
+    "Samira hielt das Papier ans Fenster und las den Namen zweimal.",
+    "Ines Albrecht hatte die Rechnung unterschrieben.",
+    "Und alle anderen auch."
+   ],
+   "enS": [
+    "At the bottom of the first invoice there was a signature.",
+    "Samira held the paper up to the window and read the name twice.",
+    "Ines Albrecht had signed the invoice.",
+    "And all the others too."
+   ],
+   "en": "At the bottom of the first invoice there was a signature. Samira held the paper up to the window and read the name twice. Ines Albrecht had signed the invoice. And all the others too.",
+   "f": [
+    {
+     "5": 31
+    },
+    {
+     "1": 32,
+     "7": 33
+    },
+    {
+     "2": 34,
+     "5": 35
+    },
+    {}
+   ],
+   "w": [
+    [
+     131,
+     94,
+     7,
+     132,
+     16,
+     133,
+     15,
+     -135
+    ],
+    [
+     4,
+     135,
+     52,
+     136,
+     137,
+     138,
+     49,
+     139,
+     140,
+     141,
+     142
+    ],
+    [
+     143,
+     144,
+     12,
+     13,
+     16,
+     34
+    ],
+    [
+     49,
+     145,
+     146,
+     147
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Nie gehört",
+ "level": "B1",
+ "blurb": "Eine Firma schickt jeden Monat eine Rechnung. Aber was macht sie eigentlich?",
+ "clue": {
+  "at": [
+   2,
+   2
+  ],
+  "q": "Was stimmt an Jaspers Antwort nicht?",
+  "o": [
+   "Er kennt die Firma, denn er weiß, dass sie kein Geld mehr bekommt.",
+   "Er bezahlt die Rechnungen jeden Monat selbst.",
+   "Er arbeitet gar nicht im Vertrieb."
+  ],
+  "x": "„Nie gehört“ und „seit März nicht mehr“ passen nicht zusammen. Wer die Firma nicht kennt, kann das nicht wissen."
+ },
+ "words": [
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "suchen nach",
+   "to search for"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Computer, -",
+   "computer"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Elster, -n",
+   "magpie, here: the name of a company"
+  ],
+  [
+   "die GmbH, -s",
+   "limited company (Gesellschaft mit beschränkter Haftung)"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Rechnung, -en",
+   "bill, invoice"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Beratung, -en",
+   "consulting, advice"
+  ],
+  [
+   "schicken",
+   "to send"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "9.800",
+   "neuntausendachthundert: 9,800"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "hoch",
+   "high"
+  ],
+  [
+   "ab",
+   "from"
+  ],
+  [
+   "10.000",
+   "zehntausend: 10,000"
+  ],
+  [
+   "müssen",
+   "to have to, must"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "der Sohn, ¨-e",
+   "son"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "unterschreiben",
+   "to sign"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Kaffeeküche, -n",
+   "office kitchen"
+  ],
+  [
+   "treffen",
+   "to meet"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "Jasper",
+   "a first name"
+  ],
+  [
+   "Kühn",
+   "a surname"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Vertrieb",
+   "sales department"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "tragen",
+   "to carry, to wear"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "teuer",
+   "expensive"
+  ],
+  [
+   "das Hemd, -en",
+   "shirt"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "kennen",
+   "to know (a person, a place)"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Neueste",
+   "the latest news"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Voss",
+   "a surname"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "gestern",
+   "yesterday"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "streiten",
+   "to argue"
+  ],
+  [
+   "flüstern",
+   "to whisper"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Flur, -e",
+   "hallway"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "kennen",
+   "to know (a person or thing)"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "rühren in",
+   "to stir"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Kaffee",
+   "coffee"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "bezahlen",
+   "to pay"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "die",
+   "them, that company"
+  ],
+  [
+   "seit",
+   "since · with dative"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "nicht mehr",
+   "not any more"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "schauen",
+   "to look"
+  ],
+  [
+   "auf",
+   "at, on"
+  ],
+  [
+   "die Uhr, -en",
+   "clock, watch"
+  ],
+  [
+   "es eilig haben",
+   "to be in a hurry"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "die Mittagspause, -n",
+   "lunch break"
+  ],
+  [
+   "fahren",
+   "to go (by vehicle), to drive, to ride"
+  ],
+  [
+   "zu",
+   "to · with dative"
+  ],
+  [
+   "die Adresse, -n",
+   "address"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Büro, -s",
+   "office"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Waschsalon, -s",
+   "launderette"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "die Waschmaschine, -n",
+   "washing machine"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "der Besitzer, -",
+   "owner"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "der Briefkasten, ¨-",
+   "letterbox"
+  ],
+  [
+   "den",
+   "it (that one) · accusative"
+  ],
+  [
+   "leeren",
+   "to empty"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "der Freitag, -e",
+   "Friday"
+  ],
+  [
+   "zurück",
+   "back"
+  ],
+  [
+   "holen",
+   "to fetch, to get"
+  ],
+  [
+   "der Ordner, -",
+   "folder, binder"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Schrank, ¨-e",
+   "cupboard"
+  ],
+  [
+   "der Vogel, ¨-",
+   "bird"
+  ],
+  [
+   "denken",
+   "to think"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "die Elster, -n",
+   "magpie"
+  ],
+  [
+   "glänzend",
+   "shiny"
+  ],
+  [
+   "das Ding, -e",
+   "thing"
+  ],
+  [
+   "stehlen",
+   "to steal"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "der Humor",
+   "sense of humour"
+  ],
+  [
+   "unten",
+   "down, at the bottom"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "die Unterschrift, -en",
+   "signature"
+  ],
+  [
+   "halten",
+   "to hold"
+  ],
+  [
+   "das Papier",
+   "paper"
+  ],
+  [
+   "ans",
+   "up to the · an + das"
+  ],
+  [
+   "das Fenster, -",
+   "window"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "den",
+   "the · accusative masculine"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "zweimal",
+   "twice"
+  ],
+  [
+   "Ines",
+   "a first name"
+  ],
+  [
+   "Albrecht",
+   "a surname"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "auch",
+   "also, too"
+  ]
+ ],
+ "forms": [
+  [
+   "suchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte geschickt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had sent"
+   ]
+  ],
+  [
+   "schicken",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte geschickt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had sent"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "unterschreiben",
+   "Infinitiv",
+   "base form",
+   [
+    "unterschreiben",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "have to sign"
+   ]
+  ],
+  [
+   "treffen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "tragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "streiten",
+   "Partizip II",
+   "past participle",
+   [
+    "gestritten",
+    "Perfekt",
+    "perfect",
+    "argued"
+   ]
+  ],
+  [
+   "flüstern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "konnte hören",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could hear"
+   ]
+  ],
+  [
+   "hören",
+   "Infinitiv",
+   "base form",
+   [
+    "konnte hören",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could hear"
+   ]
+  ],
+  [
+   "kennen",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rühren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hören",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bezahlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "schauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fahren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "leeren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "holen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "denken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte unterschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had signed"
+   ]
+  ],
+  [
+   "unterschreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte unterschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had signed"
+   ]
+  ]
+ ]
+}

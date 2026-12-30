@@ -1,0 +1,1406 @@
+{
+ "id": "k01",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Montag um acht Uhr stand Samira Haddad vor einem grauen Gebäude in Wuppertal.",
+    "Über der Tür stand: „Brandt & Söhne, Tresore seit 1951“.",
+    "Es war ihr erster Tag in der Buchhaltung.",
+    "Sie war nervös, aber sie freute sich auf die neue Stelle."
+   ],
+   "enS": [
+    "On Monday at eight o’clock Samira Haddad stood in front of a grey building in Wuppertal.",
+    "Above the door it said: “Brandt & Sons, safes since 1951”.",
+    "It was her first day in the accounts department.",
+    "She was nervous, but she was looking forward to the new job."
+   ],
+   "en": "On Monday at eight o’clock Samira Haddad stood in front of a grey building in Wuppertal. Above the door it said: “Brandt & Sons, safes since 1951”. It was her first day in the accounts department. She was nervous, but she was looking forward to the new job.",
+   "f": [
+    {
+     "5": 0
+    },
+    {
+     "3": 0
+    },
+    {
+     "1": 1
+    },
+    {
+     "1": 1,
+     "5": 2
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     -21,
+     21,
+     22
+    ],
+    [
+     23,
+     24,
+     25,
+     26,
+     27,
+     12,
+     15,
+     -29
+    ],
+    [
+     29,
+     24,
+     30,
+     31,
+     29,
+     32,
+     32,
+     32,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Empfang saß Renate Pohl, eine Frau mit roter Brille und einem großen Kaktus.",
+    "„Ich arbeite seit einunddreißig Jahren hier“, sagte sie.",
+    "„Wenn Sie etwas wissen wollen, fragen Sie mich.“",
+    "Dann zeigte sie Samira das Büro im ersten Stock.",
+    "„Das ist Ihr Schreibtisch. Er hat Ines gehört.“"
+   ],
+   "enS": [
+    "At reception sat Renate Pohl, a woman with red glasses and a big cactus.",
+    "“I have been working here for thirty-one years,” she said.",
+    "“If you want to know something, ask me.”",
+    "Then she showed Samira the office on the first floor.",
+    "“This is your desk. It belonged to Ines.”"
+   ],
+   "en": "At reception sat Renate Pohl, a woman with red glasses and a big cactus. “I have been working here for thirty-one years,” she said. “If you want to know something, ask me.” Then she showed Samira the office on the first floor. “This is your desk. It belonged to Ines.”",
+   "f": [
+    {
+     "2": 3
+    },
+    {
+     "1": 4,
+     "6": 5
+    },
+    {
+     "3": 6,
+     "4": 7,
+     "5": 8
+    },
+    {
+     "1": 9
+    },
+    {
+     "1": 10,
+     "5": 11,
+     "7": 12
+    }
+   ],
+   "w": [
+    [
+     36,
+     -38,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     9,
+     47,
+     48
+    ],
+    [
+     49,
+     50,
+     21,
+     51,
+     52,
+     53,
+     54,
+     29
+    ],
+    [
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     56,
+     61
+    ],
+    [
+     62,
+     63,
+     29,
+     6,
+     64,
+     65,
+     66,
+     26,
+     67
+    ],
+    [
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Aber der Schreibtisch sah nicht leer aus.",
+    "Neben dem Telefon stand eine Tasse mit dem Namen „Ines“.",
+    "Hinter der Tür hing eine grüne Jacke.",
+    "„Warum hat sie ihre Sachen nicht mitgenommen?“, fragte Samira."
+   ],
+   "enS": [
+    "But the desk did not look empty.",
+    "Next to the telephone there was a cup with the name “Ines”.",
+    "Behind the door hung a green jacket.",
+    "“Why didn’t she take her things with her?” asked Samira."
+   ],
+   "en": "But the desk did not look empty. Next to the telephone there was a cup with the name “Ines”. Behind the door hung a green jacket. “Why didn’t she take her things with her?” asked Samira.",
+   "f": [
+    {
+     "3": 13,
+     "6": 14
+    },
+    {
+     "3": 0
+    },
+    {
+     "3": 15
+    },
+    {
+     "1": 16,
+     "6": 17,
+     "7": 18
+    }
+   ],
+   "w": [
+    [
+     31,
+     76,
+     71,
+     77,
+     78,
+     79,
+     77
+    ],
+    [
+     80,
+     81,
+     82,
+     5,
+     41,
+     83,
+     43,
+     81,
+     84,
+     74
+    ],
+    [
+     85,
+     15,
+     16,
+     86,
+     41,
+     87,
+     88
+    ],
+    [
+     89,
+     73,
+     29,
+     90,
+     91,
+     78,
+     92,
+     60,
+     6
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Renate wurde leise. „Ines hat vor drei Wochen gekündigt. Per E-Mail, mitten in der Nacht.“",
+    "„Sie hat sich von niemandem verabschiedet.“",
+    "„Am Abend vorher hat sie noch gelacht und gesagt: Bis morgen, Renate! Ich bringe Kuchen mit.“",
+    "Dann klingelte es am Empfang, und Renate ging schnell hinaus."
+   ],
+   "enS": [
+    "Renate lowered her voice. “Ines resigned three weeks ago. By e-mail, in the middle of the night.”",
+    "“She did not say goodbye to anybody.”",
+    "“The evening before, she was still laughing and said: See you tomorrow, Renate! I’ll bring cake.”",
+    "Then the bell rang at reception, and Renate quickly went out."
+   ],
+   "en": "Renate lowered her voice. “Ines resigned three weeks ago. By e-mail, in the middle of the night.” “She did not say goodbye to anybody.” “The evening before, she was still laughing and said: See you tomorrow, Renate! I’ll bring cake.” Then the bell rang at reception, and Renate quickly went out.",
+   "f": [
+    {
+     "1": 19,
+     "4": 20,
+     "8": 21
+    },
+    {
+     "1": 22,
+     "5": 23
+    },
+    {
+     "3": 24,
+     "6": 25,
+     "8": 26,
+     "13": 27,
+     "15": 28
+    },
+    {
+     "1": 29,
+     "7": 30,
+     "9": 31
+    }
+   ],
+   "w": [
+    [
+     39,
+     93,
+     94,
+     74,
+     73,
+     95,
+     96,
+     95,
+     -98,
+     98,
+     99,
+     100,
+     100,
+     15,
+     101
+    ],
+    [
+     29,
+     73,
+     -103,
+     102,
+     103,
+     102
+    ],
+    [
+     0,
+     104,
+     105,
+     73,
+     29,
+     106,
+     107,
+     46,
+     54,
+     108,
+     108,
+     39,
+     49,
+     109,
+     110,
+     109
+    ],
+    [
+     62,
+     111,
+     23,
+     36,
+     37,
+     46,
+     39,
+     112,
+     113,
+     112
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Samira öffnete die Schublade.",
+    "Darin lag ein kleiner Kalender.",
+    "Für Freitag hatte Ines notiert: „9 Uhr, Zahnarzt“.",
+    "Und im nächsten Monat stand mit drei Ausrufezeichen: „Urlaub!!!“"
+   ],
+   "enS": [
+    "Samira opened the drawer.",
+    "In it lay a small calendar.",
+    "For Friday Ines had noted: “9 o’clock, dentist”.",
+    "And in the next month it said, with three exclamation marks: “Holiday!!!”"
+   ],
+   "en": "Samira opened the drawer. In it lay a small calendar. For Friday Ines had noted: “9 o’clock, dentist”. And in the next month it said, with three exclamation marks: “Holiday!!!”",
+   "f": [
+    {
+     "1": 32
+    },
+    {
+     "1": 33
+    },
+    {
+     "2": 34,
+     "4": 35
+    },
+    {
+     "4": 0
+    }
+   ],
+   "w": [
+    [
+     6,
+     114,
+     33,
+     -116
+    ],
+    [
+     116,
+     117,
+     118,
+     119,
+     120
+    ],
+    [
+     121,
+     122,
+     123,
+     74,
+     124,
+     125,
+     4,
+     126
+    ],
+    [
+     46,
+     66,
+     127,
+     128,
+     17,
+     43,
+     96,
+     129,
+     130
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Da klingelte das Telefon auf dem Schreibtisch.",
+    "Auf dem Display stand keine Nummer, sondern ein Name: „Ines Albrecht, Nebenstelle 117“.",
+    "Samira wurde kalt.",
+    "Eine Nebenstelle ist ein Telefon in der Firma.",
+    "Der Anruf kam aus diesem Haus."
+   ],
+   "enS": [
+    "Then the telephone on the desk rang.",
+    "On the display there was no number but a name: “Ines Albrecht, extension 117”.",
+    "Samira went cold.",
+    "An extension is a telephone inside the company.",
+    "The call was coming from this building."
+   ],
+   "en": "Then the telephone on the desk rang. On the display there was no number but a name: “Ines Albrecht, extension 117”. Samira went cold. An extension is a telephone inside the company. The call was coming from this building.",
+   "f": [
+    {
+     "1": 29
+    },
+    {
+     "3": 0
+    },
+    {
+     "1": 19
+    },
+    {
+     "2": 10
+    },
+    {
+     "2": 36
+    }
+   ],
+   "w": [
+    [
+     131,
+     111,
+     64,
+     82,
+     132,
+     81,
+     71
+    ],
+    [
+     132,
+     81,
+     133,
+     17,
+     134,
+     135,
+     136,
+     118,
+     84,
+     74,
+     137,
+     -139,
+     139
+    ],
+    [
+     6,
+     93,
+     140
+    ],
+    [
+     41,
+     138,
+     69,
+     118,
+     82,
+     12,
+     15,
+     141
+    ],
+    [
+     76,
+     142,
+     143,
+     144,
+     145,
+     146
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Der leere Schreibtisch",
+ "level": "B1",
+ "blurb": "Samiras erster Tag, und an ihrem Platz hängt noch eine fremde Jacke.",
+ "clue": {
+  "at": [
+   3,
+   2
+  ],
+  "q": "Was hatte Ines an ihrem letzten Abend vor?",
+  "o": [
+   "Sie wollte am nächsten Tag wiederkommen.",
+   "Sie wollte sich von allen verabschieden.",
+   "Sie wollte noch in der Nacht kündigen."
+  ],
+  "x": "„Bis morgen“ sagt man nur, wenn man sich am nächsten Tag wiedersieht. Und wer Kuchen mitbringen will, hat keine Kündigung geplant."
+ },
+ "words": [
+  [
+   "am",
+   "on (a day), in (the evening)"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "Uhr",
+   "o’clock"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "Haddad",
+   "a surname"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "grau",
+   "grey"
+  ],
+  [
+   "das Gebäude, -",
+   "building"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "Wuppertal",
+   "a city in western Germany"
+  ],
+  [
+   "über",
+   "above, over"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "der Sohn, ¨-e",
+   "son"
+  ],
+  [
+   "der Tresor, -e",
+   "safe (for money)"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "1951",
+   "neunzehnhunderteinundfünfzig: 1951"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "die Buchhaltung",
+   "accounts department"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "nervös",
+   "nervous"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "sich freuen auf",
+   "to look forward to"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "die Stelle, -n",
+   "job, position"
+  ],
+  [
+   "am",
+   "at the · an + dem"
+  ],
+  [
+   "der Empfang",
+   "reception desk"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "Renate",
+   "a first name"
+  ],
+  [
+   "Pohl",
+   "a surname"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "die Brille, -n",
+   "glasses"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "der Kaktus, Kakteen",
+   "cactus"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "einunddreißig",
+   "thirty-one"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "wissen",
+   "to know (a fact)"
+  ],
+  [
+   "wollen",
+   "to want"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Büro, -s",
+   "office"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Stock, Stockwerke",
+   "floor, storey"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "Ihr",
+   "your (formal)"
+  ],
+  [
+   "der Schreibtisch, -e",
+   "desk"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "Ines",
+   "a first name"
+  ],
+  [
+   "gehören",
+   "to belong to · with dative"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "aussehen",
+   "to look (tired, empty …)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "die Tasse, -n",
+   "cup"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "grün",
+   "green"
+  ],
+  [
+   "die Jacke, -n",
+   "jacket"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Sache, -n",
+   "thing"
+  ],
+  [
+   "mitnehmen",
+   "to take along"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "leise",
+   "quiet, here: with a low voice"
+  ],
+  [
+   "vor drei Wochen",
+   "three weeks ago"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "kündigen",
+   "to resign"
+  ],
+  [
+   "per",
+   "by (e-mail, post)"
+  ],
+  [
+   "die E-Mail, -s",
+   "e-mail"
+  ],
+  [
+   "mitten in",
+   "in the middle of"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "sich verabschieden von",
+   "to say goodbye to"
+  ],
+  [
+   "niemand",
+   "nobody · dative"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "bis morgen",
+   "see you tomorrow"
+  ],
+  [
+   "mitbringen",
+   "to bring along"
+  ],
+  [
+   "der Kuchen, -",
+   "cake"
+  ],
+  [
+   "klingeln",
+   "to ring the bell"
+  ],
+  [
+   "hinausgehen",
+   "to go out"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "die Schublade, -n",
+   "drawer"
+  ],
+  [
+   "darin",
+   "in it"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "klein",
+   "small"
+  ],
+  [
+   "der Kalender, -",
+   "calendar, diary"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "der Freitag, -e",
+   "Friday"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "notieren",
+   "to note down"
+  ],
+  [
+   "9",
+   "neun: nine"
+  ],
+  [
+   "der Zahnarzt, ¨-e",
+   "dentist"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "das Ausrufezeichen, -",
+   "exclamation mark"
+  ],
+  [
+   "der Urlaub, -e",
+   "holiday"
+  ],
+  [
+   "da",
+   "then, at that moment"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "das Display, -s",
+   "display"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Nummer, -n",
+   "number"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "Albrecht",
+   "a surname"
+  ],
+  [
+   "die Nebenstelle, -n",
+   "extension (telephone in a company)"
+  ],
+  [
+   "117",
+   "hundertsiebzehn: 117"
+  ],
+  [
+   "kalt",
+   "cold"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "der Anruf, -e",
+   "(phone) call"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "aus",
+   "from, out of"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ]
+ ],
+ "forms": [
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "freuen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "fragen",
+   "Imperativ",
+   "polite command, to Sie",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gehört",
+    "Perfekt",
+    "perfect",
+    "belonged"
+   ]
+  ],
+  [
+   "gehören",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gehört",
+    "Perfekt",
+    "perfect",
+    "belonged"
+   ]
+  ],
+  [
+   "aussehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aussehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat mitgenommen",
+    "Perfekt",
+    "perfect",
+    "took along"
+   ]
+  ],
+  [
+   "mitnehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat mitgenommen",
+    "Perfekt",
+    "perfect",
+    "took along"
+   ]
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gekündigt",
+    "Perfekt",
+    "perfect",
+    "resigned"
+   ]
+  ],
+  [
+   "kündigen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gekündigt",
+    "Perfekt",
+    "perfect",
+    "resigned"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat verabschiedet",
+    "Perfekt",
+    "perfect",
+    "said goodbye"
+   ]
+  ],
+  [
+   "verabschieden",
+   "Partizip II",
+   "past participle",
+   [
+    "hat verabschiedet",
+    "Perfekt",
+    "perfect",
+    "said goodbye"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gelacht gesagt",
+    "Perfekt",
+    "perfect",
+    "laughed and said"
+   ]
+  ],
+  [
+   "lachen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gelacht gesagt",
+    "Perfekt",
+    "perfect",
+    "laughed and said"
+   ]
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gelacht gesagt",
+    "Perfekt",
+    "perfect",
+    "laughed and said"
+   ]
+  ],
+  [
+   "mitbringen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "mitbringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "klingeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinausgehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinausgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "öffnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte notiert",
+    "Plusquamperfekt",
+    "past perfect",
+    "had noted"
+   ]
+  ],
+  [
+   "notieren",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte notiert",
+    "Plusquamperfekt",
+    "past perfect",
+    "had noted"
+   ]
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

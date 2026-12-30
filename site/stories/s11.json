@@ -1,0 +1,2167 @@
+{
+ "id": "s11",
+ "title": "Die Erfindung der Currywurst",
+ "level": "B2",
+ "theme": "Kultur & Geschichte",
+ "blurb": "Wie eine Imbissbude im zerstörten Berlin ein Nationalgericht hervorbrachte.",
+ "paragraphs": [
+  {
+   "de": [
+    "Berlin im Herbst 1949: Die Stadt liegt in {{Trümmern}}, Lebensmittel sind knapp und streng {{rationiert}}.",
+    "An einer Straßenecke im Bezirk Charlottenburg betreibt Herta Heuwer eine kleine {{Imbissbude}}.",
+    "Ihre Kundschaft besteht vor allem aus Bauarbeitern, die den Wiederaufbau der Stadt {{vorantreiben}}.",
+    "Was sie verkaufen kann, hängt davon ab, was die Besatzungsmächte gerade {{liefern}}."
+   ],
+   "enS": [
+    "Berlin in the autumn of 1949: the city lies in ruins, food is scarce and strictly rationed.",
+    "On a street corner in the Charlottenburg district Herta Heuwer runs a small snack stand.",
+    "Her customers are above all construction workers who are driving forward the rebuilding of the city.",
+    "What she can sell depends on what the occupying powers happen to be delivering."
+   ],
+   "f": [
+    {
+     "6": 0,
+     "10": 1,
+     "14": 2
+    },
+    {
+     "6": 3
+    },
+    {
+     "2": 4,
+     "12": 5
+    },
+    {
+     "2": 6,
+     "3": 7,
+     "4": 8,
+     "6": 9,
+     "11": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     -9,
+     9,
+     10,
+     -12,
+     12,
+     13,
+     14
+    ],
+    [
+     15,
+     16,
+     17,
+     1,
+     18,
+     19,
+     -21,
+     21,
+     22,
+     23,
+     24,
+     -26
+    ],
+    [
+     26,
+     27,
+     28,
+     29,
+     29,
+     28,
+     30,
+     31,
+     32,
+     -34,
+     34,
+     5,
+     -36
+    ],
+    [
+     36,
+     37,
+     38,
+     39,
+     40,
+     40,
+     40,
+     36,
+     41,
+     -43,
+     43,
+     44
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Currypulver war zu diesem Zeitpunkt in Deutschland praktisch {{unbekannt}}.",
+    "Es gelangte über britische Versorgungslinien in die Stadt und galt zunächst als {{exotisch}}.",
+    "Heuwer verkaufte ihre Soße deshalb nicht als indisches, sondern als neues Berliner {{Produkt}}.",
+    "Diese Entscheidung war klug, denn Fremdes weckte nach dem Krieg zunächst {{Misstrauen}}."
+   ],
+   "enS": [
+    "Curry powder was practically unknown in Germany at that time.",
+    "It reached the city via British supply lines and was initially regarded as exotic.",
+    "Heuwer therefore sold her sauce not as an Indian but as a new Berlin product.",
+    "This decision was clever, for after the war anything foreign initially aroused suspicion."
+   ],
+   "f": [
+    {
+     "1": 11
+    },
+    {
+     "1": 12,
+     "9": 13
+    },
+    {
+     "1": 14
+    },
+    {
+     "2": 11,
+     "6": 15
+    }
+   ],
+   "w": [
+    [
+     45,
+     46,
+     47,
+     48,
+     49,
+     7,
+     50,
+     51,
+     52
+    ],
+    [
+     53,
+     -55,
+     55,
+     56,
+     57,
+     7,
+     4,
+     5,
+     12,
+     58,
+     59,
+     58,
+     60
+    ],
+    [
+     22,
+     38,
+     26,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     64,
+     67,
+     68,
+     69
+    ],
+    [
+     70,
+     71,
+     46,
+     72,
+     73,
+     -75,
+     75,
+     76,
+     77,
+     78,
+     59,
+     -80
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Von britischen Soldaten tauscht sie Ketchup und Currypulver gegen {{Spirituosen}} ein.",
+    "Aus diesen Zutaten mischt sie eine Soße, deren Rezept sie später sogar {{patentieren}} lässt.",
+    "Über eine gebratene Wurst gegossen, ergibt das eine Mahlzeit, die {{sättigt}} und trotzdem wenig kostet.",
+    "Innerhalb weniger Monate stehen die Menschen vor ihrem Stand {{Schlange}}."
+   ],
+   "enS": [
+    "From British soldiers she trades spirits for ketchup and curry powder.",
+    "Out of these ingredients she mixes a sauce whose recipe she later even has patented.",
+    "Poured over a fried sausage, it makes a meal that is filling and yet costs little.",
+    "Within a few months people are queuing in front of her stand."
+   ],
+   "f": [
+    {
+     "3": 16,
+     "10": 17
+    },
+    {
+     "3": 18,
+     "12": 19,
+     "13": 20
+    },
+    {
+     "2": 21,
+     "4": 22,
+     "5": 23,
+     "10": 24,
+     "14": 25
+    },
+    {
+     "3": 26
+    }
+   ],
+   "w": [
+    [
+     80,
+     56,
+     81,
+     -83,
+     37,
+     83,
+     12,
+     45,
+     84,
+     85,
+     82
+    ],
+    [
+     86,
+     48,
+     -88,
+     88,
+     37,
+     23,
+     61,
+     89,
+     90,
+     37,
+     91,
+     92,
+     93,
+     94
+    ],
+    [
+     95,
+     23,
+     96,
+     97,
+     98,
+     -100,
+     100,
+     23,
+     101,
+     102,
+     -104,
+     12,
+     104,
+     105,
+     106
+    ],
+    [
+     107,
+     108,
+     109,
+     -111,
+     41,
+     111,
+     112,
+     113,
+     114,
+     110
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Erfolg lässt sich nicht allein mit dem {{Geschmack}} erklären.",
+    "Die Currywurst passte in eine Zeit, in der kaum jemand Zeit oder Geld für ein {{Restaurant}} hatte.",
+    "Sie wurde im Stehen gegessen, ohne Besteck, ohne Bedienung und ohne feste {{Essenszeiten}}.",
+    "Damit war sie das erste Gericht, das den Rhythmus der neuen Arbeitswelt {{abbildete}}."
+   ],
+   "enS": [
+    "The success cannot be explained by taste alone.",
+    "The currywurst fitted into a time in which hardly anyone had the time or money for a restaurant.",
+    "It was eaten standing up, without cutlery, without waiting staff and without fixed meal times.",
+    "It was thus the first dish that mirrored the rhythm of the new working world."
+   ],
+   "f": [
+    {
+     "2": 20,
+     "9": 27
+    },
+    {
+     "2": 28,
+     "16": 29
+    },
+    {
+     "1": 30,
+     "4": 31
+    },
+    {
+     "1": 11,
+     "12": 32
+    }
+   ],
+   "w": [
+    [
+     115,
+     116,
+     117,
+     117,
+     63,
+     118,
+     119,
+     77,
+     120,
+     121
+    ],
+    [
+     4,
+     122,
+     123,
+     7,
+     23,
+     124,
+     7,
+     125,
+     126,
+     127,
+     124,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133
+    ],
+    [
+     134,
+     135,
+     1,
+     136,
+     137,
+     138,
+     -140,
+     138,
+     -141,
+     12,
+     138,
+     141,
+     142
+    ],
+    [
+     143,
+     46,
+     134,
+     100,
+     144,
+     145,
+     146,
+     32,
+     147,
+     34,
+     67,
+     148,
+     -150
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Bemerkenswert ist außerdem, wie schnell sich die Zubereitung {{regionalisierte}}.",
+    "In Berlin wird die Wurst ohne Darm gebraten, im Ruhrgebiet meist mit {{Darm}}.",
+    "Hinzu kamen örtliche Varianten der Soße, die von süß bis ausgesprochen {{scharf}} reichen.",
+    "Ein Gericht, das kaum dreißig Jahre alt war, besaß damit bereits {{Traditionen}}."
+   ],
+   "enS": [
+    "It is also remarkable how quickly the preparation became regionalised.",
+    "In Berlin the sausage is fried without skin, in the Ruhr area usually with skin.",
+    "Added to this were local variants of the sauce, ranging from sweet to distinctly hot.",
+    "A dish that was barely thirty years old thus already possessed traditions."
+   ],
+   "f": [
+    {
+     "1": 33,
+     "8": 34
+    },
+    {
+     "2": 35,
+     "7": 36
+    },
+    {
+     "0": 37,
+     "1": 38,
+     "12": 39
+    },
+    {
+     "7": 11,
+     "8": 40
+    }
+   ],
+   "w": [
+    [
+     -151,
+     151,
+     152,
+     153,
+     154,
+     155,
+     4,
+     -157,
+     157
+    ],
+    [
+     7,
+     0,
+     158,
+     4,
+     97,
+     138,
+     -160,
+     96,
+     1,
+     160,
+     161,
+     119,
+     159
+    ],
+    [
+     162,
+     162,
+     163,
+     164,
+     34,
+     61,
+     102,
+     165,
+     166,
+     167,
+     -169,
+     169,
+     170
+    ],
+    [
+     131,
+     145,
+     146,
+     126,
+     171,
+     172,
+     173,
+     46,
+     174,
+     175,
+     176,
+     177
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Heute werden in Deutschland jedes Jahr rund achthundert Millionen Currywürste {{verzehrt}}.",
+    "Es gibt Museen, Lieder und hitzige Debatten darüber, ob die Wurst mit oder ohne {{Darm}} serviert gehört.",
+    "Hamburg und Berlin streiten bis heute darüber, wem die Erfindung {{zusteht}}.",
+    "Dass ein so einfaches Gericht solche Emotionen weckt, sagt wohl mehr über {{Identität}} aus als über Essen.",
+    "Ein Nationalgericht, so gesehen, entsteht nicht durch Planung, sondern durch {{Wiederholung}}."
+   ],
+   "enS": [
+    "Today around eight hundred million currywursts are consumed in Germany every year.",
+    "There are museums, songs and heated debates about whether the sausage should be served with or without skin.",
+    "Hamburg and Berlin still argue today about who the invention belongs to.",
+    "That such a simple dish arouses such emotions probably says more about identity than about food.",
+    "A national dish, seen in this way, arises not through planning but through repetition."
+   ],
+   "f": [
+    {
+     "1": 41,
+     "10": 42
+    },
+    {
+     "1": 43,
+     "15": 44,
+     "16": 45
+    },
+    {
+     "3": 46,
+     "10": 47
+    },
+    {
+     "7": 48,
+     "8": 49,
+     "13": 50
+    },
+    {
+     "4": 51
+    }
+   ],
+   "w": [
+    [
+     178,
+     179,
+     7,
+     50,
+     180,
+     172,
+     181,
+     182,
+     183,
+     122,
+     -185
+    ],
+    [
+     53,
+     185,
+     186,
+     187,
+     12,
+     188,
+     189,
+     190,
+     191,
+     4,
+     97,
+     119,
+     128,
+     138,
+     159,
+     192,
+     -194
+    ],
+    [
+     194,
+     12,
+     0,
+     195,
+     167,
+     178,
+     190,
+     196,
+     4,
+     197,
+     -199
+    ],
+    [
+     199,
+     131,
+     200,
+     201,
+     145,
+     202,
+     203,
+     75,
+     204,
+     205,
+     206,
+     207,
+     208,
+     204,
+     209,
+     207,
+     210
+    ],
+    [
+     131,
+     211,
+     -213,
+     212,
+     -214,
+     63,
+     214,
+     215,
+     66,
+     214,
+     216
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Wohlstand",
+  "erfinden",
+  "Rezept",
+  "Behörde",
+  "vergessen",
+  "Landwirtschaft"
+ ],
+ "glossary": [
+  [
+   "die Trümmer (Pl.)",
+   "ruins, rubble"
+  ],
+  [
+   "rationiert",
+   "rationed"
+  ],
+  [
+   "die Imbissbude, -n",
+   "snack stand"
+  ],
+  [
+   "der Wiederaufbau",
+   "reconstruction"
+  ],
+  [
+   "die Besatzungsmacht, ¨-e",
+   "occupying power"
+  ],
+  [
+   "etwas patentieren lassen",
+   "to have something patented"
+  ],
+  [
+   "sättigen",
+   "to be filling"
+  ],
+  [
+   "verzehren",
+   "to consume (food)"
+  ],
+  [
+   "jemandem zustehen",
+   "to be somebody’s due"
+  ],
+  [
+   "die Identität",
+   "identity"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Woher bekam Herta Heuwer die Zutaten für ihre Soße?",
+   "o": [
+    "Von britischen Soldaten im Tausch gegen Spirituosen.",
+    "Von der Stadtverwaltung als Hilfe für den Wiederaufbau.",
+    "Aus einem Großhandel, der schon wieder gut beliefert war.",
+    "Von Bauarbeitern, die damit ihr Essen bezahlten."
+   ],
+   "a": 0,
+   "e": "Sie tauschte Ketchup und Currypulver gegen Spirituosen ein."
+  },
+  {
+   "q": "Was war laut Text der eigentliche Grund für den Erfolg?",
+   "o": [
+    "Sie schmeckte besser als alles andere in Berlin.",
+    "Sie wurde von den Besatzungsmächten stark beworben.",
+    "Sie passte zum Rhythmus der neuen Arbeitswelt.",
+    "Sie galt als exotisches Gericht aus Indien."
+   ],
+   "a": 2,
+   "e": "Im Stehen, ohne Besteck, ohne feste Essenszeiten – das entsprach dem Alltag der Bauarbeiter."
+  },
+  {
+   "q": "Was tat Heuwer mit ihrem Soßenrezept?",
+   "o": [
+    "Sie verriet es niemandem.",
+    "Sie ließ es patentieren.",
+    "Sie verkaufte es einer Firma.",
+    "Sie schenkte es der Stadt."
+   ],
+   "a": 1,
+   "e": "Das Rezept wurde später sogar patentiert."
+  },
+  {
+   "q": "Worüber streiten Hamburg und Berlin?",
+   "o": [
+    "Darüber, wie scharf die Soße sein soll.",
+    "Darüber, wie viel eine Wurst kosten darf.",
+    "Darüber, wo das Museum stehen soll.",
+    "Darüber, wem die Erfindung zusteht."
+   ],
+   "a": 3,
+   "e": "Beide Städte beanspruchen die Erfindung für sich."
+  },
+  {
+   "q": "Wie deutet der Text die Emotionen rund um die Currywurst?",
+   "o": [
+    "Als Zeichen für gutes Essen.",
+    "Als Erfolg der Werbung.",
+    "Als Folge der Rationierung.",
+    "Als Ausdruck von Identität."
+   ],
+   "a": 3,
+   "e": "„… sagt wohl mehr über Identität aus als über Essen.“"
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum die Currywurst gerade 1949 erfolgreich wurde.",
+   "model": "Nach dem Krieg hatten die Menschen wenig Geld und wenig Zeit, sodass ein günstiges Gericht im Stehen genau passte. Außerdem waren die Zutaten über die Besatzungsmächte leichter verfügbar als andere Lebensmittel.",
+   "kw": [
+    "nach dem Krieg",
+    "wenig Geld",
+    "sodass",
+    "im Stehen",
+    "Zutaten"
+   ]
+  },
+  {
+   "q": "Gibt es in Ihrem Land ein Gericht, das für eine bestimmte Zeit steht? 1–2 Sätze.",
+   "model": "In Indien steht Straßenessen wie Vada Pav für die Arbeiterviertel von Mumbai, weil es schnell, billig und sättigend ist. Es zeigt, wie eng Essen und Alltag zusammenhängen.",
+   "kw": [
+    "steht für",
+    "weil",
+    "billig",
+    "sättigend",
+    "zusammenhängen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Bauarbeitern“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Bauarbeitern”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Genitiv: „der Stadt“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “der Stadt”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ihre Kundschaft",
+    "besteht",
+    "vor allem aus Bauarbeitern,",
+    "die den Wiederaufbau",
+    "der Stadt",
+    "vorantreiben."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    }
+   ],
+   "chunks": [
+    "Heuwer",
+    "verkaufte ihre Soße",
+    "deshalb",
+    "nicht als indisches,",
+    "sondern",
+    "als neues Berliner Produkt."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Partizip als Adjektiv",
+     "d": "In „eine gebratene Wurst“ steht ein Partizip vor dem Nomen und bekommt eine Adjektivendung. Es ersetzt einen Relativsatz.",
+     "en": [
+      "Participle as an adjective",
+      "In “eine gebratene Wurst” a participle stands before the noun and takes an adjective ending. It replaces a relative clause."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „eine Mahlzeit“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “eine Mahlzeit”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Über eine gebratene Wurst",
+    "gegossen,",
+    "ergibt das",
+    "eine Mahlzeit,",
+    "die sättigt",
+    "und trotzdem wenig kostet."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Damit“ und nicht das Subjekt. Das Verb „war“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Damit” stands first, not the subject. The verb “war” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „das“",
+     "d": "„das“ gehört zu „das erste Gericht“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “das”",
+      "“das” refers to “das erste Gericht”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Damit",
+    "war sie",
+    "das erste Gericht,",
+    "das den Rhythmus",
+    "der neuen Arbeitswelt",
+    "abbildete."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Relativsatz mit „das“",
+     "d": "„das“ gehört zu „ein Gericht“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “das”",
+      "“das” refers to “ein Gericht”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "„damit“ als Adverb",
+     "d": "„damit“ heißt hier: mit dieser Sache, dadurch. Es ist kein Nebensatz, das Verb bleibt an seinem Platz.",
+     "en": [
+      "“damit” as an adverb",
+      "“damit” means “with this, thereby” here. It does not open a subordinate clause, so the verb keeps its place."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein Gericht,",
+    "das",
+    "kaum dreißig Jahre alt war,",
+    "besaß damit",
+    "bereits",
+    "Traditionen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Heute“ und nicht das Subjekt. Das Verb „werden“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Heute” stands first, not the subject. The verb “werden” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „werden“ und „verzehrt“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “werden” and “verzehrt”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Heute",
+    "werden",
+    "in Deutschland",
+    "jedes Jahr",
+    "rund achthundert Millionen Currywürste",
+    "verzehrt."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Million, -en",
+   "million",
+   "Millionen"
+  ],
+  [
+   "ergeben",
+   "to yield, produce · sich ergeben: to arise, turn out",
+   "ergibt"
+  ],
+  [
+   "der Erfolg, -e",
+   "success",
+   "Erfolg"
+  ],
+  [
+   "gelangen",
+   "to reach, get to (somewhere) — of things as well as people",
+   "gelangte"
+  ],
+  [
+   "der Soldat, -en",
+   "soldier",
+   "Soldaten"
+  ],
+  [
+   "unbekannt",
+   "unknown, unfamiliar",
+   "unbekannt"
+  ],
+  [
+   "britisch",
+   "British",
+   "britische"
+  ],
+  [
+   "die Tradition, -en",
+   "tradition",
+   "Traditionen"
+  ],
+  [
+   "die Emotion, -en",
+   "emotion",
+   "Emotionen"
+  ]
+ ],
+ "words": [
+  [
+   "Berlin",
+   "Berlin"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Herbst, -e",
+   "autumn"
+  ],
+  [
+   "1949",
+   "nineteen forty-nine (the year)"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Stadt, ¨-e",
+   "town, city"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Trümmer (plural)",
+   "ruins, rubble"
+  ],
+  [
+   "die Lebensmittel",
+   "food, groceries · plural"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "knapp",
+   "scarce, in short supply"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "streng",
+   "strict"
+  ],
+  [
+   "rationieren",
+   "to ration"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Straßenecke, -n",
+   "street corner"
+  ],
+  [
+   "der Bezirk, -e",
+   "district"
+  ],
+  [
+   "Charlottenburg",
+   "a district of Berlin"
+  ],
+  [
+   "betreiben",
+   "to run (a business)"
+  ],
+  [
+   "Herta",
+   "first name"
+  ],
+  [
+   "Heuwer",
+   "surname"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "die Imbissbude, -n",
+   "snack stand"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Kundschaft",
+   "customers"
+  ],
+  [
+   "bestehen aus",
+   "to consist of"
+  ],
+  [
+   "vor allem",
+   "above all"
+  ],
+  [
+   "der Bauarbeiter, -",
+   "construction worker"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Wiederaufbau",
+   "rebuilding"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "vorantreiben",
+   "to push forward"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "verkaufen",
+   "to sell"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "abhängen von",
+   "to depend on"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Besatzungsmacht, ¨-e",
+   "occupying power"
+  ],
+  [
+   "gerade",
+   "just now, at the moment"
+  ],
+  [
+   "liefern",
+   "to supply, to deliver"
+  ],
+  [
+   "das Currypulver",
+   "curry powder"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "zu",
+   "at"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Zeitpunkt, -e",
+   "moment, point in time"
+  ],
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "praktisch",
+   "practically, in practice"
+  ],
+  [
+   "unbekannt",
+   "unknown"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "gelangen",
+   "to get to, to reach"
+  ],
+  [
+   "über",
+   "via, by way of"
+  ],
+  [
+   "britisch",
+   "British"
+  ],
+  [
+   "die Versorgungslinie, -n",
+   "supply line"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "exotisch",
+   "exotic"
+  ],
+  [
+   "die Soße, -n",
+   "sauce"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "indisch",
+   "Indian"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "Berliner",
+   "Berlin, from Berlin"
+  ],
+  [
+   "das Produkt, -e",
+   "product"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "klug",
+   "clever"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "das Fremde",
+   "what is foreign, the unfamiliar"
+  ],
+  [
+   "wecken",
+   "to arouse, to wake"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Krieg, -e",
+   "war"
+  ],
+  [
+   "das Misstrauen",
+   "distrust"
+  ],
+  [
+   "von",
+   "from"
+  ],
+  [
+   "der Soldat, -en",
+   "soldier"
+  ],
+  [
+   "eintauschen",
+   "to swap, to trade in"
+  ],
+  [
+   "der Ketchup, -s",
+   "ketchup"
+  ],
+  [
+   "gegen",
+   "(in exchange) for"
+  ],
+  [
+   "die Spirituose, -n",
+   "spirit, strong alcoholic drink"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die Zutat, -en",
+   "ingredient"
+  ],
+  [
+   "mischen",
+   "to mix"
+  ],
+  [
+   "deren",
+   "whose"
+  ],
+  [
+   "das Rezept, -e",
+   "recipe"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "patentieren",
+   "to patent"
+  ],
+  [
+   "lassen",
+   "to have (something done)"
+  ],
+  [
+   "über",
+   "over"
+  ],
+  [
+   "braten",
+   "to fry"
+  ],
+  [
+   "die Wurst, ¨-e",
+   "sausage"
+  ],
+  [
+   "gießen",
+   "to pour"
+  ],
+  [
+   "ergeben",
+   "to produce, to make"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "die Mahlzeit, -en",
+   "meal"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "sättigen",
+   "to fill you up, to be filling"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "kosten",
+   "to cost"
+  ],
+  [
+   "innerhalb",
+   "within"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "Schlange stehen",
+   "to queue"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Stand, ¨-e",
+   "stand"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Erfolg, -e",
+   "success"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Geschmack",
+   "taste, flavour"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "die Currywurst, ¨-e",
+   "sausage with curry sauce"
+  ],
+  [
+   "passen",
+   "to fit, to match"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "der",
+   "which · relative pronoun"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Restaurant, -s",
+   "restaurant"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "sie",
+   "it: the sausage"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "das Stehen",
+   "standing"
+  ],
+  [
+   "essen",
+   "to eat"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "das Besteck, -e",
+   "cutlery"
+  ],
+  [
+   "die Bedienung, -en",
+   "service, waiting staff"
+  ],
+  [
+   "fest",
+   "fixed, regular"
+  ],
+  [
+   "die Essenszeit, -en",
+   "mealtime"
+  ],
+  [
+   "damit",
+   "with that"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Gericht, -e",
+   "dish (food)"
+  ],
+  [
+   "das",
+   "which · relative pronoun"
+  ],
+  [
+   "der Rhythmus, die Rhythmen",
+   "rhythm"
+  ],
+  [
+   "die Arbeitswelt",
+   "world of work"
+  ],
+  [
+   "abbilden",
+   "to show, to reflect"
+  ],
+  [
+   "bemerkenswert",
+   "remarkable"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "die Zubereitung, -en",
+   "preparation (of food)"
+  ],
+  [
+   "sich regionalisieren",
+   "to develop regional versions"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "der Darm, ¨-e",
+   "gut; here: sausage skin"
+  ],
+  [
+   "das Ruhrgebiet",
+   "the Ruhr, a region in the west of Germany"
+  ],
+  [
+   "meist",
+   "usually, mostly"
+  ],
+  [
+   "hinzukommen",
+   "to be added"
+  ],
+  [
+   "örtlich",
+   "local"
+  ],
+  [
+   "die Variante, -n",
+   "variant, version"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "süß",
+   "sweet"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "ausgesprochen",
+   "decidedly, very"
+  ],
+  [
+   "scharf",
+   "spicy, hot"
+  ],
+  [
+   "reichen von … bis",
+   "to range from … to"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "besitzen",
+   "to own, to have"
+  ],
+  [
+   "damit",
+   "with it, with that"
+  ],
+  [
+   "bereits",
+   "already"
+  ],
+  [
+   "die Tradition, -en",
+   "tradition"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "jeder",
+   "every, each · neuter"
+  ],
+  [
+   "rund",
+   "around, about"
+  ],
+  [
+   "achthundert",
+   "eight hundred"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "verzehren",
+   "to eat, to consume"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "das Museum, die Museen",
+   "museum"
+  ],
+  [
+   "das Lied, -er",
+   "song"
+  ],
+  [
+   "hitzig",
+   "heated (discussion)"
+  ],
+  [
+   "die Debatte, -n",
+   "debate"
+  ],
+  [
+   "darüber",
+   "about it · da + über"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "servieren",
+   "to serve"
+  ],
+  [
+   "gehören",
+   "to belong; here: should be (served)"
+  ],
+  [
+   "Hamburg",
+   "a city in northern Germany"
+  ],
+  [
+   "streiten über",
+   "to argue about"
+  ],
+  [
+   "wem",
+   "(to) whom"
+  ],
+  [
+   "die Erfindung, -en",
+   "invention"
+  ],
+  [
+   "zustehen",
+   "to belong to by right, to be due to"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "einfach",
+   "simple"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Emotion, -en",
+   "emotion"
+  ],
+  [
+   "aussagen",
+   "to say, to express"
+  ],
+  [
+   "wohl",
+   "probably"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "die Identität, -en",
+   "identity"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "das Essen",
+   "food, meal"
+  ],
+  [
+   "das Nationalgericht, -e",
+   "national dish"
+  ],
+  [
+   "so gesehen",
+   "seen in this way"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "die Planung, -en",
+   "planning"
+  ],
+  [
+   "die Wiederholung, -en",
+   "repetition"
+  ]
+ ],
+ "forms": [
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind rationiert",
+    "Zustandspassiv",
+    "passive, a state",
+    "are rationed"
+   ]
+  ],
+  [
+   "rationieren",
+   "Partizip II",
+   "past participle",
+   [
+    "sind rationiert",
+    "Zustandspassiv",
+    "passive, a state",
+    "are rationed"
+   ]
+  ],
+  [
+   "betreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bestehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "vorantreiben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verkaufen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abhängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abhängen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "liefern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gelangen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gelten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verkaufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wecken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "eintauschen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "eintauschen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "mischen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "patentieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "braten",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "gießen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "ergeben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sättigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kosten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "erklären",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "passen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde gegessen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was eaten"
+   ]
+  ],
+  [
+   "essen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde gegessen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was eaten"
+   ]
+  ],
+  [
+   "abbilden",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "regionalisieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird gebraten",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is fried"
+   ]
+  ],
+  [
+   "braten",
+   "Partizip II",
+   "past participle",
+   [
+    "wird gebraten",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is fried"
+   ]
+  ],
+  [
+   "hinzukommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hinzukommen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "reichen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "besitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "werden verzehrt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are eaten"
+   ]
+  ],
+  [
+   "verzehren",
+   "Partizip II",
+   "past participle",
+   [
+    "werden verzehrt",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are eaten"
+   ]
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "servieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "streiten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "zustehen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "wecken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aussagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aussagen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "entstehen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

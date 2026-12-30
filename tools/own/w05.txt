@@ -1,0 +1,62 @@
+# w05 | Die falschen Fliesen | B2 | Handwerk & Reklamation | Zwölf Kisten Grau statt Grün. Und in vier Tagen kommen die ersten Gäste.
+==
+Die zwölf Kisten standen schon im Bad, als Rosa Lindqvist die erste {{öffnete}}. = The twelve boxes were already in the bathroom when Rosa Lindqvist opened the first one.
+Bestellt hatte sie grüne Fliesen, geliefert worden waren {{graue}}. = She had ordered green tiles; grey ones had been delivered.
+In vier Tagen sollte ihre kleine Pension wieder {{aufmachen}}. = In four days her small guest house was supposed to open again.
+Der Fliesenleger sah auf die Uhr und fragte, ob er trotzdem anfangen {{solle}}. = The tiler looked at his watch and asked whether he should start anyway.
+==
+Rosa hatte große Lust, sofort beim Händler anzurufen und zu {{schimpfen}}. = Rosa really felt like calling the dealer at once and complaining loudly.
+Stattdessen suchte sie zuerst die {{Auftragsbestätigung}}. = Instead she first looked for the order confirmation.
+Darin standen die Farbe, die Menge und eine lange {{Artikelnummer}}. = It gave the colour, the quantity and a long item number.
+Auf den Kisten stand fast dieselbe Nummer, nur die letzte Ziffer war {{anders}}. = Almost the same number was on the boxes, only the last digit was different.
+Sie fotografierte beides und notierte Datum und {{Uhrzeit}}. = She took photos of both and noted the date and time.
+Dann erst griff sie zum {{Telefon}}. = Only then did she pick up the phone.
+==
+Der Mitarbeiter am Telefon hatte offenbar einen schlechten {{Tag}}. = The employee on the phone was evidently having a bad day.
+Grau sei im Moment sehr beliebt, sagte er, und im Bad auch {{praktischer}}. = Grey was very popular at the moment, he said, and also more practical in a bathroom.
+Rosa atmete tief ein und blieb {{sachlich}}. = Rosa took a deep breath and stayed factual.
+„Ich habe Ware bezahlt, die ich nicht bekommen {{habe}}“, sagte sie. = “I have paid for goods that I have not received,” she said.
+„Bis wann können Sie mir die richtigen Fliesen {{liefern}}?“ = “By when can you deliver the right tiles to me?”
+==
+Der Mitarbeiter versprach einen Rückruf, der nicht {{kam}}. = The employee promised a return call that did not come.
+Am nächsten Morgen schrieb Rosa eine {{Reklamation}}. = The next morning Rosa wrote a complaint.
+Sie bestand aus fünf Sätzen, zwei Fotos und einer klaren {{Frist}}. = It consisted of five sentences, two photos and a clear deadline.
+Von ihrem Ärger stand darin kein einziges {{Wort}}. = There was not a single word in it about her anger.
+Unten bot sie an, die grauen Kisten zur Abholung {{bereitzustellen}}. = At the bottom she offered to put the grey boxes ready for collection.
+==
+Eine Stunde später meldete sich die Leiterin des Lagers {{persönlich}}. = An hour later the head of the warehouse got in touch personally.
+Zwei Bestellungen seien beim Verladen vertauscht {{worden}}, erklärte sie. = Two orders had been mixed up during loading, she explained.
+Irgendwo in der Stadt wundere sich gerade eine Zahnärztin über grüne {{Fliesen}}. = Somewhere in the city a dentist was just wondering about green tiles.
+Noch am selben Nachmittag tauschte ein Fahrer die {{Lieferungen}} aus. = That very afternoon a driver swapped the deliveries.
+Als Entschuldigung bekam Rosa zwanzig Prozent {{Rabatt}}. = As an apology Rosa got a twenty per cent discount.
+==
+Der Fliesenleger arbeitete bis spät in die {{Nacht}}. = The tiler worked until late into the night.
+Am Samstag war das Bad grün, und die Fugen waren gerade {{trocken}}. = On Saturday the bathroom was green, and the joints had only just dried.
+Der erste Gast war zufällig eine {{Zahnärztin}}. = The first guest happened to be a dentist.
+Ihr eigenes Bad, erzählte sie, sei leider wieder {{grau}}. = Her own bathroom, she said, was unfortunately grey again.
+X Rechnung, Garantie, umtauschen, beschädigt, Quittung, Werkstatt
+G die Fliese, -n=tile ; die Auftragsbestätigung, -en=order confirmation ; die Artikelnummer, -n=item number ; die Menge, -n=quantity ; die Reklamation, -en=complaint (about goods) ; sachlich=factual, calm ; die Frist, -en=deadline ; vertauschen=to mix up ; die Lieferung, -en=delivery ; der Rabatt, -e=discount
+Q Was war das Problem? | Es fehlten zwei Kisten. ; Die Fliesen hatten die falsche Farbe. ; Die Fliesen waren kaputt. ; Der Fliesenleger kam nicht. | 2 | Bestellt waren grüne, geliefert wurden graue Fliesen.
+Q Was machte Rosa vor dem Anruf? | Sie bezahlte die Rechnung. ; Sie öffnete alle Kisten. ; Sie verglich die Nummern und machte Fotos. ; Sie sprach mit einer Anwältin. | 3 | So hatte sie Beweise, bevor sie anrief.
+Q Wie sprach Rosa mit dem Mitarbeiter? | Sie blieb sachlich. ; Sie schimpfte laut. ; Sie legte auf. ; Sie nahm die grauen Fliesen. | 1 | Sie nannte das Problem und fragte nach einem Termin.
+Q Was enthielt die Reklamation? | Eine lange Beschreibung ihres Ärgers. ; Eine Drohung. ; Eine Rechnung. ; Fünf Sätze, zwei Fotos und eine Frist. | 4 | Von ihrem Ärger stand nichts darin.
+Q Wie war der Fehler passiert? | Rosa hatte falsch bestellt. ; Zwei Bestellungen waren beim Verladen vertauscht worden. ; Es gab keine grünen Fliesen mehr. ; Der Fahrer hatte sich verfahren. | 2 | Die grünen Fliesen waren bei einer Zahnärztin gelandet.
+W Erklären Sie in 1–2 Sätzen, warum Rosas Reklamation Erfolg hatte. | Rosa schrieb kurz und sachlich, was bestellt und was geliefert worden war. Außerdem schickte sie Fotos mit und setzte eine klare Frist. | sachlich ; bestellt ; geliefert ; Fotos ; Frist
+W Schreiben Sie eine kurze Reklamation: Was haben Sie bestellt, was ist falsch, was möchten Sie, bis wann? | Sehr geehrte Damen und Herren, am 4. Mai habe ich bei Ihnen eine schwarze Lampe bestellt. Geliefert wurde leider eine weiße. Bitte schicken Sie mir bis zum 15. Mai die richtige Lampe. Mit freundlichen Grüßen | habe ich bestellt ; Geliefert wurde ; Bitte schicken Sie mir ; bis zum ; Mit freundlichen Grüßen
+B 0 3 Der Fliesenleger / sah auf die Uhr / und fragte, / ob / er trotzdem / anfangen / solle. | ki | Indirekte Frage mit „ob“ | „solle“ ist Konjunktiv I. Der Satz gibt wieder, was der Fliesenleger gefragt hat.
+B 1 0 Rosa / hatte große Lust, / sofort / beim Händler / anzurufen / und zu / schimpfen. | inf | Lust haben + zu | Nach „Lust haben“ steht zu + Infinitiv. Bei „anrufen“ steht „zu“ in der Mitte: anzurufen.
+B 2 3 „Ich habe / Ware bezahlt, / die / ich / nicht / bekommen / habe“, / sagte sie. | rel | Relativsatz | „die“ gehört zu „Ware“. Im Relativsatz steht „habe“ ganz am Ende.
+B 3 4 Unten / bot sie an, / die grauen Kisten / zur Abholung / bereitzustellen. | inf | anbieten + zu | „bereitstellen“ ist trennbar. „zu“ steht zwischen den beiden Teilen.
+B 4 1 Zwei Bestellungen / seien / beim Verladen / vertauscht / worden, / erklärte sie. | passiv | Passiv in indirekter Rede | Direkt sagte sie: Zwei Bestellungen sind vertauscht worden. In indirekter Rede wird „sind“ zu „seien“.
+B 5 3 Ihr eigenes Bad, / erzählte sie, / sei / leider / wieder / grau. | ki | Konjunktiv I | „sei“ zeigt, dass hier die Zahnärztin spricht.
+C die Pension, -en=guest house, also: pension=Pension ; der Händler, -=dealer=Händler ; offenbar=evidently=offenbar ; schimpfen=to complain loudly, to scold=schimpfen ; sich wundern über=to wonder at=wundere ; austauschen=to exchange, to swap=tauschte ; zufällig=by chance=zufällig ; die Bestellung, -en=order=Bestellungen
+T mail | Reklamation per E-Mail | Betreff: Falsche Lieferung, Auftrag 48-2210
+Sehr geehrte Damen und {{Herren;Herrn;Herr}},
+am 3. Juni habe ich bei Ihnen zwölf Kisten grüne Fliesen {{bestellt;gestellt;erstellt}}.
+Gestern wurden mir jedoch graue Fliesen {{geliefert;liefern;lieferte}}.
+Fotos der Kisten und der Auftragsbestätigung finden Sie {{im Anhang;am Anhang;zum Anhang}}.
+Ich {{bitte;frage;biete}} Sie, mir die richtige Ware bis Donnerstag, den 12. Juni, zu schicken.
+Die falschen Fliesen {{stehen;stellen;liegen auf}} zur Abholung bereit.
+Sollte die Lieferung nicht {{rechtzeitig;zeitlich;zeitlos}} kommen, muss ich vom Kauf zurücktreten.
+Mit freundlichen Grüßen
+Rosa Lindqvist

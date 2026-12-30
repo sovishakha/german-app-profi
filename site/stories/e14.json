@@ -1,0 +1,2175 @@
+{
+ "id": "e14",
+ "title": "Die Zahl, die niemand prüfte",
+ "level": "B2",
+ "theme": "Statistik & Urteil",
+ "blurb": "Eine falsche Angabe wandert durch Berichte, Reden und Gesetze – und wird dabei wahrer.",
+ "paragraphs": [
+  {
+   "de": [
+    "2011 stand in einem Bericht eine Zahl, die niemand je überprüft {{hatte}}.",
+    "Sie gab die Anzahl betroffener Haushalte mit zirka zwei Millionen {{an}}.",
+    "Tatsächlich beruhte sie auf einer Schätzung aus einem älteren {{Aufsatz}}.",
+    "Dessen Autor hatte sie ausdrücklich als vorläufig {{bezeichnet}}.",
+    "Solche Angaben tauchen in Berichten regelmäßig ohne jeden {{Beleg}} auf.",
+    "Geprüft wird eine Zahl meistens erst, wenn sie jemandem {{schadet}}.",
+    "Zirka die Hälfte aller Verweise führt bei genauem Nachsehen ins {{Leere}}."
+   ],
+   "enS": [
+    "In 2011 a report contained a figure that nobody had ever checked.",
+    "It put the number of affected households at about two million.",
+    "In fact it rested on an estimate from an older paper.",
+    "Its author had explicitly described it as provisional.",
+    "Such figures regularly appear in reports without any evidence at all.",
+    "A figure is usually only checked when it harms somebody.",
+    "Roughly half of all references lead nowhere when looked at closely."
+   ],
+   "f": [
+    {
+     "1": 0,
+     "10": 1,
+     "11": 2
+    },
+    {
+     "1": 3,
+     "10": 4
+    },
+    {
+     "1": 5
+    },
+    {
+     "2": 6,
+     "7": 7
+    },
+    {
+     "2": 8,
+     "9": 9
+    },
+    {
+     "0": 10,
+     "1": 11,
+     "9": 12
+    },
+    {
+     "5": 13
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     -14,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     13
+    ],
+    [
+     22,
+     -24,
+     12,
+     23,
+     24,
+     -26,
+     26,
+     3,
+     27,
+     28
+    ],
+    [
+     29,
+     30,
+     11,
+     12,
+     -32,
+     32,
+     -34,
+     -35
+    ],
+    [
+     35,
+     36,
+     37,
+     2,
+     4,
+     38,
+     39,
+     40,
+     -42,
+     37
+    ],
+    [
+     42,
+     43,
+     5,
+     6,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49
+    ],
+    [
+     19,
+     14,
+     50,
+     51,
+     -53,
+     -54,
+     54,
+     55,
+     56,
+     53,
+     53
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Zahl wanderte von dort in eine Rede, dann in eine {{Vorlage}}.",
+    "Bei jedem Schritt fiel ein Teil des Zusammenhangs {{weg}}.",
+    "Am Ende erschien sie ohne Quelle, dafür aber in einer eindeutigen {{Formulierung}}.",
+    "Was zunächst „schätzungsweise“ hieß, lautete zwei Jahre später schlicht „{{rund}}“."
+   ],
+   "enS": [
+    "The figure travelled from there into a speech, then into a draft bill.",
+    "At each step part of the context fell away.",
+    "In the end it appeared without a source, but in an unambiguous formulation.",
+    "What at first was \"estimated\" read, two years later, simply \"around\"."
+   ],
+   "f": [
+    {
+     "2": 14
+    },
+    {
+     "3": 15,
+     "8": 16
+    },
+    {
+     "2": 17
+    },
+    {
+     "3": 18,
+     "4": 19
+    }
+   ],
+   "w": [
+    [
+     14,
+     6,
+     57,
+     58,
+     59,
+     60,
+     5,
+     61,
+     62,
+     60,
+     5,
+     -64
+    ],
+    [
+     64,
+     65,
+     66,
+     -68,
+     68,
+     69,
+     70,
+     -72,
+     67
+    ],
+    [
+     72,
+     73,
+     74,
+     12,
+     39,
+     75,
+     76,
+     76,
+     2,
+     24,
+     -78,
+     -79
+    ],
+    [
+     79,
+     80,
+     81,
+     82,
+     -84,
+     20,
+     84,
+     85,
+     -87,
+     87
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Aufgefallen ist der Fehler einer Doktorandin, die den Aufsatz zufällig {{las}}.",
+    "Sie rechnete nach und kam auf einen Wert, der um den Faktor drei {{abwich}}.",
+    "Ihre Anfrage bei der zuständigen Stelle blieb zunächst {{unbeantwortet}}.",
+    "Erst eine Nachfrage über die Presse führte zu einer {{Antwort}}."
+   ],
+   "enS": [
+    "The error was spotted by a doctoral student who happened to read the paper.",
+    "She recalculated and arrived at a value that differed by a factor of three.",
+    "Her enquiry to the responsible body initially went unanswered.",
+    "Only a follow-up via the press led to a reply."
+   ],
+   "f": [
+    {
+     "0": 20,
+     "1": 21,
+     "10": 22
+    },
+    {
+     "1": 23,
+     "2": 24,
+     "4": 25,
+     "13": 26
+    },
+    {
+     "6": 27
+    },
+    {
+     "6": 28
+    }
+   ],
+   "w": [
+    [
+     -89,
+     89,
+     90,
+     91,
+     24,
+     92,
+     93,
+     94,
+     28,
+     95,
+     96
+    ],
+    [
+     12,
+     -98,
+     97,
+     98,
+     99,
+     99,
+     100,
+     101,
+     102,
+     103,
+     94,
+     104,
+     105,
+     -107
+    ],
+    [
+     107,
+     -109,
+     54,
+     109,
+     -111,
+     111,
+     112,
+     80,
+     113
+    ],
+    [
+     45,
+     5,
+     114,
+     115,
+     14,
+     116,
+     117,
+     117,
+     24,
+     118
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Solche Fälle sind selten spektakulär und deshalb schwer zu {{verfolgen}}.",
+    "Eine Zahl verliert ihren Vorbehalt fast immer durch Weitergabe, nicht durch {{Absicht}}.",
+    "Wer sie zitiert, prüft üblicherweise die Quelle, nicht deren {{Quelle}}.",
+    "Genau darin liegt der Unterschied zwischen Zitieren und {{Nachrechnen}}.",
+    "Die Verantwortung verteilt sich dabei auf so viele Personen, dass sie praktisch {{verschwindet}}.",
+    "Niemand hat gelogen, und trotzdem stimmt am Ende nichts {{mehr}}."
+   ],
+   "enS": [
+    "Such cases are rarely spectacular and therefore hard to trace.",
+    "A figure almost always loses its caveat through being passed on, not through intent.",
+    "Whoever quotes it usually checks the source, not the source’s source.",
+    "Precisely there lies the difference between citing and recalculating.",
+    "Responsibility is spread across so many people that it practically disappears.",
+    "Nobody has lied, and yet in the end nothing is right any more."
+   ],
+   "f": [
+    {
+     "2": 29,
+     "9": 30
+    },
+    {
+     "2": 31
+    },
+    {
+     "2": 32,
+     "3": 33
+    },
+    {
+     "2": 34
+    },
+    {
+     "2": 35,
+     "12": 36
+    },
+    {
+     "1": 37,
+     "2": 38,
+     "5": 39
+    }
+   ],
+   "w": [
+    [
+     35,
+     119,
+     120,
+     121,
+     122,
+     98,
+     123,
+     124,
+     125,
+     -127
+    ],
+    [
+     5,
+     6,
+     127,
+     128,
+     -130,
+     130,
+     131,
+     132,
+     133,
+     134,
+     132,
+     -136
+    ],
+    [
+     136,
+     47,
+     -138,
+     138,
+     -140,
+     14,
+     75,
+     134,
+     140,
+     75
+    ],
+    [
+     141,
+     142,
+     143,
+     90,
+     144,
+     145,
+     146,
+     98,
+     147
+    ],
+    [
+     14,
+     148,
+     149,
+     149,
+     150,
+     149,
+     151,
+     152,
+     153,
+     154,
+     155,
+     156,
+     157
+    ],
+    [
+     8,
+     158,
+     159,
+     98,
+     160,
+     161,
+     162,
+     73,
+     163,
+     163
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Statistisch hilft ein einfacher Maßstab, der ohne Fachwissen {{auskommt}}.",
+    "Man teilt die genannte Zahl durch die Bevölkerung und fragt, ob das Ergebnis plausibel {{klingt}}.",
+    "Zwei Millionen Haushalte wären in Deutschland etwa jeder {{zwanzigste}}.",
+    "Ob das stimmen kann, lässt sich ohne jede Datenbank {{einschätzen}}."
+   ],
+   "enS": [
+    "Statistically a simple yardstick helps, one that requires no specialist knowledge.",
+    "You divide the stated figure by the population and ask whether the result sounds plausible.",
+    "Two million households in Germany would be about one in twenty.",
+    "Whether that can be right can be judged without any database at all."
+   ],
+   "f": [
+    {
+     "1": 40,
+     "8": 41
+    },
+    {
+     "1": 42,
+     "9": 43,
+     "14": 44
+    },
+    {
+     "3": 45
+    },
+    {
+     "2": 46,
+     "3": 47,
+     "4": 48,
+     "9": 49
+    }
+   ],
+   "w": [
+    [
+     164,
+     165,
+     68,
+     166,
+     -168,
+     102,
+     -169,
+     -170,
+     168
+    ],
+    [
+     170,
+     171,
+     14,
+     172,
+     6,
+     171,
+     14,
+     173,
+     98,
+     174,
+     175,
+     176,
+     177,
+     -179,
+     179
+    ],
+    [
+     20,
+     21,
+     17,
+     180,
+     2,
+     181,
+     182,
+     183,
+     184
+    ],
+    [
+     185,
+     176,
+     161,
+     186,
+     187,
+     187,
+     39,
+     188,
+     189,
+     -191
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Zahl steht bis heute in mehreren {{Dokumenten}}.",
+    "Korrigiert wurde sie dort, wo jemand ausdrücklich darauf {{hingewiesen}} hat.",
+    "Ein automatisches Verfahren dafür existiert {{nicht}}.",
+    "Angesichts dessen ist Skepsis keine Haltung, sondern schlicht eine {{Methode}}."
+   ],
+   "enS": [
+    "The figure still appears in several documents today.",
+    "It was corrected in those places where somebody explicitly pointed it out.",
+    "An automatic procedure for this does not exist.",
+    "In view of that, scepticism is not an attitude but simply a method."
+   ],
+   "f": [
+    {
+     "2": 50
+    },
+    {
+     "0": 51,
+     "1": 52,
+     "8": 53,
+     "9": 54
+    },
+    {
+     "4": 55
+    },
+    {
+     "2": 56
+    }
+   ],
+   "w": [
+    [
+     14,
+     6,
+     1,
+     191,
+     192,
+     2,
+     193,
+     194
+    ],
+    [
+     195,
+     196,
+     12,
+     59,
+     197,
+     48,
+     31,
+     198,
+     -200,
+     158
+    ],
+    [
+     68,
+     200,
+     -202,
+     202,
+     203,
+     134
+    ],
+    [
+     -205,
+     205,
+     89,
+     -207,
+     207,
+     -209,
+     209,
+     86,
+     5,
+     210
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Tabelle",
+  "Studie",
+  "Prozent",
+  "Umfrage",
+  "Bericht",
+  "Wert"
+ ],
+ "glossary": [
+  [
+   "die Schätzung, -en",
+   "estimate"
+  ],
+  [
+   "der Aufsatz, ¨-e",
+   "paper, essay"
+  ],
+  [
+   "vorläufig",
+   "provisional, preliminary"
+  ],
+  [
+   "die Vorlage, -n",
+   "draft bill · also: template"
+  ],
+  [
+   "abweichen",
+   "to deviate, differ"
+  ],
+  [
+   "unbeantwortet",
+   "unanswered"
+  ],
+  [
+   "der Vorbehalt, -e",
+   "caveat, reservation"
+  ],
+  [
+   "die Weitergabe",
+   "passing on"
+  ],
+  [
+   "plausibel",
+   "plausible"
+  ],
+  [
+   "die Skepsis",
+   "scepticism"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Worauf beruhte die Zahl ursprünglich?",
+   "o": [
+    "Auf einer amtlichen Volkszählung aus dem Jahr 2011.",
+    "Auf einer als vorläufig bezeichneten Schätzung.",
+    "Auf einer Umfrage bei zwei Millionen Haushalten.",
+    "Auf einer Berechnung einer Doktorandin."
+   ],
+   "a": 1,
+   "e": "Der Autor hatte das ausdrücklich vermerkt."
+  },
+  {
+   "q": "Was geschah bei jedem Weitergabeschritt?",
+   "o": [
+    "Die Zahl wurde jedes Mal etwas größer.",
+    "Eine neue Quelle wurde ergänzt.",
+    "Jemand rechnete die Zahl noch einmal nach.",
+    "Ein Teil des Zusammenhangs fiel weg."
+   ],
+   "a": 3,
+   "e": "Aus „schätzungsweise“ wurde schlicht „rund“."
+  },
+  {
+   "q": "Wer entdeckte den Fehler?",
+   "o": [
+    "Ein Journalist, der die Rede für seine Zeitung prüfte.",
+    "Der Autor, der seinen eigenen Aufsatz wieder las.",
+    "Eine Doktorandin, die den Aufsatz zufällig las.",
+    "Eine Mitarbeiterin der zuständigen Behörde."
+   ],
+   "a": 2,
+   "e": "Ihre erste Anfrage blieb unbeantwortet."
+  },
+  {
+   "q": "Worin liegt laut Text der entscheidende Unterschied?",
+   "o": [
+    "Zwischen Zitieren und Nachrechnen.",
+    "Zwischen Schätzung und Messung.",
+    "Zwischen Presse und Behörde.",
+    "Zwischen alt und neu."
+   ],
+   "a": 0,
+   "e": "Man prüft die Quelle, nicht deren Quelle."
+  },
+  {
+   "q": "Welchen einfachen Maßstab empfiehlt der Text?",
+   "o": [
+    "Die Zahl durch die Bevölkerung zu teilen.",
+    "Einen Experten nach seiner Meinung zu fragen.",
+    "Die Zahl in einer Datenbank zu suchen.",
+    "Die Zahl mit dem Vorjahr zu vergleichen."
+   ],
+   "a": 0,
+   "e": "Zwei Millionen Haushalte wären etwa jeder zwanzigste."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, wie aus einer Schätzung eine feste Zahl wurde.",
+   "model": "Bei jeder Weitergabe fiel ein Teil des Zusammenhangs weg, bis die Quelle ganz verschwand. Aus „schätzungsweise“ wurde dadurch nach zwei Jahren schlicht „rund“.",
+   "kw": [
+    "Weitergabe",
+    "Zusammenhang",
+    "Quelle",
+    "schätzungsweise",
+    "rund"
+   ]
+  },
+  {
+   "q": "Wie prüfen Sie eine Zahl, die Sie in einem Text finden? 1–2 Sätze.",
+   "model": "Ich teile die Zahl zuerst durch die Bevölkerung und frage mich, ob das Ergebnis plausibel klingt. Wenn es mich überrascht, suche ich die ursprüngliche Quelle statt der zitierenden.",
+   "kw": [
+    "teile",
+    "Bevölkerung",
+    "plausibel",
+    "überrascht",
+    "Quelle"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 5,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Geprüft“ steht vorn, weil es betont ist. „wird“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Geprüft” stands first because it is stressed. “wird” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "Nach „wenn“ wandert das konjugierte Verb ans Ende: „schadet“.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "After “wenn” the conjugated verb moves to the end: “schadet”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Geprüft",
+    "wird eine Zahl",
+    "meistens erst,",
+    "wenn sie",
+    "jemandem",
+    "schadet."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Bei jedem Schritt“ und nicht das Subjekt. Das Verb „fiel“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Bei jedem Schritt” stands first, not the subject. The verb “fiel” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Trennbares Verb: wegfallen",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „fiel … weg“.",
+     "en": [
+      "Separable verb: wegfallen",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “fiel … weg”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bei jedem Schritt",
+    "fiel",
+    "ein Teil",
+    "des Zusammenhangs",
+    "weg."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Gezählt werden Satzteile, nicht Wörter. Alles vor „führte“ ist ein einziger Satzteil.",
+     "en": [
+      "Verb in position two",
+      "Count the parts of the sentence, not the words. Everything before “führte” is one single part."
+     ]
+    }
+   ],
+   "chunks": [
+    "Erst",
+    "eine Nachfrage",
+    "über die Presse",
+    "führte",
+    "zu einer Antwort."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 4,
+   "notes": [
+    {
+     "t": "so …, dass",
+     "d": "„so“ steht vor dem Adjektiv, der dass-Satz nennt die Folge. Das Verb steht am Ende.",
+     "en": [
+      "so …, dass (so … that)",
+      "“so” comes before the adjective and the dass-clause gives the result. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Verb mit „sich“: sich verteilen",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich verteilen",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Verantwortung",
+    "verteilt sich dabei",
+    "auf so viele Personen,",
+    "dass sie",
+    "praktisch",
+    "verschwindet."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Partizip als Adjektiv",
+     "d": "In „die genannte Zahl“ steht ein Partizip vor dem Nomen und bekommt eine Adjektivendung. Es ersetzt einen Relativsatz.",
+     "en": [
+      "Participle as an adjective",
+      "In “die genannte Zahl” a participle stands before the noun and takes an adjective ending. It replaces a relative clause."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „ob“",
+     "d": "Nach „ob“ wandert das konjugierte Verb ans Ende: „klingt“.",
+     "en": [
+      "Subordinate clause with “ob”",
+      "After “ob” the conjugated verb moves to the end: “klingt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Man teilt",
+    "die genannte Zahl",
+    "durch die Bevölkerung",
+    "und fragt,",
+    "ob das Ergebnis",
+    "plausibel klingt."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip „Korrigiert“ steht vorn, weil es betont ist. „wurde“ bleibt an zweiter Stelle, zusammen bilden sie das Passiv.",
+     "en": [
+      "Participle in first position",
+      "The participle “Korrigiert” stands first because it is stressed. “wurde” stays in second position; together they form the passive."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wo“",
+     "d": "Nach „wo“ wandert das konjugierte Verb ans Ende: „hat“.",
+     "en": [
+      "Subordinate clause with “wo”",
+      "After “wo” the conjugated verb moves to the end: “hat”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Korrigiert",
+    "wurde sie dort,",
+    "wo jemand",
+    "ausdrücklich",
+    "darauf hingewiesen",
+    "hat."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Anzahl",
+   "number, quantity (of things counted)",
+   "Anzahl"
+  ],
+  [
+   "auskommen",
+   "to get by, manage · auskommen ohne: to do without",
+   "auskommt"
+  ]
+ ],
+ "words": [
+  [
+   "2011",
+   "two thousand and eleven (the year)"
+  ],
+  [
+   "stehen",
+   "to be written, to stand"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Bericht, -e",
+   "report"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "je",
+   "ever"
+  ],
+  [
+   "überprüfen",
+   "to check"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "angeben",
+   "to state, to put (a figure) at"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Anzahl",
+   "number"
+  ],
+  [
+   "betroffen",
+   "affected"
+  ],
+  [
+   "der Haushalt, -e",
+   "household"
+  ],
+  [
+   "mit",
+   "at"
+  ],
+  [
+   "zirka",
+   "about, roughly"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "tatsächlich",
+   "in fact, actually"
+  ],
+  [
+   "beruhen auf",
+   "to be based on"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Schätzung, -en",
+   "estimate"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "alt",
+   "old (comparative: older)"
+  ],
+  [
+   "der Aufsatz, ¨-e",
+   "paper, essay"
+  ],
+  [
+   "dessen",
+   "whose, its"
+  ],
+  [
+   "der Autor, -en",
+   "author"
+  ],
+  [
+   "ausdrücklich",
+   "explicitly, expressly"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "vorläufig",
+   "provisional"
+  ],
+  [
+   "bezeichnen",
+   "to describe, to call"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "die Angabe, -n",
+   "figure, piece of information"
+  ],
+  [
+   "auftauchen",
+   "to appear"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Beleg, -e",
+   "evidence, proof"
+  ],
+  [
+   "prüfen",
+   "to check"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "meistens",
+   "mostly, usually"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "sie",
+   "it: the figure"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "schaden",
+   "to harm"
+  ],
+  [
+   "die Hälfte, -n",
+   "half"
+  ],
+  [
+   "alle",
+   "of all · genitive"
+  ],
+  [
+   "der Verweis, -e",
+   "reference"
+  ],
+  [
+   "ins Leere führen",
+   "to lead nowhere"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "genau",
+   "exact, close"
+  ],
+  [
+   "das Nachsehen",
+   "looking (something) up"
+  ],
+  [
+   "wandern",
+   "to travel, to move"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "in",
+   "into"
+  ],
+  [
+   "die Rede, -n",
+   "speech"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "die Vorlage, -n",
+   "draft (of a law)"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "jeder",
+   "every, each · dative"
+  ],
+  [
+   "der Schritt, -e",
+   "step"
+  ],
+  [
+   "wegfallen",
+   "to be lost, to drop out"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Zusammenhang, ¨-e",
+   "context, connection"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "erscheinen",
+   "to appear"
+  ],
+  [
+   "die Quelle, -n",
+   "source"
+  ],
+  [
+   "dafür aber",
+   "but instead"
+  ],
+  [
+   "eindeutig",
+   "clear, unambiguous"
+  ],
+  [
+   "die Formulierung, -en",
+   "wording"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "schätzungsweise",
+   "roughly, by estimate"
+  ],
+  [
+   "heißen",
+   "to be called; here: to say"
+  ],
+  [
+   "lauten",
+   "to read, to say (of a text)"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "schlicht",
+   "simply"
+  ],
+  [
+   "rund",
+   "around, about"
+  ],
+  [
+   "auffallen",
+   "to be noticed"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "die Doktorandin, -nen",
+   "doctoral student (f.)"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "zufällig",
+   "by chance"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "nachrechnen",
+   "to check a calculation"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "kommen auf",
+   "to arrive at (a result)"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Wert, -e",
+   "value"
+  ],
+  [
+   "der",
+   "which · relative pronoun"
+  ],
+  [
+   "um",
+   "by"
+  ],
+  [
+   "der Faktor, -en",
+   "factor"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "abweichen",
+   "to differ, to deviate"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Anfrage, -n",
+   "enquiry"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "zuständig",
+   "responsible, in charge"
+  ],
+  [
+   "die Stelle, -n",
+   "office, authority"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "unbeantwortet",
+   "unanswered"
+  ],
+  [
+   "die Nachfrage, -n",
+   "follow-up question"
+  ],
+  [
+   "über",
+   "via, through"
+  ],
+  [
+   "die Presse",
+   "press, newspapers"
+  ],
+  [
+   "führen zu",
+   "to lead to"
+  ],
+  [
+   "die Antwort, -en",
+   "answer, reply"
+  ],
+  [
+   "der Fall, ¨-e",
+   "case"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "spektakulär",
+   "spectacular"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "schwer",
+   "difficult, with difficulty"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "verfolgen",
+   "to trace, to follow"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "ihr",
+   "its"
+  ],
+  [
+   "der Vorbehalt, -e",
+   "reservation, caveat"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "die Weitergabe",
+   "passing on"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "die Absicht, -en",
+   "intention"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "zitieren",
+   "to quote, to cite"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "üblicherweise",
+   "usually"
+  ],
+  [
+   "deren",
+   "its: of the source"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "darin",
+   "in it · da + in"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "der Unterschied, -e",
+   "difference"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "das Zitieren",
+   "quoting"
+  ],
+  [
+   "das Nachrechnen",
+   "checking a calculation"
+  ],
+  [
+   "die Verantwortung",
+   "responsibility"
+  ],
+  [
+   "sich verteilen auf",
+   "to be spread across"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sie",
+   "it: responsibility"
+  ],
+  [
+   "praktisch",
+   "practically, in practice"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "lügen",
+   "to lie"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "stimmen",
+   "to be right, to be true"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "nichts mehr",
+   "nothing any more"
+  ],
+  [
+   "statistisch",
+   "statistical, statistically"
+  ],
+  [
+   "helfen",
+   "to help"
+  ],
+  [
+   "einfach",
+   "simple · einfacher: simpler"
+  ],
+  [
+   "der Maßstab, ¨-e",
+   "yardstick, standard"
+  ],
+  [
+   "auskommen ohne",
+   "to manage without"
+  ],
+  [
+   "das Fachwissen",
+   "specialist knowledge"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "teilen durch",
+   "to divide by"
+  ],
+  [
+   "genannt",
+   "named, stated"
+  ],
+  [
+   "die Bevölkerung, -en",
+   "population"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Ergebnis, -se",
+   "result"
+  ],
+  [
+   "plausibel",
+   "plausible"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "sein",
+   "to be (Konjunktiv II: would be)"
+  ],
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "zwanzigste",
+   "twentieth"
+  ],
+  [
+   "ob",
+   "whether"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Datenbank, -en",
+   "database"
+  ],
+  [
+   "einschätzen",
+   "to judge, to assess"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "das Dokument, -e",
+   "document"
+  ],
+  [
+   "korrigieren",
+   "to correct"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "darauf",
+   "to it"
+  ],
+  [
+   "hinweisen auf",
+   "to point out"
+  ],
+  [
+   "automatisch",
+   "automatic"
+  ],
+  [
+   "das Verfahren, -",
+   "procedure"
+  ],
+  [
+   "dafür",
+   "for this"
+  ],
+  [
+   "existieren",
+   "to exist"
+  ],
+  [
+   "angesichts",
+   "in view of"
+  ],
+  [
+   "dessen",
+   "of that"
+  ],
+  [
+   "die Skepsis",
+   "scepticism"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Haltung, -en",
+   "attitude"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "die Methode, -n",
+   "method"
+  ]
+ ],
+ "forms": [
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überprüfen",
+   "Partizip II",
+   "past participle",
+   [
+    "überprüft hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had checked"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "überprüft hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had checked"
+   ]
+  ],
+  [
+   "angeben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "angeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "beruhen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte bezeichnet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had described"
+   ]
+  ],
+  [
+   "bezeichnen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte bezeichnet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had described"
+   ]
+  ],
+  [
+   "auftauchen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "auftauchen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "prüfen",
+   "Partizip II",
+   "past participle",
+   [
+    "Geprüft wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is checked"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Geprüft wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is checked"
+   ]
+  ],
+  [
+   "schaden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "führen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wandern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wegfallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wegfallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erscheinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "heißen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lauten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "auffallen",
+   "Partizip II",
+   "past participle",
+   [
+    "Aufgefallen ist",
+    "Perfekt",
+    "perfect",
+    "was noticed"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "Aufgefallen ist",
+    "Perfekt",
+    "perfect",
+    "was noticed"
+   ]
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachrechnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachrechnen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abweichen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "führen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verfolgen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verlieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zitieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "prüfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verteilen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verschwinden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gelogen",
+    "Perfekt",
+    "perfect",
+    "has lied"
+   ]
+  ],
+  [
+   "lügen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gelogen",
+    "Perfekt",
+    "perfect",
+    "has lied"
+   ]
+  ],
+  [
+   "stimmen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "helfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "auskommen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "teilen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fragen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "klingen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be, plural",
+   0
+  ],
+  [
+   "stimmen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einschätzen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "korrigieren",
+   "Partizip II",
+   "past participle",
+   [
+    "Korrigiert wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was corrected"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "Korrigiert wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was corrected"
+   ]
+  ],
+  [
+   "hinweisen",
+   "Partizip II",
+   "past participle",
+   [
+    "hingewiesen hat",
+    "Perfekt",
+    "perfect",
+    "has pointed out"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hingewiesen hat",
+    "Perfekt",
+    "perfect",
+    "has pointed out"
+   ]
+  ],
+  [
+   "existieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

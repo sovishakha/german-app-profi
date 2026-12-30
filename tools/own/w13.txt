@@ -1,0 +1,60 @@
+# w13 | Die Betriebsvereinbarung | C1 | Beruf & Mitbestimmung | Ein Satz über Handys am Abend kostet neun Sitzungen und spart einen ganzen Streit.
+==
+In der neunten Sitzung ging es immer noch um denselben {{Satz}}. = In the ninth meeting it was still about the same sentence.
+„Beschäftigte sollen nach Feierabend nach Möglichkeit nicht {{kontaktiert}} werden“, las Sibylle Kranz vor. = “Where possible, employees should not be contacted after work,” Sibylle Kranz read out.
+„Nach Möglichkeit“, wiederholte Emre Tunç vom {{Betriebsrat}}, „heißt übersetzt: gar nicht.“ = “Where possible,” repeated Emre Tunç from the works council, “means, translated: not at all.”
+Die Personalleiterin legte den Stift hin und {{seufzte}}. = The head of human resources put down her pen and sighed.
+==
+Der Anlass lag ein halbes Jahr {{zurück}}. = The cause lay half a year back.
+Ein Mechaniker war sonntags um halb sieben angerufen worden, weil eine Maschine {{stillstand}}. = A mechanic had been called at half past six on a Sunday because a machine had stopped.
+Er hatte abgenommen, geholfen und am Montag {{gefragt}}, ob das nun Arbeitszeit gewesen sei. = He had answered, helped and asked on Monday whether that had now been working time.
+Darauf hatte im ganzen Haus niemand eine {{Antwort}} gewusst. = Nobody in the whole company had known an answer to that.
+Seither hatte der Betriebsrat eine schriftliche {{Regelung}} verlangt. = Since then the works council had demanded a written rule.
+==
+Kranz warnte davor, alles bis ins {{Kleinste}} festzulegen. = Kranz warned against laying everything down in the smallest detail.
+Im Notfall müsse man handeln können, ohne vorher Paragrafen zu {{lesen}}. = In an emergency one had to be able to act without reading clauses first.
+Tunç hielt dagegen, dass bisher jeder Anruf ein Notfall gewesen {{sei}}. = Tunç countered that so far every call had been an emergency.
+Einmal habe jemand abends um zehn nach dem {{Schlüssel}} für die Kaffeeküche gefragt. = Once somebody had asked for the key to the coffee kitchen at ten in the evening.
+Kranz musste {{lachen}}, denn dieser Jemand war sie selbst gewesen. = Kranz had to laugh, because that somebody had been she herself.
+==
+Von da an kam Bewegung in die {{Sache}}. = From then on things started to move.
+Statt über Vertrauen zu streiten, legten sie eine {{Liste}} an. = Instead of arguing about trust they drew up a list.
+Links stand, was wirklich nicht warten konnte, und dort standen am Ende nur drei {{Punkte}}. = On the left was what really could not wait, and in the end there were only three points there.
+Rechts stand alles {{Übrige}}, und die Spalte reichte bis auf die Rückseite. = On the right was everything else, and the column went over onto the back.
+==
+Für die drei Punkte wurde ein Bereitschaftsdienst {{eingerichtet}}, bezahlt und mit festem Plan. = For the three points an on-call service was set up, paid and with a fixed schedule.
+Wer keinen Dienst hat, braucht nicht {{abzunehmen}}, und niemand darf ihm das vorwerfen. = Anyone who is not on duty does not need to answer, and nobody may hold it against them.
+Wird trotzdem angerufen, zählt jede angefangene Viertelstunde als {{Arbeitszeit}}. = If someone is called anyway, every quarter of an hour begun counts as working time.
+Die Regelung gilt zunächst für ein Jahr und wird danach {{überprüft}}. = The rule applies for one year to begin with and will be reviewed after that.
+==
+Um kurz nach fünf unterschrieben beide auf Seite {{vier}}. = Shortly after five both signed on page four.
+„Neun Sitzungen für zwei {{Wörter}}“, sagte Kranz und strich „nach Möglichkeit“ endgültig durch. = “Nine meetings for two words,” said Kranz and finally crossed out “where possible”.
+In diesem Moment klingelte ihr {{Diensthandy}}. = At that moment her work phone rang.
+Sie sah auf die Uhr, dann zu Tunç, und ließ es {{klingeln}}. = She looked at the clock, then at Tunç, and let it ring.
+X Vertrag, Kündigung, Urlaub, Pause, Protest, Gewerkschaft
+G die Betriebsvereinbarung, -en=agreement between employer and works council ; der Betriebsrat, ¨-e=works council ; die Personalleiterin, -nen=head of human resources (female) ; der Feierabend, -e=end of the working day ; der Bereitschaftsdienst, -e=on-call duty ; die Regelung, -en=rule, arrangement ; der Notfall, ¨-e=emergency ; festlegen=to lay down, to fix ; vorwerfen=to reproach, to hold against ; das Diensthandy, -s=work mobile phone
+Q Was stört Emre Tunç an dem Satz? | Er ist zu lang. ; Er verspricht nichts Verbindliches. ; Er enthält einen Fehler. ; Er gilt nur sonntags. | 2 | „Nach Möglichkeit“ lässt jede Ausnahme zu.
+Q Womit begann der Streit? | Mit einer Kündigung. ; Mit einem kaputten Handy. ; Mit einem Anruf am Sonntag. ; Mit einem verlorenen Schlüssel. | 3 | Niemand wusste, ob das Telefonat Arbeitszeit war.
+Q Warum muss Kranz lachen? | Sie selbst hat wegen der Kaffeeküche angerufen. ; Tunç erzählt einen Witz. ; Die Sitzung ist zu Ende. ; Der Mechaniker kommt herein. | 1 | Auch ihr Anruf war kein Notfall.
+Q Was bringt die Verhandlung voran? | Eine Drohung. ; Ein neuer Verhandler. ; Mehr Geld für alle. ; Eine Liste mit wirklichen Notfällen. | 4 | Links stehen am Ende nur drei Punkte.
+Q Was gilt für Beschäftigte ohne Dienst? | Sie müssen zurückrufen. ; Sie brauchen nicht abzunehmen. ; Sie bekommen kein Diensthandy. ; Sie arbeiten montags später. | 2 | Niemand darf ihnen das vorwerfen.
+W Erklären Sie in 1–2 Sätzen, warum die Wörter „nach Möglichkeit“ so wichtig waren. | Solange der Satz „nach Möglichkeit“ enthielt, konnte der Arbeitgeber jede Ausnahme begründen. Erst ohne diese Wörter war die Regel verbindlich. | Solange ; Ausnahme ; Erst ; verbindlich
+W Sollten Beschäftigte ein Recht darauf haben, nach Feierabend nicht erreichbar zu sein? Nehmen Sie Stellung und gehen Sie auch auf ein Gegenargument ein. | Dank des Smartphones sind viele Menschen auch abends erreichbar. Meiner Ansicht nach sollte es ein klares Recht geben, das Diensthandy auszuschalten. Zum einen braucht jeder Mensch Erholung, um dauerhaft gut arbeiten zu können. Zum anderen verschwimmen sonst Beruf und Privatleben, was besonders Familien belastet. Zwar wird häufig eingewandt, dass Betriebe in Notfällen schnell handeln müssen. Dafür gibt es jedoch Bereitschaftsdienste, die geplant und bezahlt werden. Zusammenfassend lässt sich sagen, dass eine klare Regel beiden Seiten hilft, sofern echte Notfälle genau beschrieben sind. | Meiner Ansicht nach ; Zum einen ; Zum anderen ; Zwar ; jedoch ; sofern | Meiner Ansicht nach sollte … ; Zum einen …, zum anderen … ; Zwar wird häufig eingewandt, dass … ; Dem ist entgegenzuhalten, dass … ; Zusammenfassend lässt sich sagen, dass …
+B 1 1 Ein Mechaniker / war / sonntags / um halb sieben / angerufen worden, / weil / eine Maschine stillstand. | passiv | Passiv im Plusquamperfekt | war … angerufen worden: Das war lange vor der neunten Sitzung.
+B 2 0 Kranz / warnte / davor, / alles / bis ins Kleinste / festzulegen. | inf | warnen vor + zu | „davor“ kündigt an, wovor sie warnt.
+B 2 2 Tunç / hielt dagegen, / dass / bisher / jeder Anruf / ein Notfall / gewesen sei. | ki | Indirekte Rede | gewesen sei: Tunç berichtet spöttisch, was die anderen immer gesagt haben.
+B 3 1 Statt / über Vertrauen / zu streiten, / legten sie / eine Liste / an. | inf | statt … zu | Eine Sache wird durch eine andere ersetzt. Nach dem Komma kommt sofort das Verb.
+B 4 1 Wer / keinen Dienst hat, / braucht / nicht / abzunehmen, / und niemand / darf ihm das / vorwerfen. | neben | wer … | „Wer“ heißt: jeder, der. „nicht brauchen“ hat „zu“: abzunehmen.
+B 4 2 Wird / trotzdem / angerufen, / zählt / jede angefangene Viertelstunde / als Arbeitszeit. | vorfeld | Bedingung ohne „wenn“ | Das Verb steht ganz vorn: Wird angerufen = Wenn angerufen wird.
+C der Anlass, ¨-e=cause, occasion=Anlass ; stillstehen=to stand still, to be stopped=stillstand ; schriftlich=in writing=schriftliche ; dagegenhalten=to counter, to argue back=hielt ; anlegen=here: to draw up=legten ; einrichten=to set up=eingerichtet ; überprüfen=to check, to review=überprüft ; endgültig=final(ly)=endgültig
+T mail | Aushang am Schwarzen Brett | Neue Regelung zur Erreichbarkeit
+Liebe Kolleginnen und Kollegen,
+ab dem 1. April {{gilt;geltet;gibt}} eine neue Betriebsvereinbarung. {{Sie;Es;Man}} regelt, wann Sie außerhalb der Arbeitszeit angerufen werden dürfen.
+Wer keinen Bereitschaftsdienst hat, {{braucht;muss;darf}} nicht abzunehmen. Daraus {{entstehen;bestehen;verstehen}} Ihnen keine Nachteile.
+Werden Sie {{dennoch;demnach;deshalb}} angerufen, tragen Sie die Zeit bitte in die Liste ein. Jede angefangene Viertelstunde wird {{vergütet;vergeben;verbraucht}}.
+Den vollständigen Text finden Sie im Intranet. Bei Fragen {{wenden;melden;drehen}} Sie sich an den Betriebsrat.
+Sibylle Kranz und Emre Tunç
+V Wie sieht die Arbeitswelt in zwanzig Jahren aus? | Wie Sie heute arbeiten ; Welche Berufe sich verändern ; Was besser und was schlechter wird ; Was man heute dafür lernen sollte | Zunächst möchte ich kurz schildern, … ; Es ist davon auszugehen, dass … ; Dem steht allerdings gegenüber, dass … ; Abschließend möchte ich betonen, dass … | Zunächst möchte ich kurz schildern, wie ich heute arbeite: drei Tage im Büro, zwei Tage zu Hause. Es ist davon auszugehen, dass viele einfache Aufgaben künftig von Programmen erledigt werden. In der Pflege oder im Handwerk werden Menschen dagegen noch wichtiger sein. Besser wird vielleicht, dass man freier über seine Zeit bestimmt. Dem steht allerdings gegenüber, dass Beruf und Privatleben sich vermischen. Abschließend möchte ich betonen, dass man vor allem lernen sollte, immer wieder Neues zu lernen. Vielen Dank.
+N Wer sollte die Weiterbildung bezahlen? | Meiner Meinung nach zum größten Teil der Betrieb, denn er hat den Nutzen davon. Wer sich aber für einen ganz neuen Beruf entscheidet, sollte Hilfe vom Staat bekommen.
+N Haben Sie selbst Sorge um Ihren Arbeitsplatz? | Ehrlich gesagt mache ich mir weniger Sorgen um meinen Beruf als um das Tempo. Ich hoffe, dass wir genug Zeit bekommen, uns umzustellen.
+L Ihr Betrieb will weniger Papier verbrauchen. Sie sollen mit einem Kollegen eine Regel vorschlagen. | Ganz einfach: Wir stellen alle Drucker ab. Dann ist das Problem gelöst. | Ganz so einfach ist es leider nicht, denn … ; Was wäre, wenn … ? ; Wir könnten es zunächst … lang ausprobieren. ; Halten wir also fest: … | Ganz so einfach ist es leider nicht, denn die Werkstatt braucht Pläne auf Papier. Was wäre, wenn es pro Etage nur noch einen Drucker gäbe? Dann überlegt sich jeder, ob der Weg sich lohnt. Wir könnten es zunächst drei Monate lang ausprobieren und die Zahlen vergleichen. Halten wir also fest: ein Drucker pro Etage, die Werkstatt ausgenommen.

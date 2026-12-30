@@ -1,0 +1,63 @@
+# w14 | Der offene Bildschirm | C1 | Beruf & Datenschutz | Nichts wurde gestohlen, niemand war böse, und trotzdem muss jemand die Meldung schreiben.
+==
+Passiert war es zwischen zwei {{Schlucken}} Tee. = It had happened between two sips of tea.
+Jana Milić arbeitete am Empfang einer orthopädischen {{Praxis}} mit sechs Ärztinnen und Ärzten. = Jana Milić worked at the reception of an orthopaedic practice with six doctors.
+Sie war nur kurz in der Küche gewesen, den Bildschirm hatte sie nicht {{gesperrt}}. = She had only been in the kitchen briefly; she had not locked the screen.
+Als sie zurückkam, stand ein Mann vor der Theke und {{fotografierte}} etwas. = When she came back, a man was standing in front of the counter photographing something.
+„Nur das {{Plakat}}“, sagte er freundlich, bevor sie fragen konnte. = “Only the poster,” he said kindly before she could ask.
+==
+Das Plakat hing {{links}}, das Handy hatte nach rechts gezeigt. = The poster hung on the left; the phone had been pointing to the right.
+Auf dem Bildschirm stand die Tagesliste, dreißig Namen mit Geburtsdatum und {{Diagnose}}. = On the screen was the list for the day, thirty names with date of birth and diagnosis.
+Jana hätte nun schweigen können, und vermutlich hätte es niemand {{erfahren}}. = Jana could have kept quiet now, and presumably nobody would have found out.
+Zumal sie überhaupt nicht sicher war, ob auf dem Foto etwas zu erkennen {{sei}}. = Especially as she was not at all sure whether anything could be made out in the photo.
+Eine halbe Stunde lang tippte sie weiter und las dabei keine einzige {{Zeile}}. = For half an hour she went on typing and did not read a single line of it.
+==
+Dann klopfte sie bei Dr. Behrend, die für den {{Datenschutz}} zuständig war. = Then she knocked at the door of Dr Behrend, who was responsible for data protection.
+„Ich muss etwas {{melden}}“, sagte sie, „und zwar gegen mich selbst.“ = “I have to report something,” she said, “and it is against myself.”
+Behrend schimpfte nicht, sondern sah auf die {{Uhr}}. = Behrend did not scold her but looked at the clock.
+Von jetzt an, erklärte sie, blieben ihnen höchstens zweiundsiebzig {{Stunden}}. = From now on, she explained, they had seventy-two hours at most.
+In dieser Zeit müsse eine solche Panne der Aufsichtsbehörde gemeldet {{werden}}. = Within this time a breach like this had to be reported to the supervisory authority.
+==
+Gemeinsam schrieben sie auf, was geschehen war, ohne etwas zu {{beschönigen}}. = Together they wrote down what had happened without glossing over anything.
+Wann, wie lange, welche {{Daten}}, wie viele Betroffene? = When, how long, which data, how many people affected?
+Bei der Frage nach den Ursachen wollte Jana ihren eigenen {{Namen}} eintragen. = At the question about the causes Jana wanted to enter her own name.
+„Nein“, sagte Behrend, „die Ursache ist, dass sich der Bildschirm nicht von {{allein}} sperrt.“ = “No,” said Behrend, “the cause is that the screen does not lock by itself.”
+Menschen holten sich nun einmal {{Tee}}, das sei seit Jahren bekannt. = People simply did fetch tea, she said; that had been known for years.
+==
+Dreißig Briefe mussten geschrieben {{werden}}, einer unangenehmer als der andere. = Thirty letters had to be written, each more unpleasant than the last.
+Zwei Patienten beschwerten sich, einer lobte die {{Offenheit}}, die übrigen antworteten nicht. = Two patients complained, one praised the openness, the rest did not reply.
+Der Mann mit dem Handy meldete sich {{ebenfalls}}. = The man with the phone got in touch as well.
+Er schickte das Foto, und zu sehen waren das Plakat und eine sehr unscharfe {{Teetasse}}. = He sent the photo, and what could be seen were the poster and a very blurred teacup.
+==
+„Dann war ja alles {{umsonst}}“, sagte Jana. = “So it was all for nothing,” said Jana.
+Behrend schüttelte den Kopf und drehte den Bildschirm zur {{Wand}}. = Behrend shook her head and turned the screen towards the wall.
+Seit jenem Tag wird er nach dreißig Sekunden {{schwarz}}. = Since that day it has gone black after thirty seconds.
+Und an der Tür zur Küche hängt ein {{Zettel}} in Janas Schrift: „Gesperrt?“ = And on the kitchen door there is a note in Jana’s handwriting: “Locked?”
+X Passwort, Computer, Akte, Polizei, Diebstahl, Kamera
+G der Datenschutz=data protection ; die Panne, -n=breakdown, mishap; here: data breach ; die Aufsichtsbehörde, -n=supervisory authority ; der/die Betroffene, -n=person affected ; die Theke, -n=counter ; sperren=to lock ; beschönigen=to gloss over ; zuständig=responsible, in charge ; die Offenheit=openness ; unscharf=blurred
+Q Welchen Fehler hat Jana gemacht? | Sie hat Daten verschickt. ; Sie hat den Bildschirm nicht gesperrt. ; Sie hat ein Foto gemacht. ; Sie hat Tee verschüttet. | 2 | Sie war nur kurz in der Küche.
+Q Warum glaubt sie dem Mann nicht ganz? | Er ist unfreundlich. ; Er läuft weg. ; Das Handy zeigte zum Bildschirm, nicht zum Plakat. ; Er kennt ihren Namen. | 3 | Das Plakat hing links, das Handy zeigte nach rechts.
+Q Warum schaut Dr. Behrend auf die Uhr? | Für die Meldung gibt es eine Frist. ; Sie hat Feierabend. ; Ein Patient wartet. ; Sie ist verärgert. | 1 | Höchstens zweiundsiebzig Stunden.
+Q Was ist für Behrend die eigentliche Ursache? | Janas Tee. ; Der fremde Mann. ; Das Plakat. ; Dass sich der Bildschirm nicht selbst sperrt. | 4 | Sie sucht den Fehler im System, nicht bei der Person.
+Q Was zeigt das Foto am Ende? | Die ganze Liste. ; Jana am Empfang. ; Das Plakat und eine unscharfe Teetasse. ; Einen leeren Bildschirm. | 3 | Der Mann hatte die Wahrheit gesagt.
+W War die Meldung „umsonst“? Antworten Sie in 1–2 Sätzen und begründen Sie. | Nein, denn obwohl das Foto harmlos war, hat die Praxis dadurch eine echte Lücke entdeckt. Hätte Jana geschwiegen, wäre der Bildschirm heute noch offen. | obwohl ; Lücke ; Hätte ; wäre
+W In Ihrer Firma ging eine E-Mail mit Kundendaten an den falschen Empfänger. Schreiben Sie den betroffenen Kunden: Was ist passiert, welche Daten, was haben Sie getan, was können die Kunden tun? | Sehr geehrte Damen und Herren, wir müssen Sie leider über einen Fehler informieren. Am 3. März wurde eine E-Mail mit Kundendaten versehentlich an einen falschen Empfänger geschickt. Betroffen sind Ihr Name, Ihre Adresse und Ihre Kundennummer, nicht jedoch Ihre Bankdaten. Der Empfänger hat uns schriftlich bestätigt, dass er die Nachricht gelöscht hat. Darüber hinaus haben wir den Vorfall der zuständigen Behörde gemeldet. Sollten Sie in den nächsten Wochen verdächtige Nachrichten erhalten, öffnen Sie diese bitte nicht. Für den Vorfall bitten wir Sie aufrichtig um Entschuldigung. Mit freundlichen Grüßen | versehentlich ; Betroffen sind ; Darüber hinaus ; Sollten Sie ; aufrichtig | Leider müssen wir Sie darüber informieren, dass … ; Betroffen sind …, nicht jedoch … ; Umgehend haben wir … ; Vorsorglich empfehlen wir Ihnen, … ; Wir bitten Sie aufrichtig um Entschuldigung.
+B 0 3 Als / sie zurückkam, / stand / ein Mann / vor der Theke / und fotografierte / etwas. | neben | als … | Ein einmaliges Ereignis in der Vergangenheit: als, nicht wenn.
+B 1 2 Jana / hätte / nun / schweigen können, / und vermutlich / hätte es niemand / erfahren. | kii | hätte … können | Im Konjunktiv II der Vergangenheit steht das Modalverb als Infinitiv am Ende: schweigen können.
+B 1 3 Zumal / sie überhaupt nicht / sicher war, / ob / auf dem Foto / etwas / zu erkennen sei. | neben | zumal | „zumal“ nennt einen zusätzlichen, besonders starken Grund. Das Verb steht am Ende.
+B 2 4 In dieser Zeit / müsse / eine solche Panne / der Aufsichtsbehörde / gemeldet / werden. | passiv | Passiv mit Modalverb | müsse … gemeldet werden, hier in indirekter Rede.
+B 3 0 Gemeinsam / schrieben / sie auf, / was / geschehen war, / ohne / etwas zu beschönigen. | inf | ohne … zu | Etwas beschönigen: etwas besser darstellen, als es ist.
+B 4 3 Er / schickte das Foto, / und zu sehen / waren / das Plakat / und eine sehr unscharfe / Teetasse. | vorfeld | sein + zu am Satzanfang | „zu sehen“ steht vorn, das Subjekt kommt am Ende als Überraschung.
+C vermutlich=presumably=vermutlich ; erkennen=to recognise, to make out=erkennen ; melden=to report=melden ; höchstens=at most=höchstens ; geschehen=to happen=geschehen ; die Ursache, -n=cause=Ursachen ; eintragen=to enter (in a form)=eintragen ; umsonst=for nothing, in vain=umsonst
+T mail | Meldung an die Aufsichtsbehörde | Vorfall vom 9. September, Praxis Behrend
+Am 9. September gegen 10 Uhr war am Empfang ein Bildschirm etwa vier Minuten lang nicht {{gesperrt;gespart;gespürt}}.
+Zu sehen waren Namen, Geburtsdaten und {{Diagnosen;Dialoge;Dienste}} von dreißig Personen.
+Es ist nicht {{auszuschließen;abzuschließen;einzuschließen}}, dass ein Besucher den Bildschirm fotografiert hat.
+Der Vorfall wurde {{noch am selben Tag;am nächsten Tag noch;am selben noch Tag}} intern gemeldet.
+Alle {{Betroffenen;Betreffenden;Getroffenen}} werden schriftlich informiert.
+Als Maßnahme wird der Bildschirm {{künftig;kürzlich;zukünftige}} nach dreißig Sekunden automatisch gesperrt.
+Für {{Rückfragen;Rückgaben;Rückwege}} stehen wir Ihnen zur Verfügung.
+V Wie viel sollte ein Arbeitgeber über seine Beschäftigten wissen dürfen? | Welche Daten wirklich nötig sind ; Beispiele für Kontrolle am Arbeitsplatz ; Vorteile und Gefahren ; Ihre persönliche Grenze | Die Frage, ob …, beschäftigt viele. ; Notwendig sind sicherlich … ; Problematisch wird es, sobald … ; Die Grenze ist für mich erreicht, wenn … | Die Frage, was ein Arbeitgeber wissen darf, beschäftigt viele. Notwendig sind sicherlich Name, Adresse, Bankverbindung und die Ausbildung. Problematisch wird es, sobald jemand wissen will, warum man krank ist oder wie oft man eine Pause macht. Manche Firmen messen, wie schnell jemand tippt. Das mag helfen, Abläufe zu verbessern, es zerstört aber Vertrauen. Die Grenze ist für mich erreicht, wenn ich nicht weiß, welche Daten gesammelt werden. Offenheit ist wichtiger als jede Zahl. Haben Sie dazu Fragen?
+N Wer nichts zu verbergen hat, muss doch keine Angst haben, oder? | Dem würde ich widersprechen. Auch wer nichts Falsches tut, verhält sich anders, wenn er beobachtet wird. Außerdem weiß niemand, was später mit den Daten geschieht.
+N Darf der Chef private Seiten im Internet kontrollieren? | Es kommt darauf an, was vereinbart wurde. Ist die private Nutzung verboten, sind Kontrollen in engen Grenzen denkbar. Fair ist es nur, wenn alle die Regeln kennen.
+L In Ihrem Büro teilen sich alle ein Passwort, weil es praktisch ist. Eine Kollegin findet das nicht schlimm. | Bisher ist doch nie etwas passiert. Und wenn jemand krank ist, kommen wir trotzdem an alles heran. | Das ist zwar praktisch, … ; Das Risiko besteht darin, dass … ; Eine Möglichkeit wäre, … ; Wärst du damit einverstanden? | Das ist zwar praktisch, aber am Ende weiß niemand, wer was geändert hat. Das Risiko besteht darin, dass auch frühere Kollegen das Passwort noch kennen. Eine Möglichkeit wäre, dass jeder ein eigenes bekommt und wir für Krankheitsfälle einen gemeinsamen Ordner anlegen. Dann bleibt es praktisch und ist trotzdem sicher. Wärst du damit einverstanden?

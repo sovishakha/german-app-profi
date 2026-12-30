@@ -1,0 +1,2295 @@
+{
+ "id": "e08",
+ "title": "Woher das Geld kommt",
+ "level": "B2",
+ "theme": "Wirtschaft & Staat",
+ "blurb": "Steuern, Schulden, Investitionen: wie ein Staatshaushalt tatsächlich funktioniert.",
+ "paragraphs": [
+  {
+   "de": [
+    "Der Bundeshaushalt umfasst derzeit rund fünfhundert Milliarden {{Euro}}.",
+    "Etwa drei Viertel davon stammen aus Steuern, insbesondere aus der {{Einkommensteuer}}.",
+    "Der Rest wird über Kredite finanziert, deren Höhe das Grundgesetz {{begrenzt}}.",
+    "Diese Regel ist unter Ökonomen bis heute {{umstritten}}."
+   ],
+   "enS": [
+    "The federal budget currently comprises around five hundred billion euros.",
+    "About three quarters of it comes from taxes, in particular from income tax.",
+    "The rest is financed through borrowing, whose level the Basic Law limits.",
+    "This rule is still disputed among economists today."
+   ],
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "4": 1
+    },
+    {
+     "2": 2,
+     "5": 3,
+     "10": 4
+    },
+    {
+     "2": 5
+    }
+   ],
+   "w": [
+    [
+     0,
+     -2,
+     -3,
+     -4,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     -13,
+     13,
+     14,
+     -16,
+     13,
+     16,
+     -18
+    ],
+    [
+     0,
+     18,
+     19,
+     20,
+     -22,
+     22,
+     23,
+     24,
+     25,
+     26,
+     -28
+    ],
+    [
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     -36
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Kritiker halten die Grenze für zu {{eng}}.",
+    "Wer nicht investiere, spare zwar heute, verschiebe die Kosten aber nur in die {{Zukunft}}.",
+    "Eine Brücke, die nicht saniert wird, verschwindet schließlich nicht von {{selbst}}.",
+    "Befürworter entgegnen, ohne feste Grenze wachse die Verschuldung {{unbegrenzt}}.",
+    "Insgesamt geht es weniger um Sparen als um die Frage, wofür man sich {{entscheidet}}.",
+    "Wesentlich ist dabei, ob eine Ausgabe künftige Erträge {{ermöglicht}}.",
+    "Eine Schule dient dreißig Jahre, ein Zuschuss oft nur ein {{Jahr}}."
+   ],
+   "enS": [
+    "Critics consider the limit too tight.",
+    "Anyone who does not invest may save today, they argue, but merely postpones the costs into the future.",
+    "A bridge that is not refurbished does not, after all, disappear by itself.",
+    "Supporters counter that without a firm limit, debt grows without bound.",
+    "Overall it is less about saving than about the question of what one decides in favour of.",
+    "What matters is whether an expenditure makes future returns possible.",
+    "A school serves for thirty years, a subsidy often only one."
+   ],
+   "f": [
+    {
+     "1": 6
+    },
+    {
+     "2": 7,
+     "3": 8,
+     "6": 9
+    },
+    {
+     "4": 10,
+     "5": 11,
+     "6": 12
+    },
+    {
+     "1": 13,
+     "5": 14
+    },
+    {
+     "13": 15
+    },
+    {
+     "1": 5,
+     "8": 16
+    },
+    {
+     "2": 17
+    }
+   ],
+   "w": [
+    [
+     36,
+     37,
+     38,
+     39,
+     37,
+     40,
+     41
+    ],
+    [
+     42,
+     43,
+     44,
+     45,
+     -47,
+     34,
+     -48,
+     48,
+     49,
+     50,
+     51,
+     52,
+     38,
+     53
+    ],
+    [
+     54,
+     55,
+     56,
+     43,
+     -58,
+     19,
+     58,
+     59,
+     43,
+     60,
+     60
+    ],
+    [
+     -62,
+     -63,
+     63,
+     64,
+     39,
+     65,
+     38,
+     -67,
+     67
+    ],
+    [
+     68,
+     69,
+     69,
+     70,
+     69,
+     71,
+     72,
+     69,
+     38,
+     73,
+     74,
+     75,
+     76,
+     77
+    ],
+    [
+     -79,
+     30,
+     79,
+     80,
+     54,
+     81,
+     -83,
+     -84,
+     -85
+    ],
+    [
+     54,
+     85,
+     86,
+     87,
+     88,
+     89,
+     -91,
+     91,
+     51,
+     89,
+     88
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wie viel ein Staat ausgeben kann, hängt am Wachstum der {{Volkswirtschaft}}.",
+    "Gemessen wird dieses Wachstum am Bruttoinlandsprodukt, kurz {{BIP}}.",
+    "Steigt es, steigen die Einnahmen fast automatisch {{mit}}.",
+    "Bei einer Rezession geschieht dasselbe in umgekehrter {{Richtung}}."
+   ],
+   "enS": [
+    "How much a state can spend depends on the growth of the national economy.",
+    "This growth is measured by gross domestic product, GDP for short.",
+    "If it rises, revenues rise almost automatically with it.",
+    "In a recession the same thing happens in the opposite direction."
+   ],
+   "f": [
+    {
+     "4": 18,
+     "5": 19,
+     "6": 20
+    },
+    {
+     "0": 21,
+     "1": 22
+    },
+    {
+     "0": 23,
+     "2": 24,
+     "7": 25
+    },
+    {
+     "3": 26
+    }
+   ],
+   "w": [
+    [
+     92,
+     93,
+     89,
+     94,
+     95,
+     96,
+     97,
+     97,
+     -99,
+     16,
+     -100
+    ],
+    [
+     100,
+     19,
+     101,
+     98,
+     100,
+     -103,
+     103,
+     104
+    ],
+    [
+     105,
+     106,
+     107,
+     48,
+     -109,
+     109,
+     110,
+     107
+    ],
+    [
+     111,
+     112,
+     113,
+     114,
+     115,
+     52,
+     -117,
+     117
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein zweiter Faktor ist die {{Inflation}}.",
+    "Steigen die Preise schneller als die Löhne, sinkt der reale {{Wohlstand}}.",
+    "Die Zentralbank versucht das über den Zinssatz zu {{steuern}}.",
+    "Höhere Zinsen bremsen die Nachfrage, verteuern aber zugleich jede staatliche {{Investition}}."
+   ],
+   "enS": [
+    "A second factor is inflation.",
+    "If prices rise faster than wages, real prosperity falls.",
+    "The central bank tries to steer this via the interest rate.",
+    "Higher interest rates slow demand but at the same time make every state investment more expensive."
+   ],
+   "f": [
+    {
+     "3": 5
+    },
+    {
+     "0": 27,
+     "7": 28
+    },
+    {
+     "2": 29,
+     "8": 30
+    },
+    {
+     "2": 31,
+     "5": 32
+    }
+   ],
+   "w": [
+    [
+     89,
+     118,
+     119,
+     30,
+     38,
+     120
+    ],
+    [
+     105,
+     48,
+     121,
+     122,
+     72,
+     48,
+     123,
+     124,
+     0,
+     125,
+     -127
+    ],
+    [
+     38,
+     127,
+     128,
+     25,
+     129,
+     130,
+     -132,
+     132,
+     -134
+    ],
+    [
+     134,
+     -136,
+     136,
+     38,
+     -138,
+     -139,
+     50,
+     139,
+     140,
+     141,
+     -143
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der größte einzelne Posten im Haushalt ist seit Jahren die {{Rente}}.",
+    "Weil weniger Menschen einzahlen und mehr Menschen beziehen, wächst der Zuschuss {{stetig}}.",
+    "Vorschläge zur Änderung gibt es viele, durchgesetzt hat sich bisher {{keiner}}.",
+    "Das liegt weniger an der Rechnung als an den {{Mehrheiten}}.",
+    "Derzeit beträgt der Zuschuss über hundert Milliarden Euro {{jährlich}}.",
+    "Diese Summe zu senken, würde entweder Beiträge erhöhen oder Leistungen {{kürzen}}."
+   ],
+   "enS": [
+    "The largest single item in the budget has for years been pensions.",
+    "Because fewer people pay in and more people draw, the subsidy grows steadily.",
+    "There are many proposals for change; so far none has prevailed.",
+    "That is due less to the arithmetic than to the parliamentary majorities.",
+    "At present the subsidy amounts to over a hundred billion euros annually.",
+    "Lowering this sum would either raise contributions or cut benefits."
+   ],
+   "f": [
+    {
+     "6": 5
+    },
+    {
+     "3": 33,
+     "7": 34,
+     "8": 35
+    },
+    {
+     "3": 36,
+     "6": 37,
+     "7": 38
+    },
+    {
+     "1": 39
+    },
+    {
+     "1": 40
+    },
+    {
+     "3": 41,
+     "4": 42,
+     "7": 43,
+     "10": 44
+    }
+   ],
+   "w": [
+    [
+     0,
+     143,
+     144,
+     145,
+     146,
+     147,
+     30,
+     148,
+     149,
+     38,
+     150
+    ],
+    [
+     151,
+     70,
+     152,
+     -154,
+     154,
+     155,
+     152,
+     -157,
+     65,
+     0,
+     90,
+     -158
+    ],
+    [
+     158,
+     159,
+     160,
+     161,
+     106,
+     162,
+     -164,
+     164,
+     76,
+     165,
+     166
+    ],
+    [
+     25,
+     167,
+     70,
+     167,
+     16,
+     168,
+     72,
+     167,
+     169,
+     170
+    ],
+    [
+     3,
+     -172,
+     0,
+     90,
+     172,
+     173,
+     6,
+     7,
+     174
+    ],
+    [
+     28,
+     175,
+     132,
+     -177,
+     177,
+     178,
+     179,
+     180,
+     181,
+     -183,
+     -184
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Ende ist ein Haushalt kein technisches Dokument, sondern eine {{Aussage}}.",
+    "Er zeigt, was einer Gesellschaft im laufenden Jahr tatsächlich wichtig {{ist}}.",
+    "Reden lassen sich leicht ändern, Zahlen deutlich {{schwerer}}.",
+    "Wer wissen will, was eine Regierung vorhat, liest deshalb besser den Anhang als die {{Rede}}.",
+    "Wer den Anhang liest, findet dort auch, was still gestrichen {{wurde}}.",
+    "Genau diese Posten tauchen in keiner Rede {{auf}}."
+   ],
+   "enS": [
+    "In the end a budget is not a technical document but a statement.",
+    "It shows what actually matters to a society in the current year.",
+    "Speeches can easily be changed; figures much less so.",
+    "Anyone who wants to know what a government intends is therefore better off reading the annex than the speech.",
+    "Anyone who reads the annex also finds there what has been quietly cut.",
+    "It is precisely these items that appear in no speech."
+   ],
+   "f": [
+    {
+     "2": 5
+    },
+    {
+     "1": 45,
+     "10": 5
+    },
+    {
+     "1": 46,
+     "4": 47
+    },
+    {
+     "1": 48,
+     "2": 49,
+     "6": 50,
+     "7": 51
+    },
+    {
+     "3": 51,
+     "4": 52,
+     "9": 53,
+     "10": 54
+    },
+    {
+     "3": 55,
+     "7": 56
+    }
+   ],
+   "w": [
+    [
+     184,
+     185,
+     30,
+     89,
+     147,
+     186,
+     187,
+     188,
+     189,
+     54,
+     190
+    ],
+    [
+     191,
+     192,
+     193,
+     112,
+     194,
+     146,
+     195,
+     88,
+     196,
+     197,
+     30
+    ],
+    [
+     198,
+     199,
+     199,
+     200,
+     201,
+     202,
+     203,
+     204
+    ],
+    [
+     42,
+     205,
+     206,
+     193,
+     54,
+     207,
+     208,
+     209,
+     210,
+     211,
+     130,
+     -213,
+     72,
+     38,
+     198
+    ],
+    [
+     42,
+     130,
+     212,
+     209,
+     213,
+     214,
+     215,
+     193,
+     216,
+     217,
+     218
+    ],
+    [
+     219,
+     28,
+     145,
+     220,
+     52,
+     221,
+     198,
+     220
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Bank",
+  "Firma",
+  "Gewinn",
+  "Konto",
+  "Preis",
+  "Vertrag"
+ ],
+ "glossary": [
+  [
+   "der Haushalt, -e",
+   "budget · also: household"
+  ],
+  [
+   "die Einkommensteuer",
+   "income tax"
+  ],
+  [
+   "die Verschuldung",
+   "indebtedness, debt level"
+  ],
+  [
+   "die Volkswirtschaft",
+   "national economy"
+  ],
+  [
+   "das Bruttoinlandsprodukt",
+   "gross domestic product"
+  ],
+  [
+   "die Rezession, -en",
+   "recession"
+  ],
+  [
+   "der Zinssatz, ¨-e",
+   "interest rate"
+  ],
+  [
+   "die Nachfrage",
+   "demand"
+  ],
+  [
+   "der Zuschuss, ¨-e",
+   "subsidy, contribution"
+  ],
+  [
+   "sich durchsetzen",
+   "to prevail, gain acceptance"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Woher stammt der größte Teil der Einnahmen?",
+   "o": [
+    "Aus Krediten, deren Höhe begrenzt ist.",
+    "Aus Gebühren für öffentliche Leistungen.",
+    "Aus Steuern, vor allem der Einkommensteuer.",
+    "Aus Beiträgen der Europäischen Union."
+   ],
+   "a": 2,
+   "e": "Etwa drei Viertel des Haushalts."
+  },
+  {
+   "q": "Was werfen Kritiker der Schuldengrenze vor?",
+   "o": [
+    "Wer nicht investiere, verschiebe Kosten nur in die Zukunft.",
+    "Sie sei viel zu locker und lasse immer neue Schulden zu.",
+    "Sie erhöhe die Inflation und senke dadurch die Löhne.",
+    "Sie nütze nur den Ländern und schade dem Bund."
+   ],
+   "a": 0,
+   "e": "Eine nicht sanierte Brücke verschwindet nicht von selbst."
+  },
+  {
+   "q": "Womit wird das Wachstum gemessen?",
+   "o": [
+    "An den Steuereinnahmen.",
+    "An der Inflation.",
+    "An den Löhnen.",
+    "Am Bruttoinlandsprodukt."
+   ],
+   "a": 3,
+   "e": "Steigt es, steigen die Einnahmen fast automatisch mit."
+  },
+  {
+   "q": "Welche Nebenwirkung haben höhere Zinsen?",
+   "o": [
+    "Sie erhöhen die Löhne im öffentlichen Dienst.",
+    "Sie verteuern jede staatliche Investition.",
+    "Sie lassen die Preise noch schneller steigen.",
+    "Sie senken automatisch die Renten."
+   ],
+   "a": 1,
+   "e": "Sie bremsen zwar die Nachfrage."
+  },
+  {
+   "q": "Warum wurde die Rente bisher nicht reformiert?",
+   "o": [
+    "Es gibt keine Vorschläge.",
+    "Es fehlt an Mehrheiten.",
+    "Die Zentralbank ist dagegen.",
+    "Der Zuschuss sinkt von allein."
+   ],
+   "a": 1,
+   "e": "Vorschläge gibt es viele."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum ein Haushalt eine Aussage über eine Gesellschaft ist.",
+   "model": "Der Haushalt zeigt, wofür tatsächlich Geld ausgegeben wird, und nicht nur, was angekündigt wurde. Reden lassen sich leicht ändern, Zahlen dagegen deutlich schwerer.",
+   "kw": [
+    "zeigt",
+    "ausgegeben",
+    "angekündigt",
+    "Reden",
+    "Zahlen"
+   ]
+  },
+  {
+   "q": "Sollte ein Staat für Investitionen Schulden aufnehmen dürfen? 1–2 Sätze.",
+   "model": "Für Investitionen halte ich Schulden für vertretbar, weil künftige Generationen die Brücke oder die Schule ebenfalls nutzen. Für laufende Ausgaben wäre ich dagegen deutlich zurückhaltender.",
+   "kw": [
+    "Schulden",
+    "vertretbar",
+    "künftige",
+    "laufende",
+    "zurückhaltender"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „finanziert“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “finanziert”. What happens matters, not who does it."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „deren“",
+     "d": "„deren Höhe“: Der Genitiv zeigt, zu wem oder was es gehört, hier zu „Kredite“.",
+     "en": [
+      "Relative clause with “deren”",
+      "“deren Höhe”: the genitive shows who or what it belongs to, here “Kredite”. It works like English “whose”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Der Rest",
+    "wird",
+    "über Kredite finanziert,",
+    "deren Höhe",
+    "das Grundgesetz",
+    "begrenzt."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „eine Brücke“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “eine Brücke”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wird“ und „saniert“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wird” and “saniert”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eine Brücke,",
+    "die nicht",
+    "saniert wird,",
+    "verschwindet",
+    "schließlich nicht",
+    "von selbst."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Wie viel“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „hängt“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Wie viel” fills position one. So the verb of the main clause follows at once: “hängt”."
+     ]
+    },
+    {
+     "t": "Genitiv: „der Volkswirtschaft“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “der Volkswirtschaft”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wie viel",
+    "ein Staat",
+    "ausgeben kann,",
+    "hängt",
+    "am Wachstum",
+    "der Volkswirtschaft."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Bedingung ohne „wenn“",
+     "d": "Das Verb „Steigen“ steht ganz vorn und ersetzt „wenn“. Der Hauptsatz beginnt dann auch mit dem Verb: „sinkt“.",
+     "en": [
+      "Condition without “wenn”",
+      "The verb “Steigen” stands right at the front and replaces “wenn”. The main clause then starts with its verb too: “sinkt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Steigen",
+    "die Preise",
+    "schneller als die Löhne,",
+    "sinkt",
+    "der reale Wohlstand."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 5,
+   "notes": [
+    {
+     "t": "entweder … oder",
+     "d": "Nur eines von beiden ist möglich.",
+     "en": [
+      "entweder … oder (either … or)",
+      "Only one of the two is possible."
+     ]
+    },
+    {
+     "t": "Konjunktiv II: „würde … erhöhen“",
+     "d": "Das ist nicht wirklich so, sondern nur vorgestellt oder möglich.",
+     "en": [
+      "Konjunktiv II: “würde … erhöhen”",
+      "This is not real, only imagined or possible."
+     ]
+    }
+   ],
+   "chunks": [
+    "Diese Summe",
+    "zu senken,",
+    "würde",
+    "entweder Beiträge erhöhen",
+    "oder Leistungen",
+    "kürzen."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „findet“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “findet”."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wurde“ und „gestrichen“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wurde” and “gestrichen”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer den Anhang liest,",
+    "findet dort",
+    "auch,",
+    "was still",
+    "gestrichen wurde."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "insbesondere",
+   "in particular, especially",
+   "insbesondere"
+  ],
+  [
+   "derzeit",
+   "at present, currently",
+   "derzeit"
+  ],
+  [
+   "ermöglichen",
+   "to make possible, enable",
+   "ermöglicht"
+  ],
+  [
+   "real",
+   "real, actual · in economics: adjusted for inflation",
+   "reale"
+  ],
+  [
+   "die Investition, -en",
+   "investment",
+   "Investition"
+  ],
+  [
+   "die Steuer, -n",
+   "tax · das Steuer: the steering wheel",
+   "Steuern"
+  ],
+  [
+   "jährlich",
+   "annual · adverbially: per year",
+   "jährlich"
+  ],
+  [
+   "der Zins, -en",
+   "interest (on money)",
+   "Zinsen"
+  ],
+  [
+   "stetig",
+   "steady, continuous",
+   "stetig"
+  ],
+  [
+   "die Zentralbank, -en",
+   "central bank",
+   "Zentralbank"
+  ],
+  [
+   "die Inflation",
+   "inflation",
+   "Inflation"
+  ],
+  [
+   "die Rente, -n",
+   "pension",
+   "Rente"
+  ]
+ ],
+ "words": [
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Bundeshaushalt, -e",
+   "federal budget"
+  ],
+  [
+   "umfassen",
+   "to comprise, to amount to"
+  ],
+  [
+   "derzeit",
+   "currently, at present"
+  ],
+  [
+   "rund",
+   "around, about"
+  ],
+  [
+   "fünfhundert",
+   "five hundred"
+  ],
+  [
+   "die Milliarde, -n",
+   "billion"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Viertel, -",
+   "quarter"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "stammen (aus)",
+   "to come from, to date from"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die Steuer, -n",
+   "tax"
+  ],
+  [
+   "insbesondere",
+   "in particular"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Einkommensteuer, -n",
+   "income tax"
+  ],
+  [
+   "der Rest, -e",
+   "rest; plural: leftovers"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "über",
+   "through"
+  ],
+  [
+   "der Kredit, -e",
+   "loan, borrowing"
+  ],
+  [
+   "finanzieren",
+   "to finance, to pay for"
+  ],
+  [
+   "deren",
+   "whose"
+  ],
+  [
+   "die Höhe, -n",
+   "level, amount"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Grundgesetz",
+   "Basic Law, German constitution"
+  ],
+  [
+   "begrenzen",
+   "to limit"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "der Ökonom, -en",
+   "economist"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "umstritten",
+   "disputed, controversial"
+  ],
+  [
+   "der Kritiker, -",
+   "critic"
+  ],
+  [
+   "halten für",
+   "to consider, to regard as"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Grenze, -n",
+   "limit, threshold"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "eng",
+   "tight, narrow"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "investieren",
+   "to invest"
+  ],
+  [
+   "sparen",
+   "to save"
+  ],
+  [
+   "zwar … aber",
+   "admittedly … but"
+  ],
+  [
+   "verschieben",
+   "to postpone, to shift"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Kosten",
+   "costs · plural"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Zukunft",
+   "future"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Brücke, -n",
+   "bridge"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "sanieren",
+   "to refurbish, to repair"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "schließlich",
+   "after all"
+  ],
+  [
+   "von selbst",
+   "by itself"
+  ],
+  [
+   "der Befürworter, -",
+   "supporter"
+  ],
+  [
+   "entgegnen",
+   "to counter, to reply"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "fest",
+   "fixed, regular"
+  ],
+  [
+   "wachsen",
+   "to grow"
+  ],
+  [
+   "die Verschuldung",
+   "debt, indebtedness"
+  ],
+  [
+   "unbegrenzt",
+   "without limit"
+  ],
+  [
+   "insgesamt",
+   "all in all"
+  ],
+  [
+   "es geht um",
+   "it is about"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "das Sparen",
+   "saving"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "wofür",
+   "what (…) for"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "wesentlich",
+   "essential, important"
+  ],
+  [
+   "dabei",
+   "here, in this"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "die Ausgabe, -n",
+   "expense, spending"
+  ],
+  [
+   "künftig",
+   "future"
+  ],
+  [
+   "der Ertrag, ¨-e",
+   "return, yield"
+  ],
+  [
+   "ermöglichen",
+   "to make possible"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "dienen",
+   "to serve"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Zuschuss, ¨-e",
+   "subsidy, grant"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "wie",
+   "how"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "der Staat, -en",
+   "state, country"
+  ],
+  [
+   "ausgeben",
+   "to spend"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "hängen an",
+   "to depend on"
+  ],
+  [
+   "das Wachstum",
+   "growth"
+  ],
+  [
+   "die Volkswirtschaft, -en",
+   "national economy"
+  ],
+  [
+   "messen an",
+   "to measure by"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "das Bruttoinlandsprodukt",
+   "gross domestic product"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "das BIP",
+   "GDP"
+  ],
+  [
+   "steigen",
+   "to rise"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "mitsteigen",
+   "to rise along with it"
+  ],
+  [
+   "die Einnahme, -n",
+   "income, takings"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "automatisch",
+   "automatically"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Rezession, -en",
+   "recession"
+  ],
+  [
+   "geschehen",
+   "to happen"
+  ],
+  [
+   "derselbe",
+   "the same (neuter)"
+  ],
+  [
+   "umgekehrt",
+   "reverse, opposite"
+  ],
+  [
+   "die Richtung, -en",
+   "direction; towards"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Faktor, -en",
+   "factor"
+  ],
+  [
+   "die Inflation",
+   "inflation"
+  ],
+  [
+   "der Preis, -e",
+   "price"
+  ],
+  [
+   "schnell",
+   "fast · schneller: faster"
+  ],
+  [
+   "der Lohn, ¨-e",
+   "wage"
+  ],
+  [
+   "sinken",
+   "to fall, to sink"
+  ],
+  [
+   "real",
+   "real"
+  ],
+  [
+   "der Wohlstand",
+   "prosperity"
+  ],
+  [
+   "die Zentralbank, -en",
+   "central bank"
+  ],
+  [
+   "versuchen",
+   "to try"
+  ],
+  [
+   "über",
+   "through, via"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Zinssatz, ¨-e",
+   "interest rate"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "steuern",
+   "to steer, to control"
+  ],
+  [
+   "hoch",
+   "high (comparative: higher)"
+  ],
+  [
+   "die Zinsen",
+   "interest (on money)"
+  ],
+  [
+   "bremsen",
+   "to slow down, to brake"
+  ],
+  [
+   "die Nachfrage, -n",
+   "demand"
+  ],
+  [
+   "verteuern",
+   "to make more expensive"
+  ],
+  [
+   "zugleich",
+   "at the same time"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "staatlich",
+   "state, public"
+  ],
+  [
+   "die Investition, -en",
+   "investment"
+  ],
+  [
+   "groß",
+   "big · größte: biggest"
+  ],
+  [
+   "einzeln",
+   "single, individual"
+  ],
+  [
+   "der Posten, -",
+   "item (in a budget)"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Haushalt, -e",
+   "budget"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "die Rente, -n",
+   "pension"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "einzahlen",
+   "to pay in"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "beziehen",
+   "to receive, to draw (money)"
+  ],
+  [
+   "stetig",
+   "steadily"
+  ],
+  [
+   "der Vorschlag, ¨-e",
+   "suggestion, proposal"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "die Änderung, -en",
+   "change"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "sich durchsetzen",
+   "to become established"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "bisher",
+   "so far, until now"
+  ],
+  [
+   "keiner",
+   "nobody, none"
+  ],
+  [
+   "liegen an",
+   "to be due to"
+  ],
+  [
+   "die Rechnung, -en",
+   "calculation"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Mehrheit, -en",
+   "majority"
+  ],
+  [
+   "betragen",
+   "to amount to"
+  ],
+  [
+   "über",
+   "over, more than"
+  ],
+  [
+   "hundert",
+   "hundred"
+  ],
+  [
+   "jährlich",
+   "per year, annually"
+  ],
+  [
+   "die Summe, -n",
+   "sum, amount"
+  ],
+  [
+   "senken",
+   "to lower"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "entweder … oder",
+   "either … or"
+  ],
+  [
+   "der Beitrag, ¨-e",
+   "contribution"
+  ],
+  [
+   "erhöhen",
+   "to raise, to increase"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "die Leistung, -en",
+   "benefit, service"
+  ],
+  [
+   "kürzen",
+   "to cut, to shorten"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "technisch",
+   "technical"
+  ],
+  [
+   "das Dokument, -e",
+   "document"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "die Aussage, -n",
+   "statement"
+  ],
+  [
+   "er",
+   "it: the budget"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "die Gesellschaft, -en",
+   "society"
+  ],
+  [
+   "laufend",
+   "current, running"
+  ],
+  [
+   "tatsächlich",
+   "really, in fact"
+  ],
+  [
+   "wichtig",
+   "important"
+  ],
+  [
+   "die Rede, -n",
+   "speech"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "leicht",
+   "easy, easily"
+  ],
+  [
+   "ändern",
+   "to change"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "schwer",
+   "difficult, heavy · schwerer: harder"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "die Regierung, -en",
+   "government"
+  ],
+  [
+   "vorhaben",
+   "to plan, to intend"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "gut",
+   "good · besser: better"
+  ],
+  [
+   "der Anhang, ¨-e",
+   "annex, appendix"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "still",
+   "quietly"
+  ],
+  [
+   "streichen",
+   "to cut, to delete"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "auftauchen",
+   "to appear"
+  ],
+  [
+   "keine",
+   "no, not any"
+  ]
+ ],
+ "forms": [
+  [
+   "umfassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stammen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird finanziert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is financed"
+   ]
+  ],
+  [
+   "finanzieren",
+   "Partizip II",
+   "past participle",
+   [
+    "wird finanziert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is financed"
+   ]
+  ],
+  [
+   "begrenzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "investieren",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sparen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "verschieben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sanieren",
+   "Partizip II",
+   "past participle",
+   [
+    "saniert wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is repaired"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "saniert wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is repaired"
+   ]
+  ],
+  [
+   "verschwinden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entgegnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wachsen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ermöglichen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dienen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausgeben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "messen",
+   "Partizip II",
+   "past participle",
+   [
+    "Gemessen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is measured"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Gemessen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is measured"
+   ]
+  ],
+  [
+   "steigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "mitsteigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "mitsteigen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "geschehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "steigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sinken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "versuchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "steuern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bremsen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verteuern",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "einzahlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "beziehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wachsen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "durchsetzen",
+   "Partizip II",
+   "past participle",
+   [
+    "durchgesetzt hat",
+    "Perfekt",
+    "perfect",
+    "has become established"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "durchgesetzt hat",
+    "Perfekt",
+    "perfect",
+    "has become established"
+   ]
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "betragen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "senken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "werden",
+   "Konjunktiv II",
+   "would",
+   [
+    "würde erhöhen kürzen",
+    "würde + Infinitiv",
+    "unreal: would do",
+    "would raise or cut"
+   ]
+  ],
+  [
+   "erhöhen",
+   "Infinitiv",
+   "base form",
+   [
+    "würde erhöhen kürzen",
+    "würde + Infinitiv",
+    "unreal: would do",
+    "would raise or cut"
+   ]
+  ],
+  [
+   "kürzen",
+   "Infinitiv",
+   "base form",
+   [
+    "würde erhöhen kürzen",
+    "würde + Infinitiv",
+    "unreal: would do",
+    "would raise or cut"
+   ]
+  ],
+  [
+   "zeigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ändern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wissen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "vorhaben",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "lesen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "finden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "streichen",
+   "Partizip II",
+   "past participle",
+   [
+    "gestrichen wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was cut"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "gestrichen wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was cut"
+   ]
+  ],
+  [
+   "auftauchen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "auftauchen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

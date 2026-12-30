@@ -1,0 +1,190 @@
+@ rede | p01,p02,p05 | Indirekte Rede: er sagt, er sei krank | Mit dem Konjunktiv I geben Sie wieder, was eine andere Person gesagt hat. | Stamm vom Infinitiv plus -e: er habe, sie komme, er könne, er wisse. „sein“ hat keine Endung: er sei. Für die Vergangenheit: er habe gearbeitet, er sei gegangen. | In Zeitungen und Geschichten steht oft nicht einmal „sagte er“. Allein die Verbform zeigt, dass jemand spricht. | er sei, er habe, er könne = reported speech. German changes the verb form, not the tense.
+Der Meister sagt, das Praktikum {{sei}} nur der Anfang. | ist gewesen ; wäre gewesen | The foreman says the work placement is only the beginning. | „sein“ im Konjunktiv I: er sei, ohne -t und ohne -e.
+Yusuf schreibt, er {{habe}} viel gelernt. | hast ; haben | Yusuf writes that he has learned a lot. | Indirekte Rede in der Vergangenheit: habe plus Partizip II.
+Der Meister fragte ihn, ob er am Montag kommen {{könne}}. | könnt ; können | The foreman asked him whether he could come on Monday. | können im Konjunktiv I: er könne. Der Umlaut bleibt.
+Die Tochter sagt, sie {{wolle}} nur die Quittung behalten. | wollen ; willst | The daughter says she only wants to keep the receipt. | wollen: Stamm „woll-“ plus -e: sie wolle.
+Sie erzählt, ihre Mutter {{sei}} im Frühjahr gestorben. | habe ; werde | She says that her mother died in the spring. | „sterben“ bildet das Perfekt mit „sein“, also auch hier: sei gestorben.
+Frau Ristić meint, ein Preis {{erkläre}} nicht alles. | erklären ; erklärst | Mrs Ristić thinks that a price does not explain everything. | Regelmäßig: Stamm „erklär-“ plus -e.
+Die Schüler sagen, der Kurs {{sei}} nicht mehr sinnlos. | seien ; habe | The students say the course is no longer pointless. | Ein Kurs, also Singular: sei. Plural wäre „seien“.
+Eine Kollegin fragt, wie viel Zeit das {{koste}}. | kosten ; kostest | A colleague asks how much time it takes. | Regelmäßig: Stamm „kost-“ plus -e: es koste.
+Die Lehrerin sagt, am Anfang {{brauche}} man vier Stunden. | brauchen ; brauchst | The teacher says that you need four hours at the beginning. | „man“ ist Singular: man brauche.
+@ gegensatz | p01,p03,p04 | Obwohl oder trotzdem? Gegensätze zeigen | „obwohl“ und „trotzdem“ zeigen, dass etwas anders kommt als erwartet. | „obwohl“ leitet einen Nebensatz ein, das Verb steht am Ende. „trotzdem“ steht im Hauptsatz, danach kommt sofort das Verb. „trotz“ steht vor einem Nomen im Genitiv: trotz des Regens. | Beide Sätze sagen dasselbe, aber der Satzbau ist verschieden. Genau hier passieren die meisten Fehler. | obwohl = although (verb last), trotzdem = nevertheless (verb second), trotz = despite (+ genitive).
+Yusuf ist abends müde, {{obwohl}} er nur den Boden gefegt hat. | trotzdem ; trotz | Yusuf is tired in the evening although he has only swept the floor. | Das Verb „hat“ steht am Ende: Nebensatz mit „obwohl“.
+Die Rechnung ist hoch. {{Trotzdem}} geht die Kundin zufrieden nach Hause. | Obwohl ; Trotz | The bill is high. The customer goes home satisfied all the same. | Nach dem Wort kommt sofort das Verb „geht“: trotzdem.
+{{Trotz}} der zwei Fehler schimpft der Meister nicht. | Trotzdem ; Obwohl | Despite the two mistakes the foreman does not tell him off. | Es folgt nur ein Nomen, kein ganzer Satz: trotz plus Genitiv.
+Fast alle nehmen den Aufzug, {{obwohl}} die Treppe direkt daneben ist. | trotzdem ; deshalb | Almost everyone takes the lift although the stairs are right next to it. | Das Verb „ist“ steht am Ende: obwohl.
+Die Treppe ist anstrengend. Frau Adamek nimmt sie {{trotzdem}} jeden Tag. | obwohl ; trotz | The stairs are tiring. Mrs Adamek takes them every day anyway. | „trotzdem“ kann auch in der Mitte des Hauptsatzes stehen.
+Obwohl niemand die Liste kontrolliert, {{schreiben}} alle ehrlich auf, was sie tun. | alle schreiben ; geschrieben | Although nobody checks the list, everyone honestly writes down what they do. | Der Nebensatz steht vorn. Danach kommt im Hauptsatz sofort das Verb.
+Der Zettel war höflich. {{Trotzdem}} waren zwei Bewohner verletzt. | Obwohl ; Trotz | The note was polite. Two residents were hurt all the same. | Danach steht direkt das Verb „waren“: trotzdem.
+Amelie nimmt das Zimmer, {{obwohl}} es sehr klein ist. | trotz ; trotzdem | Amelie takes the room although it is very small. | Das Verb „ist“ steht am Ende: Nebensatz.
+{{Trotz}} des Putzplans bleibt die Küche manchmal schmutzig. | Obwohl ; Trotzdem | Despite the cleaning rota the kitchen sometimes stays dirty. | „des Putzplans“ ist ein Nomen im Genitiv: trotz.
+@ irreal | p02,p03,p06 | Was wäre, wenn? hätte, wäre, würde | Mit dem Konjunktiv II sprechen Sie über Dinge, die nicht wirklich sind. | Heute: wäre, hätte, könnte oder „würde“ plus Infinitiv. Vergangenheit: „hätte“ oder „wäre“ plus Partizip II. Mit Modalverb: hätte … machen können. | Man braucht ihn für Träume, höfliche Bitten und alles, was man im Nachhinein anders machen möchte. | wäre = would be, hätte = would have, würde + infinitive = would do, hätte + participle = would have done.
+Wenn der Mantel sprechen könnte, {{würde}} er viel erzählen. | wird ; wurde | If the coat could speak, it would have a lot to tell. | „würde“ plus Infinitiv. Achtung: „wurde“ ohne Umlaut ist Vergangenheit.
+Die Studentin {{hätte}} das Papier auch wegwerfen können. | war ; wäre | The student could also have thrown the paper away. | Sie hat es nicht getan: hätte plus zwei Infinitive.
+Ohne den Brief {{wäre}} die Quittung nie zur Familie zurückgekommen. | hätte ; würde | Without the letter the receipt would never have got back to the family. | „zurückkommen“ bildet das Perfekt mit „sein“, also: wäre.
+Wenn der Aufzug schneller {{wäre}}, müsste niemand warten. | ist ; würde | If the lift were faster, nobody would have to wait. | Er ist nicht schneller. Das ist nur gedacht: wäre.
+Ohne die Liste {{hätten}} acht Kollegen nie damit angefangen. | wären ; würden | Without the list eight colleagues would never have started. | „anfangen“ bildet das Perfekt mit „haben“: hätten angefangen.
+{{Könnten}} Sie bitte den Zettel im Flur hängen lassen? | Konnten ; Konntet | Could you please leave the note up in the corridor? | Höfliche Bitte mit Umlaut: könnten. „konnten“ ist Vergangenheit.
+Ein einziger Anruf {{hätte}} das Problem gelöst, aber niemand rief an. | wäre ; würde | A single phone call would have solved the problem, but nobody rang. | Niemand hat angerufen: hätte plus Partizip II.
+Wenn ich Herr Kaya wäre, {{würde}} ich im Laden kaufen. | wurde ; werde | If I were Mr Kaya, I would buy in a shop. | Heute und nicht wirklich: würde plus Infinitiv.
+Es {{wäre}} einfacher gewesen, die Nachbarin zu fragen. | hätte ; würde | It would have been easier to ask the neighbour. | „gewesen“ steht mit „sein“: wäre gewesen.
+@ werwas | p03,p04,p05 | Wer viel fragt, lernt viel: Sätze mit „wer“ | „Wer“ am Anfang bedeutet: jede Person, die das tut. | Der Satz mit „wer“ ist ein Nebensatz, das Verb steht am Ende. Danach beginnt der Hauptsatz mit dem Verb. Bei Dingen nimmt man „was“: Was wichtig ist, schreibe ich auf. | Regeln, Tipps und Sprichwörter sehen oft so aus. So müssen Sie nicht sagen, wen Sie meinen. | wer = whoever, anyone who. The verb goes last, then the main clause starts with its verb.
+{{Wer}} die Treppe nimmt, braucht keinen Sportkurs. | Der ; Wen | Anyone who takes the stairs does not need a fitness class. | Jede Person, die das tut: wer.
+Wer jeden Tag übt, {{merkt}} schnell einen Unterschied. | er merkt ; merken | Anyone who practises every day soon notices a difference. | Nach dem Nebensatz kommt sofort das Verb, ohne „er“.
+{{Was}} man jeden Tag macht, wird zur Gewohnheit. | Wer ; Das | What you do every day becomes a habit. | Es geht um eine Sache, nicht um eine Person: was.
+Wer etwas benutzt, {{räumt}} es danach weg. | der räumen ; geräumt | Whoever uses something puts it away afterwards. | „wer“ ist Singular: er räumt.
+Wer ein Problem {{hat}}, spricht es direkt an. | haben ; hast | Whoever has a problem raises it directly. | Das Verb steht am Ende und im Singular.
+{{Wer}} zuletzt kocht, putzt den Herd. | Was ; Wem | Whoever cooks last cleans the cooker. | Eine Person macht es, Nominativ: wer.
+Wer einen Fehler {{macht}}, bekommt eine neue Aufgabe. | machen ; gemacht | Anyone who makes a mistake gets a new task. | Nebensatz: Das Verb steht am Ende, Singular.
+Wer früh fragt, {{muss}} später weniger lernen. | müssen ; er muss | Anyone who asks early has to study less later. | Der Hauptsatz beginnt direkt mit dem Verb.
+{{Was}} die Klasse nicht versteht, erklärt sie noch einmal. | Wer ; Welche | What the class does not understand she explains again. | Eine Sache, die man nicht versteht: was.
+@ ziel | p01,p04,p06 | Wozu? „um … zu“ oder „damit“ | Beide nennen ein Ziel: Warum macht jemand etwas? | Gleiche Person in beiden Teilen: „um … zu“ plus Infinitiv. Zwei verschiedene Personen oder Sachen: „damit“ plus Nebensatz, das Verb steht am Ende. | „weil“ nennt den Grund, „um … zu“ und „damit“ nennen das Ziel. | um … zu = in order to (same person), damit = so that (different people or things).
+Yusuf schreibt eine Liste, {{damit}} alle die Schrauben finden. | um ; dass zu | Yusuf writes a list so that everybody can find the screws. | Yusuf schreibt, aber alle finden: zwei Subjekte, also „damit“.
+Er ruft in der Werkstatt an, {{um}} nach einem Praktikum zu fragen. | damit ; für | He calls the garage to ask about a work placement. | Er ruft an und er fragt: gleiche Person, „um … zu“.
+Der Meister zeigt es langsam, damit Yusuf es {{versteht}}. | verstehen ; zu verstehen | The foreman shows it slowly so that Yusuf understands it. | Nach „damit“ steht das konjugierte Verb am Ende.
+Amelie zieht um, {{um}} näher an der Uni zu wohnen. | damit ; ohne | Amelie moves in order to live closer to the university. | Sie zieht um und sie wohnt dort: gleiche Person.
+Sie hängen einen Plan auf, {{damit}} die Küche sauber bleibt. | um ; statt | They put up a rota so that the kitchen stays clean. | „sie“ und „die Küche“ sind zwei Subjekte: damit.
+Um Streit {{zu vermeiden}}, sprechen sie offen über Geld. | vermeiden ; vermeidet | To avoid arguments they talk openly about money. | „um“ braucht immer „zu“ plus Infinitiv.
+Herr Kaya bestellt früh, {{damit}} die Lampe pünktlich kommt. | um ; ob | Mr Kaya orders early so that the lamp arrives on time. | Er bestellt, die Lampe kommt: zwei Subjekte.
+Der Fahrer klingelt nebenan, {{um}} das Paket abzugeben. | damit ; ohne dass | The driver rings next door to drop off the parcel. | Gleiche Person. Bei „abgeben“ steht „zu“ in der Mitte.
+Er schreibt dem Shop, um sein Geld {{zurückzubekommen}}. | zurückbekommen ; zu zurückbekommen | He writes to the shop to get his money back. | Trennbares Verb: „zu“ steht zwischen Vorsilbe und Verb.
+@ passiv2 | p02,p05,p06 | Passiv früher: wurde gemacht, ist gemacht worden | Auch in der Vergangenheit kann wichtig sein, was passiert ist, und nicht, wer es getan hat. | Präteritum: „wurde“ plus Partizip II. Perfekt: „ist“ plus Partizip II plus „worden“. Mit Modalverb: musste gemacht werden. Die Person steht nach „von“. | In Berichten und Beschwerden klingt das sachlich: Man nennt die Sache und keinen Schuldigen. | wurde + participle = was done, ist … worden = has been done, musste … werden = had to be done.
+Der Mantel {{wurde}} für zwölf Euro verkauft. | hat ; worden | The coat was sold for twelve euros. | Passiv im Präteritum: wurde plus Partizip II.
+Die Wohnung ist sehr schnell aufgeräumt {{worden}}. | geworden ; werden | The flat was cleared out very quickly. | Im Passiv heißt es im Perfekt „worden“, nicht „geworden“.
+Die Quittung wurde {{von}} der Mutter aufgehoben. | mit ; aus | The receipt was kept by the mother. | Die Person, die etwas tut, steht im Passiv nach „von“.
+2019 wurde der Kurs von einer neuen Lehrerin {{übernommen}}. | übernehmen ; übernahm | In 2019 the course was taken over by a new teacher. | Nach „wurde“ steht das Partizip II am Ende.
+Die Aufgaben mussten jede Woche korrigiert {{werden}}. | worden ; wurden | The tasks had to be corrected every week. | Mit Modalverb: Partizip II plus „werden“ im Infinitiv.
+Die Reihenfolge {{ist}} geändert worden. | hat ; wird | The order has been changed. | Das Passiv bildet das Perfekt immer mit „sein“.
+Das Paket {{wurde}} bei der Nachbarin abgegeben. | worden ; geworden | The parcel was left with the neighbour. | Wer es abgegeben hat, ist nicht wichtig: Passiv.
+Herr Kaya ist nicht informiert {{worden}}. | geworden ; gewesen worden | Mr Kaya has not been informed. | Perfekt Passiv: ist plus Partizip II plus „worden“.
+Die zweite Lampe musste {{zurückgeschickt}} werden. | zurückschicken ; zurückgeschicken | The second lamp had to be sent back. | Vor „werden“ steht das Partizip II: zurück-ge-schick-t.
+@ unpers | p08,p09,p11 | Hier wird gekocht: Passiv ohne Person | Mit dem Passiv können Sie sagen, dass etwas getan wird, ohne eine Person oder Sache zu nennen. | Verb im Singular: wird, wurde. Auf Platz 1 steht das Partizip, eine Angabe oder „es“: Gekocht wird um sechs. Um sechs wird gekocht. Es wird gekocht. „es“ verschwindet, wenn etwas anderes vorn steht. | So klingen Regeln und Berichte: „Hier wird nicht geraucht“ gilt für alle. | Es wird gekocht = people are cooking. The verb stays singular, and es disappears when something else comes first.
+Dienstags {{wird}} im Gemeindehaus gekocht. | werden ; ist | On Tuesdays people cook in the community centre. | Niemand wird genannt. Das Verb steht im Singular: wird.
+Gegessen {{wird}} erst, wenn alle sitzen. | werden ; wurden | We only eat once everyone is sitting down. | „Gegessen“ steht auf Platz 1, danach kommt sofort „wird“ im Singular, ohne „es“.
+Hier wird nichts {{weggeworfen}}. | wegwerfen ; wegzuwerfen | Nothing is thrown away here. | „wird“ plus Partizip II: weg-ge-worf-en.
+Im Hof {{wurde}} lange über den Baum diskutiert. | wurden ; war | There was a long discussion about the tree in the courtyard. | Passiv ohne Person in der Vergangenheit: immer „wurde“.
+{{Es}} wurde viel geredet, aber nichts entschieden. | Das ; Man | There was a lot of talk, but nothing was decided. | Wenn nichts anderes auf Platz 1 steht, nimmt man „es“.
+Vor dem Haus darf nicht geparkt {{werden}}. | worden ; wird | Parking is not allowed in front of the house. | Nach dem Modalverb: Partizip II plus „werden“.
+Im Supermarkt {{wird}} auch nachts gearbeitet. | werden ; hat | In the supermarket people work at night too. | Ohne Subjekt steht das Verb im Singular.
+In der Pause wird nicht über Arbeit {{gesprochen}}. | sprechen ; gesprecht | During the break nobody talks about work. | sprechen, gesprochen: unregelmäßiges Partizip.
+Bis sechs Uhr muss alles eingeräumt {{werden}}. | worden ; wird | By six o'clock everything has to be put on the shelves. | Mit Modalverb steht „werden“ im Infinitiv am Ende.
+@ adjohne | p08,p10,p11 | Adjektive ohne Artikel: frisches Brot | Steht kein Artikel vor dem Nomen, zeigt das Adjektiv den Fall. | Das Adjektiv bekommt die Endung von „der, die, das“: der Tee, starker Tee; das Brot, frisches Brot; mit dem Wasser, mit kaltem Wasser. Plural: die Regale, volle Regale; mit den Regalen, mit vollen Regalen. | Auf Speisekarten, Schildern und in Anzeigen fehlt der Artikel fast immer. | Without an article the adjective takes the ending the article would have: kaltes Wasser, mit kaltem Wasser.
+Die Küche kocht mit {{frischem}} Gemüse. | frisches ; frischen | The kitchen cooks with fresh vegetables. | mit dem Gemüse, also: mit frischem Gemüse.
+{{Alte}} Gurken schmecken in der Suppe trotzdem gut. | Alten ; Alter | Old cucumbers still taste good in the soup. | Plural ohne Artikel: die Gurken, alte Gurken.
+Am Ende gibt es immer {{heißen}} Tee. | heißer ; heißes | At the end there is always hot tea. | „es gibt“ plus Akkusativ: den Tee, heißen Tee.
+Rafael bestellt ein Glas {{kaltes}} Wasser. | kalt ; kalten | Rafael orders a glass of cold water. | das Wasser: kaltes Wasser.
+Im Kurs sitzen Leute aus {{verschiedenen}} Ländern. | verschiedene ; verschiedener | There are people from different countries in the course. | „aus“ plus Dativ Plural: -en.
+{{Lautes}} Sprechen hilft bei der Aussprache. | Laute ; Lauten | Speaking out loud helps with pronunciation. | das Sprechen: lautes Sprechen.
+Die Nachtschicht sorgt für {{volle}} Regale. | vollen ; voller | The night shift makes sure the shelves are full. | „für“ plus Akkusativ Plural: die Regale, volle Regale.
+Der Schichtleiter bringt {{frisches}} Brot mit. | frischen ; frische | The shift leader brings fresh bread. | das Brot: frisches Brot.
+Bei {{schlechtem}} Schlaf hilft ein dunkles Zimmer. | schlechter ; schlechten | A dark room helps if you sleep badly. | bei dem Schlaf, also: bei schlechtem Schlaf.
+@ zeit2 | p10,p11,p12 | bis, sobald, seitdem, solange: Zeit genau sagen | Diese Wörter sagen, wann etwas beginnt, endet oder wie lange es dauert. | „bis“: Ende. „seitdem“: Anfang in der Vergangenheit. „sobald“: direkt danach. „solange“: die ganze Zeit. Das Verb steht am Ende. | Mit „wenn“ kommt man weit, aber diese Wörter sind genauer. | bis = until, seitdem = ever since, sobald = as soon as, solange = as long as. The verb goes to the end.
+Rafael wartet nicht, {{bis}} er den perfekten Satz findet. | seitdem ; solange | Rafael does not wait until he finds the perfect sentence. | Das Warten hat ein Ende: bis.
+{{Seitdem}} er ein Heft führt, macht er weniger Fehler. | Bis ; Damit | Since he started keeping a notebook he has made fewer mistakes. | Es begann früher und gilt immer noch: seitdem.
+Ruf mich bitte an, {{sobald}} du angekommen bist. | solange ; seitdem | Please call me as soon as you have arrived. | Eins kommt direkt nach dem anderen: sobald.
+Neue Kollegen brauchen drei Wochen, {{bis}} sie jeden Platz kennen. | sobald ; seitdem | New colleagues need three weeks before they know every place. | Danach ist es geschafft: bis.
+{{Solange}} die Stadt schläft, füllt das Team die Regale. | Damit ; Ob | As long as the town is asleep the team fills the shelves. | Beides dauert gleich lang: solange.
+{{Seitdem}} sie nachts arbeitet, schläft sie am Tag. | Bis ; Ob | Ever since she began working nights she has slept during the day. | Der Anfang liegt in der Vergangenheit: seitdem.
+Sobald die Nachricht da {{war}}, antworteten viele Eltern. | gewesen ; war sie | As soon as the message was there many parents replied. | Nach „sobald“ steht das Verb am Ende.
+Der Verein darf nichts entscheiden, {{solange}} es keinen Vorstand gibt. | bis ; damit | The club cannot decide anything as long as there is no committee. | Die ganze Zeit ohne Vorstand: solange.
+Es dauerte Monate, {{bis}} der Betrieb wieder normal lief. | sobald ; seitdem | It took months until things were running normally again. | „dauern“ und „bis“ gehören oft zusammen.
+@ genitiv | p07,p09,p12 | Genitiv: die Regeln des Vereins | Der Genitiv zeigt, zu wem oder wozu etwas gehört. | Maskulin und Neutrum: des, eines, das Nomen bekommt -s oder -es: des Vereins, des Hauses. Feminin und Plural: der, einer; das Nomen bleibt gleich. Auch nach „wegen“, „trotz“, „während“ und „innerhalb“. | Beim Sprechen sagt man oft „von“: die Regeln vom Verein. In Texten erwartet man den Genitiv. | des + -(e)s for masculine and neuter, der for feminine and plural = of the. Also after wegen, trotz, während.
+Die Idee {{der}} Schülerinnen gefiel fast allen. | den ; die | Almost everybody liked the girls' idea. | Plural im Genitiv: der Schülerinnen.
+Am Ende {{des Tages}} schrieben alle ein Protokoll. | der Tag ; dem Tag | At the end of the day everyone wrote a report. | der Tag, des Tages: Artikel „des“ und Endung -es.
+Während {{des Versuchs}} lagen die Handys in einer Kiste. | den Versuch ; der Versuch | During the experiment the phones were in a box. | „während“ braucht den Genitiv: des Versuchs.
+Die Krone {{des Baumes}} war sehr groß. | der Baum ; den Baum | The crown of the tree was very big. | der Baum, des Baumes.
+Wegen {{der}} Kosten gab es Streit. | die ; den | There was an argument because of the costs. | „wegen“ plus Genitiv. Plural: der Kosten.
+Innerhalb {{einer}} Woche kam die Antwort der Stadt. | eine ; eines | The city's answer came within a week. | „innerhalb“ plus Genitiv. Die Woche ist feminin: einer Woche.
+Die Regeln {{des Vereins}} sind über hundert Jahre alt. | der Verein ; dem Verein | The club's rules are more than a hundred years old. | der Verein, des Vereins.
+Trotz {{der}} schlechten Stimmung kam eine Lösung. | die ; das | In spite of the bad mood a solution was found. | „trotz“ plus Genitiv. Die Stimmung ist feminin: der.
+Die Hilfe {{vieler}} Eltern rettete den Kurs. | viele ; vielen | The help of many parents saved the class. | Ohne Artikel zeigt „vieler“ den Genitiv Plural.
+@ dawo | p07,p10,p12 | Worauf? Darauf! Wörter mit da- und wo- | Bei Sachen verbindet man die Präposition mit „da“ oder „wo“. | Frage: wo(r) plus Präposition: Woran denkst du? Antwort: da(r) plus Präposition: Ich denke daran. Beginnt die Präposition mit einem Vokal, kommt ein -r- dazu. Bei Personen: An wen? An ihn. | „Auf was wartest du?“ hört man oft, geschrieben wirkt es falsch. | da- / wo- + preposition = it / what for things: darauf, worauf. For people keep the preposition: auf ihn.
+{{Worüber}} habt ihr ohne Handy gesprochen? | Über wen ; Darüber | What did you talk about without your phones? | Es geht um eine Sache: wo-r-über.
+Der Versuch war gut. Die Lehrerin erzählt gern {{davon}}. | von ihm ; wovon | The experiment was good. The teacher likes talking about it. | „erzählen von“ und eine Sache: davon.
+{{Womit}} vergleichen die Schüler den Tag? | Mit wem ; Damit | What do the pupils compare the day with? | „vergleichen mit“ und eine Sache: womit.
+Rafael ist nervös, aber er spricht nicht {{darüber}}. | über es ; worüber | Rafael is nervous, but he does not talk about it. | „über es“ sagt man nicht. Bei Sachen: darüber.
+{{Woran}} erinnert er sich am besten? An den Fehler im Café. | An wen ; Daran | What does he remember best? The mistake in the café. | „sich erinnern an“ und eine Sache: wo-r-an.
+Er denkt oft an seine Lehrerin. Er denkt oft {{an sie}}. | daran ; woran | He often thinks of his teacher. He often thinks of her. | Eine Person: Präposition plus Pronomen, kein „daran“.
+Die Eltern haben Aufgaben und kümmern sich {{darum}}. | um es ; worum | The parents have tasks and take care of them. | „sich kümmern um“ und Sachen: darum.
+{{Wofür}} braucht der Verein das Geld? Für die Halle. | Für wen ; Dafür | What does the club need the money for? For the hall. | „für“ und eine Sache: wofür.
+Die Vorsitzende freut sich {{darüber}}, dass alle helfen. | dass ; darum | The chairwoman is glad that everybody is helping. | „sich freuen über“ plus dass-Satz: darüber, dass.
+@ lassen | p07,p08,p09 | lassen: selbst machen oder machen lassen? | „lassen“ hat drei Bedeutungen: erlauben, von anderen machen lassen und nicht mitnehmen. | „lassen“ plus Infinitiv ohne „zu“: Ich lasse mein Rad reparieren. „sich lassen“ heißt „man kann“: Das lässt sich ändern. Im Perfekt stehen zwei Infinitive: Ich habe es reparieren lassen. | Im Englischen braucht man dafür let, have done, leave und can be. | lassen = let, have something done, leave. sich lassen = can be done.
+Die Lehrerin {{lässt}} die Klasse selbst entscheiden. | lasst ; lassen | The teacher lets the class decide for itself. | er, sie, es: lässt mit Umlaut.
+Viele {{lassen}} ihr Handy nachts im Flur. | lässt ; verlassen | Many leave their phone in the hallway at night. | Nicht mitnehmen: lassen. „verlassen“ heißt weggehen.
+Eine Gewohnheit lässt {{sich}} nicht an einem Tag ändern. | ihn ; zu | A habit cannot be changed in one day. | „sich lassen“ plus Infinitiv heißt: Man kann es (nicht) tun.
+Der Verein lässt die Mitglieder {{schulen}}. | zu schulen ; geschult | The club has its members trained. | Nach „lassen“ steht der Infinitiv ohne „zu“.
+Aus altem Brot {{lässt sich}} gute Suppe machen. | lassen sich ; lässt | Good soup can be made from old bread. | Man kann es machen: „lässt sich“ im Singular.
+Sie haben den Raum prüfen {{lassen}}. | gelassen ; zu lassen | They had the room inspected. | Perfekt mit zweitem Verb: zwei Infinitive am Ende.
+Die Stadt {{lässt}} den Baum zurückschneiden. | lasst ; gelassen | The city is having the tree cut back. | Andere tun es für die Stadt: lassen plus Infinitiv.
+Der Streit ließ sich im Hof {{lösen}}. | gelöst ; zu lösen | The dispute could be settled in the courtyard. | „ließ sich“ plus Infinitiv: Man konnte ihn lösen.
+Der Hausmeister {{ließ}} alle ausreden. | lasste ; lässte | The caretaker let everybody finish speaking. | lassen, ließ, gelassen: unregelmäßig.
+@ vergirreal | d01,d04,e07 | Zu spät: Das hättest du sagen können | Mit dem Konjunktiv II der Vergangenheit sprechen Sie über etwas, das nicht passiert ist. | „hätte“ oder „wäre“ plus Partizip II: Ein Punkt hätte gereicht. Mit Modalverb stehen am Ende zwei Infinitive: Das hättest du sagen können. | So drückt man Kritik, Bedauern oder Erleichterung aus: Es ist vorbei, und es war anders. | hätte/wäre + past participle = would have done; hätte … können/sollen = could/should have done.
+Das hättest du auch früher sagen {{können}}. | gekonnt ; konnten | You could have said that earlier. | Mit Modalverb stehen zwei Infinitive am Ende: sagen können.
+Mit einem besseren Plan {{hätten}} wir nicht zwei Stunden diskutiert. | wären ; würden | With a better plan we would not have talked for two hours. | „diskutieren“ bildet das Perfekt mit „haben“: hätten … diskutiert.
+Ohne die Cousine {{wäre}} Yannick wohl an den See gefahren. | hätte ; würde | Without the cousin Yannick would probably have gone to the lake. | „fahren“ bildet das Perfekt mit „sein“: wäre … gefahren.
+Sofia {{hätte}} zuerst mit den anderen reden sollen. | wäre ; würde | Sofia should have talked to the others first. | Mit einem Modalverb steht immer „hätte“: hätte … reden sollen.
+Ohne den Zettel hätte niemand über die Küche {{gesprochen}}. | sprechen ; sprach | Without the note nobody would have talked about the kitchen. | „hätte“ plus Partizip II: gesprochen.
+Der Streit {{wäre}} ohne das Gespräch schlimmer geworden. | hätte ; würde | Without the talk the argument would have got worse. | „werden“ bildet das Perfekt mit „sein“: wäre … geworden.
+Dem Gegner hätte ein Unentschieden {{gereicht}}. | reichen ; reichte | A draw would have been enough for the opponent. | „hätte“ plus Partizip II: gereicht.
+Ohne das späte Tor {{wäre}} der Verein abgestiegen. | hätte ; würde | Without the late goal the club would have been relegated. | „absteigen“ bildet das Perfekt mit „sein“: wäre … abgestiegen.
+Der Verein hätte den Trainer im Winter entlassen {{können}}. | gekonnt ; konnte | The club could have sacked the coach in winter. | Zwei Infinitive am Ende: entlassen können.
+@ passivmodal | d04,e03,d05 | Das muss gemacht werden: Passiv mit Modalverb | Sie sagen, was nötig, möglich oder erlaubt ist, ohne eine Person zu nennen. | Modalverb plus Partizip II plus „werden“: Die Küche muss geputzt werden. „werden“ bleibt immer im Infinitiv am Ende. | Regeln, Pläne und Anleitungen klingen oft so. | modal verb + past participle + werden = must/can/may be done.
+Die Küche muss jede Woche geputzt {{werden}}. | worden ; wird | The kitchen has to be cleaned every week. | Nach dem Modalverb steht am Ende der Infinitiv „werden“.
+Zweimal musste jemand an seine Woche {{erinnert}} werden. | erinnern ; erinnerte | Twice somebody had to be reminded of their week. | Partizip II plus „werden“: erinnert werden.
+Das Bad {{kann}} auch am Sonntag geputzt werden. | ist ; hat | The bathroom can also be cleaned on Sunday. | Am Ende steht „geputzt werden“, davor braucht der Satz ein Modalverb.
+In der Vorlesung {{dürfen}} Fragen gestellt werden. | sind ; haben | Questions may be asked in the lecture. | Am Ende steht „gestellt werden“, davor braucht der Satz ein Modalverb.
+Eine Klausur kann nur zweimal {{wiederholt}} werden. | wiederholen ; wiederholte | An exam can only be repeated twice. | Vor „werden“ steht das Partizip II: wiederholt.
+Der Vortrag muss gut vorbereitet {{werden}}. | worden ; geworden | The talk has to be well prepared. | Nach dem Modalverb steht „werden“ im Infinitiv.
+Die Schulter soll jeden Tag bewegt {{werden}}. | worden ; wird | The shoulder should be moved every day. | „soll“ plus Partizip II plus „werden“.
+Der Schmerz {{konnte}} lange nicht erklärt werden. | wurde ; hatte | For a long time the pain could not be explained. | Auch in der Vergangenheit: konnte plus Partizip II plus „werden“.
+Die Übungen müssen zu Hause {{gemacht}} werden. | machen ; machten | The exercises have to be done at home. | Vor „werden“ steht das Partizip II: gemacht.
+@ indirektfrage | d03,d04,d01 | Ich weiß nicht, ob …: Indirekte Fragen | Eine Frage kann Teil eines anderen Satzes sein. Das klingt oft höflicher. | Mit Fragewort: Ich weiß nicht, wann sie kommt. Ohne Fragewort steht „ob“: Ich weiß nicht, ob sie kommt. Das Verb steht am Ende. | Im Alltag fragt man oft indirekt: Können Sie mir sagen, wo … ist? | A question inside a sentence: the verb goes last, and yes/no questions start with ob (whether).
+Mama fragt, {{ob}} Lea am Wochenende kommt. | wenn ; falls ob | Mum asks whether Lea is coming at the weekend. | Eine Frage ohne Fragewort: ob.
+Papa möchte wissen, wie das Wetter bei ihr {{ist}}. | sind ; seien | Dad would like to know what the weather is like where she is. | Das Wetter ist Singular, und das Verb steht am Ende.
+Lea weiß nicht, {{warum}} sie so lange geschwiegen hat. | wem ; deshalb | Lea does not know why she kept quiet for so long. | Gefragt wird nach dem Grund: warum.
+Niemand wusste, {{wer}} für das Bad zuständig war. | dass ; ob | Nobody knew who was responsible for the bathroom. | Gefragt wird nach der Person: wer.
+Tim fragt, wer den Zettel {{geschrieben hat}}. | hat geschrieben ; schreiben | Tim asks who wrote the note. | Im Nebensatz steht „hat“ ganz am Ende.
+Sofia ist nicht sicher, {{ob}} die Liste funktioniert. | wenn ; als | Sofia is not sure whether the list works. | „nicht sicher“ ist eine offene Frage ohne Fragewort: ob.
+Yannick fragt, {{was}} sie am Samstag machen. | dass ; das | Yannick asks what they are doing on Saturday. | Gefragt wird nach einer Sache: was.
+Marie überlegt noch, {{ob}} ihre Cousine gern ins Kino geht. | dass ; als | Marie is still wondering whether her cousin likes going to the cinema. | Eine Frage ohne Fragewort: ob.
+Können Sie mir sagen, wann der Film {{beginnt}}? | beginnen ; begonnen | Can you tell me when the film begins? | Der Film ist Singular, das Verb steht am Ende.
+@ zeitpraep | d03,d05,e07 | seit, vor, bis, ab: Zeit mit Präposition | Diese kleinen Wörter sagen, wann etwas beginnt, dauert oder endet. | „seit“ plus Dativ: Es dauert noch an. „vor“ plus Dativ: Es ist vorbei. „bis“ nennt das Ende, „ab“ den Beginn. | Mit „seit“ steht meist das Präsens: Ich wohne seit zwei Jahren hier. | seit = since/for (still going on), vor = ago, bis = until, ab = from … on.
+Lea lebt {{seit}} vier Jahren in dieser Wohnung. | vor ; bis | Lea has lived in this flat for four years. | Sie lebt noch dort: seit plus Präsens.
+{{Vor}} drei Wochen hat sie die Kündigung bekommen. | Seit ; Bis | Three weeks ago she got her notice. | Das ist einmal passiert und vorbei: vor.
+Der Anruf dauerte {{bis}} elf Uhr. | seit ; ab | The call lasted until eleven o'clock. | Hier geht es um das Ende: bis.
+Die Schulter tut {{seit}} dem Frühjahr weh. | vor ; bis | His shoulder has been hurting since the spring. | Es tut immer noch weh: seit plus Dativ.
+Bastians Mutter ist {{vor}} fünf Monaten gestorben. | seit ; bis | Bastian's mother died five months ago. | Ein Moment in der Vergangenheit: vor.
+{{Ab}} nächster Woche macht er jeden Tag seine Übungen. | Seit ; Vor | From next week he will do his exercises every day. | Es beginnt erst nächste Woche: ab.
+Der Verein spielt {{seit}} sechs Jahren in der dritten Liga. | vor ; ab | The club has been playing in the third league for six years. | Er spielt noch dort: seit plus Präsens.
+Das Tor fiel drei Minuten {{vor}} dem Ende. | seit ; bis | The goal came three minutes before the end. | „vor“ bedeutet auch: früher als.
+Der Kapitän fehlt noch {{bis}} März. | seit ; vor | The captain will be out until March. | Im März ist er wieder da: bis nennt das Ende.
+@ jedesto | e13,e03,d03 | Je höher, desto kälter: je … desto | Mit „je … desto“ zeigen Sie: Zwei Dinge verändern sich zusammen. | „je“ plus Komparativ, das Verb steht am Ende. Dann „desto“ plus Komparativ, danach sofort das Verb: Je höher man steigt, desto kälter wird es. | Statt „desto“ können Sie auch „umso“ sagen. | je + comparative (verb last), desto + comparative (verb next) = the …, the …
+Je höher man steigt, {{desto}} kälter wird es. | denn ; als | The higher you climb, the colder it gets. | Zu „je“ gehört „desto“.
+Je {{weiter}} der Zug nach Süden fährt, desto wärmer wird es. | weit ; am weitesten | The further south the train goes, the warmer it gets. | Nach „je“ steht der Komparativ: weiter.
+Je früher man bucht, desto {{billiger}} ist der Zug. | billig ; am billigsten | The earlier you book, the cheaper the train is. | Nach „desto“ steht der Komparativ: billiger.
+Je {{näher}} die Klausur kommt, desto voller wird die Bibliothek. | nah ; am nächsten | The closer the exam gets, the fuller the library becomes. | nah, näher: Nach „je“ steht der Komparativ.
+Je mehr man fragt, desto besser {{versteht man}} den Stoff. | man versteht ; verstehen | The more you ask, the better you understand the material. | Nach „desto“ und Komparativ kommt sofort das Verb.
+Je kleiner die Gruppe ist, desto {{mehr}} spricht jeder. | viel ; am meisten | The smaller the group is, the more each person speaks. | viel, mehr: Nach „desto“ steht der Komparativ.
+Je länger Lea wartet, desto {{schwieriger}} wird das Gespräch. | schwierig ; am schwierigsten | The longer Lea waits, the harder the conversation gets. | Nach „desto“ steht der Komparativ.
+{{Je}} leiser Mama spricht, desto genauer hört Lea zu. | Desto ; Als | The more quietly Mum speaks, the more carefully Lea listens. | Der erste Teil beginnt mit „je“.
+Je länger sie redeten, desto ruhiger {{wurde}} Lea. | werden ; geworden | The longer they talked, the calmer Lea became. | Das Verb steht nach „desto ruhiger“ und passt zu „Lea“.
+@ sichlassen | e13,d05,e03 | Das lässt sich machen: sich lassen | „sich lassen“ plus Infinitiv bedeutet: Etwas kann gemacht werden. | lassen in der richtigen Form, dann „sich“, der Infinitiv am Ende: Das Problem lässt sich lösen. Die Sache ist das Subjekt. | Es klingt eleganter als „man kann“. Wörter mit „-bar“ bedeuten dasselbe: lösbar. | etwas lässt sich machen = it can be done.
+Die Reise {{lässt}} sich an einem Tag schaffen. | lassen ; lasst | The journey can be done in one day. | Eine Reise, also Singular: lässt sich.
+Die Tickets lassen {{sich}} im Internet kaufen. | man ; ihnen | The tickets can be bought on the internet. | Fest zusammen: sich lassen plus Infinitiv.
+An den Häusern lässt sich die Geschichte der Stadt {{ablesen}}. | abgelesen ; abzulesen | You can read the history of the town from its houses. | Am Ende steht der Infinitiv ohne „zu“.
+Körper und Gefühl {{lassen}} sich nicht immer trennen. | lässt ; lasst | Body and feeling cannot always be separated. | Zwei Dinge, also Plural: lassen sich.
+Der Arm lässt sich wieder {{heben}}. | gehoben ; zu heben | The arm can be lifted again. | Nach „lässt sich“ steht der Infinitiv ohne „zu“.
+Der Termin {{ließ}} sich leider nicht verschieben. | ließen ; gelassen | Unfortunately the appointment could not be moved. | Präteritum im Singular: ließ sich.
+Der Stoff {{lässt}} sich nicht in einer Woche lernen. | lassen ; lasst | The material cannot be learned in one week. | Der Stoff ist Singular: lässt sich.
+In einer Gruppe lassen sich schwierige Fragen besser {{klären}}. | geklärt ; zu klären | Difficult questions can be cleared up better in a group. | Am Ende steht der Infinitiv ohne „zu“.
+Die Bücher lassen {{sich}} online reservieren. | man ; ihnen | The books can be reserved online. | Fest zusammen: sich lassen plus Infinitiv.
+@ doppelkonn | d01,e07,e13 | weder … noch, sowohl … als auch: Paare | Mit diesen Paaren verbinden Sie zwei Dinge klar und kurz. | „sowohl … als auch“: beides. „weder … noch“: keins von beiden. „entweder … oder“: nur eins. „nicht nur …, sondern auch“: beides, das zweite ist wichtiger. | Das erste Wort sagt schon, was kommt. Lernen Sie die Paare zusammen. | both … and, neither … nor, either … or, not only … but also.
+Die Cousine mag weder Wasser {{noch}} Wandern. | oder ; und | The cousin likes neither water nor hiking. | Zu „weder“ gehört „noch“.
+Am Samstag gehen sie {{entweder}} ins Kino oder an den See. | weder ; sowohl | On Saturday they are going either to the cinema or to the lake. | Zu „oder“ gehört „entweder“.
+Es gab nicht nur Suppe, {{sondern}} auch Kuchen. | aber ; oder | There was not only soup but also cake. | Fest zusammen: nicht nur …, sondern auch.
+Der Verein braucht sowohl Tore {{als auch}} Geld. | noch ; oder | The club needs both goals and money. | Zu „sowohl“ gehört „als auch“.
+Der Trainer war {{weder}} müde noch wütend. | sowohl ; entweder | The coach was neither tired nor angry. | Zu „noch“ gehört „weder“.
+Das Tor war {{nicht nur}} schön, sondern auch wichtig. | sowohl ; weder | The goal was not only beautiful but also important. | Zu „sondern auch“ gehört „nicht nur“.
+Der Zug fährt sowohl durch flaches Land {{als auch}} durch die Alpen. | noch ; sondern | The train goes both through flat country and through the Alps. | Zu „sowohl“ gehört „als auch“.
+An der Grenze gibt es heute {{weder}} Kontrollen noch lange Pausen. | entweder ; sowohl | At the border there are now neither checks nor long stops. | Zu „noch“ gehört „weder“.
+In Südtirol hört man {{nicht nur}} Deutsch, sondern auch Italienisch. | entweder ; weder | In South Tyrol you hear not only German but also Italian. | Zu „sondern auch“ gehört „nicht nur“.

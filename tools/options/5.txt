@@ -1,0 +1,74 @@
+s32 1 | Einen dichten, jungen Wald. / Neue Felder mit guter Ernte. / Eine große Baustelle am Fluss.
+s32 2 | Der hohe Preis für die jungen Bäume. / Die Suche nach der richtigen Baumart. / Der erste Regen nach dem Pflanzen.
+s32 3 | Von den Behörden. / Von einer Stiftung. / Aus der Schule.
+s32 4 | Als die Stiftung den Familien Geld auszahlte. / Als die Behörden das Projekt genehmigten. / Als die ersten Bäume verkauft wurden.
+s32 5 | Entscheidend war, dass die Behörden rechtzeitig zustimmten. / Entscheidend war, wem das Land am Ende gehörte. / Entscheidend war, dass alle für ihre Arbeit Geld bekamen.
+s33 1 | Schwere Straftaten. / Große Wirtschaftsprozesse. / Fragen der Verfassung.
+s33 2 | Er hatte seinen Termin bei Gericht versäumt. / Er hatte die Abrechnung zweimal bezahlt. / Er hatte keinen gültigen Mietvertrag.
+s33 3 | Es wollten beide Beteiligten nichts dazu sagen. / Die Akte war vor dem Termin verschwunden. / Die Zeugen widersprachen einander.
+s33 4 | Mit einem Urteil. / Mit einer Strafe. / Mit einem Freispruch.
+s33 5 | Man sollte sich vor Gericht nie einigen. / Man sollte Streit immer sofort vor Gericht bringen. / Man sollte vor allem moralisch recht haben.
+s34 1 | Die Freiwilligen reparieren alles allein. / Defekte Geräte werden dort verkauft. / Besucher bekommen nur einen Rat.
+s34 3 | Am fehlenden Können der freiwilligen Helfer. / An der kurzen Zeit am Samstag. / An Besuchern, die nicht selbst schrauben wollen.
+s34 4 | Alle Geräte müssen nach einem Defekt kostenlos repariert werden. / Kunden dürfen jedes defekte Gerät gegen ein neues tauschen. / Reparaturen dürfen nie teurer als ein Neugerät sein.
+s34 5 | Das Geld, das man beim Reparieren spart. / Ein Gerät, das nie wieder kaputtgeht. / Neue Freunde in der Nachbarschaft.
+s35 1 | Kurz vor der Schließung der Grenze. / Sieben Jahre nach dem Bau der Mauer. / Im Jahr der Öffnung der Grenze.
+s35 2 | Über die politische Lage in Berlin. / Über ihre geplante Flucht. / Über eine neue Wohnung.
+s35 3 | Dass sie bald selbst über die Grenze fliehen wollte. / Dass sie den Kontakt für immer abbrechen wollte. / Dass sie die Freundin am Samstag treffen konnte.
+s35 4 | Sie hatte im August 1961 keine Briefmarke mehr gefunden. / Sie kannte die neue Adresse der Freundin nicht mehr. / Sie wollte ihn später ihrer eigenen Tochter schenken.
+s35 5 | Mit einem langen Brief über ihre Mutter. / Mit einem Anruf bei Tobias zu Hause. / Sie schickte den Brief ungelesen zurück.
+s36 1 | Er wird im Gehirn deutlich langsamer verarbeitet. / Er erreicht nur die Bereiche für die Sprache. / Er wirkt nur, wenn man die Quelle benennen kann.
+s36 2 | Von einem Forscher, der Düfte untersuchte. / Von einem Hotel mit einer eigenen Duftmarke. / Von einem Test mit bekannten Gerüchen.
+s36 3 | Sie sind sehr ungenau, lassen sich aber jederzeit absichtlich hervorrufen. / Sie sind immer angenehm und haben meistens mit Reisen zu tun. / Sie treten nur im hohen Alter auf und verschwinden schnell wieder.
+s36 4 | Um schlechte Gerüche im Gebäude zu verdecken. / Um das Personal länger wach zu halten. / Um bestimmte Erkrankungen früh zu erkennen.
+s36 5 | Dass man täglich zu viele Düfte gerochen hat. / Dass man den Sinn nicht mehr trainieren kann. / Dass man jünger ist, als man denkt.
+s37 1 | Es hatte zu wenig Kapital gesammelt. / Es machte kaum Werbung für die App. / Es stellte viel zu spät Personal ein.
+s37 2 | Sie fanden die App viel zu teuer. / Sie arbeiteten lieber ohne Handy. / Sie kannten die Gründer nicht.
+s37 3 | Es prüfte sofort seine Annahme. / Es wechselte die Zielgruppe. / Es löste die Firma schnell auf.
+s37 4 | Durch die Beschwerde eines Handwerkers in der Presse. / Durch eine Studie über den Markt für Handwerker. / Durch die Kündigung von neun Angestellten.
+s37 5 | „Wer würde das jeden Tag nutzen, wenn es das gäbe?“ / „Wie schnell kann diese Firma im Jahr wachsen?“ / „Wie viel Kapital brauchen wir für den Anfang?“
+s38 1 | In den letzten Jahren wurde er falsch berechnet. / Er zählt nur das Wasser in den Haushalten. / In Deutschland regnet es jedes Jahr gleich viel.
+s38 2 | In private Haushalte. / In Pools und Gärten. / In andere Länder.
+s38 3 | Weil sie am meisten Wasser verbrauchen. / Weil das Gesetz es so vorschreibt. / Weil Industrie kein Grundwasser nutzt.
+s38 4 | Um den Bau eines neuen Kraftwerks. / Um ein Verbot von privaten Pools. / Um höhere Gebühren für Abwasser.
+s38 5 | Wie viel Wasser insgesamt vorhanden ist. / Wie man Regenwasser speichern kann. / Was ein Liter Wasser kosten sollte.
+s39 1 | Ein einfaches Lied. / Das Lesen von Noten. / Eine gute Haltung.
+s39 2 | Es verbessert messbar die Lungenfunktion der Mitglieder. / Es ersetzt nach einem Jahr die meisten Medikamente. / Es zeigt den Ärzten, wer noch genug Luft bekommt.
+s39 3 | Eine deutlich bessere Lungenfunktion, aber mehr Angst vor dem Singen im Alltag. / Keine Veränderung bei Angst, Belastbarkeit oder der Zahl der Krankenhaustage. / Mehr Krankenhaustage, weil das Singen für viele zu anstrengend war.
+s39 4 | Schöne Musik lenkt die Patienten von ihren Schmerzen im Alltag ab. / Ärzte betreuen die Mitglieder während der Proben besonders intensiv. / Laute Musik zwingt die Lunge, dauerhaft mehr Luft aufzunehmen.
+s39 5 | Über die Krankenkassen. / Durch den Verkauf von Karten. / Vom Staat allein.
+s40 1 | Die Ärmsten eines Landes. / Vor allem junge Akademiker. / Menschen ohne Verwandte.
+s40 2 | Migration sinkt sofort, sobald ein armes Land etwas reicher wird. / Migration nimmt zu, sobald andere Länder mehr Entwicklungshilfe zahlen. / Migration bleibt in jedem Land unabhängig vom Einkommen gleich.
+s40 3 | Hohe Löhne. / Das bessere Klima. / Die leichtere Sprache.
+s40 4 | Sie sind deutlich kleiner. / Sie sind etwa gleich hoch. / Sie werden davon bezahlt.
+s40 5 | Die Rückkehr von zu vielen Fachkräften, die keine Arbeit finden. / Den Mangel an Geld, weil Auswanderer nichts nach Hause schicken. / Die steigenden Löhne, die einheimische Betriebe nicht zahlen können.
+s41 1 | Information wird immer teurer. / Medien haben keinen Einfluss. / Kostenloses hat keinen Wert.
+s41 2 | Der Staat übernimmt die Kosten. / Man sieht dafür keine Werbung. / Niemand hat dabei etwas verloren.
+s41 3 | Es ist rechtlich geschützt. / Es arbeitet völlig fehlerfrei. / Es ist älter als jede Zeitung.
+s41 4 | Sie sei seit 1971 veraltet. / Sie beruhe auf falschen Zahlen. / Sie betreffe nur junge Menschen.
+s41 5 | Weil sie jeder Mensch ohne Mühe erlernen kann. / Weil Plattformen sie technisch verhindern. / Weil sie nur in Schulen geübt werden kann.
+s42 1 | Im Bewahren. / Im Digitalisieren. / Im Beschriften.
+s42 2 | Am Alter und Zustand der Unterlagen. / An den Wünschen der Forschung. / Am Platz im Gebäude des Archivs.
+s42 3 | Er ist ein genaues Abbild der Vergangenheit. / Er ist rein zufällig entstanden. / Er enthält vor allem Quellen zum Alltag.
+s42 4 | Der fehlende Platz für immer mehr Datenträger. / Das zu große Interesse der Öffentlichkeit. / Die lange Dauer der gesetzlichen Schutzfristen.
+s42 5 | Alle Unterlagen dauerhaft aufzubewahren. / Schutzfristen ganz abzuschaffen. / Nur noch digitale Akten anzunehmen.
+s43 1 | Entdeckungen entstünden fast immer durch reinen Zufall. / Ergebnisse ließen sich niemals im Voraus beschreiben. / Abweichungen seien wichtiger als kontrollierte Bedingungen.
+s43 2 | Eine besonders saubere Kulturschale ohne jede Verunreinigung. / Eine Beobachtung, die vorher noch nie jemand gemacht hatte. / Ein Förderantrag, der das Ergebnis schon genau beschrieb.
+s43 3 | Ein Glück, das jeden treffen kann. / Einen Fehler bei der Messung. / Eine Hypothese, die sich als falsch erweist.
+s43 4 | Weil riskante Vorhaben gesetzlich verboten sind. / Weil kurze Projekte weniger Geld kosten. / Weil Umwege im Protokoll stehen müssen.
+s43 5 | Methodische Strenge verhindert die meisten Entdeckungen. / Entdeckungen lassen sich mit genug Geld genau planen. / Der Zufall hilft vor allem denen, die sorglos arbeiten.
+s44 1 | Das Englische hat dafür das bessere Wort. / Gefühle lassen sich wörtlich übertragen. / Es sollte nie übersetzt werden.
+s44 2 | Den Wortlaut an jeder Stelle genau bewahren. / Schwierige Stellen im Text einfach weglassen. / Für verlorene Aufträge ein Honorar verlangen.
+s44 3 | In der Grammatik langer Sätze. / In der geringen Geschwindigkeit. / In zu kleinen Wörterbüchern.
+s44 4 | Er enthält besonders viele Grammatikfehler. / Er zeigt zu viele Alternativen auf einmal. / Er lässt sich nur schwer am Bildschirm lesen.
+s44 5 | Nachgefragt werden fast nur noch Übersetzungen literarischer Texte. / Die Arbeit verlangt immer weniger Sprachbewusstsein als früher. / Verantwortung für den Wortlaut trägt inzwischen die Maschine.
+s45 1 | Wirtschaftsleistung und Infrastruktur steigen beide genau um das Doppelte. / Infrastruktur steigt mehr als doppelt, Wirtschaftsleistung weniger. / Beides wächst langsamer, sobald eine Stadt eine Million Einwohner hat.
+s45 2 | Nur die Zahl der Patente. / Auch die Fläche der Parks. / Nur erwünschte Größen.
+s45 3 | Städte wachsen schneller, als ein Organismus wachsen kann. / Städte lassen sich anders als Körper genau messen. / Städte haben im Gegensatz zu Organismen eine feste Form.
+s45 4 | Neue Viertel vor allem an den Rändern bauen. / Auf jede Planung in großen Städten verzichten. / Das Wachstum aller Städte gesetzlich begrenzen.
+s45 5 | Die Genauigkeit, mit der sie das Wachstum jeder Stadt vorhersagen. / Die Klarheit, mit der sie Verteilungsfragen beantworten. / Die Einfachheit, mit der sie sich als Rezept anwenden lassen.
+s46 1 | Als Folge von zu vielen Reizen in zu kurzer Zeit. / Als reinen Überschuss an freier Zeit im Alltag. / Als eine leichte Form von körperlicher Müdigkeit.
+s46 2 | Sie arbeiteten danach deutlich langsamer als vorher. / Sie erinnerten sich schlechter an Alltagsgegenstände. / Sie unterschieden sich nicht von der Kontrollgruppe.
+s46 3 | Durch eine geheimnisvolle Kraft der Leere. / Durch bessere Erholung im Schlaf. / Durch eine höhere Belohnung danach.
+s46 4 | Bildschirme zerstören die Fähigkeit zum Nachdenken. / Jede Form von Langeweile führt zu Depressionen. / Achtsamkeit ersetzt die Langeweile vollständig.
+s46 5 | Pausen mit anspruchsvolleren Aufgaben füllen. / Achtsamkeit täglich als feste Aufgabe üben. / Wartezeiten möglichst ganz vermeiden.

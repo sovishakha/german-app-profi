@@ -1,0 +1,1671 @@
+{
+ "id": "k10",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "„Sie bestehlen sich selbst?“, fragte Samira fassungslos.",
+    "Viktor Brandt zog sich den Stachel aus dem Daumen und sank auf Renates Stuhl.",
+    "Die Firma sei seit zwei Jahren so gut wie pleite, gab er schließlich zu, nur habe das niemand erfahren dürfen."
+   ],
+   "enS": [
+    "“You are stealing from yourself?” asked Samira, stunned.",
+    "Viktor Brandt pulled the spine out of his thumb and sank onto Renate’s chair.",
+    "The company had been as good as bankrupt for two years, he finally admitted, only nobody had been allowed to find out."
+   ],
+   "en": "“You are stealing from yourself?” asked Samira, stunned. Viktor Brandt pulled the spine out of his thumb and sank onto Renate’s chair. The company had been as good as bankrupt for two years, he finally admitted, only nobody had been allowed to find out.",
+   "f": [
+    {
+     "1": 0,
+     "4": 1
+    },
+    {
+     "2": 2,
+     "10": 3
+    },
+    {
+     "2": 4,
+     "10": 5,
+     "13": 6,
+     "15": 7,
+     "18": 8,
+     "19": 9
+    }
+   ],
+   "w": [
+    [
+     0,
+     -2,
+     2,
+     2,
+     3,
+     4,
+     -6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     26,
+     26,
+     -28,
+     28,
+     29,
+     30,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Über die Elster GmbH hatte er Geld beiseitegeschafft, ehe die Banken danach greifen konnten.",
+    "Als Ines die Rechnungen entdeckte, schrieb er ihre Kündigung, und als Samira nachfragte, benutzte er ihr Passwort.",
+    "Den Plan nahm er noch vor dem Fest aus dem Tresor, um die zwei Millionen von der Versicherung zu kassieren."
+   ],
+   "enS": [
+    "Through Elster GmbH he had put money aside before the banks could reach for it.",
+    "When Ines discovered the invoices, he wrote her resignation, and when Samira asked questions, he used her password.",
+    "He took the plan out of the safe even before the party, in order to collect the two million from the insurance company."
+   ],
+   "en": "Through Elster GmbH he had put money aside before the banks could reach for it. When Ines discovered the invoices, he wrote her resignation, and when Samira asked questions, he used her password. He took the plan out of the safe even before the party, in order to collect the two million from the insurance company.",
+   "f": [
+    {
+     "4": 10,
+     "7": 11,
+     "12": 12,
+     "13": 13
+    },
+    {
+     "4": 14,
+     "5": 15,
+     "12": 16,
+     "13": 17
+    },
+    {
+     "2": 18,
+     "19": 19
+    }
+   ],
+   "w": [
+    [
+     37,
+     20,
+     38,
+     39,
+     32,
+     29,
+     40,
+     -42,
+     -43,
+     43,
+     44,
+     45,
+     45,
+     46
+    ],
+    [
+     47,
+     48,
+     43,
+     49,
+     50,
+     51,
+     29,
+     52,
+     53,
+     15,
+     54,
+     4,
+     55,
+     56,
+     29,
+     52,
+     57
+    ],
+    [
+     10,
+     58,
+     59,
+     29,
+     60,
+     61,
+     13,
+     62,
+     12,
+     13,
+     63,
+     64,
+     43,
+     24,
+     65,
+     66,
+     67,
+     68,
+     69,
+     -71
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Und wir haben uns gegenseitig verdächtigt“, sagte eine Stimme von der Treppe.",
+    "Dort standen Frau Voss und Jasper, Hand in Hand.",
+    "Aus Angst um ihre Stellen hatten sie ihre Beziehung jahrelang verschwiegen.",
+    "Die Zahlungen im März hatten ausgerechnet sie gestoppt, ohne zu ahnen, wer dahintersteckte."
+   ],
+   "enS": [
+    "“And we suspected each other,” said a voice from the stairs.",
+    "There stood Ms Voss and Jasper, hand in hand.",
+    "For fear of losing their jobs they had kept their relationship secret for years.",
+    "It was they, of all people, who had stopped the payments in March, without suspecting who was behind them."
+   ],
+   "en": "“And we suspected each other,” said a voice from the stairs. There stood Ms Voss and Jasper, hand in hand. For fear of losing their jobs they had kept their relationship secret for years. It was they, of all people, who had stopped the payments in March, without suspecting who was behind them.",
+   "f": [
+    {
+     "2": 20,
+     "5": 21,
+     "6": 22
+    },
+    {
+     "1": 23
+    },
+    {
+     "5": 24,
+     "10": 25
+    },
+    {
+     "4": 26,
+     "7": 27,
+     "10": 28,
+     "12": 29
+    }
+   ],
+   "w": [
+    [
+     15,
+     71,
+     32,
+     72,
+     73,
+     -75,
+     75,
+     76,
+     77,
+     78,
+     67,
+     79
+    ],
+    [
+     80,
+     81,
+     82,
+     83,
+     15,
+     84,
+     85,
+     85,
+     85
+    ],
+    [
+     86,
+     87,
+     87,
+     88,
+     89,
+     32,
+     90,
+     88,
+     91,
+     92,
+     -94
+    ],
+    [
+     43,
+     94,
+     95,
+     96,
+     32,
+     97,
+     98,
+     99,
+     100,
+     69,
+     101,
+     102,
+     -104
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Dann fehlt nur noch der Plan“, sagte die Kommissarin.",
+    "Brandt lachte bitter. „Den hätte ich selbst gern.“",
+    "Eine Woche nach dem Fest sei er aus seiner Aktentasche verschwunden, und zwar hier, am Empfang."
+   ],
+   "enS": [
+    "“Then only the plan is still missing,” said the inspector.",
+    "Brandt laughed bitterly. “I’d like to have it myself.”",
+    "A week after the party it had disappeared from his briefcase, and here, at reception, of all places."
+   ],
+   "en": "“Then only the plan is still missing,” said the inspector. Brandt laughed bitterly. “I’d like to have it myself.” A week after the party it had disappeared from his briefcase, and here, at reception, of all places.",
+   "f": [
+    {
+     "1": 30,
+     "6": 22
+    },
+    {
+     "1": 31,
+     "4": 32
+    },
+    {
+     "5": 33,
+     "10": 34
+    }
+   ],
+   "w": [
+    [
+     104,
+     105,
+     106,
+     106,
+     107,
+     58,
+     75,
+     20,
+     108
+    ],
+    [
+     7,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     112
+    ],
+    [
+     76,
+     115,
+     116,
+     13,
+     62,
+     22,
+     29,
+     12,
+     117,
+     -119,
+     119,
+     15,
+     120,
+     121,
+     122,
+     123
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Alle sahen einander ratlos an, nur Renate zupfte an ihrem Kaktus.",
+    "„Renate“, sagte Ines langsam, „weißt du etwas darüber?“",
+    "„Ich habe nie behauptet, dass ich nicht wüsste, wo er ist“, antwortete Renate."
+   ],
+   "enS": [
+    "They all looked at each other helplessly, only Renate was plucking at her cactus.",
+    "“Renate,” said Ines slowly, “do you know anything about it?”",
+    "“I have never claimed that I didn’t know where it is,” answered Renate."
+   ],
+   "en": "They all looked at each other helplessly, only Renate was plucking at her cactus. “Renate,” said Ines slowly, “do you know anything about it?” “I have never claimed that I didn’t know where it is,” answered Renate.",
+   "f": [
+    {
+     "1": 35,
+     "4": 36,
+     "7": 37
+    },
+    {
+     "1": 22,
+     "4": 38
+    },
+    {
+     "1": 39,
+     "3": 40,
+     "7": 41,
+     "10": 42,
+     "11": 43
+    }
+   ],
+   "w": [
+    [
+     124,
+     125,
+     126,
+     -128,
+     125,
+     31,
+     128,
+     -130,
+     129,
+     52,
+     130
+    ],
+    [
+     128,
+     75,
+     48,
+     131,
+     132,
+     133,
+     134,
+     135
+    ],
+    [
+     113,
+     32,
+     136,
+     137,
+     138,
+     113,
+     139,
+     132,
+     140,
+     29,
+     141,
+     142,
+     128
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie hob den Kaktus aus dem Topf, und darunter lag, in Folie gewickelt, der echte Plan.",
+    "„Einunddreißig Jahre am Empfang“, sagte sie, „und mich hat niemand gefragt.“",
+    "Ein halbes Jahr später gehörte die Firma den Beschäftigten, und Ines und Samira teilten sich die Buchhaltung.",
+    "Da klingelte das Telefon: „Nebenstelle 117“.",
+    "Das Archiv war seit Wochen verschlossen, und Ines saß direkt neben ihr."
+   ],
+   "enS": [
+    "She lifted the cactus out of the pot, and underneath, wrapped in plastic, lay the real plan.",
+    "“Thirty-one years at reception,” she said, “and nobody asked me.”",
+    "Half a year later the company belonged to its employees, and Ines and Samira shared the accounts department.",
+    "Then the telephone rang: “Extension 117”.",
+    "The archive had been locked for weeks, and Ines was sitting right next to her."
+   ],
+   "en": "She lifted the cactus out of the pot, and underneath, wrapped in plastic, lay the real plan. “Thirty-one years at reception,” she said, “and nobody asked me.” Half a year later the company belonged to its employees, and Ines and Samira shared the accounts department. Then the telephone rang: “Extension 117”. The archive had been locked for weeks, and Ines was sitting right next to her.",
+   "f": [
+    {
+     "1": 44,
+     "9": 45,
+     "12": 46
+    },
+    {
+     "4": 22,
+     "8": 47,
+     "10": 48
+    },
+    {
+     "4": 49,
+     "13": 50
+    },
+    {
+     "1": 51
+    },
+    {
+     "2": 52,
+     "5": 53,
+     "8": 54
+    }
+   ],
+   "w": [
+    [
+     143,
+     144,
+     10,
+     130,
+     12,
+     13,
+     145,
+     15,
+     146,
+     147,
+     148,
+     149,
+     150,
+     107,
+     151,
+     58
+    ],
+    [
+     152,
+     153,
+     122,
+     123,
+     75,
+     143,
+     15,
+     154,
+     32,
+     34,
+     3
+    ],
+    [
+     155,
+     156,
+     153,
+     157,
+     158,
+     20,
+     21,
+     10,
+     159,
+     15,
+     48,
+     15,
+     4,
+     160,
+     160,
+     20,
+     161
+    ],
+    [
+     162,
+     163,
+     33,
+     164,
+     165,
+     166
+    ],
+    [
+     167,
+     168,
+     169,
+     23,
+     115,
+     170,
+     15,
+     48,
+     171,
+     172,
+     173,
+     174
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Mich hat niemand gefragt",
+ "level": "C1",
+ "blurb": "Der Dieb ist gefasst. Nur der Plan ist immer noch weg.",
+ "clue": {
+  "at": [
+   4,
+   2
+  ],
+  "q": "Was sagt Renate mit ihrem Satz?",
+  "o": [
+   "Sie weiß, wo der Plan ist.",
+   "Sie weiß nicht, wo der Plan ist.",
+   "Sie behauptet, der Plan sei zerstört."
+  ],
+  "x": "„nie behauptet, dass ich nicht wüsste“: Zwei Verneinungen heben sich auf. Sie weiß es, und sie hat es nie bestritten."
+ },
+ "words": [
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "jemanden bestehlen",
+   "to steal from somebody"
+  ],
+  [
+   "sich selbst",
+   "yourself"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "fassungslos",
+   "stunned"
+  ],
+  [
+   "Viktor",
+   "a first name"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "ziehen",
+   "to pull"
+  ],
+  [
+   "sich",
+   "here: from his own (thumb)"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Stachel, -n",
+   "spine, thorn"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Daumen, -",
+   "thumb"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "sinken",
+   "to sink"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "Renate",
+   "a first name, here: Renate’s"
+  ],
+  [
+   "der Stuhl, ¨-e",
+   "chair"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "so gut wie",
+   "as good as"
+  ],
+  [
+   "pleite",
+   "broke, bankrupt"
+  ],
+  [
+   "zugeben",
+   "to admit"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "erfahren",
+   "to find out"
+  ],
+  [
+   "dürfen",
+   "to be allowed to"
+  ],
+  [
+   "über",
+   "through, by way of"
+  ],
+  [
+   "die Elster, -n",
+   "magpie, here: the name of a company"
+  ],
+  [
+   "die GmbH, -s",
+   "limited company (Gesellschaft mit beschränkter Haftung)"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "beiseiteschaffen",
+   "to put aside secretly"
+  ],
+  [
+   "ehe",
+   "before"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Bank, -en",
+   "bank"
+  ],
+  [
+   "greifen nach",
+   "to reach for"
+  ],
+  [
+   "können",
+   "could, were able to"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "Ines",
+   "a first name"
+  ],
+  [
+   "die Rechnung, -en",
+   "bill, invoice"
+  ],
+  [
+   "entdecken",
+   "to discover"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Kündigung, -en",
+   "resignation, notice"
+  ],
+  [
+   "als",
+   "when"
+  ],
+  [
+   "nachfragen",
+   "to ask, to enquire"
+  ],
+  [
+   "benutzen",
+   "to use"
+  ],
+  [
+   "das Passwort, ¨-er",
+   "password"
+  ],
+  [
+   "der Plan, ¨-e",
+   "plan"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "noch vor",
+   "even before"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "das Fest, -e",
+   "party, celebration"
+  ],
+  [
+   "der Tresor, -e",
+   "safe (for money)"
+  ],
+  [
+   "um … zu",
+   "in order to"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "von",
+   "from"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Versicherung, -en",
+   "insurance (company)"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "kassieren",
+   "to collect (money)"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "gegenseitig",
+   "each other, mutually"
+  ],
+  [
+   "verdächtigen",
+   "to suspect"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Treppe, -n",
+   "stairs"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Voss",
+   "a surname"
+  ],
+  [
+   "Jasper",
+   "a first name"
+  ],
+  [
+   "Hand in Hand",
+   "hand in hand"
+  ],
+  [
+   "aus",
+   "out of"
+  ],
+  [
+   "Angst um",
+   "fear for"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "die Stelle, -n",
+   "job, position"
+  ],
+  [
+   "sie",
+   "they"
+  ],
+  [
+   "die Beziehung, -en",
+   "relationship"
+  ],
+  [
+   "jahrelang",
+   "for years"
+  ],
+  [
+   "verschweigen",
+   "to keep secret"
+  ],
+  [
+   "die Zahlung, -en",
+   "payment"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "ausgerechnet",
+   "of all people, of all things"
+  ],
+  [
+   "sie",
+   "they, them"
+  ],
+  [
+   "stoppen",
+   "to stop"
+  ],
+  [
+   "ohne … zu",
+   "without … -ing"
+  ],
+  [
+   "ahnen",
+   "to suspect, to have an idea"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "dahinterstecken",
+   "to be behind something"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "nur noch",
+   "only … still"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "die Kommissarin, -nen",
+   "(police) inspector (f.)"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "bitter",
+   "bitter(ly)"
+  ],
+  [
+   "den",
+   "it (that one) · accusative"
+  ],
+  [
+   "gern haben",
+   "to like to have"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "selbst",
+   "myself, here: also"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "sein",
+   "his · dative feminine, genitive"
+  ],
+  [
+   "die Aktentasche, -n",
+   "briefcase"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "und zwar",
+   "namely, and to be exact"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Empfang",
+   "reception desk"
+  ],
+  [
+   "alle",
+   "all, everybody"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "einander",
+   "each other"
+  ],
+  [
+   "ratlos",
+   "at a loss, helpless"
+  ],
+  [
+   "Renate",
+   "a first name"
+  ],
+  [
+   "zupfen an",
+   "to pluck at"
+  ],
+  [
+   "der Kaktus, Kakteen",
+   "cactus"
+  ],
+  [
+   "langsam",
+   "slow(ly)"
+  ],
+  [
+   "wissen",
+   "to know (a fact)"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "darüber",
+   "about it · da + über"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "behaupten",
+   "to claim"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "heben",
+   "to lift, to raise"
+  ],
+  [
+   "der Topf, ¨-e",
+   "pot"
+  ],
+  [
+   "darunter",
+   "below it, underneath"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Folie, -n",
+   "plastic film, plastic wrap"
+  ],
+  [
+   "wickeln",
+   "to wrap"
+  ],
+  [
+   "echt",
+   "real, genuine"
+  ],
+  [
+   "einunddreißig",
+   "thirty-one"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "mich",
+   "me"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "gehören",
+   "to belong to · with dative"
+  ],
+  [
+   "der/die Beschäftigte, -n",
+   "employee"
+  ],
+  [
+   "sich etwas teilen",
+   "to share something"
+  ],
+  [
+   "die Buchhaltung",
+   "accounts department"
+  ],
+  [
+   "da",
+   "then, at that moment"
+  ],
+  [
+   "klingeln",
+   "to ring the bell"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "die Nebenstelle, -n",
+   "extension (telephone in a company)"
+  ],
+  [
+   "117",
+   "hundertsiebzehn: 117"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "das Archiv, -e",
+   "archive"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "verschließen",
+   "to lock"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "direkt",
+   "directly, right"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ]
+ ],
+ "forms": [
+  [
+   "bestehlen",
+   "Präsens",
+   "present, with Sie",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ziehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sinken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "zugeben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zugeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe erfahren dürfen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been allowed to find out (he says)"
+   ]
+  ],
+  [
+   "erfahren",
+   "Partizip II",
+   "past participle",
+   [
+    "habe erfahren dürfen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been allowed to find out (he says)"
+   ]
+  ],
+  [
+   "dürfen",
+   "Infinitiv",
+   "base form",
+   [
+    "habe erfahren dürfen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been allowed to find out (he says)"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte beiseitegeschafft",
+    "Plusquamperfekt",
+    "past perfect",
+    "had put aside"
+   ]
+  ],
+  [
+   "beiseiteschaffen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte beiseitegeschafft",
+    "Plusquamperfekt",
+    "past perfect",
+    "had put aside"
+   ]
+  ],
+  [
+   "greifen",
+   "Infinitiv",
+   "base form",
+   [
+    "greifen konnten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could reach for"
+   ]
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "greifen konnten",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could reach for"
+   ]
+  ],
+  [
+   "entdecken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachfragen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "benutzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kassieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   [
+    "haben verdächtigt",
+    "Perfekt",
+    "perfect",
+    "suspected"
+   ]
+  ],
+  [
+   "verdächtigen",
+   "Partizip II",
+   "past participle",
+   [
+    "haben verdächtigt",
+    "Perfekt",
+    "perfect",
+    "suspected"
+   ]
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "hatten verschwiegen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had kept secret"
+   ]
+  ],
+  [
+   "verschweigen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatten verschwiegen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had kept secret"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "hatten gestoppt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had stopped"
+   ]
+  ],
+  [
+   "stoppen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatten gestoppt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had stopped"
+   ]
+  ],
+  [
+   "ahnen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "dahinterstecken",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei verschwunden",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had disappeared (he says)"
+   ]
+  ],
+  [
+   "verschwinden",
+   "Partizip II",
+   "past participle",
+   [
+    "sei verschwunden",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had disappeared (he says)"
+   ]
+  ],
+  [
+   "ansehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "ansehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zupfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe behauptet",
+    "Perfekt",
+    "perfect",
+    "have claimed"
+   ]
+  ],
+  [
+   "behaupten",
+   "Partizip II",
+   "past participle",
+   [
+    "habe behauptet",
+    "Perfekt",
+    "perfect",
+    "have claimed"
+   ]
+  ],
+  [
+   "wissen",
+   "Konjunktiv II",
+   "did not know",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "heben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wickeln",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gefragt",
+    "Perfekt",
+    "perfect",
+    "asked"
+   ]
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gefragt",
+    "Perfekt",
+    "perfect",
+    "asked"
+   ]
+  ],
+  [
+   "gehören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "teilen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "klingeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verschließen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

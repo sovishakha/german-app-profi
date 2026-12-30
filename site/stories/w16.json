@@ -1,0 +1,2396 @@
+{
+ "id": "w16",
+ "title": "Stets bemüht",
+ "level": "C1",
+ "theme": "Beruf & Arbeitszeugnis",
+ "blurb": "Im Zeugnis steht kein einziges böses Wort, und genau das ist das Problem.",
+ "paragraphs": [
+  {
+   "de": [
+    "Das Zeugnis kam an einem Dienstag und klang {{wunderbar}}.",
+    "„Frau Osei war stets bemüht, ihre Aufgaben zu unserer {{Zufriedenheit}} zu erledigen.“",
+    "Abena Osei hängte es in der {{Küche}} auf und fotografierte es für ihre Mutter.",
+    "Vier Jahre hatte sie im Lager der {{Druckerei}} gearbeitet, zuletzt als Schichtleiterin.",
+    "Dass etwas nicht {{stimmte}}, merkte erst ihre Nachbarin beim Kaffee."
+   ],
+   "enS": [
+    "The reference came on a Tuesday and sounded wonderful.",
+    "“Ms Osei always made an effort to complete her tasks to our satisfaction.”",
+    "Abena Osei put it up in the kitchen and photographed it for her mother.",
+    "She had worked in the warehouse of the printing company for four years, most recently as shift supervisor.",
+    "Only her neighbour noticed over coffee that something was not right."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "7": 1
+    },
+    {
+     "2": 2,
+     "11": 3
+    },
+    {
+     "2": 4,
+     "7": 5,
+     "9": 6
+    },
+    {
+     "2": 7,
+     "8": 8
+    },
+    {
+     "3": 9,
+     "4": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     -14,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     21,
+     10,
+     22,
+     23,
+     24,
+     25,
+     26,
+     22,
+     6,
+     27,
+     23,
+     28,
+     14,
+     29
+    ],
+    [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     25,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    [
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     14,
+     47,
+     48,
+     49
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Frau Wieland war dreißig Jahre lang {{Sekretärin}} gewesen und las den Text zweimal.",
+    "„Kind“, sagte sie, „‚bemüht‘ heißt: Sie hat es {{versucht}} und nicht geschafft.“",
+    "Ein Arbeitszeugnis müsse nämlich {{wohlwollend}} formuliert sein.",
+    "Also habe sich mit den Jahren eine Art {{Geheimsprache}} entwickelt, in der auch Tadel wie Lob klinge.",
+    "Abena nahm das Blatt von der {{Wand}}."
+   ],
+   "enS": [
+    "Frau Wieland had been a secretary for thirty years and read the text twice.",
+    "“My dear,” she said, “‘made an effort’ means: she tried and did not manage it.”",
+    "A reference has to be worded kindly, you see, she said.",
+    "So over the years a kind of secret language had developed in which even criticism sounded like praise.",
+    "Abena took the sheet off the wall."
+   ],
+   "f": [
+    {
+     "2": 11,
+     "7": 12,
+     "9": 13
+    },
+    {
+     "1": 14,
+     "4": 15,
+     "6": 16,
+     "8": 17,
+     "11": 18
+    },
+    {
+     "2": 19,
+     "5": 20,
+     "6": 21
+    },
+    {
+     "1": 22,
+     "9": 23,
+     "16": 24
+    },
+    {
+     "1": 25
+    }
+   ],
+   "w": [
+    [
+     9,
+     50,
+     11,
+     51,
+     31,
+     52,
+     53,
+     54,
+     6,
+     55,
+     56,
+     57,
+     58
+    ],
+    [
+     59,
+     60,
+     33,
+     13,
+     61,
+     33,
+     62,
+     23,
+     63,
+     6,
+     43,
+     64
+    ],
+    [
+     65,
+     66,
+     67,
+     68,
+     -70,
+     70,
+     54
+    ],
+    [
+     71,
+     72,
+     73,
+     74,
+     75,
+     74,
+     76,
+     77,
+     78,
+     79,
+     24,
+     80,
+     81,
+     -83,
+     83,
+     84,
+     7
+    ],
+    [
+     21,
+     85,
+     0,
+     86,
+     87,
+     25,
+     88
+    ]
+   ]
+  },
+  {
+   "de": [
+    "An jenem Abend lernte sie, dass man ein Zeugnis von hinten {{liest}}.",
+    "Es fehlte der Satz, dass man ihr {{Ausscheiden}} bedaure.",
+    "Es fehlte der {{Dank}}, und es fehlten die guten Wünsche für die Zukunft.",
+    "Das Verhalten gegenüber Kollegen war erwähnt, das gegenüber {{Vorgesetzten}} nicht.",
+    "Was nicht dastand, sagte mehr als alles, was {{dastand}}."
+   ],
+   "enS": [
+    "That evening she learned that you read a reference from the back.",
+    "The sentence saying that they regretted her leaving was missing.",
+    "The thanks were missing, and the good wishes for the future were missing.",
+    "Her conduct towards colleagues was mentioned, that towards superiors was not.",
+    "What was not there said more than everything that was."
+   ],
+   "f": [
+    {
+     "3": 26,
+     "11": 27
+    },
+    {
+     "1": 28,
+     "8": 29
+    },
+    {
+     "1": 28,
+     "6": 30
+    },
+    {
+     "4": 31,
+     "5": 32
+    },
+    {
+     "2": 33,
+     "3": 14,
+     "8": 33
+    }
+   ],
+   "w": [
+    [
+     3,
+     89,
+     90,
+     91,
+     33,
+     41,
+     92,
+     65,
+     1,
+     93,
+     93,
+     55
+    ],
+    [
+     23,
+     94,
+     95,
+     96,
+     41,
+     92,
+     14,
+     -98,
+     -99
+    ],
+    [
+     23,
+     94,
+     95,
+     99,
+     6,
+     23,
+     94,
+     100,
+     101,
+     102,
+     28,
+     103,
+     104
+    ],
+    [
+     0,
+     105,
+     106,
+     107,
+     11,
+     108,
+     0,
+     106,
+     -110,
+     43
+    ],
+    [
+     110,
+     43,
+     111,
+     60,
+     112,
+     113,
+     114,
+     110,
+     111
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am nächsten Morgen rief sie {{Herrn}} Dressler an, ihren früheren Chef.",
+    "Sie hatte sich drei Sätze {{zurechtgelegt}} und las sie vom Zettel ab.",
+    "„Ich möchte Sie bitten, das Zeugnis zu {{berichtigen}}“, begann sie.",
+    "„Aber da steht doch nur {{Gutes}}!“, rief Dressler, und er klang ehrlich erschrocken.",
+    "Er habe noch nie eins geschrieben und die Sätze aus dem {{Internet}} zusammengesucht.",
+    "„Bemüht“ habe ihm besonders gut {{gefallen}}, weil sie sich doch immer solche Mühe gegeben habe."
+   ],
+   "enS": [
+    "The next morning she called Herr Dressler, her former boss.",
+    "She had prepared three sentences and read them from her note.",
+    "“I would like to ask you to correct the reference,” she began.",
+    "“But there are only good things in it!” cried Dressler, and he sounded honestly shocked.",
+    "He had never written one before, he said, and had collected the sentences from the internet.",
+    "He had particularly liked “made an effort”, because she had always taken such trouble."
+   ],
+   "f": [
+    {
+     "3": 34,
+     "7": 35
+    },
+    {
+     "1": 36,
+     "5": 37,
+     "7": 38,
+     "11": 39
+    },
+    {
+     "3": 40,
+     "7": 41,
+     "8": 42
+    },
+    {
+     "1": 43,
+     "2": 44,
+     "6": 45,
+     "10": 1,
+     "12": 46
+    },
+    {
+     "1": 47,
+     "5": 48,
+     "12": 49
+    },
+    {
+     "1": 50,
+     "5": 51,
+     "13": 52,
+     "14": 53
+    }
+   ],
+   "w": [
+    [
+     115,
+     116,
+     117,
+     118,
+     33,
+     119,
+     120,
+     118,
+     14,
+     121,
+     122
+    ],
+    [
+     33,
+     32,
+     73,
+     123,
+     96,
+     -125,
+     6,
+     125,
+     126,
+     127,
+     128,
+     125
+    ],
+    [
+     129,
+     130,
+     131,
+     132,
+     0,
+     1,
+     19,
+     -134,
+     134,
+     33
+    ],
+    [
+     135,
+     111,
+     111,
+     136,
+     137,
+     138,
+     139,
+     120,
+     6,
+     140,
+     7,
+     141,
+     142
+    ],
+    [
+     140,
+     72,
+     143,
+     144,
+     145,
+     146,
+     6,
+     100,
+     96,
+     147,
+     148,
+     149,
+     150
+    ],
+    [
+     13,
+     72,
+     151,
+     152,
+     153,
+     154,
+     155,
+     33,
+     156,
+     136,
+     157,
+     158,
+     156,
+     156,
+     72
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Abena hätte beinahe {{gelacht}}.",
+    "Kein Tadel also, nur ein {{Anfänger}} in einer Sprache, die niemand offiziell spricht.",
+    "Sie diktierte, und er {{tippte}} mit zwei Fingern, was man deutlich hörte.",
+    "Aus „bemüht“ wurde „stets zu unserer vollsten {{Zufriedenheit}}“.",
+    "„Vollsten?“, fragte Dressler, „das gibt es doch {{grammatisch}} gar nicht.“",
+    "„Eben“, sagte Abena, „daran {{erkennt}} man die Note Eins.“"
+   ],
+   "enS": [
+    "Abena almost laughed.",
+    "So no criticism, only a beginner in a language that nobody officially speaks.",
+    "She dictated, and he typed with two fingers, which could be heard clearly.",
+    "“Made an effort” became “always to our fullest satisfaction”.",
+    "“Fullest?” asked Dressler, “grammatically that does not even exist.”",
+    "“Exactly,” said Abena, “that is how you recognise the top mark.”"
+   ],
+   "f": [
+    {
+     "1": 54,
+     "3": 55
+    },
+    {
+     "12": 56
+    },
+    {
+     "1": 57,
+     "4": 58,
+     "11": 59
+    },
+    {
+     "2": 60
+    },
+    {
+     "1": 61,
+     "4": 62
+    },
+    {
+     "1": 14,
+     "4": 63
+    }
+   ],
+   "w": [
+    [
+     21,
+     159,
+     160,
+     161
+    ],
+    [
+     162,
+     82,
+     71,
+     137,
+     65,
+     163,
+     24,
+     164,
+     165,
+     166,
+     167,
+     168,
+     169
+    ],
+    [
+     33,
+     -171,
+     6,
+     140,
+     171,
+     172,
+     173,
+     174,
+     110,
+     92,
+     175,
+     176
+    ],
+    [
+     177,
+     13,
+     177,
+     12,
+     19,
+     17,
+     178,
+     18
+    ],
+    [
+     178,
+     179,
+     120,
+     0,
+     180,
+     23,
+     136,
+     181,
+     182,
+     43
+    ],
+    [
+     183,
+     60,
+     21,
+     184,
+     184,
+     92,
+     103,
+     185,
+     186
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das neue Zeugnis hängt nun an derselben {{Stelle}}.",
+    "Die Stelle als Lagerleiterin bekam sie im {{März}}.",
+    "Seither schreibt sie die Zeugnisse für ihre {{Leute}} selbst.",
+    "Und jeder darf seines vorher {{lesen}}, von hinten nach vorn."
+   ],
+   "enS": [
+    "The new reference now hangs in the same place.",
+    "She got the job as warehouse manager in March.",
+    "Since then she has written the references for her people herself.",
+    "And everyone may read theirs beforehand, from back to front."
+   ],
+   "f": [
+    {
+     "3": 64
+    },
+    {
+     "4": 65
+    },
+    {
+     "1": 66
+    },
+    {
+     "2": 67,
+     "5": 68
+    }
+   ],
+   "w": [
+    [
+     0,
+     187,
+     1,
+     188,
+     189,
+     3,
+     190,
+     191
+    ],
+    [
+     103,
+     192,
+     193,
+     194,
+     195,
+     33,
+     34,
+     196
+    ],
+    [
+     197,
+     146,
+     33,
+     100,
+     1,
+     28,
+     14,
+     198,
+     199
+    ],
+    [
+     6,
+     200,
+     201,
+     202,
+     203,
+     55,
+     93,
+     93,
+     204,
+     204
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Bewerbung",
+  "Kündigung",
+  "Gehalt",
+  "Vertrag",
+  "Prüfung",
+  "Note"
+ ],
+ "glossary": [
+  [
+   "das Arbeitszeugnis, -se",
+   "reference from an employer"
+  ],
+  [
+   "stets",
+   "always"
+  ],
+  [
+   "bemüht",
+   "making an effort, trying hard"
+  ],
+  [
+   "wohlwollend",
+   "kind, benevolent"
+  ],
+  [
+   "der Tadel, -",
+   "criticism, reproach"
+  ],
+  [
+   "das Ausscheiden",
+   "leaving (a job)"
+  ],
+  [
+   "bedauern",
+   "to regret"
+  ],
+  [
+   "der/die Vorgesetzte, -n",
+   "superior"
+  ],
+  [
+   "berichtigen",
+   "to correct"
+  ],
+  [
+   "die Schichtleiterin, -nen",
+   "shift supervisor (female)"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wie versteht Abena das Zeugnis zuerst?",
+   "o": [
+    "Als Kündigung.",
+    "Als großes Lob.",
+    "Als Rechnung.",
+    "Als Beleidigung."
+   ],
+   "a": 1,
+   "e": "Sie hängt es auf und schickt ihrer Mutter ein Foto."
+  },
+  {
+   "q": "Was bedeutet „stets bemüht“ in einem Zeugnis?",
+   "o": [
+    "Fleißig und sehr erfolgreich.",
+    "Immer freundlich und pünktlich.",
+    "Neu, aber schnell gelernt.",
+    "Versucht, aber nicht geschafft."
+   ],
+   "a": 3,
+   "e": "Das erklärt ihr Frau Wieland."
+  },
+  {
+   "q": "Warum gibt es diese „Geheimsprache“?",
+   "o": [
+    "Chefs schreiben meistens nicht gern.",
+    "Sekretärinnen haben sie erfunden.",
+    "Ein Zeugnis soll wohlwollend klingen.",
+    "Zeugnisse müssen sehr kurz sein."
+   ],
+   "a": 2,
+   "e": "Deshalb klingt auch Tadel wie Lob."
+  },
+  {
+   "q": "Warum hat Dressler „bemüht“ geschrieben?",
+   "o": [
+    "Er kannte die Bedeutung nicht.",
+    "Er war mit ihrer Arbeit unzufrieden.",
+    "Er wollte ihr damit schaden.",
+    "Er hat sich beim Tippen vertan."
+   ],
+   "a": 0,
+   "e": "Er meinte es als Lob für ihre Mühe."
+  },
+  {
+   "q": "Woran erkennt man die beste Note?",
+   "o": [
+    "An einer Form, die es eigentlich nicht gibt.",
+    "An einem besonders langen Text.",
+    "An der Unterschrift des Chefs.",
+    "An den Wünschen für die Zukunft."
+   ],
+   "a": 0,
+   "e": "„voll“ lässt sich eigentlich nicht steigern: vollsten."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, was es bedeutet, ein Zeugnis „von hinten“ zu lesen.",
+   "model": "Am Ende eines Zeugnisses stehen normalerweise Dank, Bedauern und gute Wünsche. Fehlen diese Sätze, war der Arbeitgeber vermutlich nicht zufrieden, auch wenn der übrige Text freundlich klingt.",
+   "kw": [
+    "Fehlen",
+    "vermutlich",
+    "auch wenn"
+   ]
+  },
+  {
+   "q": "Bitten Sie Ihren früheren Arbeitgeber schriftlich, Ihr Zeugnis zu ändern: Nennen Sie den Anlass, zwei konkrete Punkte, Ihren Wunsch und eine Frist.",
+   "model": "Sehr geehrter Herr Dressler, vielen Dank für das Arbeitszeugnis vom 4. November. Beim Lesen sind mir zwei Punkte aufgefallen, die ich Sie zu berichtigen bitte. Die Formulierung „stets bemüht“ wird üblicherweise als schlechte Bewertung verstanden, obwohl Sie mit meiner Arbeit nach eigener Aussage sehr zufrieden waren. Außerdem fehlt der Hinweis, dass ich zuletzt als Schichtleiterin tätig war. Einen Vorschlag für beide Stellen habe ich beigefügt. Da ich mich zurzeit bewerbe, wäre ich Ihnen dankbar, wenn Sie mir die neue Fassung bis zum 25. November zuschicken könnten. Mit freundlichen Grüßen",
+   "kw": [
+    "aufgefallen",
+    "Formulierung",
+    "obwohl",
+    "beigefügt",
+    "wäre ich Ihnen dankbar"
+   ],
+   "ph": [
+    "Beim Lesen ist mir aufgefallen, dass …",
+    "Diese Formulierung wird üblicherweise als … verstanden.",
+    "Ich bitte Sie daher, …",
+    "Einen Vorschlag habe ich beigefügt.",
+    "Ich wäre Ihnen dankbar, wenn … bis zum …"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 4,
+   "notes": [
+    {
+     "t": "dass-Satz am Anfang",
+     "d": "Der dass-Satz ist das Objekt. Danach folgt sofort das Verb: merkte.",
+     "en": [
+      "The dass-clause comes first",
+      "The dass-clause is the object. The verb follows at once: merkte."
+     ]
+    }
+   ],
+   "chunks": [
+    "Dass",
+    "etwas",
+    "nicht stimmte,",
+    "merkte",
+    "erst ihre Nachbarin",
+    "beim Kaffee."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "dass …",
+     "d": "„jener“ zeigt auf etwas, das weiter weg ist: an jenem Abend.",
+     "en": [
+      "dass …",
+      "“jener” points to something further away: an jenem Abend (on that evening)."
+     ]
+    }
+   ],
+   "chunks": [
+    "An jenem Abend",
+    "lernte sie,",
+    "dass",
+    "man",
+    "ein Zeugnis",
+    "von hinten",
+    "liest."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "was … als Subjekt",
+     "d": "Der ganze Satz „Was nicht dastand“ ist das Subjekt.",
+     "en": [
+      "was … as the subject",
+      "The whole clause “Was nicht dastand” is the subject."
+     ]
+    }
+   ],
+   "chunks": [
+    "Was",
+    "nicht dastand,",
+    "sagte",
+    "mehr",
+    "als alles,",
+    "was dastand."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Konjunktiv I der Vergangenheit",
+     "d": "habe gehört zu beiden Partizipien: geschrieben und zusammengesucht.",
+     "en": [
+      "Konjunktiv I in the past",
+      "habe belongs to both participles: geschrieben and zusammengesucht."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er habe",
+    "noch nie",
+    "eins geschrieben",
+    "und die Sätze",
+    "aus dem Internet",
+    "zusammengesucht."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz mit „was“",
+     "d": "„was“ meint die ganze Situation, nicht die Finger.",
+     "en": [
+      "Relative clause with “was”",
+      "“was” refers to the whole situation, not to the fingers."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie diktierte,",
+    "und er tippte",
+    "mit zwei Fingern,",
+    "was",
+    "man",
+    "deutlich hörte."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Modalverb und Infinitiv",
+     "d": "„seines“ steht für „sein Zeugnis“.",
+     "en": [
+      "Modal verb and infinitive",
+      "“seines” stands for “sein Zeugnis”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Und",
+    "jeder",
+    "darf",
+    "seines",
+    "vorher lesen,",
+    "von hinten",
+    "nach vorn."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "zuletzt",
+   "most recently, last",
+   "zuletzt"
+  ],
+  [
+   "nämlich",
+   "you see, that is because",
+   "nämlich"
+  ],
+  [
+   "das Verhalten",
+   "conduct, behaviour",
+   "Verhalten"
+  ],
+  [
+   "erwähnen",
+   "to mention",
+   "erwähnt"
+  ],
+  [
+   "sich etwas zurechtlegen",
+   "to prepare (words)",
+   "zurechtgelegt"
+  ],
+  [
+   "sich Mühe geben",
+   "to take trouble, to make an effort",
+   "Mühe"
+  ],
+  [
+   "beinahe",
+   "almost",
+   "beinahe"
+  ],
+  [
+   "seither",
+   "since then",
+   "Seither"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "Arbeitszeugnis",
+  "head": "Zeugnis für Frau Abena Osei",
+  "text": [
+   "Frau Osei war vom 1. Oktober 2021 bis zum 31. Oktober 2025 in unserem Lager {{tätig;tätlich;fähig}}, zuletzt als Schichtleiterin.",
+   "Sie {{verfügt;verfasst;verfolgt}} über sehr gute Fachkenntnisse und arbeitete stets {{zuverlässig;zulässig;nachlässig}}.",
+   "Die ihr {{übertragenen;übertriebenen;überholten}} Aufgaben erledigte sie {{stets zu unserer vollsten Zufriedenheit;meist zu unserer Zufriedenheit;im Großen und Ganzen zufriedenstellend}}.",
+   "Ihr Verhalten gegenüber Vorgesetzten und Kollegen war jederzeit {{einwandfrei;einwandreich;einfach}}.",
+   "Frau Osei verlässt uns auf eigenen Wunsch. Wir {{bedauern;bedanken;bedienen}} ihr Ausscheiden sehr, danken ihr und wünschen ihr weiterhin viel Erfolg."
+  ]
+ },
+ "talk": {
+  "ask": [
+   {
+    "q": "Wären Bewerbungen ohne Zeugnisse nicht ungerecht?",
+    "a": "Nicht unbedingt. Ungerecht wird es, wenn nur Beziehungen zählen. Mit einem Probetag, der für alle gleich abläuft, hätte jeder dieselbe Chance."
+   },
+   {
+    "q": "Was würden Sie in ein gutes Zeugnis schreiben?",
+    "a": "Vor allem Beispiele. Wenn dort steht, was jemand in einem schwierigen Projekt gemacht hat, weiß ich mehr als durch jeden schönen Satz."
+   }
+  ],
+  "topic": "Sind Zeugnisse und Noten noch zeitgemäß?",
+  "points": [
+   "Welche Zeugnisse Sie selbst bekommen haben",
+   "Was Noten zeigen und was nicht",
+   "Andere Wege, jemanden kennenzulernen",
+   "Ihre Meinung"
+  ],
+  "phrases": [
+   "Heutzutage wird viel darüber diskutiert, ob …",
+   "Noten sagen zwar etwas über …, nicht aber über …",
+   "Als Alternative bietet sich … an.",
+   "Aus diesen Gründen bin ich der Meinung, dass …"
+  ],
+  "model": "Heutzutage wird viel darüber diskutiert, ob Zeugnisse noch zeitgemäß sind. Ich selbst habe in der Schule Noten bekommen, die wenig über mich gesagt haben. In Mathematik war ich schwach, heute plane ich große Projekte. Noten sagen zwar etwas über eine Prüfung, nicht aber über Geduld oder Teamarbeit. Als Alternative bietet sich ein Probetag an: Beide Seiten sehen sofort, ob es passt. Ganz abschaffen würde ich Zeugnisse trotzdem nicht. Aus diesen Gründen bin ich der Meinung, dass sie nur ein Teil des Bildes sein sollten.",
+  "solve": {
+   "q": "Eine Auszubildende in Ihrer Abteilung kommt oft zu spät, arbeitet aber sehr gut. Sie überlegen mit einem Kollegen, was zu tun ist.",
+   "say": "Sie bekommt eine Abmahnung, fertig. Regeln gelten schließlich für alle.",
+   "phrases": [
+    "Grundsätzlich gebe ich dir recht, allerdings …",
+    "Bevor wir …, sollten wir …",
+    "Vorstellbar wäre zum Beispiel …",
+    "Falls sich nichts ändert, können wir immer noch …"
+   ],
+   "model": "Grundsätzlich gebe ich dir recht, allerdings kennen wir den Grund noch gar nicht. Bevor wir zu einer Abmahnung greifen, sollten wir in Ruhe mit ihr reden. Vielleicht passt der Bus nicht zu unserem Schichtbeginn. Vorstellbar wäre zum Beispiel, dass sie eine halbe Stunde später anfängt und länger bleibt. Falls sich nichts ändert, können wir immer noch strenger werden."
+  }
+ },
+ "words": [
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Zeugnis, -se",
+   "reference, certificate"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Dienstag, -e",
+   "Tuesday"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "wunderbar",
+   "wonderful"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "Osei",
+   "a surname"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "stets",
+   "always"
+  ],
+  [
+   "bemüht",
+   "making an effort, trying hard"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Aufgabe, -n",
+   "task, exercise"
+  ],
+  [
+   "zu",
+   "to"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "die Zufriedenheit",
+   "satisfaction"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "erledigen",
+   "to get done, to deal with"
+  ],
+  [
+   "Abena",
+   "a first name"
+  ],
+  [
+   "aufhängen",
+   "to hang up, to put up"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Küche, -n",
+   "kitchen"
+  ],
+  [
+   "fotografieren",
+   "to photograph"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Mutter, ¨-",
+   "mother"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Lager, -",
+   "warehouse"
+  ],
+  [
+   "die Druckerei, -en",
+   "printing company"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "zuletzt",
+   "most recently"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "die Schichtleiterin, -nen",
+   "shift supervisor (f.)"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "stimmen",
+   "to be true"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "die Nachbarin, -nen",
+   "neighbour (f.)"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "der Kaffee",
+   "coffee"
+  ],
+  [
+   "Wieland",
+   "a surname"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "die Sekretärin, -nen",
+   "secretary (f.)"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Text, -e",
+   "text"
+  ],
+  [
+   "zweimal",
+   "twice"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "heißen",
+   "to mean"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "versuchen",
+   "to try"
+  ],
+  [
+   "schaffen",
+   "to manage, to achieve"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Arbeitszeugnis, -se",
+   "reference from an employer"
+  ],
+  [
+   "müssen",
+   "must, has to · reported speech"
+  ],
+  [
+   "nämlich",
+   "you see, for"
+  ],
+  [
+   "wohlwollend",
+   "kind, benevolent"
+  ],
+  [
+   "formulieren",
+   "to word, to phrase"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "mit den Jahren",
+   "over the years"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Art, -en",
+   "kind, type"
+  ],
+  [
+   "die Geheimsprache, -n",
+   "secret language"
+  ],
+  [
+   "sich entwickeln",
+   "to develop"
+  ],
+  [
+   "die",
+   "which · feminine, dative"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "der Tadel, -",
+   "criticism, reproach"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "das Lob",
+   "praise"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "das Blatt, ¨-er",
+   "sheet (of paper)"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Wand, ¨-e",
+   "wall"
+  ],
+  [
+   "jener",
+   "that · dative"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "von hinten",
+   "from the back"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "das Ausscheiden",
+   "leaving (a job)"
+  ],
+  [
+   "bedauern",
+   "to regret"
+  ],
+  [
+   "der Dank",
+   "thanks"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "gut",
+   "good"
+  ],
+  [
+   "der Wunsch, ¨-e",
+   "wish"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Zukunft",
+   "future"
+  ],
+  [
+   "das Verhalten",
+   "behaviour"
+  ],
+  [
+   "gegenüber",
+   "towards, in relation to"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "erwähnen",
+   "to mention"
+  ],
+  [
+   "der / die Vorgesetzte, -n",
+   "superior"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "dastehen",
+   "to be there, to be written there"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "anrufen",
+   "to call, to phone"
+  ],
+  [
+   "der Herr, -en",
+   "Mr; gentleman"
+  ],
+  [
+   "Dressler",
+   "a surname"
+  ],
+  [
+   "früher",
+   "earlier, former"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "sich etwas zurechtlegen",
+   "to prepare (words)"
+  ],
+  [
+   "ablesen",
+   "to read from (a note)"
+  ],
+  [
+   "sie",
+   "them"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "möchten",
+   "would like (to)"
+  ],
+  [
+   "Sie",
+   "you · polite"
+  ],
+  [
+   "bitten",
+   "to ask (somebody to do something)"
+  ],
+  [
+   "berichtigen",
+   "to correct"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "das Gute",
+   "good things"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "ehrlich",
+   "honest, honestly"
+  ],
+  [
+   "erschrecken",
+   "to be shocked, to be startled"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "eins",
+   "one"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Internet",
+   "internet"
+  ],
+  [
+   "zusammensuchen",
+   "to collect (from various places)"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "besonders",
+   "especially"
+  ],
+  [
+   "gut",
+   "good, well"
+  ],
+  [
+   "gefallen",
+   "to please · es gefällt mir: I like it"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "sich Mühe geben",
+   "to make an effort"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "beinahe",
+   "almost"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "der Anfänger, -",
+   "beginner"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Sprache, -n",
+   "language"
+  ],
+  [
+   "die",
+   "which, that (feminine)"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "offiziell",
+   "officially"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "diktieren",
+   "to dictate"
+  ],
+  [
+   "tippen",
+   "to type"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Finger, -",
+   "finger"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "werden aus",
+   "to become (out of something)"
+  ],
+  [
+   "vollst-",
+   "fullest · “voll” with a superlative ending"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "grammatisch",
+   "grammatically"
+  ],
+  [
+   "gar nicht",
+   "not at all"
+  ],
+  [
+   "eben",
+   "exactly"
+  ],
+  [
+   "erkennen an",
+   "to recognise by"
+  ],
+  [
+   "die Note, -n",
+   "mark, grade"
+  ],
+  [
+   "die Eins, -en",
+   "a one (top mark)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "nun",
+   "now"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Stelle, -n",
+   "place, point"
+  ],
+  [
+   "die Stelle, -n",
+   "position, job"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "die Lagerleiterin, -nen",
+   "warehouse manager (f.)"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "seither",
+   "since then"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "jeder",
+   "everybody"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "sein",
+   "his (one)"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "nach vorn",
+   "towards the front"
+  ]
+ ],
+ "forms": [
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klingen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erledigen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "aufhängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufhängen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "fotografieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gearbeitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had worked"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gearbeitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had worked"
+   ]
+  ],
+  [
+   "stimmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "merken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "war gewesen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been"
+   ]
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "heißen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat versucht geschafft",
+    "Perfekt",
+    "perfect",
+    "has tried, has (not) managed"
+   ]
+  ],
+  [
+   "versuchen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat versucht geschafft",
+    "Perfekt",
+    "perfect",
+    "has tried, has (not) managed"
+   ]
+  ],
+  [
+   "schaffen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat versucht geschafft",
+    "Perfekt",
+    "perfect",
+    "has tried, has (not) managed"
+   ]
+  ],
+  [
+   "müssen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "müsse formuliert sein",
+    "Zustandspassiv",
+    "passive, a state, with a modal verb",
+    "has to be worded"
+   ]
+  ],
+  [
+   "formulieren",
+   "Partizip II",
+   "past participle",
+   [
+    "müsse formuliert sein",
+    "Zustandspassiv",
+    "passive, a state, with a modal verb",
+    "has to be worded"
+   ]
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   [
+    "müsse formuliert sein",
+    "Zustandspassiv",
+    "passive, a state, with a modal verb",
+    "has to be worded"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe entwickelt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had developed"
+   ]
+  ],
+  [
+   "entwickeln",
+   "Partizip II",
+   "past participle",
+   [
+    "habe entwickelt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had developed"
+   ]
+  ],
+  [
+   "klingen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "nehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lernen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fehlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bedauern",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "fehlen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war erwähnt",
+    "Zustandspassiv",
+    "passive, a state",
+    "was mentioned"
+   ]
+  ],
+  [
+   "erwähnen",
+   "Partizip II",
+   "past participle",
+   [
+    "war erwähnt",
+    "Zustandspassiv",
+    "passive, a state",
+    "was mentioned"
+   ]
+  ],
+  [
+   "dastehen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "anrufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte zurechtgelegt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had prepared"
+   ]
+  ],
+  [
+   "zurechtlegen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte zurechtgelegt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had prepared"
+   ]
+  ],
+  [
+   "ablesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ablesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "bitten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "berichtigen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dastehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "dastehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erschrecken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe geschrieben zusammengesucht",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had written, had collected"
+   ]
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "habe geschrieben zusammengesucht",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had written, had collected"
+   ]
+  ],
+  [
+   "zusammensuchen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe geschrieben zusammengesucht",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had written, had collected"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gefallen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had pleased"
+   ]
+  ],
+  [
+   "gefallen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gefallen",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had pleased"
+   ]
+  ],
+  [
+   "geben",
+   "Partizip II",
+   "past participle",
+   [
+    "gegeben habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had made (an effort)"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "gegeben habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had made (an effort)"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte gelacht",
+    "Konjunktiv II der Vergangenheit",
+    "did not quite happen",
+    "would (almost) have laughed"
+   ]
+  ],
+  [
+   "lachen",
+   "Partizip II",
+   "past participle",
+   [
+    "hätte gelacht",
+    "Konjunktiv II der Vergangenheit",
+    "did not quite happen",
+    "would (almost) have laughed"
+   ]
+  ],
+  [
+   "sprechen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "diktieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "tippen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erkennen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   [
+    "darf lesen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may read"
+   ]
+  ],
+  [
+   "lesen",
+   "Infinitiv",
+   "base form",
+   [
+    "darf lesen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may read"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+# k06 | Unter vier Augen | B2 | Ines ist nicht am Strand. Sie sitzt im Café und hat etwas zu erzählen.
+==
+Im Café am Bahnhof saß eine Frau mit Kapuze vor einem Stück Kuchen, das sie nicht anrührte. = In the café at the station a woman with a hood was sitting in front of a piece of cake that she did not touch.
+„Setzen Sie sich so, dass Sie die Tür im Blick haben“, sagte Ines Albrecht statt einer Begrüßung. = “Sit so that you can keep an eye on the door,” said Ines Albrecht instead of a greeting.
+Sie sah müde aus und keineswegs wie jemand, der gerade vom Strand kam. = She looked tired and not at all like somebody who had just come from the beach.
+==
+„Ich habe nie gekündigt“, begann sie. = “I never resigned,” she began.
+„Mir waren die Rechnungen der Elster GmbH aufgefallen, und ich wollte sie am nächsten Morgen melden.“ = “I had noticed the invoices from Elster GmbH, and I wanted to report them the next morning.”
+„Noch in derselben Nacht wurde in meinem Namen eine Kündigung verschickt.“ = “That very night a letter of resignation was sent in my name.”
+„Und die Unterschriften auf den Rechnungen sind gefälscht.“ = “And the signatures on the invoices are forged.”
+==
+„Seitdem sammle ich Beweise, und zwar dort, wo mich keiner sucht: im Archiv.“ = “Since then I have been collecting evidence, and in the very place where nobody looks for me: in the archive.”
+„Tomasz lässt Sie hinein“, sagte Samira. „Deshalb hat er gelogen.“ = “Tomasz lets you in,” said Samira. “That is why he lied.”
+Ines lächelte zum ersten Mal. „Er lügt leider miserabel.“ = Ines smiled for the first time. “Unfortunately he is a terrible liar.”
+==
+Samira holte einen Ausdruck der Kündigung aus der Tasche und las vor. = Samira took a printout of the resignation from her bag and read it out.
+„Sehr geehrte Frau Pohl, ich danke Ihnen für die gute Zusammenarbeit und kündige hiermit zum Monatsende.“ = “Dear Ms Pohl, I thank you for the good cooperation and hereby resign as of the end of the month.”
+Ines schüttelte den Kopf. = Ines shook her head.
+„Renate und ich duzen uns seit acht Jahren. Nur vor dem Chef sagen wir Sie zueinander.“ = “Renate and I have been on first-name terms for eight years. Only in front of the boss do we say ‘Sie’ to each other.”
+==
+„Außerdem braucht man für so etwas Zugang zu meinem Postfach“, ergänzte Ines. = “Besides, for something like that you need access to my mailbox,” added Ines.
+„Den haben nur drei Personen: Frau Voss, Herr Kühn und Herr Brandt.“ = “Only three people have it: Ms Voss, Mr Kühn and Mr Brandt.”
+Samira schrieb die drei Namen auf eine Serviette. = Samira wrote the three names on a napkin.
+Hinter jeden setzte sie ein Fragezeichen. = Behind each one she put a question mark.
+==
+In diesem Moment hielt draußen ein roter Sportwagen. = At that moment a red sports car stopped outside.
+Am Steuer saß Jasper Kühn. = Jasper Kühn was at the wheel.
+Auf dem Beifahrersitz saß Frau Dr. Voss, und die beiden hielten sich an den Händen. = In the passenger seat sat Dr Voss, and the two of them were holding hands.
+„Interessant“, murmelte Ines. „In jeder Sitzung tun sie so, als könnten sie sich nicht ausstehen.“ = “Interesting,” murmured Ines. “In every meeting they pretend that they cannot stand each other.”
+K 3.3 | Warum kann die Kündigung nicht von Ines sein? | Ines würde Renate mit „du“ anschreiben. ; Ines hätte Renate gar nicht gedankt. ; Ines schreibt grundsätzlich keine E-Mails. | „Ich danke Ihnen“: Die beiden duzen sich. Geschrieben hat das jemand, der sie nur „Sie“ zueinander sagen hört.

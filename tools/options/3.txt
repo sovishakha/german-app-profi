@@ -1,0 +1,77 @@
+p03 2 | Die Leitung ließ sie sofort wieder abhängen. / Die meisten machten sich darüber lustig. / Zwei Kollegen löschten heimlich ihre Zahlen.
+p03 3 | Der Aufzug blieb für immer ausgeschaltet. / Die Leitung bezahlte das Mineralwasser. / Alle Kollegen meldeten sich zum Sportkurs an.
+p03 4 | Die passenden Schuhe. / Ein Kurs pro Woche. / Die einzelne Anstrengung.
+p03 5 | Die Plakate hingen nur im sechsten Stock. / Die Schrift war für viele zu klein. / Der Aufzug war inzwischen schneller geworden.
+p04 1 | Sechs Monate Miete im Voraus und ein Zeugnis. / Eine Versicherung und den Ausweis der Mutter. / Eine Monatsmiete und ein Gespräch mit allen.
+p04 2 | Durch die laute Musik am Abend. / Durch eine nicht bezahlte Rechnung. / Durch ein verschwundenes Fahrrad.
+p04 3 | Probleme zuerst schriftlich an der Küchentür melden. / Sich jede Woche mit dem Vermieter treffen. / Den Kühlschrank in fünf gleiche Teile trennen.
+p04 4 | Perfekt vom ersten Tag an. / Gar nicht, er hing nur da. / Gut, aber nur im ersten Monat.
+p04 5 | Beim Notar einen Vertrag über die Kaution zu schließen. / Nur mit Menschen aus dem gleichen Fach zu wohnen. / Mit schwierigen Gesprächen möglichst lange zu warten.
+p05 1 | Kleinere Gruppen. / Einen Termin am Morgen. / Neue Lehrbücher.
+p05 2 | Mit den wichtigsten Formeln an der Tafel. / Mit einer kurzen Klausur am ersten Tag. / Mit den Folien aus dem Vorjahr.
+p05 3 | Eine große Klausur am Ende des Jahres. / Eine mündliche Prüfung in kleinen Gruppen. / Eine gemeinsame Arbeit ohne Noten.
+p05 4 | Die viel leichteren Aufgaben. / Die kürzere Zeit am Freitag. / Die freundliche Lehrerin.
+p05 5 | Davor, in einem Kurs zu viele Beispiele zu benutzen. / Davor, Aufgaben jede Woche zu korrigieren. / Davor, Statistik erst spät zu lernen.
+p06 2 | Er nahm es wieder mit ins Lager zurück. / Er stellte es einfach vor die Haustür. / Er legte noch eine Karte in den Briefkasten.
+p06 3 | Die Lampe war nicht mehr auf Lager. / Der Shop hatte seine Nachricht nie bekommen. / Herr Kaya hatte noch nicht bezahlt.
+p06 4 | Sie zahlte ihm das Geld zurück. / Sie rief den Fahrer noch einmal an. / Sie fuhr selbst zu der Nachbarin.
+p06 5 | Der Fahrer war schuld; er hätte an beiden Tagen länger warten müssen. / Der Shop arbeitete schlecht; er beantwortete keine einzige Beschwerde. / Herr Kaya war selbst schuld; er hatte die Lampe viel zu spät bestellt.
+p07 1 | Von der Lehrerin. / Von mehreren Eltern. / Von der Nachbarschule.
+p07 2 | Als lustig. / Als erholsam. / Als ganz normal.
+p07 3 | Einen langen Spaziergang mit ihren Familien. / Einen Tag, der einfach nur langweilig war. / Streit mit den Eltern über die Schule.
+p07 4 | Streit in der Klasse und verlorene Geräte. / Zu viele Hausaufgaben und zu wenig Schlaf. / Eine kaputte Kiste und fehlende Schlüssel.
+p07 5 | Ein Verbot im Unterricht wirkt besser als ein freiwilliger Tag. / Schon ein einziger Tag verändert das Verhalten für immer. / Der Versuch war sinnlos, weil zwei Teilnehmende abbrachen.
+p08 1 | Mit Resten aus Restaurants in der Nähe. / Mit Gemüse aus dem Garten des Vereins. / Mit Ware, die der Verein günstig einkauft.
+p08 2 | Die Märkte liefern sie jeden Morgen kostenlos. / Die Gäste bringen sie am Dienstag selbst mit. / Ein Nachbar fährt sie mit seinem Auto dorthin.
+p08 3 | Jede Woche kocht eine andere Gruppe. / Die Gäste stimmen am Abend darüber ab. / Für teure Zutaten fehlt dem Verein das Geld.
+p08 4 | Eine Versicherung und ein Anwalt. / Ein Gewerbe und eine Kasse. / Ein Vertrag mit jedem Markt.
+p08 5 | Damit, dass viele Menschen in der Stadt Mitleid und Hilfe brauchen. / Damit, dass Studierende sonst am Dienstag nichts Warmes essen. / Damit, dass gutes Gemüse in den Märkten viel zu teuer geworden ist.
+p09 1 | Der Baum war krank und gefährlich. / Die Wurzeln beschädigten das Haus. / Sie brauchte dort einen Parkplatz.
+p09 2 | Der Antrag kam erst nach acht Wochen an. / Der Baum stand auf einem privaten Grundstück. / Bäume dürfen nur im Sommer gefällt werden.
+p09 3 | Alle waren einer Meinung. / Sieben dafür, vier dagegen. / Es interessierte niemanden.
+p09 4 | Einen Anwalt aus der Nachbarschaft. / Eine Liste mit allen Unterschriften. / Ein Angebot für einen neuen Baum.
+p09 5 | Dass der Baum im Herbst viel Schmutz machte. / Dass der Rückschnitt so viel Geld kostete. / Dass die anderen Mieter mehr Licht hatten.
+p10 1 | Er konnte sein Gepäck nirgends finden. / Er hatte seinen Pass zu Hause vergessen. / Er wusste nicht, wie man nach Wien kommt.
+p10 2 | Sie hatten schon alles in einem früheren Kurs gelernt. / Die Lehrerin hatte sie vorher ausdrücklich darum gebeten. / Sie waren nach der langen Reise zu müde zum Sprechen.
+p10 3 | Regeln, die die Lehrerin erklärte. / Neue Wörter aus dem Kursbuch. / Termine und Adressen in Wien.
+p10 4 | Schwierige Vokabeln. / Die Zeitformen der Verben. / Die richtige Aussprache.
+p10 5 | Im Unterricht, beim Nachfragen. / Abends allein mit seinem Heft. / Zu Hause, mit digitalen Übungen.
+p11 1 | Alle Kassen für den nächsten Tag abrechnen. / Die Ware für die nächste Woche bestellen. / Den Laden für neue Regale umbauen.
+p11 2 | Sprechen ist während der Schicht verboten; der Leiter kontrolliert das streng. / Die meisten kennen sich kaum; das Team wechselt jede Woche komplett. / Sie wollen niemanden wecken; über dem Laden wohnen viele Familien.
+p11 3 | Sie passt sich nach etwa einer Woche ganz an. / Sie macht nur älteren Menschen Probleme. / Sie lässt sich mit gutem Essen schnell umstellen.
+p11 4 | Weil die Arbeit nachts leichter und ruhiger ist. / Weil sie sonst keine andere Stelle finden. / Weil der Schichtleiter frisches Brot mitbringt.
+p11 5 | Sie dauert länger als am Tag. / Dann wird die neue Ware geliefert. / Dann plant man die nächste Schicht.
+p12 1 | Die Turnhalle wurde von der Gemeinde für immer geschlossen. / Zu den Kursen kamen plötzlich keine Kinder mehr. / Für die Miete der Halle fehlte schon lange das Geld.
+p12 2 | Ein neuer Vorstand wurde gewählt. / Sie musste kurzfristig ausfallen. / Achtzig Eltern kamen und stritten.
+p12 3 | Sie fragte nach einer Spende für die Hallenmiete. / Sie suchte eine Nachfolgerin für die Vorsitzende. / Sie bat alle Eltern um eine lange Versammlung.
+p12 4 | Drei Personen mit sehr viel Arbeit. / Eine bezahlte Leiterin für alle Kurse. / Zwei Vereine mit einem Vorstand.
+p12 5 | Daran, dass zu wenig Geld für gute Übungsleiter da war. / Daran, dass die Zahl der Mitglieder ständig zurückging. / Daran, dass die Satzung alles viel zu genau vorschrieb.
+s01 2 | Sie rief einen teuren Schlüsseldienst. / Der Schlüssel lag doch noch im Briefkasten. / Die Tür war die ganze Zeit offen.
+s01 3 | Sie war genervt und müde. / Sie suchte mit ihr im Hof. / Sie öffnete erst am Morgen.
+s01 4 | Eine größere Tasche mit vielen Fächern. / Ein neues Schloss für die Wohnungstür. / Einen zweiten Schlüssel für die Nachbarin.
+s01 5 | Nachbarn sind meistens zu neugierig. / Einen Schlüssel verliert man nur einmal. / Man soll nach der Arbeit nicht schwimmen.
+s02 1 | Die Menge an Salz, die man nimmt. / Der Preis, den das Mehl kostet. / Die Größe, die der Ofen hat.
+s02 2 | Der Teig wird langsam trocken. / Maschinen formen den Teig. / Der Teig wird schon gebacken.
+s02 4 | Es ist noch nicht gesalzen. / Es ist noch viel zu teuer. / Es hat noch keine Kruste.
+s02 5 | Er arbeitet eigentlich sehr wenig. / Er wartet am Morgen auf Kunden. / Die Maschinen machen alles allein.
+s03 2 | Vor gefährlichen Tieren im Wald. / Vor einem gesperrten Weg im Tal. / Vor einer Hütte ohne freie Betten.
+s03 3 | Sie hatten seit dem Morgen nichts gegessen. / Sie wollten den letzten Zug erreichen. / Sie hatten Angst vor dem fremden Mann.
+s03 5 | Sie ging allein ins Tal zurück. / Sie hatte gar keine Angst. / Sie wollte nie wieder wandern.
+s04 1 | Er hatte Hunger, weil Aylin ihn morgens nicht fütterte. / Er hörte im Flur die Kinder der Nachbarn. / Er war krank und musste oft zum Tierarzt.
+s04 2 | Sie klopften freundlich an und fragten nach dem Problem. / Sie riefen sofort die Polizei und den Vermieter an. / Sie brachten einen Kuchen und stellten sich vor.
+s04 3 | Eine Versammlung mit allen Bewohnern im Haus. / Den Hund zu einer anderen Familie zu geben. / Den Hund nachts zur Arbeit mitzunehmen.
+s04 4 | Er brauchte dringend etwas Geld. / Er wollte selbst einen Hund kaufen. / Der Vermieter hatte es verlangt.
+s04 5 | Eine schriftliche Beschwerde wirkt am schnellsten. / Hunde gehören nicht in ein Haus mit Babys. / Rentner haben zu viel Zeit für andere Leute.
+s05 1 | Es macht einfach eine lange Pause. / Es repariert die Muskeln im Körper. / Es wartet auf den nächsten Morgen.
+s05 2 | Man träumt am meisten. / Die Gefühle werden geordnet. / Man wacht mehrmals auf.
+s05 3 | Man träumt viel länger. / Man isst deutlich weniger. / Die Muskeln werden stärker.
+s05 5 | Abends fernsehen, bis man richtig müde ist. / Jeden Tag zu einer anderen Zeit ins Bett gehen. / Bei Problemen am besten gleich eine Tablette.
+s06 1 | Sein Vater hatte es selbst gebaut. / Ein Freund hatte es ihm geliehen. / Es hatte lange dafür gespart.
+s06 2 | „Schau auf den Boden!“ / „Fahr nicht so schnell!“ / „Halt dich gut fest!“
+s06 3 | Das Kind fiel wieder auf die Seite. / Am Rad ging die Bremse kaputt. / Der Vater hielt es noch fest.
+s06 4 | Das Kind ging wieder öfter zu Fuß. / Der Weg zur Schule dauerte länger. / Das Rad blieb meistens im Keller.
+s06 5 | Sie möchte es bald teuer verkaufen. / Sie fährt damit noch heute zur Arbeit. / Ihr Vater hat es ihr streng verboten.
+s07 2 | Auf dem Markt ist immer alles billiger. / Im Supermarkt kostet alles gleich viel. / Im Januar sind Erdbeeren günstig.
+s07 3 | Im Winter ist der Markt geschlossen. / Die Kunden wollen sie dann nicht. / Der Wagen ist dafür zu kalt.
+s07 4 | Alle Preise werden halbiert. / Dann kommen die ersten Kunden. / Es ist noch fast dunkel.
+s07 5 | Sie bleiben bis zum nächsten Samstag auf dem Platz liegen. / Alle Händler nehmen sie mit und verkaufen sie am Sonntag. / Sie werden zusammen mit dem Müll in Kisten weggeworfen.

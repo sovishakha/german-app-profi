@@ -1,0 +1,2371 @@
+{
+ "id": "s46",
+ "title": "Vom Nutzen der Langeweile",
+ "level": "C1",
+ "theme": "Psychologie & Kreativität",
+ "blurb": "Ein unangenehmer Zustand, dessen Verschwinden folgenreicher ist als seine Anwesenheit.",
+ "paragraphs": [
+  {
+   "de": [
+    "Langeweile gilt als Zustand, den zu vermeiden kaum jemand {{begründen}} muss.",
+    "Psychologisch beschreibt sie jedoch etwas Präziseres als bloßen Zeitüberschuss: das Ausbleiben einer als sinnvoll empfundenen {{Beschäftigung}}.",
+    "Genau deshalb kann man sich in einem vollen Terminkalender langweilen und beim Warten auf einen Zug {{nicht}}.",
+    "Entscheidend ist nicht die Reizmenge, sondern die erlebte {{Bedeutsamkeit}}."
+   ],
+   "enS": [
+    "Boredom counts as a state that hardly anyone has to justify avoiding.",
+    "Psychologically, however, it describes something more precise than a mere surplus of time: the absence of an activity experienced as meaningful.",
+    "That is precisely why one can be bored with a full appointment diary and not be bored while waiting for a train.",
+    "What is decisive is not the quantity of stimuli but the experienced significance."
+   ],
+   "f": [
+    {
+     "1": 0,
+     "6": 1,
+     "9": 2,
+     "10": 3
+    },
+    {
+     "1": 4,
+     "14": 5
+    },
+    {
+     "2": 6,
+     "9": 7
+    },
+    {
+     "0": 8,
+     "1": 9,
+     "7": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     -20,
+     20,
+     -22,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     31,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    [
+     43,
+     44,
+     42,
+     45,
+     -47,
+     47,
+     45,
+     48,
+     -50
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Historisch war Langeweile ein moralisch aufgeladener {{Begriff}}.",
+    "Klöster kannten den Zustand der Trägheit, der als geistliche Gefahr {{galt}}.",
+    "Im 19. Jahrhundert wurde daraus eine bürgerliche Klage über die Leere des {{Daseins}}.",
+    "Erst die Psychologie des 20. Jahrhunderts behandelte den Zustand als messbares {{Phänomen}}."
+   ],
+   "enS": [
+    "Historically boredom was a morally charged concept.",
+    "Monasteries knew the state of sloth, which counted as a spiritual danger.",
+    "In the 19th century this became a bourgeois complaint about the emptiness of existence.",
+    "Only twentieth-century psychology treated the state as a measurable phenomenon."
+   ],
+   "f": [
+    {
+     "1": 11,
+     "5": 12
+    },
+    {
+     "1": 13,
+     "10": 14
+    },
+    {
+     "3": 15
+    },
+    {
+     "6": 16
+    }
+   ],
+   "w": [
+    [
+     50,
+     51,
+     0,
+     52,
+     53,
+     -55,
+     55
+    ],
+    [
+     56,
+     57,
+     58,
+     3,
+     59,
+     -61,
+     4,
+     2,
+     -62,
+     62,
+     1
+    ],
+    [
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     -70,
+     70,
+     71,
+     45,
+     72,
+     73,
+     -75
+    ],
+    [
+     75,
+     45,
+     76,
+     73,
+     77,
+     65,
+     78,
+     58,
+     3,
+     23,
+     79,
+     80
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Experimentelle Befunde deuten darauf hin, dass moderate Langeweile die Bereitschaft zu ungewöhnlichen Verknüpfungen {{erhöht}}.",
+    "Probanden, die zuvor eine monotone Aufgabe erledigt hatten, fanden anschließend mehr Verwendungszwecke für Alltagsgegenstände als die {{Kontrollgruppe}}.",
+    "Die Erklärung liegt weniger in einer geheimnisvollen Kraft der Leere als im {{Wegfall}} äußerer Vorgaben.",
+    "Wo nichts die Aufmerksamkeit bindet, schweift sie ab – und trifft dabei auf Verbindungen, die zielgerichtetes Denken {{übergeht}}."
+   ],
+   "enS": [
+    "Experimental findings suggest that moderate boredom increases the readiness for unusual connections.",
+    "Test subjects who had previously completed a monotonous task subsequently found more uses for everyday objects than the control group.",
+    "The explanation lies less in a mysterious power of emptiness than in the removal of external specifications.",
+    "Where nothing binds attention, it wanders – and in doing so encounters connections that goal-directed thinking passes over."
+   ],
+   "f": [
+    {
+     "2": 17,
+     "4": 18,
+     "13": 19
+    },
+    {
+     "6": 20,
+     "7": 21,
+     "8": 22
+    },
+    {
+     "2": 23
+    },
+    {
+     "4": 24,
+     "5": 25,
+     "7": 26,
+     "9": 27,
+     "16": 28
+    }
+   ],
+   "w": [
+    [
+     81,
+     82,
+     83,
+     83,
+     83,
+     84,
+     85,
+     0,
+     45,
+     86,
+     87,
+     88,
+     -90,
+     90
+    ],
+    [
+     91,
+     92,
+     93,
+     68,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     -102,
+     102,
+     103,
+     104,
+     45,
+     105
+    ],
+    [
+     106,
+     107,
+     108,
+     109,
+     32,
+     110,
+     111,
+     112,
+     113,
+     72,
+     114,
+     63,
+     -116,
+     116,
+     117
+    ],
+    [
+     118,
+     119,
+     45,
+     120,
+     121,
+     -123,
+     123,
+     122,
+     36,
+     124,
+     125,
+     124,
+     126,
+     127,
+     -129,
+     129,
+     -131
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Diese Befunde werden gelegentlich zu einer Kulturkritik {{überdehnt}}, wonach Bildschirme die Fähigkeit zum Nachdenken zerstörten.",
+    "Belastbar ist eine schwächere, aber folgenreichere {{Feststellung}}: Die Gelegenheit zur Langeweile ist weitgehend verschwunden.",
+    "Wartezeiten, Wege und Pausen lassen sich vollständig {{füllen}}, ohne dass eine Entscheidung dafür nötig wäre.",
+    "Nicht die Fähigkeit ist damit verloren, sondern der {{Anlass}}, sie zu gebrauchen."
+   ],
+   "enS": [
+    "These findings are occasionally overstretched into a cultural critique according to which screens destroy the capacity for reflection.",
+    "What is defensible is a weaker but more consequential observation: the opportunity for boredom has largely disappeared.",
+    "Waiting times, journeys and breaks can be filled completely without any decision to that effect being necessary.",
+    "What has been lost is thus not the capacity but the occasion to use it."
+   ],
+   "f": [
+    {
+     "2": 29,
+     "7": 30,
+     "14": 31
+    },
+    {
+     "1": 9,
+     "11": 32,
+     "13": 33
+    },
+    {
+     "4": 34,
+     "7": 35,
+     "14": 36
+    },
+    {
+     "3": 37,
+     "5": 38,
+     "11": 39
+    }
+   ],
+   "w": [
+    [
+     131,
+     82,
+     132,
+     133,
+     134,
+     110,
+     135,
+     -137,
+     137,
+     138,
+     45,
+     139,
+     140,
+     141,
+     142
+    ],
+    [
+     -144,
+     44,
+     144,
+     145,
+     146,
+     -148,
+     148,
+     106,
+     149,
+     150,
+     0,
+     44,
+     151,
+     152
+    ],
+    [
+     153,
+     154,
+     36,
+     155,
+     156,
+     156,
+     157,
+     156,
+     158,
+     158,
+     68,
+     159,
+     160,
+     161,
+     162
+    ],
+    [
+     42,
+     45,
+     139,
+     44,
+     163,
+     164,
+     47,
+     165,
+     166,
+     167,
+     5,
+     168
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zu unterscheiden ist allerdings zwischen zwei {{Formen}}.",
+    "Situative Langeweile endet, sobald sich eine passende Beschäftigung {{findet}}.",
+    "Chronische Langeweile hingegen gilt als Belastung und tritt gemeinsam mit depressiven Symptomen {{auf}}.",
+    "Der beschriebene Nutzen betrifft ausdrücklich nur die {{erste}} Form."
+   ],
+   "enS": [
+    "A distinction must, however, be made between two forms.",
+    "Situational boredom ends as soon as a suitable activity is found.",
+    "Chronic boredom, by contrast, counts as a burden and occurs together with depressive symptoms.",
+    "The benefit described applies explicitly only to the first form."
+   ],
+   "f": [
+    {
+     "1": 40,
+     "2": 41
+    },
+    {
+     "2": 42,
+     "6": 43,
+     "8": 44
+    },
+    {
+     "3": 0,
+     "7": 45,
+     "12": 46
+    },
+    {
+     "1": 47,
+     "3": 48
+    }
+   ],
+   "w": [
+    [
+     5,
+     169,
+     44,
+     170,
+     171,
+     172,
+     173
+    ],
+    [
+     -175,
+     0,
+     175,
+     176,
+     177,
+     68,
+     178,
+     26,
+     177
+    ],
+    [
+     179,
+     0,
+     -181,
+     1,
+     2,
+     181,
+     36,
+     182,
+     183,
+     184,
+     185,
+     186,
+     182
+    ],
+    [
+     165,
+     187,
+     188,
+     189,
+     190,
+     191,
+     45,
+     192,
+     173
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Praktische Empfehlungen fallen entsprechend {{nüchtern}} aus.",
+    "Es genügt offenbar, einzelne Zeitfenster unbesetzt zu lassen, statt Achtsamkeit als weitere Aufgabe zu {{betreiben}}.",
+    "Wer Langeweile lediglich durch eine anspruchsvollere Beschäftigung ersetzt, hat den beschriebenen Effekt gerade {{verfehlt}}.",
+    "Produktiv ist nicht die gefüllte Pause, sondern die {{ausgehaltene}}.",
+    "Ausgehalten werden muss dabei vor allem der Anfang, der unangenehm {{bleibt}}."
+   ],
+   "enS": [
+    "Practical recommendations turn out correspondingly sober.",
+    "It evidently suffices to leave individual time windows unoccupied instead of pursuing mindfulness as yet another task.",
+    "Anyone who merely replaces boredom with a more demanding activity has precisely missed the described effect.",
+    "What is productive is not the filled pause but the endured one.",
+    "What has to be endured above all is the beginning, which remains unpleasant."
+   ],
+   "f": [
+    {
+     "2": 49,
+     "5": 50
+    },
+    {
+     "1": 51,
+     "7": 52,
+     "14": 53
+    },
+    {
+     "7": 54,
+     "8": 55,
+     "10": 47,
+     "13": 56
+    },
+    {
+     "1": 9,
+     "4": 57,
+     "8": 58
+    },
+    {
+     "0": 59,
+     "1": 60,
+     "2": 61,
+     "10": 62
+    }
+   ],
+   "w": [
+    [
+     193,
+     194,
+     -196,
+     196,
+     197,
+     195
+    ],
+    [
+     198,
+     199,
+     200,
+     201,
+     202,
+     -204,
+     5,
+     203,
+     204,
+     -206,
+     2,
+     206,
+     95,
+     5,
+     207
+    ],
+    [
+     208,
+     0,
+     -210,
+     210,
+     68,
+     211,
+     26,
+     210,
+     212,
+     58,
+     187,
+     213,
+     214,
+     -216
+    ],
+    [
+     216,
+     44,
+     42,
+     45,
+     217,
+     155,
+     47,
+     218,
+     219
+    ],
+    [
+     -220,
+     220,
+     10,
+     221,
+     222,
+     222,
+     165,
+     223,
+     4,
+     224,
+     225
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Erholung",
+  "Ablenkung",
+  "vermeiden",
+  "Aufgabe",
+  "Konzentration",
+  "Freizeit",
+  "Reiz"
+ ],
+ "glossary": [
+  [
+   "der Zeitüberschuss",
+   "surplus of time"
+  ],
+  [
+   "die Bedeutsamkeit",
+   "significance"
+  ],
+  [
+   "die Verknüpfung, -en",
+   "connection, link"
+  ],
+  [
+   "der Verwendungszweck, -e",
+   "purpose, use"
+  ],
+  [
+   "der Wegfall",
+   "removal, elimination"
+  ],
+  [
+   "abschweifen",
+   "to wander (of thoughts)"
+  ],
+  [
+   "überdehnen",
+   "to overstretch"
+  ],
+  [
+   "belastbar",
+   "defensible, robust"
+  ],
+  [
+   "der Anlass, ¨-e",
+   "occasion, prompt"
+  ],
+  [
+   "aushalten",
+   "to endure"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wie definiert der Text Langeweile psychologisch?",
+   "o": [
+    "Als Folge von zu vielen Reizen in zu kurzer Zeit.",
+    "Als reinen Überschuss an freier Zeit im Alltag.",
+    "Als Ausbleiben einer als sinnvoll empfundenen Beschäftigung.",
+    "Als eine leichte Form von körperlicher Müdigkeit."
+   ],
+   "a": 2,
+   "e": "Deshalb kann man sich auch mit vollem Kalender langweilen."
+  },
+  {
+   "q": "Was zeigten die Experimente mit der monotonen Aufgabe?",
+   "o": [
+    "Sie fanden mehr Verwendungszwecke für Alltagsgegenstände.",
+    "Sie arbeiteten danach deutlich langsamer als vorher.",
+    "Sie erinnerten sich schlechter an Alltagsgegenstände.",
+    "Sie unterschieden sich nicht von der Kontrollgruppe."
+   ],
+   "a": 0,
+   "e": "Moderate Langeweile erhöhte die Bereitschaft zu ungewöhnlichen Verknüpfungen."
+  },
+  {
+   "q": "Wie erklärt der Text diesen Effekt?",
+   "o": [
+    "Durch eine geheimnisvolle Kraft der Leere.",
+    "Durch bessere Erholung im Schlaf.",
+    "Durch eine höhere Belohnung danach.",
+    "Durch den Wegfall äußerer Vorgaben."
+   ],
+   "a": 3,
+   "e": "Ungebundene Aufmerksamkeit schweift ab und findet neue Verbindungen."
+  },
+  {
+   "q": "Welche Aussage hält der Text für belastbar?",
+   "o": [
+    "Bildschirme zerstören die Fähigkeit zum Nachdenken.",
+    "Die Gelegenheit zur Langeweile ist verschwunden.",
+    "Jede Form von Langeweile führt zu Depressionen.",
+    "Achtsamkeit ersetzt die Langeweile vollständig."
+   ],
+   "a": 1,
+   "e": "Verloren ist der Anlass, nicht die Fähigkeit."
+  },
+  {
+   "q": "Welche Empfehlung ergibt sich daraus?",
+   "o": [
+    "Pausen mit anspruchsvolleren Aufgaben füllen.",
+    "Einzelne Zeitfenster unbesetzt lassen.",
+    "Achtsamkeit täglich als feste Aufgabe üben.",
+    "Wartezeiten möglichst ganz vermeiden."
+   ],
+   "a": 1,
+   "e": "„Produktiv ist nicht die gefüllte Pause, sondern die ausgehaltene.“"
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erläutern Sie in 1–2 Sätzen, warum eine gefüllte Pause den beschriebenen Effekt verfehlt.",
+   "model": "Der Effekt entsteht gerade dadurch, dass keine äußere Vorgabe die Aufmerksamkeit bindet. Wird die Pause durch eine anspruchsvolle Tätigkeit ersetzt, bleibt das Abschweifen und damit die unerwartete Verknüpfung aus.",
+   "kw": [
+    "Vorgabe",
+    "bindet",
+    "ersetzt",
+    "Abschweifen",
+    "Verknüpfung"
+   ]
+  },
+  {
+   "q": "Wann waren Sie zuletzt gelangweilt – und was ist daraus entstanden? 1–2 Sätze.",
+   "model": "Zuletzt habe ich mich bei einer langen Zugfahrt ohne Empfang gelangweilt und dabei angefangen, eine alte Idee neu zu durchdenken. Ohne diese unfreiwillige Leere hätte ich sie wohl nie wieder aufgegriffen.",
+   "kw": [
+    "gelangweilt",
+    "ohne",
+    "durchdenken",
+    "Leere",
+    "aufgegriffen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Relativsatz mit „den“",
+     "d": "„den“ gehört zu „Zustand“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “den”",
+      "“den” refers to “Zustand”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Modalverb im Nebensatz",
+     "d": "Im Nebensatz steht das Modalverb ganz am Ende, nach dem Infinitiv: „begründen muss“.",
+     "en": [
+      "Modal verb in a subordinate clause",
+      "In a subordinate clause the modal verb comes last, after the infinitive: “begründen muss”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Langeweile",
+    "gilt als Zustand,",
+    "den",
+    "zu vermeiden",
+    "kaum jemand",
+    "begründen muss."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Im 19. Jahrhundert“ und nicht das Subjekt. Das Verb „wurde“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Im 19. Jahrhundert” stands first, not the subject. The verb “wurde” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Daseins“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Daseins”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Im 19. Jahrhundert",
+    "wurde daraus",
+    "eine bürgerliche Klage",
+    "über die Leere",
+    "des Daseins."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Wo“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „schweift“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Wo” fills position one. So the verb of the main clause follows at once: “schweift”."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Verbindungen“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Verbindungen”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wo nichts",
+    "die Aufmerksamkeit bindet,",
+    "schweift sie ab",
+    "– und trifft dabei",
+    "auf Verbindungen,",
+    "die zielgerichtetes Denken",
+    "übergeht."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Infinitiv mit „zu“",
+     "d": "„sie zu gebrauchen“ hängt von einem Wort im anderen Satzteil ab. „zu“ steht direkt vor dem Infinitiv, bei trennbaren Verben in der Mitte.",
+     "en": [
+      "Infinitive with “zu”",
+      "“sie zu gebrauchen” depends on a word in the other part of the sentence. “zu” comes right before the infinitive; with separable verbs it goes in the middle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nicht die Fähigkeit",
+    "ist damit verloren,",
+    "sondern",
+    "der Anlass,",
+    "sie zu gebrauchen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz mit „sobald“",
+     "d": "Nach „sobald“ wandert das konjugierte Verb ans Ende: „findet“.",
+     "en": [
+      "Subordinate clause with “sobald”",
+      "After “sobald” the conjugated verb moves to the end: “findet”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Situative Langeweile",
+    "endet,",
+    "sobald sich",
+    "eine passende Beschäftigung",
+    "findet."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "„Ausgehalten“ steht vorn, weil es betont ist. Das konjugierte Verb „muss“ bleibt an seinem Platz.",
+     "en": [
+      "Participle in first position",
+      "“Ausgehalten” stands first because it is stressed. The conjugated verb “muss” keeps its place."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „der“",
+     "d": "„der“ gehört zu „der Anfang“. Im Relativsatz ist es das Subjekt, also Nominativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “der”",
+      "“der” refers to “der Anfang”. In the relative clause it is the subject, so nominative. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ausgehalten",
+    "werden muss",
+    "dabei vor allem",
+    "der Anfang,",
+    "der unangenehm",
+    "bleibt."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "die Gefahr, -en",
+   "danger, risk · Gefahr laufen: to run the risk",
+   "Gefahr"
+  ],
+  [
+   "anschließend",
+   "afterwards, subsequently",
+   "anschließend"
+  ],
+  [
+   "betreiben",
+   "to pursue, engage in · also: to run, operate",
+   "betreiben"
+  ],
+  [
+   "füllen",
+   "to fill",
+   "füllen"
+  ],
+  [
+   "zerstören",
+   "to destroy",
+   "zerstörten"
+  ],
+  [
+   "die Gelegenheit, -en",
+   "opportunity, occasion",
+   "Gelegenheit"
+  ],
+  [
+   "sobald",
+   "as soon as (conjunction)",
+   "sobald"
+  ],
+  [
+   "die Aufmerksamkeit",
+   "attention",
+   "Aufmerksamkeit"
+  ],
+  [
+   "das Phänomen, -e",
+   "phenomenon",
+   "Phänomen"
+  ],
+  [
+   "ungewöhnlich",
+   "unusual, out of the ordinary",
+   "ungewöhnlichen"
+  ],
+  [
+   "moralisch",
+   "moral · moralisch aufgeladen: morally charged",
+   "moralisch"
+  ],
+  [
+   "erledigen",
+   "to deal with, get done · of a task: to complete",
+   "erledigt"
+  ],
+  [
+   "gelegentlich",
+   "occasional · adverbially: occasionally",
+   "gelegentlich"
+  ],
+  [
+   "übergehen",
+   "to pass over, skip · also: to pass into",
+   "übergeht"
+  ],
+  [
+   "experimentell",
+   "experimental",
+   "Experimentelle"
+  ],
+  [
+   "unangenehm",
+   "unpleasant, uncomfortable",
+   "unangenehm"
+  ]
+ ],
+ "words": [
+  [
+   "die Langeweile",
+   "boredom"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "als",
+   "as · gelten als: to be regarded as"
+  ],
+  [
+   "der Zustand, ¨-e",
+   "state, condition"
+  ],
+  [
+   "der",
+   "which · relative pronoun"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "vermeiden",
+   "to avoid"
+  ],
+  [
+   "kaum",
+   "hardly, scarcely"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "begründen",
+   "to justify, to give reasons for"
+  ],
+  [
+   "müssen",
+   "to have to, must"
+  ],
+  [
+   "psychologisch",
+   "psychologically"
+  ],
+  [
+   "beschreiben",
+   "to describe"
+  ],
+  [
+   "sie",
+   "it · refers to die Langeweile"
+  ],
+  [
+   "jedoch",
+   "however"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "präzise",
+   "precise · etwas Präziseres: something more precise"
+  ],
+  [
+   "als",
+   "than · after a comparative"
+  ],
+  [
+   "bloß",
+   "mere, pure"
+  ],
+  [
+   "der Zeitüberschuss",
+   "surplus of time"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Ausbleiben",
+   "absence, failure to appear"
+  ],
+  [
+   "eine",
+   "of a · genitive"
+  ],
+  [
+   "als",
+   "as"
+  ],
+  [
+   "sinnvoll",
+   "meaningful, sensible"
+  ],
+  [
+   "empfinden",
+   "to feel, to perceive · als sinnvoll empfunden: felt to be meaningful"
+  ],
+  [
+   "die Beschäftigung, -en",
+   "activity, occupation"
+  ],
+  [
+   "genau",
+   "precisely, exactly"
+  ],
+  [
+   "deshalb",
+   "for that reason, therefore"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sich langweilen",
+   "to be bored"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "voll",
+   "full"
+  ],
+  [
+   "der Terminkalender, -",
+   "appointments diary, calendar"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "bei",
+   "while, when · beim Warten: while waiting"
+  ],
+  [
+   "das Warten",
+   "waiting"
+  ],
+  [
+   "warten auf",
+   "to wait for"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Zug, ¨-e",
+   "train"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "entscheidend",
+   "decisive, crucial"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Reizmenge, -n",
+   "amount of stimulation"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "erlebt",
+   "experienced, felt"
+  ],
+  [
+   "die Bedeutsamkeit",
+   "significance, meaningfulness"
+  ],
+  [
+   "historisch",
+   "historically"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "moralisch",
+   "moral, morally"
+  ],
+  [
+   "aufgeladen",
+   "charged · moralisch aufgeladen: morally charged"
+  ],
+  [
+   "der Begriff, -e",
+   "term, concept"
+  ],
+  [
+   "das Kloster, ¨-",
+   "monastery, convent"
+  ],
+  [
+   "kennen",
+   "to know, to be familiar with"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "die",
+   "of the · genitive feminine"
+  ],
+  [
+   "die Trägheit",
+   "sloth, inertia"
+  ],
+  [
+   "geistlich",
+   "spiritual, religious"
+  ],
+  [
+   "die Gefahr, -en",
+   "danger, risk"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "neunzehnte",
+   "nineteenth"
+  ],
+  [
+   "das Jahrhundert, -e",
+   "century"
+  ],
+  [
+   "werden aus",
+   "to turn into · daraus wurde: this turned into"
+  ],
+  [
+   "daraus",
+   "out of it, from this"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "bürgerlich",
+   "bourgeois, middle-class"
+  ],
+  [
+   "die Klage, -n",
+   "complaint, lament"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "die Leere",
+   "emptiness, void"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "das Dasein",
+   "existence"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "die Psychologie",
+   "psychology"
+  ],
+  [
+   "zwanzigste",
+   "twentieth"
+  ],
+  [
+   "behandeln",
+   "to treat, to deal with"
+  ],
+  [
+   "messbar",
+   "measurable"
+  ],
+  [
+   "das Phänomen, -e",
+   "phenomenon"
+  ],
+  [
+   "experimentell",
+   "experimental"
+  ],
+  [
+   "der Befund, -e",
+   "finding, result"
+  ],
+  [
+   "darauf hindeuten, dass",
+   "to indicate that, to point to · deuten darauf hin"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "moderat",
+   "moderate"
+  ],
+  [
+   "die Bereitschaft",
+   "willingness, readiness"
+  ],
+  [
+   "zu",
+   "to, for · die Bereitschaft zu: willingness for"
+  ],
+  [
+   "ungewöhnlich",
+   "unusual, out of the ordinary"
+  ],
+  [
+   "die Verknüpfung, -en",
+   "connection, link"
+  ],
+  [
+   "erhöhen",
+   "to increase, to raise"
+  ],
+  [
+   "der Proband, -en",
+   "test subject, participant"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "zuvor",
+   "before, beforehand"
+  ],
+  [
+   "monoton",
+   "monotonous"
+  ],
+  [
+   "die Aufgabe, -n",
+   "task"
+  ],
+  [
+   "erledigen",
+   "to complete, to deal with"
+  ],
+  [
+   "haben",
+   "had (completed) · helper verb"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "anschließend",
+   "afterwards, subsequently"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "der Verwendungszweck, -e",
+   "use, purpose"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "der Alltagsgegenstand, ¨-e",
+   "everyday object"
+  ],
+  [
+   "als",
+   "than · mehr … als: more … than"
+  ],
+  [
+   "die Kontrollgruppe, -n",
+   "control group"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "die Erklärung, -en",
+   "explanation"
+  ],
+  [
+   "liegen in",
+   "to lie in, to be found in"
+  ],
+  [
+   "weniger … als",
+   "less … than"
+  ],
+  [
+   "eine",
+   "a · dative feminine"
+  ],
+  [
+   "geheimnisvoll",
+   "mysterious"
+  ],
+  [
+   "die Kraft, ¨-e",
+   "power, strength"
+  ],
+  [
+   "die",
+   "of · genitive feminine"
+  ],
+  [
+   "als",
+   "than · weniger … als: less … than"
+  ],
+  [
+   "der Wegfall",
+   "removal, disappearance, loss"
+  ],
+  [
+   "äußere",
+   "outer, external"
+  ],
+  [
+   "die Vorgabe, -n",
+   "requirement, instruction, guideline"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "die Aufmerksamkeit",
+   "attention"
+  ],
+  [
+   "binden",
+   "to hold, to tie up · Aufmerksamkeit binden: to hold attention"
+  ],
+  [
+   "abschweifen",
+   "to wander off, to digress · schweift … ab"
+  ],
+  [
+   "sie",
+   "it · refers to die Aufmerksamkeit"
+  ],
+  [
+   "auf etwas treffen",
+   "to come across something"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "die Verbindung, -en",
+   "connection"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "zielgerichtet",
+   "goal-directed, purposeful"
+  ],
+  [
+   "das Denken",
+   "thinking"
+  ],
+  [
+   "übergehen",
+   "to pass over, to skip"
+  ],
+  [
+   "dieser",
+   "these"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "gelegentlich",
+   "occasionally, occasional"
+  ],
+  [
+   "zu",
+   "into"
+  ],
+  [
+   "die Kulturkritik",
+   "cultural criticism"
+  ],
+  [
+   "überdehnen",
+   "to overstretch"
+  ],
+  [
+   "wonach",
+   "according to which"
+  ],
+  [
+   "der Bildschirm, -e",
+   "screen"
+  ],
+  [
+   "die Fähigkeit, -en",
+   "ability"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "das Nachdenken",
+   "thinking, reflection"
+  ],
+  [
+   "zerstören",
+   "to destroy"
+  ],
+  [
+   "belastbar",
+   "sound, robust (evidence) · of people: resilient"
+  ],
+  [
+   "eine",
+   "a (feminine)"
+  ],
+  [
+   "schwach",
+   "weak · comparative: weaker"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "folgenreich",
+   "consequential · comparative: more consequential"
+  ],
+  [
+   "die Feststellung, -en",
+   "observation, finding"
+  ],
+  [
+   "die Gelegenheit, -en",
+   "opportunity, occasion"
+  ],
+  [
+   "zu",
+   "to the · zu + der"
+  ],
+  [
+   "weitgehend",
+   "largely, to a great extent"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "die Wartezeit, -en",
+   "waiting time"
+  ],
+  [
+   "der Weg, -e",
+   "journey, way"
+  ],
+  [
+   "die Pause, -n",
+   "break, pause"
+  ],
+  [
+   "sich füllen lassen",
+   "can be filled"
+  ],
+  [
+   "vollständig",
+   "completely"
+  ],
+  [
+   "ohne dass",
+   "without (something happening)"
+  ],
+  [
+   "die Entscheidung, -en",
+   "decision"
+  ],
+  [
+   "dafür",
+   "for it, for that"
+  ],
+  [
+   "nötig",
+   "necessary"
+  ],
+  [
+   "sein",
+   "would be · Konjunktiv II"
+  ],
+  [
+   "damit",
+   "thereby, with that"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Anlass, ¨-e",
+   "occasion, reason, cause"
+  ],
+  [
+   "sie",
+   "it · refers to die Fähigkeit"
+  ],
+  [
+   "gebrauchen",
+   "to use"
+  ],
+  [
+   "unterscheiden",
+   "to distinguish · ist zu unterscheiden: must be distinguished"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Form, -en",
+   "form, kind"
+  ],
+  [
+   "situativ",
+   "situational"
+  ],
+  [
+   "enden",
+   "to end"
+  ],
+  [
+   "sobald",
+   "as soon as"
+  ],
+  [
+   "sich finden",
+   "to turn up, to be found"
+  ],
+  [
+   "passend",
+   "suitable, fitting"
+  ],
+  [
+   "chronisch",
+   "chronic"
+  ],
+  [
+   "hingegen",
+   "by contrast, on the other hand"
+  ],
+  [
+   "die Belastung, -en",
+   "strain, burden"
+  ],
+  [
+   "auftreten",
+   "to occur, to appear · tritt … auf"
+  ],
+  [
+   "gemeinsam",
+   "together"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "depressiv",
+   "depressive"
+  ],
+  [
+   "das Symptom, -e",
+   "symptom"
+  ],
+  [
+   "beschreiben",
+   "to describe · beschrieben: described"
+  ],
+  [
+   "der Nutzen",
+   "benefit, use"
+  ],
+  [
+   "betreffen",
+   "to concern, to apply to"
+  ],
+  [
+   "ausdrücklich",
+   "explicitly, expressly"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "praktisch",
+   "practical"
+  ],
+  [
+   "die Empfehlung, -en",
+   "recommendation"
+  ],
+  [
+   "nüchtern ausfallen",
+   "to turn out sober, modest · fallen … aus"
+  ],
+  [
+   "entsprechend",
+   "accordingly"
+  ],
+  [
+   "nüchtern",
+   "sober, matter-of-fact"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "genügen",
+   "to be enough, to suffice"
+  ],
+  [
+   "offenbar",
+   "apparently, evidently"
+  ],
+  [
+   "einzeln",
+   "individual, single"
+  ],
+  [
+   "das Zeitfenster, -",
+   "time slot, window of time"
+  ],
+  [
+   "unbesetzt lassen",
+   "to leave free, unfilled"
+  ],
+  [
+   "statt … zu",
+   "instead of (doing)"
+  ],
+  [
+   "die Achtsamkeit",
+   "mindfulness"
+  ],
+  [
+   "weiter",
+   "further, another"
+  ],
+  [
+   "betreiben",
+   "to pursue, to engage in · also: to run, to operate"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "lediglich",
+   "merely, only"
+  ],
+  [
+   "ersetzen durch",
+   "to replace with"
+  ],
+  [
+   "anspruchsvoll",
+   "demanding · comparative: more demanding"
+  ],
+  [
+   "haben",
+   "has (missed) · helper verb"
+  ],
+  [
+   "der Effekt, -e",
+   "effect"
+  ],
+  [
+   "gerade",
+   "precisely, just"
+  ],
+  [
+   "verfehlen",
+   "to miss, to fail to achieve"
+  ],
+  [
+   "produktiv",
+   "productive"
+  ],
+  [
+   "gefüllt",
+   "filled"
+  ],
+  [
+   "die",
+   "the one · die ausgehaltene (Pause)"
+  ],
+  [
+   "aushalten",
+   "to endure, to bear"
+  ],
+  [
+   "werden",
+   "to be · forms the passive"
+  ],
+  [
+   "dabei",
+   "here, in this"
+  ],
+  [
+   "vor allem",
+   "above all, especially"
+  ],
+  [
+   "der Anfang, ¨-e",
+   "beginning"
+  ],
+  [
+   "unangenehm",
+   "unpleasant, uncomfortable"
+  ],
+  [
+   "bleiben",
+   "to remain, to stay"
+  ]
+ ],
+ "forms": [
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "vermeiden",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "begründen",
+   "Infinitiv",
+   "base form",
+   [
+    "begründen muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to justify"
+   ]
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "begründen muss",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "has to justify"
+   ]
+  ],
+  [
+   "beschreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "empfinden",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "langweilen kann",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can be bored"
+   ]
+  ],
+  [
+   "langweilen",
+   "Infinitiv",
+   "base form",
+   [
+    "langweilen kann",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can be bored"
+   ]
+  ],
+  [
+   "entscheiden",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erleben",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufladen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "gelten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "behandeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hindeuten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "hindeuten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erhöhen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erledigen",
+   "Partizip II",
+   "past participle",
+   [
+    "erledigt hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had completed"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "erledigt hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had completed"
+   ]
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "binden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abschweifen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "abschweifen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "treffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "übergehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   [
+    "überdehnt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are overstretched"
+   ]
+  ],
+  [
+   "überdehnen",
+   "Partizip II",
+   "past participle",
+   [
+    "überdehnt werden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "are overstretched"
+   ]
+  ],
+  [
+   "zerstören",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "verschwunden ist",
+    "Perfekt",
+    "present perfect",
+    "has disappeared"
+   ]
+  ],
+  [
+   "verschwinden",
+   "Partizip II",
+   "past participle",
+   [
+    "verschwunden ist",
+    "Perfekt",
+    "present perfect",
+    "has disappeared"
+   ]
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present, plural",
+   [
+    "füllen lassen",
+    "lassen + Infinitiv",
+    "can be done",
+    "can be filled"
+   ]
+  ],
+  [
+   "füllen",
+   "Infinitiv",
+   "base form",
+   [
+    "füllen lassen",
+    "lassen + Infinitiv",
+    "can be done",
+    "can be filled"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "verloren ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is lost"
+   ]
+  ],
+  [
+   "verlieren",
+   "Partizip II",
+   "past participle",
+   [
+    "verloren ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is lost"
+   ]
+  ],
+  [
+   "gebrauchen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "unterscheiden",
+   "Infinitiv",
+   "base form",
+   [
+    "unterscheiden ist",
+    "sein + zu + Infinitiv",
+    "must be done",
+    "must be distinguished"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "unterscheiden ist",
+    "sein + zu + Infinitiv",
+    "must be done",
+    "must be distinguished"
+   ]
+  ],
+  [
+   "enden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "passen",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "finden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "auftreten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "auftreten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "beschreiben",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "betreffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausfallen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ausfallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "genügen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "betreiben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "ersetzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "verfehlt hat",
+    "Perfekt",
+    "present perfect",
+    "has missed"
+   ]
+  ],
+  [
+   "verfehlen",
+   "Partizip II",
+   "past participle",
+   [
+    "verfehlt hat",
+    "Perfekt",
+    "present perfect",
+    "has missed"
+   ]
+  ],
+  [
+   "füllen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "aushalten",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "aushalten",
+   "Partizip II",
+   "past participle",
+   [
+    "Ausgehalten werden muss",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "must be endured"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "Ausgehalten werden muss",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "must be endured"
+   ]
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "Ausgehalten werden muss",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "must be endured"
+   ]
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

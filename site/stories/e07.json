@@ -1,0 +1,2109 @@
+{
+ "id": "e07",
+ "title": "Eine Saison in der dritten Liga",
+ "level": "B1+",
+ "theme": "Sport & Verein",
+ "blurb": "Neun Monate, achtunddreißig Spiele und eine Entscheidung am letzten Spieltag.",
+ "paragraphs": [
+  {
+   "de": [
+    "Der Verein spielt seit vier Jahren in der dritten {{Liga}}.",
+    "Im Juli beginnt die Vorbereitung, im August das erste Spiel um {{Punkte}}.",
+    "Der Trainer hat in dieser Zeit siebenundzwanzig Spieler zur {{Verfügung}}.",
+    "Wer nicht spielt, trainiert trotzdem jeden Tag {{mit}}."
+   ],
+   "enS": [
+    "The club has been playing in the third division for four years.",
+    "Preparation begins in July, the first competitive match in August.",
+    "During this period the coach has twenty-seven players available.",
+    "Anyone who does not play still trains every day."
+   ],
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "2": 1
+    },
+    {
+     "2": 2
+    },
+    {
+     "2": 0,
+     "3": 3,
+     "7": 4
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     10,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     0,
+     21,
+     22,
+     6,
+     23,
+     24,
+     25,
+     26,
+     -28,
+     27
+    ],
+    [
+     28,
+     29,
+     2,
+     30,
+     31,
+     32,
+     33,
+     30
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein Sieg bringt drei Punkte, ein Unentschieden {{einen}}.",
+    "Wer ein Tor mehr schießt als der Gegner, gewinnt – so einfach ist die {{Regel}}.",
+    "Kompliziert wird es erst, wenn zwei Mannschaften am Ende gleich viele Punkte {{haben}}.",
+    "Dann entscheidet die Differenz zwischen erzielten und erhaltenen {{Toren}}."
+   ],
+   "enS": [
+    "A win brings three points, a draw one.",
+    "Whoever scores one goal more than the opponent wins – that is how simple the rule is.",
+    "It only gets complicated when two teams end up with the same number of points.",
+    "Then the difference between goals scored and goals conceded decides."
+   ],
+   "f": [
+    {
+     "2": 5
+    },
+    {
+     "4": 6,
+     "8": 7,
+     "11": 8
+    },
+    {
+     "1": 9,
+     "12": 10
+    },
+    {
+     "1": 11,
+     "5": 12,
+     "7": 13
+    }
+   ],
+   "w": [
+    [
+     34,
+     35,
+     36,
+     37,
+     20,
+     34,
+     -39,
+     39
+    ],
+    [
+     28,
+     34,
+     40,
+     41,
+     42,
+     43,
+     0,
+     44,
+     45,
+     46,
+     47,
+     48,
+     13,
+     49
+    ],
+    [
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     20,
+     61
+    ],
+    [
+     62,
+     63,
+     13,
+     -65,
+     65,
+     -67,
+     67,
+     68,
+     40
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Oktober verletzte sich der Kapitän und fiel für vier Monate {{aus}}.",
+    "Die Mannschaft verlor daraufhin fünf Spiele nacheinander und rutschte auf Platz {{achtzehn}}.",
+    "In der Presse wurde die Entlassung des Trainers offen {{gefordert}}.",
+    "Der Vorstand hielt an ihm fest, was damals kaum jemand {{begriff}}.",
+    "Zirka zweitausend Zuschauer kommen im Schnitt ins {{Stadion}}.",
+    "An kalten Dienstagabenden sind es deutlich {{weniger}}.",
+    "Der Verein beschäftigt insgesamt vierzehn {{Angestellte}}."
+   ],
+   "enS": [
+    "In October the captain was injured and was out for four months.",
+    "The team then lost five matches in a row and slipped to eighteenth place.",
+    "In the press the coach’s dismissal was openly demanded.",
+    "The board stuck with him, which hardly anyone understood at the time.",
+    "On average about two thousand spectators come to the stadium.",
+    "On cold Tuesday evenings there are considerably fewer.",
+    "The club employs fourteen staff in total."
+   ],
+   "f": [
+    {
+     "2": 14,
+     "7": 15,
+     "11": 16
+    },
+    {
+     "2": 17,
+     "8": 18
+    },
+    {
+     "3": 19,
+     "9": 20
+    },
+    {
+     "2": 21,
+     "5": 22,
+     "10": 23
+    },
+    {
+     "3": 24
+    },
+    {
+     "3": 25
+    },
+    {
+     "2": 26
+    }
+   ],
+   "w": [
+    [
+     10,
+     69,
+     70,
+     71,
+     0,
+     72,
+     67,
+     73,
+     74,
+     4,
+     75,
+     73
+    ],
+    [
+     13,
+     56,
+     76,
+     -78,
+     78,
+     18,
+     79,
+     67,
+     80,
+     81,
+     82,
+     83
+    ],
+    [
+     6,
+     7,
+     84,
+     85,
+     13,
+     -87,
+     87,
+     21,
+     88,
+     -90
+    ],
+    [
+     0,
+     -91,
+     -92,
+     91,
+     92,
+     91,
+     93,
+     94,
+     95,
+     96,
+     -98
+    ],
+    [
+     98,
+     99,
+     100,
+     101,
+     102,
+     102,
+     103,
+     104
+    ],
+    [
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111
+    ],
+    [
+     0,
+     1,
+     112,
+     113,
+     114,
+     115
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Februar kämpfte sich die Mannschaft langsam {{zurück}}.",
+    "Zwei Neuzugänge im Winter erwiesen sich als besser als {{erwartet}}.",
+    "Vor allem aber gelang es dem Trainer, die Abwehr neu zu {{ordnen}}.",
+    "Von da an kassierte der Verein im Schnitt nur noch ein Tor pro {{Spiel}}."
+   ],
+   "enS": [
+    "In February the team slowly fought its way back.",
+    "Two winter signings turned out better than expected.",
+    "Above all, though, the coach managed to reorganise the defence.",
+    "From then on the club conceded only one goal per match on average."
+   ],
+   "f": [
+    {
+     "2": 27,
+     "7": 28
+    },
+    {
+     "4": 29,
+     "9": 30
+    },
+    {
+     "3": 31,
+     "11": 32
+    },
+    {
+     "3": 33
+    }
+   ],
+   "w": [
+    [
+     10,
+     116,
+     117,
+     71,
+     13,
+     56,
+     118,
+     117
+    ],
+    [
+     55,
+     -120,
+     10,
+     120,
+     -122,
+     71,
+     122,
+     123,
+     43,
+     124
+    ],
+    [
+     125,
+     125,
+     126,
+     -128,
+     52,
+     128,
+     21,
+     13,
+     -130,
+     130,
+     131,
+     132
+    ],
+    [
+     133,
+     133,
+     133,
+     134,
+     0,
+     1,
+     102,
+     102,
+     135,
+     135,
+     34,
+     40,
+     136,
+     18
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am letzten Spieltag ging es für vier Vereine noch um den {{Abstieg}}.",
+    "Ein Unentschieden hätte gereicht, doch in der achtzigsten Minute stand es null zu {{eins}}.",
+    "Der Ausgleich fiel vier Minuten vor {{Schluss}}, nach einer Ecke.",
+    "Danach schrien einige Zuschauer, andere weinten – oft dieselben {{Leute}}.",
+    "In den letzten Minuten warfen alle Spieler sich nach {{vorn}}.",
+    "Der Torwart lief bei der letzten Ecke bis in den gegnerischen {{Strafraum}}."
+   ],
+   "enS": [
+    "On the final matchday four clubs were still fighting relegation.",
+    "A draw would have been enough, but in the eightieth minute it was nil-one.",
+    "The equaliser came four minutes before the end, from a corner.",
+    "Afterwards some spectators screamed, others cried – often the same people.",
+    "In the final minutes all the players threw themselves forward.",
+    "At the last corner the goalkeeper ran right into the opposing penalty area."
+   ],
+   "f": [
+    {},
+    {
+     "2": 34,
+     "3": 35,
+     "9": 36
+    },
+    {
+     "2": 37
+    },
+    {
+     "1": 38,
+     "5": 39
+    },
+    {
+     "4": 40
+    },
+    {
+     "2": 41
+    }
+   ],
+   "w": [
+    [
+     137,
+     138,
+     139,
+     140,
+     140,
+     74,
+     4,
+     1,
+     141,
+     140,
+     142,
+     -144
+    ],
+    [
+     34,
+     38,
+     144,
+     145,
+     146,
+     6,
+     7,
+     147,
+     148,
+     149,
+     52,
+     150,
+     151,
+     152
+    ],
+    [
+     0,
+     -154,
+     154,
+     4,
+     148,
+     155,
+     156,
+     157,
+     158,
+     159
+    ],
+    [
+     160,
+     161,
+     162,
+     100,
+     163,
+     164,
+     165,
+     166,
+     167
+    ],
+    [
+     6,
+     168,
+     138,
+     148,
+     169,
+     170,
+     26,
+     71,
+     171,
+     171
+    ],
+    [
+     0,
+     172,
+     173,
+     174,
+     175,
+     138,
+     159,
+     176,
+     6,
+     142,
+     -178,
+     -179
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sportlich war die Saison damit {{gerettet}}, wirtschaftlich blieb sie schwierig.",
+    "Die Einnahmen aus Fernsehgeldern liegen in der dritten Liga bei einem Bruchteil der ersten {{beiden}}.",
+    "Der Verein finanziert sich deshalb überwiegend über Zuschauer und lokale {{Sponsoren}}.",
+    "Beides hängt daran, ob am Samstag jemand ins Stadion {{kommt}}."
+   ],
+   "enS": [
+    "In sporting terms the season was thus saved; economically it remained difficult.",
+    "Income from television money in the third division is a fraction of that in the top two.",
+    "The club therefore finances itself predominantly through spectators and local sponsors.",
+    "Both depend on whether anyone comes to the stadium on Saturday."
+   ],
+   "f": [
+    {
+     "1": 42,
+     "5": 43,
+     "7": 44
+    },
+    {
+     "4": 45
+    },
+    {
+     "2": 46
+    },
+    {
+     "1": 47,
+     "9": 48
+    }
+   ],
+   "w": [
+    [
+     179,
+     180,
+     13,
+     181,
+     182,
+     183,
+     184,
+     185,
+     186,
+     187
+    ],
+    [
+     188,
+     -190,
+     190,
+     191,
+     192,
+     6,
+     7,
+     8,
+     9,
+     192,
+     193,
+     -195,
+     195,
+     17,
+     196
+    ],
+    [
+     0,
+     1,
+     197,
+     71,
+     198,
+     -200,
+     200,
+     100,
+     67,
+     201,
+     202
+    ],
+    [
+     203,
+     204,
+     204,
+     205,
+     57,
+     206,
+     96,
+     103,
+     104,
+     101
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Ball",
+  "Karte",
+  "Halbzeit",
+  "Meister",
+  "Kabine",
+  "Pokal"
+ ],
+ "glossary": [
+  [
+   "die Liga, Ligen",
+   "division, league"
+  ],
+  [
+   "zur Verfügung haben",
+   "to have available"
+  ],
+  [
+   "das Unentschieden, -",
+   "draw"
+  ],
+  [
+   "der Gegner, -",
+   "opponent"
+  ],
+  [
+   "ausfallen",
+   "to be out, be unavailable"
+  ],
+  [
+   "die Entlassung, -en",
+   "dismissal, sacking"
+  ],
+  [
+   "der Neuzugang, ¨-e",
+   "new signing"
+  ],
+  [
+   "die Abwehr",
+   "defence"
+  ],
+  [
+   "der Abstieg",
+   "relegation"
+  ],
+  [
+   "der Ausgleich",
+   "equaliser · also: settlement, balance"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wie viele Punkte bringt ein Unentschieden?",
+   "o": [
+    "Keinen.",
+    "Einen.",
+    "Zwei.",
+    "Drei."
+   ],
+   "a": 1,
+   "e": "Ein Sieg bringt drei."
+  },
+  {
+   "q": "Was entscheidet bei Punktgleichheit?",
+   "o": [
+    "Das direkte Spiel zwischen den beiden Mannschaften.",
+    "Ein zusätzliches Spiel auf einem neutralen Platz.",
+    "Die Zahl der Zuschauer im eigenen Stadion.",
+    "Die Differenz zwischen erzielten und erhaltenen Toren."
+   ],
+   "a": 3,
+   "e": "Erst dann wird es kompliziert."
+  },
+  {
+   "q": "Wie reagierte der Vorstand auf die Niederlagenserie?",
+   "o": [
+    "Er entließ den Trainer.",
+    "Er verkaufte den Kapitän.",
+    "Er hielt am Trainer fest.",
+    "Er trat selbst zurück."
+   ],
+   "a": 2,
+   "e": "Kaum jemand begriff das damals."
+  },
+  {
+   "q": "Was war laut Text die wichtigste Verbesserung im Februar?",
+   "o": [
+    "Die neu geordnete Abwehr.",
+    "Die Rückkehr des Kapitäns.",
+    "Der Sieg am letzten Spieltag.",
+    "Das Geld neuer Sponsoren."
+   ],
+   "a": 0,
+   "e": "Danach kassierte der Verein nur noch ein Tor pro Spiel."
+  },
+  {
+   "q": "Wovon hängt die Finanzierung ab?",
+   "o": [
+    "Von Zuschauern und lokalen Sponsoren.",
+    "Vor allem von Fernsehgeldern.",
+    "Von der Stadt und vom Land.",
+    "Vom Verkauf junger Spieler."
+   ],
+   "a": 0,
+   "e": "In der dritten Liga sind Fernsehgelder nur ein Bruchteil."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie in 1–2 Sätzen zusammen, wie die Saison verlief.",
+   "model": "Nach der Verletzung des Kapitäns verlor die Mannschaft fünf Spiele und rutschte fast in den Abstieg. Im Februar ordnete der Trainer die Abwehr neu, und am letzten Spieltag rettete ein später Ausgleich die Saison.",
+   "kw": [
+    "Verletzung",
+    "verlor",
+    "Abstieg",
+    "Abwehr",
+    "Ausgleich"
+   ]
+  },
+  {
+   "q": "Verfolgen Sie eine Mannschaft? Begründen Sie in 1–2 Sätzen.",
+   "model": "Ich verfolge keinen Verein regelmäßig, schaue aber große Turniere gern mit Freunden. Mich interessiert dabei eher die Stimmung als das Ergebnis.",
+   "kw": [
+    "verfolge",
+    "Verein",
+    "Turniere",
+    "Stimmung",
+    "Ergebnis"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „trainiert“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “trainiert”."
+     ]
+    },
+    {
+     "t": "Trennbares Verb: mittrainieren",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „trainiert … mit“.",
+     "en": [
+      "Separable verb: mittrainieren",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “trainiert … mit”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer nicht spielt,",
+    "trainiert",
+    "trotzdem",
+    "jeden Tag",
+    "mit."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „gewinnt“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “gewinnt”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer ein Tor mehr",
+    "schießt",
+    "als der Gegner,",
+    "gewinnt",
+    "– so einfach",
+    "ist die Regel."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „In der Presse“ und nicht das Subjekt. Das Verb „wurde“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“In der Presse” stands first, not the subject. The verb “wurde” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Passiv",
+     "d": "werden + Partizip II: „wurde“ und „gefordert“. Wichtig ist, was passiert, nicht, wer es tut.",
+     "en": [
+      "Passive",
+      "werden + past participle: “wurde” and “gefordert”. What happens matters, not who does it."
+     ]
+    }
+   ],
+   "chunks": [
+    "In der Presse",
+    "wurde",
+    "die Entlassung",
+    "des Trainers",
+    "offen gefordert."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Vor allem aber“ und nicht das Subjekt. Das Verb „gelang“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Vor allem aber” stands first, not the subject. The verb “gelang” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Infinitiv mit „zu“",
+     "d": "„die Abwehr neu zu ordnen“ hängt von einem Wort im anderen Satzteil ab. „zu“ steht direkt vor dem Infinitiv, bei trennbaren Verben in der Mitte.",
+     "en": [
+      "Infinitive with “zu”",
+      "“die Abwehr neu zu ordnen” depends on a word in the other part of the sentence. “zu” comes right before the infinitive; with separable verbs it goes in the middle."
+     ]
+    }
+   ],
+   "chunks": [
+    "Vor allem aber",
+    "gelang es",
+    "dem Trainer,",
+    "die Abwehr",
+    "neu zu ordnen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Konjunktiv II: „hätte gereicht“",
+     "d": "Das ist nicht wirklich so, sondern nur vorgestellt oder möglich.",
+     "en": [
+      "Konjunktiv II: “hätte gereicht”",
+      "This is not real, only imagined or possible."
+     ]
+    },
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „in der achtzigsten Minute“ und nicht das Subjekt. Das Verb „stand“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“in der achtzigsten Minute” stands first, not the subject. The verb “stand” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein Unentschieden",
+    "hätte gereicht,",
+    "doch",
+    "in der achtzigsten Minute",
+    "stand es",
+    "null zu eins."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 0,
+   "notes": [
+    {
+     "t": "„damit“ als Adverb",
+     "d": "„damit“ heißt hier: mit dieser Sache, dadurch. Es ist kein Nebensatz, das Verb bleibt an seinem Platz.",
+     "en": [
+      "“damit” as an adverb",
+      "“damit” means “with this, thereby” here. It does not open a subordinate clause, so the verb keeps its place."
+     ]
+    },
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „wirtschaftlich“ und nicht das Subjekt. Das Verb „blieb“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“wirtschaftlich” stands first, not the subject. The verb “blieb” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sportlich",
+    "war die Saison",
+    "damit gerettet,",
+    "wirtschaftlich",
+    "blieb sie",
+    "schwierig."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "zirka (ca.)",
+   "approximately, about",
+   "Zirka"
+  ],
+  [
+   "die Position, -en",
+   "position, place · also: stance, standpoint",
+   "Position"
+  ],
+  [
+   "das Tor, -e",
+   "goal (in sport) · also: gate",
+   "Tor"
+  ],
+  [
+   "der Trainer, -",
+   "coach, manager",
+   "Trainer"
+  ],
+  [
+   "der Sieg, -e",
+   "victory, win",
+   "Sieg"
+  ],
+  [
+   "kämpfen",
+   "to fight, struggle · sich zurückkämpfen: to fight one's way back",
+   "kämpfte"
+  ],
+  [
+   "schießen",
+   "to shoot · ein Tor schießen: to score a goal",
+   "schießt"
+  ],
+  [
+   "der Kapitän, -e",
+   "captain",
+   "Kapitän"
+  ],
+  [
+   "die Presse",
+   "the press",
+   "Presse"
+  ],
+  [
+   "die Einnahme, -n",
+   "income, takings · also: taking (of a medicine)",
+   "Einnahmen"
+  ]
+ ],
+ "words": [
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Verein, -e",
+   "club, association"
+  ],
+  [
+   "spielen",
+   "to play"
+  ],
+  [
+   "seit",
+   "for · with dative"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "die Liga, Ligen",
+   "league, division"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Juli",
+   "July"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Vorbereitung, -en",
+   "preparation"
+  ],
+  [
+   "der August",
+   "August"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Spiel, -e",
+   "game, match"
+  ],
+  [
+   "um",
+   "for (points)"
+  ],
+  [
+   "der Punkt, -e",
+   "point"
+  ],
+  [
+   "der Trainer, -",
+   "coach"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "siebenundzwanzig",
+   "twenty-seven"
+  ],
+  [
+   "der Spieler, -",
+   "player"
+  ],
+  [
+   "zur Verfügung haben",
+   "to have available"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "mittrainieren",
+   "to train with the others"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Sieg, -e",
+   "win, victory"
+  ],
+  [
+   "bringen",
+   "to bring, to take"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Unentschieden, -",
+   "draw"
+  ],
+  [
+   "einer",
+   "one (point)"
+  ],
+  [
+   "das Tor, -e",
+   "goal"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "schießen",
+   "to shoot, to score"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "der Gegner, -",
+   "opponent"
+  ],
+  [
+   "gewinnen",
+   "to win"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "einfach",
+   "simple, simply"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "kompliziert",
+   "complicated"
+  ],
+  [
+   "werden",
+   "becomes, gets"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Mannschaft, -en",
+   "team"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "gleich",
+   "equally, the same"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "die Differenz, -en",
+   "difference"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "erzielen",
+   "to score"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "erhalten",
+   "received; here: conceded"
+  ],
+  [
+   "der Oktober",
+   "October"
+  ],
+  [
+   "sich verletzen",
+   "to get injured"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "der Kapitän, -e",
+   "captain"
+  ],
+  [
+   "ausfallen",
+   "to be out, to be missing"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "daraufhin",
+   "thereupon, as a result"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "nacheinander",
+   "one after the other"
+  ],
+  [
+   "rutschen",
+   "to slip, to slide"
+  ],
+  [
+   "auf",
+   "to (a position)"
+  ],
+  [
+   "der Platz, ¨-e",
+   "place, position"
+  ],
+  [
+   "achtzehn",
+   "eighteen"
+  ],
+  [
+   "die Presse",
+   "press, newspapers"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "die Entlassung, -en",
+   "dismissal"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "offen",
+   "open, openly"
+  ],
+  [
+   "fordern",
+   "to demand"
+  ],
+  [
+   "der Vorstand, ¨-e",
+   "committee, board"
+  ],
+  [
+   "festhalten an",
+   "to stick with"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "was",
+   "which · refers to the whole sentence"
+  ],
+  [
+   "damals",
+   "back then, at the time"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "begreifen",
+   "to understand, to grasp"
+  ],
+  [
+   "zirka",
+   "about, roughly"
+  ],
+  [
+   "zweitausend",
+   "two thousand"
+  ],
+  [
+   "der Zuschauer, -",
+   "spectator"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "im Schnitt",
+   "on average"
+  ],
+  [
+   "in",
+   "into the · in + das"
+  ],
+  [
+   "das Stadion, Stadien",
+   "stadium"
+  ],
+  [
+   "an",
+   "on"
+  ],
+  [
+   "kalt",
+   "cold"
+  ],
+  [
+   "der Dienstagabend, -e",
+   "Tuesday evening"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "es",
+   "it; here: there"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "beschäftigen",
+   "to employ"
+  ],
+  [
+   "insgesamt",
+   "altogether, in total"
+  ],
+  [
+   "vierzehn",
+   "fourteen"
+  ],
+  [
+   "der/die Angestellte, -n",
+   "employee"
+  ],
+  [
+   "der Februar",
+   "February"
+  ],
+  [
+   "sich zurückkämpfen",
+   "to fight one's way back"
+  ],
+  [
+   "langsam",
+   "slowly"
+  ],
+  [
+   "der Neuzugang, ¨-e",
+   "new signing, newcomer"
+  ],
+  [
+   "der Winter, -",
+   "winter"
+  ],
+  [
+   "sich erweisen als",
+   "to turn out to be"
+  ],
+  [
+   "sich erweisen als",
+   "as · sich erweisen als"
+  ],
+  [
+   "gut",
+   "good · besser: better"
+  ],
+  [
+   "erwarten",
+   "to expect"
+  ],
+  [
+   "vor allem",
+   "above all"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "gelingen",
+   "to succeed · es gelingt ihm: he manages"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "die Abwehr",
+   "defence"
+  ],
+  [
+   "neu",
+   "anew, in a new way"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "ordnen",
+   "to put in order, to sort"
+  ],
+  [
+   "von da an",
+   "from then on"
+  ],
+  [
+   "kassieren",
+   "to collect; here: to concede (a goal)"
+  ],
+  [
+   "nur noch",
+   "only, from then on"
+  ],
+  [
+   "pro",
+   "per"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "der Spieltag, -e",
+   "matchday"
+  ],
+  [
+   "es geht um",
+   "to be about, to be at stake"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Abstieg",
+   "relegation; way down"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "reichen",
+   "to be enough"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "achtzigste",
+   "eightieth"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "stehen",
+   "to be (the score)"
+  ],
+  [
+   "null",
+   "zero, nil"
+  ],
+  [
+   "zu",
+   "to (in a score)"
+  ],
+  [
+   "eins",
+   "one"
+  ],
+  [
+   "der Ausgleich",
+   "equaliser"
+  ],
+  [
+   "fallen",
+   "to fall; here: to be scored"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "der Schluss",
+   "end"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Ecke, -n",
+   "corner"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "schreien",
+   "to scream, to shout"
+  ],
+  [
+   "einige",
+   "some, several"
+  ],
+  [
+   "andere",
+   "others, other people"
+  ],
+  [
+   "weinen",
+   "to cry"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "sich werfen",
+   "to throw oneself"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "nach vorn",
+   "forward"
+  ],
+  [
+   "der Torwart, -e",
+   "goalkeeper"
+  ],
+  [
+   "laufen",
+   "to go, to run"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "die",
+   "the · feminine, dative"
+  ],
+  [
+   "bis",
+   "right, as far as"
+  ],
+  [
+   "gegnerisch",
+   "opposing, the opponent's"
+  ],
+  [
+   "der Strafraum, ¨-e",
+   "penalty area"
+  ],
+  [
+   "sportlich",
+   "in sporting terms"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die Saison, -s",
+   "season"
+  ],
+  [
+   "damit",
+   "with that"
+  ],
+  [
+   "retten",
+   "to save"
+  ],
+  [
+   "wirtschaftlich",
+   "economically, financially"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "sie",
+   "it · die Saison"
+  ],
+  [
+   "schwierig",
+   "difficult"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Einnahme, -n",
+   "income, takings"
+  ],
+  [
+   "aus",
+   "from"
+  ],
+  [
+   "die Fernsehgelder",
+   "television money · plural"
+  ],
+  [
+   "liegen bei",
+   "to be at (an amount)"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Bruchteil, -e",
+   "fraction"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "finanzieren",
+   "to finance, to pay for"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "überwiegend",
+   "mainly, predominantly"
+  ],
+  [
+   "über",
+   "through"
+  ],
+  [
+   "lokal",
+   "local"
+  ],
+  [
+   "der Sponsor, -en",
+   "sponsor"
+  ],
+  [
+   "beides",
+   "both (things)"
+  ],
+  [
+   "hängen an",
+   "to depend on"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "der Samstag, -e",
+   "Saturday"
+  ]
+ ],
+ "forms": [
+  [
+   "spielen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "beginnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "mittrainieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "mittrainieren",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "bringen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schießen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gewinnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "entscheiden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erzielen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "erhalten",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "verletzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausfallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausfallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verlieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rutschen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde gefordert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was demanded"
+   ]
+  ],
+  [
+   "fordern",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde gefordert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was demanded"
+   ]
+  ],
+  [
+   "festhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "festhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "begreifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "beschäftigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zurückkämpfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückkämpfen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erweisen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "erwarten",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "gelingen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ordnen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "kassieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte gereicht",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have been enough"
+   ]
+  ],
+  [
+   "reichen",
+   "Partizip II",
+   "past participle",
+   [
+    "hätte gereicht",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have been enough"
+   ]
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreien",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "weinen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "werfen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "laufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gerettet",
+    "Zustandspassiv",
+    "passive, a state",
+    "was saved"
+   ]
+  ],
+  [
+   "retten",
+   "Partizip II",
+   "past participle",
+   [
+    "war gerettet",
+    "Zustandspassiv",
+    "passive, a state",
+    "was saved"
+   ]
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "finanzieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

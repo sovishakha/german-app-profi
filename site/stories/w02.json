@@ -1,0 +1,2260 @@
+{
+ "id": "w02",
+ "title": "Der erste Tag",
+ "level": "B2",
+ "theme": "Arbeit & Regeln",
+ "blurb": "Elf Formulare erklären alles. Nur die blaue Tasse kommt darin nicht vor.",
+ "paragraphs": [
+  {
+   "de": [
+    "Um halb acht stand Emre Aydin vor einer Tür, die sich nicht öffnen {{ließ}}.",
+    "Seinen Betriebsausweis sollte er erst drinnen {{bekommen}}.",
+    "Der Pförtner suchte seinen Namen auf einer Liste, auf der er nicht {{stand}}.",
+    "So begann sein erster Tag bei einem Hersteller von Hörgeräten mit zwanzig Minuten {{Verspätung}}."
+   ],
+   "enS": [
+    "At half past seven Emre Aydin was standing in front of a door that would not open.",
+    "He was only supposed to get his staff pass inside.",
+    "The gatekeeper looked for his name on a list that it was not on.",
+    "So his first day at a manufacturer of hearing aids began twenty minutes late."
+   ],
+   "f": [
+    {
+     "3": 0,
+     "12": 1,
+     "13": 2
+    },
+    {
+     "2": 3,
+     "6": 4
+    },
+    {
+     "2": 5,
+     "12": 0
+    },
+    {
+     "1": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     -16,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     21,
+     -23,
+     23,
+     24,
+     25,
+     26,
+     7,
+     27,
+     26,
+     28,
+     17,
+     11,
+     29
+    ],
+    [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     -38,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Personalabteilung lag eine Mappe mit elf Formularen {{bereit}}.",
+    "Eine Kollegin las ihm die Hausordnung vor, als wäre sie ein {{Gedicht}}.",
+    "Besucher müssen angemeldet werden, und im Lager gilt ein strenges {{Rauchverbot}}.",
+    "Wer krank ist, meldet sich vor neun Uhr bei der {{Teamleitung}}.",
+    "Jede Arbeitsstunde wird an einem Gerät im Flur {{erfasst}}.",
+    "Emre unterschrieb, dass er alles gelesen und verstanden {{habe}}."
+   ],
+   "enS": [
+    "In the HR department a folder with eleven forms lay ready.",
+    "A colleague read him the house rules as if they were a poem.",
+    "Visitors have to be registered, and a strict smoking ban applies in the warehouse.",
+    "Anyone who is ill contacts the team leader before nine o’clock.",
+    "Every hour of work is recorded on a device in the corridor.",
+    "Emre signed that he had read and understood everything."
+   ],
+   "f": [
+    {
+     "3": 7,
+     "9": 8
+    },
+    {
+     "2": 9,
+     "6": 10,
+     "8": 11
+    },
+    {
+     "1": 12,
+     "2": 13,
+     "3": 14,
+     "7": 15
+    },
+    {
+     "2": 16,
+     "3": 17
+    },
+    {
+     "2": 18,
+     "8": 19
+    },
+    {
+     "1": 20,
+     "5": 21,
+     "7": 22,
+     "8": 23
+    }
+   ],
+   "w": [
+    [
+     44,
+     45,
+     -47,
+     47,
+     48,
+     49,
+     40,
+     50,
+     51,
+     47
+    ],
+    [
+     48,
+     52,
+     53,
+     54,
+     55,
+     -57,
+     53,
+     57,
+     58,
+     59,
+     60,
+     61
+    ],
+    [
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     60,
+     70,
+     71
+    ],
+    [
+     72,
+     73,
+     74,
+     75,
+     75,
+     76,
+     77,
+     78,
+     75,
+     79,
+     -81
+    ],
+    [
+     81,
+     82,
+     83,
+     84,
+     36,
+     85,
+     67,
+     -87,
+     -88
+    ],
+    [
+     4,
+     88,
+     89,
+     17,
+     90,
+     91,
+     66,
+     92,
+     93
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Seine Patin hieß Frau Wessel und arbeitete seit neunzehn Jahren im {{Kundendienst}}.",
+    "Sie zeigte ihm den Drucker, den Notausgang und den Kollegen, der alles reparieren {{kann}}.",
+    "„Fragen Sie mich lieber dreimal, als einmal falsch zu {{raten}}“, sagte sie.",
+    "Das Du, fügte sie hinzu, werde hier angeboten und nicht {{vorausgesetzt}}."
+   ],
+   "enS": [
+    "His mentor was called Ms Wessel and had been working in customer service for nineteen years.",
+    "She showed him the printer, the emergency exit and the colleague who can repair everything.",
+    "“Better to ask me three times than to guess wrong once,” she said.",
+    "First names, she added, were offered here and not taken for granted."
+   ],
+   "f": [
+    {
+     "2": 24,
+     "6": 25
+    },
+    {
+     "1": 26,
+     "12": 27,
+     "13": 28
+    },
+    {
+     "0": 29,
+     "9": 30,
+     "10": 31
+    },
+    {
+     "2": 32,
+     "4": 33,
+     "5": 34,
+     "7": 35,
+     "10": 36
+    }
+   ],
+   "w": [
+    [
+     32,
+     -95,
+     95,
+     96,
+     97,
+     66,
+     98,
+     99,
+     100,
+     101,
+     67,
+     -103
+    ],
+    [
+     59,
+     103,
+     54,
+     104,
+     105,
+     104,
+     106,
+     66,
+     107,
+     108,
+     109,
+     90,
+     110,
+     111
+    ],
+    [
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     59
+    ],
+    [
+     123,
+     124,
+     125,
+     59,
+     125,
+     126,
+     127,
+     128,
+     66,
+     11,
+     -130
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das eigentliche Problem begann in der {{Kaffeeküche}}.",
+    "Emre nahm eine blaue Tasse aus dem Schrank, weil sie ganz vorne {{stand}}.",
+    "Das Gespräch am Tisch wurde plötzlich {{leise}}.",
+    "Niemand sagte etwas, aber alle sahen auf die {{Tasse}}.",
+    "Sie gehörte Herrn Brandt, der im Frühjahr in Rente gegangen {{war}}.",
+    "Davon hatte in den elf Formularen kein Wort {{gestanden}}."
+   ],
+   "enS": [
+    "The real problem began in the office kitchen.",
+    "Emre took a blue mug out of the cupboard because it stood right at the front.",
+    "The conversation at the table suddenly became quiet.",
+    "Nobody said anything, but everybody looked at the mug.",
+    "It belonged to Mr Brandt, who had retired in the spring.",
+    "There had not been a word about that in the eleven forms."
+   ],
+   "f": [
+    {
+     "3": 6
+    },
+    {
+     "1": 37,
+     "12": 0
+    },
+    {
+     "4": 38
+    },
+    {
+     "1": 31,
+     "5": 39
+    },
+    {
+     "1": 40,
+     "9": 41,
+     "10": 42
+    },
+    {
+     "1": 43,
+     "8": 44
+    }
+   ],
+   "w": [
+    [
+     123,
+     130,
+     131,
+     31,
+     44,
+     79,
+     132
+    ],
+    [
+     4,
+     133,
+     48,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     59,
+     140,
+     141,
+     3
+    ],
+    [
+     123,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147
+    ],
+    [
+     148,
+     122,
+     149,
+     150,
+     151,
+     152,
+     26,
+     55,
+     135
+    ],
+    [
+     59,
+     153,
+     154,
+     155,
+     156,
+     67,
+     157,
+     44,
+     158,
+     158,
+     159
+    ],
+    [
+     160,
+     161,
+     44,
+     107,
+     50,
+     51,
+     162,
+     163,
+     164
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Emre hätte die Tasse am liebsten sofort {{zurückgestellt}}.",
+    "Stattdessen fragte er, was für ein Kollege Herr Brandt gewesen {{sei}}.",
+    "Eine halbe Stunde lang erzählten alle {{durcheinander}}.",
+    "Herr Brandt habe jeden Kunden am Husten {{erkannt}}, behauptete Frau Wessel."
+   ],
+   "enS": [
+    "Emre would have liked best to put the mug back at once.",
+    "Instead he asked what kind of colleague Mr Brandt had been.",
+    "For half an hour everybody talked at once.",
+    "Mr Brandt had recognised every customer by their cough, Ms Wessel claimed."
+   ],
+   "f": [
+    {
+     "1": 45,
+     "7": 46
+    },
+    {
+     "1": 47,
+     "9": 48,
+     "10": 49
+    },
+    {
+     "4": 50
+    },
+    {
+     "2": 51,
+     "7": 52,
+     "8": 53
+    }
+   ],
+   "w": [
+    [
+     4,
+     165,
+     55,
+     135,
+     166,
+     167,
+     168,
+     169
+    ],
+    [
+     170,
+     112,
+     17,
+     171,
+     171,
+     171,
+     108,
+     172,
+     155,
+     173,
+     174
+    ],
+    [
+     48,
+     175,
+     176,
+     177,
+     178,
+     179,
+     180
+    ],
+    [
+     172,
+     155,
+     93,
+     181,
+     182,
+     183,
+     184,
+     183,
+     -186,
+     96,
+     97
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Nachmittag nahm Emre seinen ersten Anruf {{entgegen}}.",
+    "Er machte zwei Fehler, von denen der Kunde nur einen {{bemerkte}}.",
+    "Kurz vor Feierabend stand eine grüne Tasse auf seinem {{Schreibtisch}}.",
+    "Auf dem Zettel daneben stand: „Regel Nummer zwölf: Jeder braucht eine {{eigene}}.“"
+   ],
+   "enS": [
+    "In the afternoon Emre took his first call.",
+    "He made two mistakes, of which the customer only noticed one.",
+    "Shortly before the end of the working day a green mug stood on his desk.",
+    "The note next to it said: “Rule number twelve: everybody needs one of their own.”"
+   ],
+   "f": [
+    {
+     "2": 54,
+     "7": 55
+    },
+    {
+     "1": 56,
+     "10": 57
+    },
+    {
+     "3": 0
+    },
+    {
+     "4": 0,
+     "9": 58
+    }
+   ],
+   "w": [
+    [
+     186,
+     187,
+     -189,
+     4,
+     24,
+     33,
+     189,
+     188
+    ],
+    [
+     17,
+     190,
+     191,
+     192,
+     193,
+     194,
+     21,
+     182,
+     195,
+     196,
+     197
+    ],
+    [
+     198,
+     76,
+     199,
+     3,
+     48,
+     200,
+     135,
+     26,
+     201,
+     202
+    ],
+    [
+     26,
+     137,
+     -204,
+     204,
+     3,
+     205,
+     206,
+     207,
+     208,
+     209,
+     48,
+     210
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Urlaub",
+  "Schlüssel",
+  "Pause",
+  "Vertrag",
+  "Kantine",
+  "Uniform"
+ ],
+ "glossary": [
+  [
+   "der Betriebsausweis, -e",
+   "staff pass"
+  ],
+  [
+   "die Hausordnung, -en",
+   "house rules"
+  ],
+  [
+   "das Formular, -e",
+   "form"
+  ],
+  [
+   "die Teamleitung, -en",
+   "team leader(s)"
+  ],
+  [
+   "erfassen",
+   "to record"
+  ],
+  [
+   "der Kundendienst",
+   "customer service"
+  ],
+  [
+   "der Notausgang, ¨-e",
+   "emergency exit"
+  ],
+  [
+   "in Rente gehen",
+   "to retire"
+  ],
+  [
+   "voraussetzen",
+   "to take for granted"
+  ],
+  [
+   "einen Anruf entgegennehmen",
+   "to take a call"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum kam Emre nicht pünktlich an seinen Platz?",
+   "o": [
+    "Er war zuerst zum falschen Gebäude gegangen.",
+    "Sein Bus hatte zwanzig Minuten Verspätung.",
+    "Er stand nicht auf der Liste und hatte keinen Ausweis.",
+    "Er hatte die Mappe mit den Formularen vergessen."
+   ],
+   "a": 2,
+   "e": "Den Ausweis sollte er erst drinnen bekommen."
+  },
+  {
+   "q": "Was gilt, wenn man krank ist?",
+   "o": [
+    "Man meldet sich vor neun Uhr bei der Teamleitung.",
+    "Man schickt dem Pförtner bis mittags eine Nachricht.",
+    "Man trägt es am Gerät im Flur selbst ein.",
+    "Man ruft erst nach drei Tagen in der Firma an."
+   ],
+   "a": 0,
+   "e": "So steht es in der Hausordnung."
+  },
+  {
+   "q": "Wie ist es in der Firma mit dem Du?",
+   "o": [
+    "Alle duzen sich vom ersten Tag an.",
+    "Es ist in der ganzen Firma verboten.",
+    "Nur neue Kollegen werden geduzt.",
+    "Es wird angeboten und nicht vorausgesetzt."
+   ],
+   "a": 3,
+   "e": "Man wartet also, bis jemand das Du anbietet."
+  },
+  {
+   "q": "Warum wurde es in der Kaffeeküche leise?",
+   "o": [
+    "Er hatte alle am Tisch einfach geduzt.",
+    "Er hatte die Tasse eines früheren Kollegen genommen.",
+    "Er hatte Kaffee über den Tisch verschüttet.",
+    "Er hatte schlecht über Herrn Brandt gesprochen."
+   ],
+   "a": 1,
+   "e": "Die blaue Tasse gehörte Herrn Brandt."
+  },
+  {
+   "q": "Wie löste Emre die Situation?",
+   "o": [
+    "Er ging schnell hinaus.",
+    "Er fragte nach Herrn Brandt.",
+    "Er kaufte eine neue Tasse.",
+    "Er entschuldigte sich lange."
+   ],
+   "a": 1,
+   "e": "Danach erzählten alle eine halbe Stunde lang."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Nennen Sie in 1–2 Sätzen drei Regeln aus der Hausordnung.",
+   "model": "Besucher müssen angemeldet werden, und im Lager darf niemand rauchen. Wer krank ist, meldet sich vor neun Uhr bei der Teamleitung.",
+   "kw": [
+    "müssen angemeldet werden",
+    "Lager",
+    "Wer krank ist",
+    "meldet sich",
+    "Teamleitung"
+   ]
+  },
+  {
+   "q": "Welche ungeschriebene Regel gibt es an Ihrem Arbeitsplatz oder in Ihrem Kurs? 1–2 Sätze.",
+   "model": "Bei uns räumt der Letzte die Spülmaschine ein, obwohl das nirgends steht. Neue Kollegen erfahren es meistens erst, wenn sich jemand ärgert.",
+   "kw": [
+    "Bei uns",
+    "obwohl",
+    "nirgends",
+    "Neue Kollegen",
+    "erst"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz mit Präposition",
+     "d": "Der Name steht auf der Liste: Die Präposition „auf“ kommt vor das Relativpronomen.",
+     "en": [
+      "Relative clause with a preposition",
+      "The name is on the list: the preposition “auf” comes before the relative pronoun."
+     ]
+    }
+   ],
+   "chunks": [
+    "Der Pförtner",
+    "suchte",
+    "seinen Namen",
+    "auf einer Liste,",
+    "auf der",
+    "er",
+    "nicht",
+    "stand."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 1,
+   "notes": [
+    {
+     "t": "als + Konjunktiv II",
+     "d": "Nach „als“ steht hier sofort das Verb. Gleich viel heißt: als ob sie ein Gedicht wäre.",
+     "en": [
+      "als + Konjunktiv II",
+      "After “als” the verb comes at once here. It means the same as: als ob sie ein Gedicht wäre (as if it were a poem)."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eine Kollegin",
+    "las ihm",
+    "die Hausordnung",
+    "vor,",
+    "als",
+    "wäre sie",
+    "ein Gedicht."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Indirekte Rede im Passiv",
+     "d": "„werde angeboten“ ist Konjunktiv I von „wird angeboten“.",
+     "en": [
+      "Reported speech in the passive",
+      "“werde angeboten” is the Konjunktiv I of “wird angeboten”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Das Du,",
+    "fügte sie",
+    "hinzu,",
+    "werde hier",
+    "angeboten",
+    "und nicht",
+    "vorausgesetzt."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Plusquamperfekt",
+     "d": "Er war schon weg, bevor Emre kam. Deshalb: war gegangen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "He had already left before Emre came. That is why it says: war gegangen."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie gehörte",
+    "Herrn Brandt,",
+    "der",
+    "im Frühjahr",
+    "in Rente",
+    "gegangen",
+    "war."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Indirekte Frage",
+     "d": "Fragewort vorn, Verb am Ende: gewesen sei.",
+     "en": [
+      "Indirect question",
+      "Question word first, verb last: gewesen sei."
+     ]
+    }
+   ],
+   "chunks": [
+    "Stattdessen",
+    "fragte er,",
+    "was für ein Kollege",
+    "Herr Brandt",
+    "gewesen",
+    "sei."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "von denen",
+     "d": "„von denen“ bezieht sich auf die zwei Fehler: einer von ihnen.",
+     "en": [
+      "von denen (of which)",
+      "“von denen” refers to the two mistakes: one of them."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er machte",
+    "zwei Fehler,",
+    "von denen",
+    "der Kunde",
+    "nur einen",
+    "bemerkte."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "das Lager, -",
+   "warehouse, store",
+   "Lager"
+  ],
+  [
+   "der Hersteller, -",
+   "manufacturer",
+   "Hersteller"
+  ],
+  [
+   "die Mappe, -n",
+   "folder",
+   "Mappe"
+  ],
+  [
+   "der Pförtner, -",
+   "gatekeeper, porter",
+   "Pförtner"
+  ],
+  [
+   "streng",
+   "strict",
+   "strenges"
+  ],
+  [
+   "raten",
+   "to guess, also: to advise",
+   "raten"
+  ],
+  [
+   "stattdessen",
+   "instead",
+   "Stattdessen"
+  ],
+  [
+   "behaupten",
+   "to claim",
+   "behauptete"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "E-Mail an alle Mitarbeiter",
+  "head": "Betreff: Neuer Kollege im Kundendienst",
+  "text": [
+   "Liebe Kolleginnen und {{Kollegen;Kollege;Kollegin}},",
+   "seit gestern {{verstärkt;verstärken;verstärkte}} Emre Aydin unser Team im Kundendienst.",
+   "Er wird in den ersten vier Wochen von Frau Wessel {{eingearbeitet;einarbeiten;eingearbeiten}}.",
+   "Bitte {{denken;merken;erinnern}} Sie daran, dass er noch keinen Zugang zu allen Programmen hat.",
+   "Bei technischen Fragen wendet er sich {{an;auf;zu}} Herrn Yilmaz.",
+   "Sein Platz ist im zweiten Stock, {{gegenüber;gegen;entgegen}} dem Besprechungsraum.",
+   "Wir freuen uns {{auf;für;an}} die Zusammenarbeit!",
+   "Viele Grüße",
+   "Sabine Ott, Personalabteilung"
+  ]
+ },
+ "words": [
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "halb",
+   "half · halb drei: half past two"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "Emre",
+   "a first name"
+  ],
+  [
+   "Aydin",
+   "a surname"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "lassen",
+   "to let, to leave"
+  ],
+  [
+   "sein",
+   "his · accusative"
+  ],
+  [
+   "der Betriebsausweis, -e",
+   "staff pass"
+  ],
+  [
+   "sollen",
+   "should, was supposed to"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "drinnen",
+   "inside"
+  ],
+  [
+   "bekommen",
+   "to get"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Pförtner, -",
+   "gatekeeper, porter"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "die",
+   "which · dative feminine"
+  ],
+  [
+   "stehen",
+   "to stand, to be (on a list)"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Hersteller, -",
+   "manufacturer"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "das Hörgerät, -e",
+   "hearing aid"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "die Verspätung, -en",
+   "delay"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Personalabteilung, -en",
+   "HR department"
+  ],
+  [
+   "bereitliegen",
+   "to be ready"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Mappe, -n",
+   "folder"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "das Formular, -e",
+   "form"
+  ],
+  [
+   "die Kollegin, -nen",
+   "colleague (f.)"
+  ],
+  [
+   "vorlesen",
+   "to read aloud"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Hausordnung, -en",
+   "house rules"
+  ],
+  [
+   "als",
+   "as if · with Konjunktiv II"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Gedicht, -e",
+   "poem"
+  ],
+  [
+   "der Besucher, -",
+   "visitor"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "anmelden",
+   "to register"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Lager, -",
+   "warehouse"
+  ],
+  [
+   "gelten",
+   "to apply, to be in force"
+  ],
+  [
+   "streng",
+   "strict"
+  ],
+  [
+   "das Rauchverbot, -e",
+   "smoking ban"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "krank",
+   "ill"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "sich melden bei",
+   "to contact, to report to"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "die Uhr, -en",
+   "o'clock; clock"
+  ],
+  [
+   "die",
+   "the · dative feminine"
+  ],
+  [
+   "die Teamleitung, -en",
+   "team leader(s)"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Arbeitsstunde, -n",
+   "working hour"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "das Gerät, -e",
+   "device"
+  ],
+  [
+   "der Flur, -e",
+   "hallway"
+  ],
+  [
+   "erfassen",
+   "to record"
+  ],
+  [
+   "unterschreiben",
+   "to sign"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "verstehen",
+   "to understand"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "die Patin, -nen",
+   "mentor (f.), also: godmother"
+  ],
+  [
+   "heißen",
+   "to be called"
+  ],
+  [
+   "die Frau, -en",
+   "Ms, Mrs"
+  ],
+  [
+   "Wessel",
+   "a surname"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "neunzehn",
+   "nineteen"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "der Kundendienst",
+   "customer service"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Drucker, -",
+   "printer"
+  ],
+  [
+   "der Notausgang, ¨-e",
+   "emergency exit"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "der",
+   "who, that"
+  ],
+  [
+   "reparieren",
+   "to repair"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "lieber",
+   "rather, preferably"
+  ],
+  [
+   "dreimal",
+   "three times"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "falsch",
+   "wrong, wrongly"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "raten",
+   "to guess, also: to advise"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Du",
+   "calling each other “du”"
+  ],
+  [
+   "hinzufügen",
+   "to add"
+  ],
+  [
+   "werden",
+   "to become (here: passive)"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "anbieten",
+   "to offer"
+  ],
+  [
+   "voraussetzen",
+   "to take for granted, to require"
+  ],
+  [
+   "eigentlich",
+   "actual, real"
+  ],
+  [
+   "das Problem, -e",
+   "problem"
+  ],
+  [
+   "die Kaffeeküche, -n",
+   "office kitchen"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "blau",
+   "blue"
+  ],
+  [
+   "die Tasse, -n",
+   "cup"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Schrank, ¨-e",
+   "cupboard"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "vorne",
+   "at the front"
+  ],
+  [
+   "das Gespräch, -e",
+   "conversation"
+  ],
+  [
+   "am",
+   "at the · an + dem"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "leise",
+   "quiet"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "gehören",
+   "to belong to · with dative"
+  ],
+  [
+   "Herr",
+   "Mr · dative"
+  ],
+  [
+   "Brandt",
+   "a surname"
+  ],
+  [
+   "der",
+   "who"
+  ],
+  [
+   "das Frühjahr",
+   "spring"
+  ],
+  [
+   "in Rente gehen",
+   "to retire"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "stehen",
+   "to stand, to be written"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "am liebsten",
+   "most of all"
+  ],
+  [
+   "am liebsten",
+   "most of all, best of all"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "zurückstellen",
+   "to put back"
+  ],
+  [
+   "stattdessen",
+   "instead"
+  ],
+  [
+   "was für ein",
+   "what kind of"
+  ],
+  [
+   "der Herr, -en",
+   "Mr; gentleman"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "alle",
+   "everybody"
+  ],
+  [
+   "durcheinander",
+   "all at once, in a muddle"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Kunde, -n",
+   "customer"
+  ],
+  [
+   "erkennen an",
+   "to recognise by"
+  ],
+  [
+   "der Husten",
+   "cough"
+  ],
+  [
+   "behaupten",
+   "to claim"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Nachmittag, -e",
+   "afternoon"
+  ],
+  [
+   "entgegennehmen",
+   "to take (a call)"
+  ],
+  [
+   "der Anruf, -e",
+   "phone call"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "von",
+   "of"
+  ],
+  [
+   "die",
+   "which, whom · dative plural"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "bemerken",
+   "to notice"
+  ],
+  [
+   "kurz",
+   "short, shortly"
+  ],
+  [
+   "der Feierabend, -e",
+   "end of the working day"
+  ],
+  [
+   "grün",
+   "green"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Schreibtisch, -e",
+   "desk"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "daneben",
+   "next to it"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "die Nummer, -n",
+   "number"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "jeder",
+   "everyone, everybody"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "eigene",
+   "own"
+  ]
+ ],
+ "forms": [
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "öffnen",
+   "Infinitiv",
+   "base form",
+   [
+    "öffnen ließ",
+    "sich lassen + Infinitiv",
+    "could be done",
+    "could be opened"
+   ]
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   [
+    "öffnen ließ",
+    "sich lassen + Infinitiv",
+    "could be done",
+    "could be opened"
+   ]
+  ],
+  [
+   "sollen",
+   "Präteritum",
+   "simple past",
+   [
+    "sollte bekommen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was supposed to get"
+   ]
+  ],
+  [
+   "bekommen",
+   "Infinitiv",
+   "base form",
+   [
+    "sollte bekommen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was supposed to get"
+   ]
+  ],
+  [
+   "suchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bereitliegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bereitliegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "vorlesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "müssen",
+   "Infinitiv",
+   "base form",
+   [
+    "müssen angemeldet werden",
+    "Passiv mit Modalverb",
+    "passive with modal verb",
+    "have to be registered"
+   ]
+  ],
+  [
+   "anmelden",
+   "Partizip II",
+   "past participle",
+   [
+    "müssen angemeldet werden",
+    "Passiv mit Modalverb",
+    "passive with modal verb",
+    "have to be registered"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "müssen angemeldet werden",
+    "Passiv mit Modalverb",
+    "passive with modal verb",
+    "have to be registered"
+   ]
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "melden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird erfasst",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is recorded"
+   ]
+  ],
+  [
+   "erfassen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird erfasst",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is recorded"
+   ]
+  ],
+  [
+   "unterschreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Partizip II",
+   "past participle",
+   [
+    "gelesen verstanden habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had read and understood"
+   ]
+  ],
+  [
+   "verstehen",
+   "Partizip II",
+   "past participle",
+   [
+    "gelesen verstanden habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had read and understood"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "gelesen verstanden habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had read and understood"
+   ]
+  ],
+  [
+   "heißen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "reparieren",
+   "Infinitiv",
+   "base form",
+   [
+    "reparieren kann",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can repair"
+   ]
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "reparieren kann",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can repair"
+   ]
+  ],
+  [
+   "fragen",
+   "Imperativ",
+   "command, to Sie",
+   0
+  ],
+  [
+   "raten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinzufügen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinzufügen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, ich",
+   [
+    "werde angeboten vorausgesetzt",
+    "Passiv im Konjunktiv I",
+    "passive, reported speech",
+    "was offered, not taken for granted"
+   ]
+  ],
+  [
+   "anbieten",
+   "Partizip II",
+   "past participle",
+   [
+    "werde angeboten vorausgesetzt",
+    "Passiv im Konjunktiv I",
+    "passive, reported speech",
+    "was offered, not taken for granted"
+   ]
+  ],
+  [
+   "voraussetzen",
+   "Partizip II",
+   "past participle",
+   [
+    "werde angeboten vorausgesetzt",
+    "Passiv im Konjunktiv I",
+    "passive, reported speech",
+    "was offered, not taken for granted"
+   ]
+  ],
+  [
+   "nehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "gehören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehen",
+   "Partizip II",
+   "past participle",
+   [
+    "gegangen war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had retired"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "gegangen war",
+    "Plusquamperfekt",
+    "past perfect",
+    "had retired"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gestanden",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been written"
+   ]
+  ],
+  [
+   "stehen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gestanden",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been written"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte zurückgestellt",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have put back"
+   ]
+  ],
+  [
+   "zurückstellen",
+   "Partizip II",
+   "past participle",
+   [
+    "hätte zurückgestellt",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have put back"
+   ]
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   [
+    "gewesen sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "gewesen sei",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had been"
+   ]
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe erkannt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had recognised"
+   ]
+  ],
+  [
+   "erkennen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe erkannt",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had recognised"
+   ]
+  ],
+  [
+   "behaupten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entgegennehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entgegennehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bemerken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

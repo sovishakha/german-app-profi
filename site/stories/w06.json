@@ -1,0 +1,2200 @@
+{
+ "id": "w06",
+ "title": "Der Helm",
+ "level": "B2",
+ "theme": "Arbeit & Sicherheit",
+ "blurb": "Am heißesten Tag des Jahres legt der erfahrenste Mann auf der Baustelle seinen Helm ab.",
+ "paragraphs": [
+  {
+   "de": [
+    "Auf der Baustelle am Hafen waren es an diesem Tag sechsunddreißig {{Grad}}.",
+    "Der Auszubildende Jannis trug seinen Helm, obwohl ihm der Schweiß in die Augen {{lief}}.",
+    "Werner, der seit dreißig Jahren Gerüste baute, hatte seinen {{abgenommen}}.",
+    "„Hier oben ist über mir nur noch der {{Himmel}}“, sagte er."
+   ],
+   "enS": [
+    "On the building site by the harbour it was thirty-six degrees that day.",
+    "The apprentice Jannis was wearing his helmet although sweat was running into his eyes.",
+    "Werner, who had been building scaffolding for thirty years, had taken his off.",
+    "“Up here there is only the sky above me,” he said."
+   ],
+   "f": [
+    {
+     "5": 0
+    },
+    {
+     "3": 1,
+     "13": 2
+    },
+    {
+     "6": 3,
+     "7": 4,
+     "9": 5
+    },
+    {
+     "2": 6,
+     "9": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     -3,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     -14,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     12,
+     -21,
+     21,
+     22,
+     23,
+     24
+    ],
+    [
+     25,
+     26,
+     27,
+     28,
+     29,
+     -31,
+     31,
+     32,
+     16,
+     33
+    ],
+    [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     39,
+     12,
+     40,
+     41,
+     42
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jannis kannte die Vorschrift, denn die Unterweisung war erst drei Wochen {{her}}.",
+    "Auf der Baustelle gilt für alle {{Helmpflicht}}, auch für Besucher.",
+    "Wer eine Gefahr sieht, muss sie sofort {{melden}}.",
+    "Davon, wie man das bei einem Kollegen macht, der einem alles beigebracht hat, war nicht die {{Rede}}.",
+    "Also sagte Jannis {{nichts}}."
+   ],
+   "enS": [
+    "Jannis knew the rule, because the safety briefing had only been three weeks ago.",
+    "Everybody on the building site has to wear a helmet, visitors too.",
+    "Anyone who sees a danger must report it at once.",
+    "Nobody had mentioned how to do that with a colleague who has taught you everything.",
+    "So Jannis said nothing."
+   ],
+   "f": [
+    {
+     "1": 8,
+     "7": 9
+    },
+    {
+     "3": 10
+    },
+    {
+     "3": 11,
+     "4": 12,
+     "7": 13
+    },
+    {
+     "7": 14,
+     "11": 15,
+     "12": 16,
+     "13": 9
+    },
+    {
+     "1": 7
+    }
+   ],
+   "w": [
+    [
+     14,
+     43,
+     44,
+     -46,
+     46,
+     44,
+     -48,
+     48,
+     49,
+     50,
+     51,
+     48
+    ],
+    [
+     0,
+     1,
+     2,
+     -53,
+     53,
+     54,
+     -56,
+     56,
+     53,
+     57
+    ],
+    [
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65
+    ],
+    [
+     -67,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     26,
+     74,
+     75,
+     -77,
+     77,
+     78,
+     79,
+     66,
+     66
+    ],
+    [
+     80,
+     41,
+     14,
+     81
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Kurz nach zwei rutschte einem Kollegen auf dem Kran eine Schraube aus der {{Hand}}.",
+    "Sie wog kaum hundert Gramm, fiel aber achtzehn {{Meter}} tief.",
+    "Mit einem hellen Schlag traf sie ein {{Rohr}}, einen halben Meter neben Werner.",
+    "Einen Augenblick lang bewegte sich niemand auf dem {{Gerüst}}.",
+    "Dann hob Jannis den Helm auf und hielt ihn Werner {{hin}}."
+   ],
+   "enS": [
+    "Shortly after two a screw slipped out of a colleague’s hand on the crane.",
+    "It weighed barely a hundred grams but fell eighteen metres.",
+    "With a bright bang it hit a pipe, half a metre from Werner.",
+    "For a moment nobody on the scaffolding moved.",
+    "Then Jannis picked up the helmet and held it out to Werner."
+   ],
+   "f": [
+    {
+     "3": 17
+    },
+    {
+     "1": 18,
+     "5": 19
+    },
+    {
+     "4": 20
+    },
+    {
+     "3": 21
+    },
+    {
+     "1": 22,
+     "5": 23,
+     "7": 24,
+     "10": 25
+    }
+   ],
+   "w": [
+    [
+     82,
+     83,
+     84,
+     85,
+     71,
+     72,
+     0,
+     86,
+     -88,
+     59,
+     -89,
+     89,
+     1,
+     90
+    ],
+    [
+     63,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99
+    ],
+    [
+     100,
+     71,
+     101,
+     -103,
+     103,
+     63,
+     104,
+     -106,
+     106,
+     107,
+     98,
+     108,
+     25
+    ],
+    [
+     106,
+     109,
+     110,
+     111,
+     112,
+     113,
+     0,
+     86,
+     30
+    ],
+    [
+     114,
+     115,
+     14,
+     116,
+     17,
+     115,
+     117,
+     -119,
+     119,
+     25,
+     118
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Bauleiterin ließ die Arbeit für eine Stunde {{unterbrechen}}.",
+    "Sie schimpfte nicht, sondern legte die {{Schraube}} auf den Tisch.",
+    "„Das ist ein Beinaheunfall“, sagte sie, „und der kommt ins {{Protokoll}}.“",
+    "Werner murmelte, es sei doch gar nichts {{passiert}}.",
+    "Genau deshalb, antwortete sie, könne man noch etwas daraus {{lernen}}."
+   ],
+   "enS": [
+    "The site manager had work interrupted for an hour.",
+    "She did not scold but put the screw on the table.",
+    "“This is a near miss,” she said, “and it goes into the record.”",
+    "Werner muttered that nothing had happened after all.",
+    "That was exactly why, she replied, one could still learn something from it."
+   ],
+   "f": [
+    {
+     "2": 26,
+     "8": 27
+    },
+    {
+     "1": 28,
+     "4": 29
+    },
+    {
+     "1": 6,
+     "4": 7,
+     "8": 30
+    },
+    {
+     "1": 31,
+     "3": 32,
+     "7": 33
+    },
+    {
+     "2": 34,
+     "4": 35,
+     "9": 36
+    }
+   ],
+   "w": [
+    [
+     44,
+     -121,
+     121,
+     44,
+     122,
+     53,
+     59,
+     123,
+     -125
+    ],
+    [
+     63,
+     125,
+     79,
+     126,
+     127,
+     44,
+     88,
+     0,
+     116,
+     128
+    ],
+    [
+     69,
+     36,
+     104,
+     -130,
+     41,
+     63,
+     117,
+     130,
+     131,
+     132,
+     -134
+    ],
+    [
+     25,
+     -135,
+     6,
+     135,
+     136,
+     137,
+     137,
+     138
+    ],
+    [
+     139,
+     140,
+     141,
+     63,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Nachmittag ging Werner zu Jannis und setzte sich neben ihn in den {{Schatten}}.",
+    "„Du hast es {{gesehen}}“, sagte er, „warum hast du nichts gesagt?“",
+    "Jannis antwortete, er habe sich nicht {{getraut}}.",
+    "Werner schwieg lange und trank seine Flasche {{leer}}.",
+    "„Dann habe ich dir das Wichtigste noch nicht {{beigebracht}}“, meinte er schließlich."
+   ],
+   "enS": [
+    "In the afternoon Werner went to Jannis and sat down next to him in the shade.",
+    "“You saw it,” he said, “why didn’t you say anything?”",
+    "Jannis answered that he hadn’t dared to.",
+    "Werner was silent for a long time and drank his bottle empty.",
+    "“Then I haven’t taught you the most important thing yet,” he said finally."
+   ],
+   "f": [
+    {
+     "2": 37,
+     "7": 38
+    },
+    {
+     "1": 39,
+     "3": 40,
+     "4": 7,
+     "7": 41,
+     "10": 42
+    },
+    {
+     "1": 34,
+     "3": 43,
+     "6": 44
+    },
+    {
+     "1": 45,
+     "4": 46
+    },
+    {
+     "1": 47,
+     "8": 48,
+     "9": 49
+    }
+   ],
+   "w": [
+    [
+     148,
+     149,
+     150,
+     25,
+     151,
+     14,
+     117,
+     152,
+     152,
+     108,
+     119,
+     21,
+     116,
+     153
+    ],
+    [
+     154,
+     155,
+     6,
+     61,
+     41,
+     42,
+     156,
+     155,
+     154,
+     81,
+     41
+    ],
+    [
+     14,
+     141,
+     42,
+     155,
+     157,
+     79,
+     157
+    ],
+    [
+     25,
+     -159,
+     159,
+     117,
+     160,
+     161,
+     162,
+     163
+    ],
+    [
+     114,
+     155,
+     164,
+     165,
+     69,
+     166,
+     167,
+     167,
+     76,
+     168,
+     42,
+     169
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am nächsten Morgen hing die Schraube an einem Faden im {{Bauwagen}}.",
+    "Wegen der Hitze beginnt die Arbeit nun schon um {{sechs}}.",
+    "Außerdem gibt es leichtere Helme und jede Stunde eine {{Pause}}.",
+    "Als Werner nach dem Frühstück ohne Helm hinausging, rief Jannis laut seinen {{Namen}}.",
+    "Werner drehte sich um, griff sich an den Kopf und {{lachte}}."
+   ],
+   "enS": [
+    "The next morning the screw was hanging on a thread in the site trailer.",
+    "Because of the heat work now starts at six.",
+    "There are also lighter helmets and a break every hour.",
+    "When Werner went out without a helmet after breakfast, Jannis called his name loudly.",
+    "Werner turned round, touched his head and laughed."
+   ],
+   "f": [
+    {
+     "3": 50
+    },
+    {
+     "3": 51
+    },
+    {
+     "1": 52
+    },
+    {
+     "7": 53,
+     "8": 54
+    },
+    {
+     "1": 55,
+     "3": 56,
+     "4": 57,
+     "10": 58
+    }
+   ],
+   "w": [
+    [
+     148,
+     170,
+     171,
+     172,
+     44,
+     88,
+     7,
+     71,
+     -174,
+     174,
+     -176
+    ],
+    [
+     176,
+     1,
+     177,
+     178,
+     44,
+     122,
+     179,
+     180,
+     181,
+     182
+    ],
+    [
+     183,
+     184,
+     6,
+     185,
+     17,
+     117,
+     186,
+     123,
+     59,
+     187
+    ],
+    [
+     188,
+     25,
+     189,
+     86,
+     190,
+     191,
+     17,
+     192,
+     193,
+     14,
+     194,
+     16,
+     195
+    ],
+    [
+     25,
+     196,
+     196,
+     196,
+     197,
+     197,
+     197,
+     197,
+     197,
+     117,
+     198
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Handschuhe",
+  "Leiter",
+  "Verletzung",
+  "vorsichtig",
+  "Werkzeug",
+  "Krankenwagen"
+ ],
+ "glossary": [
+  [
+   "die Baustelle, -n",
+   "building site"
+  ],
+  [
+   "der Auszubildende, -n",
+   "apprentice"
+  ],
+  [
+   "das Gerüst, -e",
+   "scaffolding"
+  ],
+  [
+   "die Unterweisung, -en",
+   "safety briefing"
+  ],
+  [
+   "die Vorschrift, -en",
+   "rule, regulation"
+  ],
+  [
+   "die Schraube, -n",
+   "screw"
+  ],
+  [
+   "der Beinaheunfall, ¨-e",
+   "near miss"
+  ],
+  [
+   "die Bauleiterin, -nen",
+   "site manager (f.)"
+  ],
+  [
+   "jemandem etwas beibringen",
+   "to teach somebody something"
+  ],
+  [
+   "sich trauen",
+   "to dare"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum trug Werner keinen Helm?",
+   "o": [
+    "Seiner war kaputt, und es gab keinen anderen.",
+    "Für ihn galt die Vorschrift nach dreißig Jahren nicht.",
+    "Es war heiß, und er sah oben keine Gefahr.",
+    "Er hatte ihn Jannis geliehen, der keinen besaß."
+   ],
+   "a": 2,
+   "e": "Über ihm sei nur noch der Himmel, sagte er."
+  },
+  {
+   "q": "Was steht in der Vorschrift?",
+   "o": [
+    "Wer eine Gefahr sieht, muss sie melden.",
+    "Bei großer Hitze darf man den Helm abnehmen.",
+    "Nur Auszubildende müssen einen Helm tragen.",
+    "Besucher dürfen ohne Helm auf die Baustelle."
+   ],
+   "a": 0,
+   "e": "Außerdem gilt die Helmpflicht für alle."
+  },
+  {
+   "q": "Was passierte kurz nach zwei?",
+   "o": [
+    "Werner rutschte vom Gerüst.",
+    "Jannis verlor seinen Helm.",
+    "Ein Rohr fiel vom Kran.",
+    "Eine Schraube fiel vom Kran."
+   ],
+   "a": 3,
+   "e": "Sie traf ein Rohr, einen halben Meter neben Werner."
+  },
+  {
+   "q": "Warum schrieb die Bauleiterin den Vorfall auf?",
+   "o": [
+    "Weil Werner sich dabei schwer verletzt hatte.",
+    "Weil man aus einem Beinaheunfall lernen kann.",
+    "Weil Jannis es ausdrücklich verlangt hatte.",
+    "Weil der Kollege auf dem Kran gehen musste."
+   ],
+   "a": 1,
+   "e": "Gerade weil nichts passiert war, konnte man noch etwas lernen."
+  },
+  {
+   "q": "Was änderte sich danach?",
+   "o": [
+    "Im Sommer wird an heißen Tagen nicht mehr gearbeitet.",
+    "Die Arbeit beginnt früher, und es gibt mehr Pausen.",
+    "Werner arbeitet jetzt auf einer anderen Baustelle.",
+    "Auszubildende dürfen nicht mehr auf das Gerüst."
+   ],
+   "a": 1,
+   "e": "Dazu kommen leichtere Helme."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum Jannis zuerst nichts gesagt hat.",
+   "model": "Jannis hatte zwar gesehen, dass Werner keinen Helm trug. Er traute sich aber nicht, einen so erfahrenen Kollegen auf den Fehler hinzuweisen.",
+   "kw": [
+    "zwar",
+    "aber",
+    "traute sich nicht",
+    "erfahrenen Kollegen",
+    "hinweisen"
+   ]
+  },
+  {
+   "q": "Schreiben Sie eine kurze Meldung: Was ist wann und wo passiert, wurde jemand verletzt, was muss sich ändern?",
+   "model": "Am 8. Juli um 14.05 Uhr ist auf dem Gerüst eine Schraube aus 18 Metern Höhe gefallen. Verletzt wurde niemand. Ab sofort müssen Werkzeuge und Schrauben auf dem Kran gesichert werden.",
+   "kw": [
+    "Am",
+    "um",
+    "ist gefallen",
+    "Verletzt wurde",
+    "Ab sofort",
+    "müssen gesichert werden"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz mit „obwohl“",
+     "d": "„obwohl“ zeigt einen Gegensatz. Das Pronomen „ihm“ steht vor dem Subjekt „der Schweiß“.",
+     "en": [
+      "Subordinate clause with “obwohl”",
+      "“obwohl” (although) shows a contrast. The pronoun “ihm” comes before the subject “der Schweiß”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Der Auszubildende Jannis",
+    "trug seinen Helm,",
+    "obwohl",
+    "ihm",
+    "der Schweiß",
+    "in die Augen",
+    "lief."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Satz mit „wer“",
+     "d": "Der Satz mit „wer“ steht vorn, danach folgt sofort das Verb „muss“.",
+     "en": [
+      "Clause with “wer”",
+      "The clause with “wer” comes first, and the verb “muss” follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer",
+    "eine Gefahr",
+    "sieht,",
+    "muss",
+    "sie",
+    "sofort",
+    "melden."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Zwei trennbare Verben",
+     "d": "„aufheben“ und „hinhalten“ sind trennbar. Jeder Teil hat seine eigene Klammer.",
+     "en": [
+      "Two separable verbs",
+      "“aufheben” and “hinhalten” are separable. Each part has its own frame."
+     ]
+    }
+   ],
+   "chunks": [
+    "Dann",
+    "hob Jannis",
+    "den Helm",
+    "auf",
+    "und hielt",
+    "ihn",
+    "Werner",
+    "hin."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Konjunktiv I: könne",
+     "d": "Direkt sagte sie: Genau deshalb kann man etwas lernen.",
+     "en": [
+      "Konjunktiv I: könne",
+      "Her own words were: Genau deshalb kann man etwas lernen."
+     ]
+    }
+   ],
+   "chunks": [
+    "Genau deshalb,",
+    "antwortete sie,",
+    "könne man",
+    "noch etwas",
+    "daraus",
+    "lernen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Vergangenheit in indirekter Rede",
+     "d": "habe + Partizip II: Er habe sich nicht getraut.",
+     "en": [
+      "The past in reported speech",
+      "habe + past participle: Er habe sich nicht getraut."
+     ]
+    }
+   ],
+   "chunks": [
+    "Jannis",
+    "antwortete,",
+    "er habe",
+    "sich",
+    "nicht",
+    "getraut."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz mit „als“",
+     "d": "„als“ steht bei einem einmaligen Moment in der Vergangenheit.",
+     "en": [
+      "Subordinate clause with “als”",
+      "“als” is used for a single moment in the past."
+     ]
+    }
+   ],
+   "chunks": [
+    "Als",
+    "Werner nach dem Frühstück",
+    "ohne Helm",
+    "hinausging,",
+    "rief",
+    "Jannis",
+    "laut",
+    "seinen Namen."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Schweiß",
+   "sweat",
+   "Schweiß"
+  ],
+  [
+   "die Gefahr, -en",
+   "danger",
+   "Gefahr"
+  ],
+  [
+   "der Augenblick, -e",
+   "moment",
+   "Augenblick"
+  ],
+  [
+   "unterbrechen",
+   "to interrupt",
+   "unterbrechen"
+  ],
+  [
+   "der Schatten, -",
+   "shade, shadow",
+   "Schatten"
+  ],
+  [
+   "die Hitze",
+   "heat",
+   "Hitze"
+  ],
+  [
+   "der Kran, ¨-e",
+   "crane",
+   "Kran"
+  ],
+  [
+   "schließlich",
+   "finally",
+   "schließlich"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "Meldung eines Beinaheunfalls",
+  "head": "Baustelle: Hafen Nord, 8. Juli",
+  "text": [
+   "Um 14.05 Uhr ist eine Schraube vom Kran {{gefallen;gefällt;fallen}}.",
+   "Sie traf ein Rohr und {{verfehlte;fehlte;befehlte}} einen Kollegen um 50 Zentimeter.",
+   "Verletzt {{wurde;würde;worden}} niemand.",
+   "Der Kollege trug zu diesem {{Zeitpunkt;Uhrzeit;Zeitraum}} keinen Helm.",
+   "Ab {{sofort;gleich;bald}} werden alle Schrauben auf dem Kran gesichert.",
+   "Die Helmpflicht gilt {{ausnahmslos;ausgenommen;ausnahmsweise}} für alle Personen auf der Baustelle.",
+   "Die nächste {{Unterweisung;Überweisung;Unterbrechung}} findet am Montag um 6 Uhr statt."
+  ]
+ },
+ "words": [
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Baustelle, -n",
+   "building site"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Hafen, ¨-",
+   "harbour, port"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "sechsunddreißig",
+   "thirty-six"
+  ],
+  [
+   "der Grad, -",
+   "degree"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Auszubildende, -n",
+   "apprentice, trainee"
+  ],
+  [
+   "Jannis",
+   "a first name"
+  ],
+  [
+   "tragen",
+   "to wear, to carry"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "der Helm, -e",
+   "helmet"
+  ],
+  [
+   "obwohl",
+   "although"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "der Schweiß",
+   "sweat"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "das Auge, -n",
+   "eye"
+  ],
+  [
+   "laufen",
+   "to run"
+  ],
+  [
+   "Werner",
+   "a first name"
+  ],
+  [
+   "der",
+   "who (masculine)"
+  ],
+  [
+   "seit",
+   "for (a period up to now)"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "das Gerüst, -e",
+   "scaffolding"
+  ],
+  [
+   "bauen",
+   "to build"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "abnehmen",
+   "to take off"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "oben",
+   "up, above"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "über",
+   "above, over"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "nur noch",
+   "only"
+  ],
+  [
+   "der Himmel",
+   "sky"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "kennen",
+   "to know (a person, a place)"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Vorschrift, -en",
+   "rule, regulation"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "die Unterweisung, -en",
+   "safety briefing, instruction"
+  ],
+  [
+   "her sein",
+   "to be … ago"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "gelten",
+   "to apply, to be valid"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "die Helmpflicht",
+   "duty to wear a helmet"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "der Besucher, -",
+   "visitor"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Gefahr, -en",
+   "danger, risk"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "melden",
+   "to report"
+  ],
+  [
+   "die Rede sein von",
+   "to be mentioned, to be talked about"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "man",
+   "you, one"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "einem",
+   "you, one · dative of man"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "jemandem etwas beibringen",
+   "to teach somebody something"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "kurz",
+   "short, shortly"
+  ],
+  [
+   "nach",
+   "after, past"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "rutschen",
+   "to slip, to slide"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Kran, ¨-e",
+   "crane"
+  ],
+  [
+   "die Schraube, -n",
+   "screw"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "wiegen",
+   "to weigh"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "hundert",
+   "hundred"
+  ],
+  [
+   "das Gramm",
+   "gram"
+  ],
+  [
+   "fallen",
+   "to fall"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "achtzehn",
+   "eighteen"
+  ],
+  [
+   "der Meter, -",
+   "metre"
+  ],
+  [
+   "tief",
+   "deep, here: down"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "hell",
+   "bright, here: high and clear"
+  ],
+  [
+   "der Schlag, ¨-e",
+   "blow, bang"
+  ],
+  [
+   "treffen",
+   "to hit"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Rohr, -e",
+   "pipe"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "der Augenblick, -e",
+   "moment"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "sich bewegen",
+   "to move"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "aufheben",
+   "to pick up"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "hinhalten",
+   "to hold out"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "die Bauleiterin, -nen",
+   "site manager (f.)"
+  ],
+  [
+   "lassen",
+   "to let, to leave"
+  ],
+  [
+   "die Arbeit, -en",
+   "work"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "unterbrechen",
+   "to interrupt"
+  ],
+  [
+   "schimpfen",
+   "to scold, to tell off"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "der Beinaheunfall, ¨-e",
+   "near miss, near accident"
+  ],
+  [
+   "der",
+   "it, that (masculine)"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "in",
+   "into the · in + das"
+  ],
+  [
+   "das Protokoll, -e",
+   "record, minutes"
+  ],
+  [
+   "murmeln",
+   "to mutter, to murmur"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "doch",
+   "after all"
+  ],
+  [
+   "gar nichts",
+   "nothing at all"
+  ],
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "können",
+   "can, could · reported speech"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "noch",
+   "still"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "daraus",
+   "out of it, from this"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Nachmittag, -e",
+   "afternoon"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "zu",
+   "to"
+  ],
+  [
+   "sich setzen",
+   "to sit down"
+  ],
+  [
+   "der Schatten, -",
+   "shade, shadow"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "sich trauen",
+   "to dare"
+  ],
+  [
+   "schweigen",
+   "to say nothing, to be silent"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "trinken",
+   "to drink"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "die Flasche, -n",
+   "bottle"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "du",
+   "you, to you · dative of du"
+  ],
+  [
+   "das Wichtigste",
+   "the most important thing"
+  ],
+  [
+   "noch nicht",
+   "not yet"
+  ],
+  [
+   "meinen",
+   "to mean, to say, to think"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "der Faden, ¨-",
+   "thread"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Bauwagen, -",
+   "site trailer"
+  ],
+  [
+   "wegen",
+   "because of"
+  ],
+  [
+   "die Hitze",
+   "heat"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "nun",
+   "now"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "leicht",
+   "light (comparative: lighter)"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Pause, -n",
+   "break"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "das Frühstück",
+   "breakfast"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "hinausgehen",
+   "to go out"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "sich umdrehen",
+   "to turn round"
+  ],
+  [
+   "sich an den Kopf greifen",
+   "to touch one's head"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ]
+ ],
+ "forms": [
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "tragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "laufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte abgenommen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had taken off"
+   ]
+  ],
+  [
+   "abnehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte abgenommen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had taken off"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "muss melden",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "must report"
+   ]
+  ],
+  [
+   "melden",
+   "Infinitiv",
+   "base form",
+   [
+    "muss melden",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "must report"
+   ]
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "beibringen",
+   "Partizip II",
+   "past participle",
+   [
+    "beigebracht hat",
+    "Perfekt",
+    "perfect",
+    "has taught"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "beigebracht hat",
+    "Perfekt",
+    "perfect",
+    "has taught"
+   ]
+  ],
+  [
+   "rutschen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wiegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "treffen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bewegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufheben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufheben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "hinhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   [
+    "ließ unterbrechen",
+    "lassen + Infinitiv",
+    "to have something done",
+    "had (work) interrupted"
+   ]
+  ],
+  [
+   "unterbrechen",
+   "Infinitiv",
+   "base form",
+   [
+    "ließ unterbrechen",
+    "lassen + Infinitiv",
+    "to have something done",
+    "had (work) interrupted"
+   ]
+  ],
+  [
+   "schimpfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "murmeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "sei passiert",
+    "Perfekt",
+    "perfect, reported speech",
+    "had happened"
+   ]
+  ],
+  [
+   "passieren",
+   "Partizip II",
+   "past participle",
+   [
+    "sei passiert",
+    "Perfekt",
+    "perfect, reported speech",
+    "had happened"
+   ]
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "könne lernen",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "could learn"
+   ]
+  ],
+  [
+   "lernen",
+   "Infinitiv",
+   "base form",
+   [
+    "könne lernen",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "could learn"
+   ]
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "setzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, du",
+   [
+    "hast gesehen",
+    "Perfekt",
+    "perfect",
+    "have seen"
+   ]
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   [
+    "hast gesehen",
+    "Perfekt",
+    "perfect",
+    "have seen"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, du",
+   [
+    "hast gesagt",
+    "Perfekt",
+    "perfect",
+    "have said"
+   ]
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "hast gesagt",
+    "Perfekt",
+    "perfect",
+    "have said"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe getraut",
+    "Perfekt",
+    "perfect, reported speech",
+    "had dared"
+   ]
+  ],
+  [
+   "trauen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe getraut",
+    "Perfekt",
+    "perfect, reported speech",
+    "had dared"
+   ]
+  ],
+  [
+   "schweigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "trinken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe beigebracht",
+    "Perfekt",
+    "perfect",
+    "have taught"
+   ]
+  ],
+  [
+   "beibringen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe beigebracht",
+    "Perfekt",
+    "perfect",
+    "have taught"
+   ]
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beginnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hinausgehen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "umdrehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "umdrehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "greifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

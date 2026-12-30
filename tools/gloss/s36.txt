@@ -1,0 +1,17 @@
+zuerst@0.1=zuerst|first
+geleitet@0.1=leiten|to guide, to send
+wirken@0.3=wirken|to have an effect, to work
+über@0.1 über@1.2=über|via, by means of
+nach@1.2#1 nach@1.2#2 nach@1.2#3=nach|like, of (a smell)
+selbst@1.5=selbst|even
+Leistungen@1.6=die Leistung, -en|achievement, ability
+der@2.0=die|which · dative feminine, relative pronoun
+lassen@2.3 sich@2.3=sich lassen|can be (done)
+lassen@3.1=lassen|to have (something done)
+legt@4.3 nahe@4.3=nahelegen|to suggest
+nimmt@5.0 ab@5.0=abnehmen|to decrease, to get weaker
+früher@5.1=früh|early
+Hinweis@5.1=der Hinweis, -e|sign, hint
+lässt@5.2 sich@5.2=sich lassen|can be (done)
+etwa@5.2=etwa|for example
+erinnert@5.3 sich@5.3 an@5.3=sich erinnern an|to remember

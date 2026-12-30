@@ -1,0 +1,2334 @@
+{
+ "id": "w01",
+ "title": "Die Bewerbung mit der Lücke",
+ "level": "B2",
+ "theme": "Beruf & Bewerbung",
+ "blurb": "Drei Jahre fehlen im Lebenslauf. Verstecken oder erklären?",
+ "paragraphs": [
+  {
+   "de": [
+    "Mirjana Kolar hatte elf Jahre als Buchhalterin gearbeitet, bevor sie drei Jahre zu Hause {{blieb}}.",
+    "In ihrem Lebenslauf klaffte seitdem eine Lücke, die sie am liebsten versteckt {{hätte}}.",
+    "Jemand hatte ihr geraten, die Jahreszahlen einfach {{wegzulassen}}.",
+    "Eine Personalabteilung, so dachte sie, würde das bestimmt nicht {{bemerken}}."
+   ],
+   "enS": [
+    "Mirjana Kolar had worked as a bookkeeper for eleven years before she stayed at home for three years.",
+    "Since then there had been a gap in her CV that she would have liked best to hide.",
+    "Somebody had advised her to simply leave out the dates.",
+    "An HR department, she thought, would certainly not notice."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "7": 1,
+     "14": 2
+    },
+    {
+     "3": 3,
+     "11": 4,
+     "12": 5
+    },
+    {
+     "1": 6,
+     "3": 7,
+     "7": 8
+    },
+    {
+     "3": 9,
+     "5": 10,
+     "9": 11
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     -7,
+     7,
+     8,
+     9,
+     10,
+     4,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     15,
+     -17,
+     17,
+     18,
+     19,
+     20,
+     21,
+     9,
+     22,
+     23,
+     24,
+     25
+    ],
+    [
+     26,
+     2,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    [
+     19,
+     -34,
+     34,
+     35,
+     9,
+     36,
+     37,
+     38,
+     39,
+     40
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Auf die ersten zwölf Bewerbungen bekam sie neun Absagen und dreimal gar keine {{Antwort}}.",
+    "Die Absagen klangen freundlich, nannten aber nie einen {{Grund}}.",
+    "„Wir haben uns für eine andere Bewerberin entschieden“, stand fast immer {{darin}}.",
+    "Beim dreizehnten Mal rief sie an und fragte höflich {{nach}}.",
+    "Die Frau am Telefon zögerte kurz und wurde dann überraschend {{ehrlich}}.",
+    "Nicht die Lücke sei das Problem, sagte sie, sondern dass niemand sie {{erkläre}}."
+   ],
+   "enS": [
+    "To the first twelve applications she received nine rejections and three times no answer at all.",
+    "The rejections sounded friendly but never gave a reason.",
+    "“We have decided on another applicant,” they almost always said.",
+    "The thirteenth time she called and asked politely.",
+    "The woman on the phone hesitated briefly and then became surprisingly honest.",
+    "The problem was not the gap, she said, but that nobody explained it."
+   ],
+   "f": [
+    {
+     "5": 12
+    },
+    {
+     "2": 13,
+     "4": 14
+    },
+    {
+     "1": 15,
+     "7": 16,
+     "8": 17
+    },
+    {
+     "3": 18,
+     "5": 19,
+     "7": 20,
+     "9": 21
+    },
+    {
+     "4": 22,
+     "7": 23
+    },
+    {
+     "3": 24,
+     "6": 25,
+     "12": 26
+    }
+   ],
+   "w": [
+    [
+     41,
+     29,
+     42,
+     43,
+     44,
+     45,
+     9,
+     46,
+     -48,
+     48,
+     49,
+     50,
+     51,
+     52
+    ],
+    [
+     29,
+     47,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59
+    ],
+    [
+     60,
+     61,
+     62,
+     63,
+     19,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70
+    ],
+    [
+     71,
+     72,
+     73,
+     74,
+     9,
+     74,
+     48,
+     75,
+     76,
+     75
+    ],
+    [
+     77,
+     78,
+     22,
+     79,
+     -81,
+     81,
+     48,
+     82,
+     83,
+     84,
+     85
+    ],
+    [
+     39,
+     77,
+     20,
+     86,
+     87,
+     88,
+     89,
+     9,
+     90,
+     91,
+     92,
+     9,
+     93
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Mirjana setzte sich noch am selben Abend an den {{Küchentisch}}.",
+    "Sie schrieb auf, was sie in den drei Jahren tatsächlich getan {{hatte}}.",
+    "Sie hatte ihren Vater gepflegt, Anträge gestellt und mit der Krankenkasse {{verhandelt}}.",
+    "Nebenbei hatte sie die Kasse eines Sportvereins geführt, ohne je einen Cent zu {{verlieren}}.",
+    "Je länger die Liste wurde, desto weniger passte das Wort Lücke {{dazu}}."
+   ],
+   "enS": [
+    "That very evening Mirjana sat down at the kitchen table.",
+    "She wrote down what she had actually done in the three years.",
+    "She had cared for her father, submitted applications and negotiated with the health insurer.",
+    "On the side she had kept the accounts of a sports club without ever losing a cent.",
+    "The longer the list became, the less the word gap suited it."
+   ],
+   "f": [
+    {
+     "1": 27
+    },
+    {
+     "1": 28,
+     "2": 29,
+     "10": 30,
+     "11": 31
+    },
+    {
+     "1": 32,
+     "4": 33,
+     "6": 34,
+     "11": 35
+    },
+    {
+     "1": 36,
+     "7": 37,
+     "13": 38
+    },
+    {
+     "4": 23,
+     "7": 39
+    }
+   ],
+   "w": [
+    [
+     0,
+     94,
+     94,
+     95,
+     22,
+     96,
+     97,
+     98,
+     99,
+     100
+    ],
+    [
+     9,
+     101,
+     101,
+     102,
+     9,
+     14,
+     103,
+     10,
+     104,
+     105,
+     106,
+     2
+    ],
+    [
+     9,
+     2,
+     107,
+     108,
+     109,
+     -111,
+     -112,
+     48,
+     112,
+     113,
+     114,
+     115
+    ],
+    [
+     -117,
+     2,
+     9,
+     77,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     58,
+     123,
+     11,
+     124
+    ],
+    [
+     125,
+     126,
+     77,
+     127,
+     128,
+     125,
+     129,
+     130,
+     87,
+     131,
+     20,
+     132
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im neuen Lebenslauf standen die drei Jahre in einer eigenen {{Zeile}}.",
+    "„Pflege eines Angehörigen, ehrenamtliche Kassenführung“, schrieb sie, mehr {{nicht}}.",
+    "Das Anschreiben kürzte sie auf eine halbe {{Seite}}.",
+    "Statt mit „Hiermit bewerbe ich mich“ begann es mit einem konkreten {{Beispiel}}."
+   ],
+   "enS": [
+    "In the new CV the three years stood in a line of their own.",
+    "“Care of a relative, voluntary bookkeeping,” she wrote, no more.",
+    "She shortened the cover letter to half a page.",
+    "Instead of “I hereby apply”, it began with a concrete example."
+   ],
+   "f": [
+    {
+     "3": 40
+    },
+    {
+     "5": 41
+    },
+    {
+     "2": 42
+    },
+    {
+     "3": 43,
+     "6": 44
+    }
+   ],
+   "w": [
+    [
+     133,
+     134,
+     16,
+     67,
+     29,
+     10,
+     4,
+     14,
+     135,
+     136,
+     137
+    ],
+    [
+     138,
+     118,
+     -140,
+     -141,
+     141,
+     142,
+     9,
+     143,
+     39
+    ],
+    [
+     87,
+     -145,
+     -146,
+     9,
+     146,
+     19,
+     147,
+     148
+    ],
+    [
+     149,
+     112,
+     150,
+     151,
+     152,
+     153,
+     154,
+     155,
+     112,
+     156,
+     157,
+     158
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zwei Wochen später saß sie in einer Firma, die Aufzüge {{wartet}}.",
+    "Natürlich fragte der Abteilungsleiter nach den drei {{Jahren}}.",
+    "Mirjana antwortete in vier ruhigen Sätzen, die sie vorher laut geübt {{hatte}}.",
+    "Er wollte danach nur noch wissen, ob sie sich das neue Buchungsprogramm {{zutraue}}.",
+    "„Nach drei Jahren Krankenkasse macht mir kein Programm mehr {{Angst}}“, sagte sie."
+   ],
+   "enS": [
+    "Two weeks later she was sitting in a company that services lifts.",
+    "Of course the head of department asked about the three years.",
+    "Mirjana answered in four calm sentences that she had practised aloud beforehand.",
+    "After that he only wanted to know whether she felt up to the new accounting software.",
+    "“After three years of the health insurer, no software scares me any more,” she said."
+   ],
+   "f": [
+    {
+     "3": 45,
+     "10": 46
+    },
+    {
+     "1": 47
+    },
+    {
+     "1": 48,
+     "10": 49,
+     "11": 50
+    },
+    {
+     "1": 51,
+     "5": 52,
+     "12": 53
+    },
+    {
+     "4": 54,
+     "10": 25
+    }
+   ],
+   "w": [
+    [
+     159,
+     160,
+     161,
+     162,
+     9,
+     14,
+     135,
+     163,
+     21,
+     164,
+     -166
+    ],
+    [
+     166,
+     167,
+     168,
+     -170,
+     167,
+     103,
+     10,
+     104
+    ],
+    [
+     0,
+     170,
+     14,
+     171,
+     172,
+     173,
+     21,
+     9,
+     174,
+     175,
+     176,
+     2
+    ],
+    [
+     177,
+     178,
+     179,
+     180,
+     180,
+     181,
+     182,
+     9,
+     183,
+     87,
+     134,
+     184,
+     -186
+    ],
+    [
+     186,
+     10,
+     104,
+     114,
+     187,
+     188,
+     189,
+     190,
+     191,
+     187,
+     89,
+     9
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Freitag kam die {{Zusage}}, befristet auf ein Jahr.",
+    "Beim Unterschreiben fragte Mirjana, warum man sich für sie entschieden {{habe}}.",
+    "Auf seinem Tisch hätten zwanzig perfekte Lebensläufe gelegen, antwortete der {{Abteilungsleiter}}.",
+    "Nur bei einem habe er gewusst, was für ein Mensch dahinter {{steckt}}."
+   ],
+   "enS": [
+    "On Friday the acceptance came, limited to one year.",
+    "While signing, Mirjana asked why they had decided on her.",
+    "Twenty perfect CVs had been lying on his desk, the head of department replied.",
+    "Only with one had he known what kind of person was behind it."
+   ],
+   "f": [
+    {
+     "2": 55
+    },
+    {
+     "2": 47,
+     "9": 56,
+     "10": 57
+    },
+    {
+     "3": 58,
+     "7": 59,
+     "8": 48
+    },
+    {
+     "3": 60,
+     "5": 61,
+     "10": 62,
+     "11": 63
+    }
+   ],
+   "w": [
+    [
+     192,
+     193,
+     194,
+     77,
+     -196,
+     -197,
+     197,
+     198,
+     4
+    ],
+    [
+     71,
+     199,
+     200,
+     0,
+     201,
+     202,
+     63,
+     63,
+     9,
+     66,
+     61
+    ],
+    [
+     203,
+     204,
+     205,
+     206,
+     207,
+     208,
+     16,
+     209,
+     170,
+     168,
+     169
+    ],
+    [
+     210,
+     211,
+     156,
+     61,
+     177,
+     181,
+     212,
+     212,
+     212,
+     213,
+     214,
+     214
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Zeugnis",
+  "Stelle",
+  "kündigen",
+  "Gehalt",
+  "Probezeit",
+  "Vertrag"
+ ],
+ "glossary": [
+  [
+   "der Lebenslauf, ¨-e",
+   "CV"
+  ],
+  [
+   "die Lücke, -n",
+   "gap"
+  ],
+  [
+   "die Absage, -n",
+   "rejection"
+  ],
+  [
+   "das Anschreiben, -",
+   "cover letter"
+  ],
+  [
+   "die Bewerbung, -en",
+   "application"
+  ],
+  [
+   "einen Antrag stellen",
+   "to submit an application"
+  ],
+  [
+   "ehrenamtlich",
+   "voluntary, unpaid"
+  ],
+  [
+   "befristet",
+   "limited in time"
+  ],
+  [
+   "die Zusage, -n",
+   "acceptance"
+  ],
+  [
+   "sich etwas zutrauen",
+   "to feel up to something"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was wollte Mirjana anfangs mit der Lücke machen?",
+   "o": [
+    "Sie wollte sie erklären.",
+    "Sie wollte sie verstecken.",
+    "Sie wollte einen Kurs machen.",
+    "Sie wollte nichts daran ändern."
+   ],
+   "a": 1,
+   "e": "Sie dachte daran, die Jahreszahlen wegzulassen."
+  },
+  {
+   "q": "Was erfuhr sie am Telefon?",
+   "o": [
+    "Dass die Stelle schon vor Wochen besetzt worden sei.",
+    "Dass ihr für die Stelle eine Ausbildung fehle.",
+    "Dass ihr Anschreiben zu kurz gewesen sei.",
+    "Dass die Lücke ohne Erklärung das Problem sei."
+   ],
+   "a": 3,
+   "e": "Nicht die Lücke störte, sondern dass sie niemand erklärte."
+  },
+  {
+   "q": "Was hatte sie in den drei Jahren getan?",
+   "o": [
+    "Sie hatte im Ausland gearbeitet und eine Sprache gelernt.",
+    "Sie hatte studiert und nebenbei Kurse gegeben.",
+    "Sie hatte ihren Vater gepflegt und eine Vereinskasse geführt.",
+    "Sie hatte einen Sportverein gegründet und ihn geleitet."
+   ],
+   "a": 2,
+   "e": "Dazu kamen Anträge und Verhandlungen mit der Krankenkasse."
+  },
+  {
+   "q": "Wie begann das neue Anschreiben?",
+   "o": [
+    "Mit einem konkreten Beispiel.",
+    "Mit einer Entschuldigung für die Lücke.",
+    "Mit den Jahreszahlen aller Stellen.",
+    "Mit „Hiermit bewerbe ich mich“."
+   ],
+   "a": 0,
+   "e": "Außerdem war es nur noch eine halbe Seite lang."
+  },
+  {
+   "q": "Warum bekam Mirjana die Stelle?",
+   "o": [
+    "Man wusste, was für ein Mensch hinter dem Lebenslauf steckt.",
+    "Sie kannte das neue Buchungsprogramm besser als alle anderen.",
+    "Sie verlangte weniger Geld als die anderen Bewerberinnen.",
+    "Außer ihr hatte sich niemand auf die Stelle beworben."
+   ],
+   "a": 0,
+   "e": "Die zwanzig perfekten Lebensläufe sagten darüber nichts."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie in 1–2 Sätzen zusammen, wie sich Mirjanas Lebenslauf verändert hat.",
+   "model": "Zuerst wollte Mirjana die Lücke verstecken und die Jahreszahlen weglassen. Im neuen Lebenslauf erklärte sie die drei Jahre in einer eigenen Zeile.",
+   "kw": [
+    "Lücke",
+    "Jahreszahlen",
+    "erklärte",
+    "eigenen Zeile"
+   ]
+  },
+  {
+   "q": "Schreiben Sie den ersten Satz einer Bewerbung. Beginnen Sie mit einem Beispiel aus Ihrer Erfahrung.",
+   "model": "In den letzten zwei Jahren habe ich die Kasse eines Vereins mit 300 Mitgliedern geführt. Diese Genauigkeit möchte ich gern in Ihrer Buchhaltung einsetzen.",
+   "kw": [
+    "habe ich",
+    "geführt",
+    "Erfahrung",
+    "möchte ich gern",
+    "einsetzen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Nebensatz mit „bevor“",
+     "d": "Was zuerst passiert ist, steht im Plusquamperfekt: hatte gearbeitet. Im Nebensatz mit „bevor“ steht das Verb am Ende.",
+     "en": [
+      "Subordinate clause with “bevor”",
+      "What happened first is in the past perfect: hatte gearbeitet. In a clause with “bevor” the verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Mirjana Kolar",
+    "hatte",
+    "elf Jahre als Buchhalterin",
+    "gearbeitet,",
+    "bevor",
+    "sie drei Jahre",
+    "zu Hause",
+    "blieb."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 5,
+   "notes": [
+    {
+     "t": "Indirekte Rede",
+     "d": "„sei“ und „erkläre“ sind Konjunktiv I. So gibt der Text wieder, was die Frau am Telefon gesagt hat.",
+     "en": [
+      "Reported speech",
+      "“sei” and “erkläre” are Konjunktiv I. This is how the text reports what the woman on the phone said."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nicht die Lücke",
+    "sei",
+    "das Problem,",
+    "sagte sie,",
+    "sondern",
+    "dass niemand sie",
+    "erkläre."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "je … desto",
+     "d": "Nach „je“ steht das Verb am Ende. Nach „desto“ und dem Komparativ kommt sofort das Verb.",
+     "en": [
+      "je … desto (the … the …)",
+      "After “je” the verb goes to the end. After “desto” and the comparative the verb follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Je länger",
+    "die Liste",
+    "wurde,",
+    "desto weniger",
+    "passte",
+    "das Wort Lücke",
+    "dazu."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Alles bis zum zweiten Anführungszeichen ist ein einziger Satzteil. Danach kommt sofort das Verb.",
+     "en": [
+      "Verb in position two",
+      "Everything up to the closing quotation mark is one single part of the sentence. The verb follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Statt mit",
+    "„Hiermit bewerbe ich mich“",
+    "begann",
+    "es",
+    "mit einem",
+    "konkreten Beispiel."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Indirekte Frage mit „ob“",
+     "d": "Eine Frage ohne Fragewort wird mit „ob“ eingeleitet. Das Verb steht am Ende.",
+     "en": [
+      "Indirect question with “ob”",
+      "A question without a question word is introduced with “ob” (whether). The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er wollte",
+    "danach nur noch",
+    "wissen,",
+    "ob",
+    "sie sich",
+    "das neue Buchungsprogramm",
+    "zutraue."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Indirekte Frage mit „was für ein“",
+     "d": "„was für ein“ fragt nach der Art. Auch hier steht das Verb am Ende.",
+     "en": [
+      "Indirect question with “was für ein”",
+      "“was für ein” asks what kind. Here too the verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nur bei einem",
+    "habe er",
+    "gewusst,",
+    "was für ein Mensch",
+    "dahinter",
+    "steckt."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Abteilungsleiter, -",
+   "head of department",
+   "Abteilungsleiter"
+  ],
+  [
+   "zögern",
+   "to hesitate",
+   "zögerte"
+  ],
+  [
+   "der Grund, ¨-e",
+   "reason",
+   "Grund"
+  ],
+  [
+   "konkret",
+   "concrete, specific",
+   "konkreten"
+  ],
+  [
+   "die Zeile, -n",
+   "line (of text)",
+   "Zeile"
+  ],
+  [
+   "verhandeln",
+   "to negotiate",
+   "verhandelt"
+  ],
+  [
+   "kürzen",
+   "to shorten",
+   "kürzte"
+  ],
+  [
+   "nebenbei",
+   "on the side",
+   "Nebenbei"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "E-Mail an die Personalabteilung",
+  "head": "Betreff: Bewerbung als Buchhalterin",
+  "text": [
+   "Sehr geehrte Frau {{Lindner;Lindners;Lindnerin}},",
+   "mit großem {{Interesse;Interessen;Interessant}} habe ich Ihre Anzeige gelesen.",
+   "Ich habe elf Jahre in der Buchhaltung gearbeitet und kenne mich {{mit;für;an}} Rechnungen und Mahnungen gut aus.",
+   "Von 2021 bis 2024 habe ich meinen Vater {{gepflegt;pflegte;gepflogen}}.",
+   "In dieser Zeit war ich außerdem für die Kasse eines Vereins {{verantwortlich;verantwortet;Verantwortung}}.",
+   "Meine Unterlagen finden Sie im {{Anhang;Anfang;Umhang}}.",
+   "Über eine {{Einladung;Ausladung;Entladung}} zu einem Gespräch würde ich mich freuen.",
+   "Mit freundlichen {{Grüßen;Grüße;Gruß}}",
+   "Mirjana Kolar"
+  ]
+ },
+ "words": [
+  [
+   "Mirjana",
+   "a first name"
+  ],
+  [
+   "Kolar",
+   "a surname"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "die Buchhalterin, -nen",
+   "bookkeeper (f.)"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "bevor",
+   "before"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "zu Hause",
+   "at home"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Lebenslauf, ¨-e",
+   "CV"
+  ],
+  [
+   "klaffen",
+   "to gape"
+  ],
+  [
+   "seitdem",
+   "since then"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Lücke, -n",
+   "gap"
+  ],
+  [
+   "die",
+   "which, that"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "am liebsten",
+   "most of all, best of all"
+  ],
+  [
+   "verstecken",
+   "to hide"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "raten",
+   "to advise · with dative"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Jahreszahl, -en",
+   "date (year)"
+  ],
+  [
+   "einfach",
+   "simple, simply"
+  ],
+  [
+   "weglassen",
+   "to leave out"
+  ],
+  [
+   "die Personalabteilung, -en",
+   "HR department"
+  ],
+  [
+   "so",
+   "so, as"
+  ],
+  [
+   "denken",
+   "to think"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "das",
+   "that"
+  ],
+  [
+   "bestimmt",
+   "certainly, surely"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "bemerken",
+   "to notice"
+  ],
+  [
+   "auf",
+   "in reply to"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "die Bewerbung, -en",
+   "application"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "die Absage, -n",
+   "rejection, refusal"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "dreimal",
+   "three times"
+  ],
+  [
+   "gar keine",
+   "none at all"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Antwort, -en",
+   "answer, reply"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "freundlich",
+   "friendly, in a friendly way"
+  ],
+  [
+   "nennen",
+   "to name, to mention, to give"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Grund, ¨-e",
+   "reason"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "sich entscheiden für",
+   "to decide on"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "die Bewerberin, -nen",
+   "applicant (f.)"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "darin",
+   "in it · da + in"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "dreizehnte",
+   "thirteenth"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "anrufen",
+   "to phone"
+  ],
+  [
+   "nachfragen",
+   "to ask, to enquire"
+  ],
+  [
+   "höflich",
+   "polite, politely"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "zögern",
+   "to hesitate"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "überraschend",
+   "surprisingly"
+  ],
+  [
+   "ehrlich",
+   "honest, honestly"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Problem, -e",
+   "problem"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "sich setzen",
+   "to sit down"
+  ],
+  [
+   "noch am selben Abend",
+   "that very evening"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Küchentisch, -e",
+   "kitchen table"
+  ],
+  [
+   "aufschreiben",
+   "to write down"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "tatsächlich",
+   "really, in fact"
+  ],
+  [
+   "tun",
+   "to do"
+  ],
+  [
+   "ihr",
+   "her · dative plural"
+  ],
+  [
+   "der Vater, ¨-",
+   "father"
+  ],
+  [
+   "pflegen",
+   "to care for"
+  ],
+  [
+   "der Antrag, ¨-e",
+   "application, request"
+  ],
+  [
+   "einen Antrag stellen",
+   "to submit an application"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die",
+   "the · dative feminine"
+  ],
+  [
+   "die Krankenkasse, -n",
+   "health insurer"
+  ],
+  [
+   "verhandeln",
+   "to negotiate"
+  ],
+  [
+   "nebenbei",
+   "on the side"
+  ],
+  [
+   "die Kasse, -n",
+   "accounts, also: till"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "der Sportverein, -e",
+   "sports club"
+  ],
+  [
+   "führen",
+   "to keep (accounts), to lead"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "je",
+   "ever"
+  ],
+  [
+   "der Cent, -s",
+   "cent"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "je … desto",
+   "the … the"
+  ],
+  [
+   "lang",
+   "long · länger: longer"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "werden",
+   "to become"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "passen zu",
+   "to suit, to go with"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "dazu",
+   "to it, with it · da + zu"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "die Zeile, -n",
+   "line (of text)"
+  ],
+  [
+   "die Pflege",
+   "care (for the sick or old)"
+  ],
+  [
+   "der Angehörige, -n",
+   "relative"
+  ],
+  [
+   "ehrenamtlich",
+   "voluntary, unpaid"
+  ],
+  [
+   "die Kassenführung",
+   "keeping the accounts"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "das Anschreiben, -",
+   "cover letter"
+  ],
+  [
+   "kürzen",
+   "to shorten"
+  ],
+  [
+   "auf",
+   "to"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "hiermit",
+   "hereby"
+  ],
+  [
+   "sich bewerben (um)",
+   "to apply (for)"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "konkret",
+   "concrete, specific"
+  ],
+  [
+   "das Beispiel, -e",
+   "example"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "der Aufzug, ¨-e",
+   "lift"
+  ],
+  [
+   "warten",
+   "to service, to maintain"
+  ],
+  [
+   "natürlich",
+   "of course, natural"
+  ],
+  [
+   "fragen nach",
+   "to ask about"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Abteilungsleiter, -",
+   "head of department"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "ruhig",
+   "quiet, calm"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "üben",
+   "to practise"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "nur noch",
+   "only"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "das Buchungsprogramm, -e",
+   "accounting software"
+  ],
+  [
+   "sich etwas zutrauen",
+   "to feel up to something"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "Angst machen",
+   "to scare"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Programm, -e",
+   "programme"
+  ],
+  [
+   "kein … mehr",
+   "no more, no longer"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Freitag, -e",
+   "Friday"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "die Zusage, -n",
+   "acceptance, offer (of a job or flat)"
+  ],
+  [
+   "befristet",
+   "limited in time"
+  ],
+  [
+   "befristet auf",
+   "limited to"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Unterschreiben",
+   "signing"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "man",
+   "they, one"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "haben",
+   "had · reported speech"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "perfekt",
+   "perfect"
+  ],
+  [
+   "liegen",
+   "to lie"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "bei",
+   "with"
+  ],
+  [
+   "was für ein",
+   "what kind of"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being"
+  ],
+  [
+   "dahinterstecken",
+   "to be behind it"
+  ]
+ ],
+ "forms": [
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gearbeitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had worked"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gearbeitet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had worked"
+   ]
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klaffen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verstecken",
+   "Partizip II",
+   "past participle",
+   [
+    "versteckt hätte",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have hidden"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "versteckt hätte",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "would have hidden"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte geraten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had advised"
+   ]
+  ],
+  [
+   "raten",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte geraten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had advised"
+   ]
+  ],
+  [
+   "weglassen",
+   "Infinitiv mit zu",
+   "to + verb",
+   0
+  ],
+  [
+   "denken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Konjunktiv II",
+   "would",
+   [
+    "würde bemerken",
+    "würde + Infinitiv",
+    "would + verb",
+    "would notice"
+   ]
+  ],
+  [
+   "bemerken",
+   "Infinitiv",
+   "base form",
+   [
+    "würde bemerken",
+    "würde + Infinitiv",
+    "would + verb",
+    "would notice"
+   ]
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klingen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "nennen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "haben entschieden",
+    "Perfekt",
+    "perfect",
+    "have decided"
+   ]
+  ],
+  [
+   "entscheiden",
+   "Partizip II",
+   "past participle",
+   [
+    "haben entschieden",
+    "Perfekt",
+    "perfect",
+    "have decided"
+   ]
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "nachfragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachfragen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zögern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erklären",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "setzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "tun",
+   "Partizip II",
+   "past participle",
+   [
+    "getan hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had done"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "getan hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had done"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gepflegt gestellt verhandelt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had cared for, submitted and negotiated"
+   ]
+  ],
+  [
+   "pflegen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gepflegt gestellt verhandelt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had cared for, submitted and negotiated"
+   ]
+  ],
+  [
+   "stellen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gepflegt gestellt verhandelt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had cared for, submitted and negotiated"
+   ]
+  ],
+  [
+   "verhandeln",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gepflegt gestellt verhandelt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had cared for, submitted and negotiated"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte geführt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had kept"
+   ]
+  ],
+  [
+   "führen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte geführt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had kept"
+   ]
+  ],
+  [
+   "verlieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "passen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kürzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bewerben",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "warten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "üben",
+   "Partizip II",
+   "past participle",
+   [
+    "geübt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had practised"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "geübt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had practised"
+   ]
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte wissen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to know"
+   ]
+  ],
+  [
+   "wissen",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte wissen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to know"
+   ]
+  ],
+  [
+   "zutrauen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entscheiden",
+   "Partizip II",
+   "past participle",
+   [
+    "entschieden habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had decided"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "entschieden habe",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had decided"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "reported speech",
+   [
+    "hätten gelegen",
+    "Konjunktiv II der Vergangenheit",
+    "here: reported speech",
+    "had been lying"
+   ]
+  ],
+  [
+   "liegen",
+   "Partizip II",
+   "past participle",
+   [
+    "hätten gelegen",
+    "Konjunktiv II der Vergangenheit",
+    "here: reported speech",
+    "had been lying"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe gewusst",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had known"
+   ]
+  ],
+  [
+   "wissen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gewusst",
+    "Perfekt im Konjunktiv I",
+    "perfect, reported speech",
+    "had known"
+   ]
+  ],
+  [
+   "dahinterstecken",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "dahinterstecken",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

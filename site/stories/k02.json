@@ -1,0 +1,1160 @@
+{
+ "id": "k02",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Samira nahm den Hörer ab. „Buchhaltung, Haddad, guten Tag?“",
+    "Niemand antwortete.",
+    "Sie hörte nur, wie jemand atmete.",
+    "Im Hintergrund tickte eine Uhr.",
+    "Dann war die Leitung tot."
+   ],
+   "enS": [
+    "Samira picked up the receiver. “Accounts, Haddad, hello?”",
+    "Nobody answered.",
+    "She only heard somebody breathing.",
+    "In the background a clock was ticking.",
+    "Then the line was dead."
+   ],
+   "en": "Samira picked up the receiver. “Accounts, Haddad, hello?” Nobody answered. She only heard somebody breathing. In the background a clock was ticking. Then the line was dead.",
+   "f": [
+    {
+     "1": 0,
+     "4": 1
+    },
+    {
+     "1": 2
+    },
+    {
+     "1": 3,
+     "5": 4
+    },
+    {
+     "2": 5
+    },
+    {
+     "1": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     1,
+     1,
+     3,
+     4,
+     5,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Nebenstelle 117?“, fragte Renate. „Das ist das alte Archiv im Keller.“",
+    "„Dort arbeitet seit Jahren niemand mehr.“",
+    "„Nur Tomasz, unser Hausmeister, hat noch einen Schlüssel.“"
+   ],
+   "enS": [
+    "“Extension 117?” asked Renate. “That is the old archive in the basement.”",
+    "“Nobody has worked there for years.”",
+    "“Only Tomasz, our caretaker, still has a key.”"
+   ],
+   "en": "“Extension 117?” asked Renate. “That is the old archive in the basement.” “Nobody has worked there for years.” “Only Tomasz, our caretaker, still has a key.”",
+   "f": [
+    {
+     "2": 7,
+     "5": 8
+    },
+    {
+     "1": 9
+    },
+    {
+     "4": 10
+    }
+   ],
+   "w": [
+    [
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     -33,
+     14,
+     33
+    ],
+    [
+     34,
+     35,
+     36,
+     37,
+     38,
+     38
+    ],
+    [
+     10,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Tomasz Wilk saß in der Werkstatt und trank Tee.",
+    "„Im Archiv war ich noch nie“, sagte er. „Da unten gibt es nur Staub und alte Akten.“",
+    "Er nahm den Schlüssel, aber er sah Samira dabei nicht an."
+   ],
+   "enS": [
+    "Tomasz Wilk was sitting in the workshop drinking tea.",
+    "“I have never been in the archive,” he said. “Down there, there is only dust and old files.”",
+    "He took the key, but he did not look at Samira as he did so."
+   ],
+   "en": "Tomasz Wilk was sitting in the workshop drinking tea. “I have never been in the archive,” he said. “Down there, there is only dust and old files.” He took the key, but he did not look at Samira as he did so.",
+   "f": [
+    {
+     "2": 11,
+     "7": 12
+    },
+    {
+     "2": 6,
+     "6": 13,
+     "10": 14
+    },
+    {
+     "1": 15,
+     "6": 16,
+     "10": 17
+    }
+   ],
+   "w": [
+    [
+     39,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53
+    ],
+    [
+     14,
+     32,
+     20,
+     54,
+     55,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     60,
+     10,
+     -62,
+     51,
+     31,
+     -63
+    ],
+    [
+     57,
+     63,
+     64,
+     45,
+     65,
+     57,
+     66,
+     0,
+     67,
+     68,
+     66
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Keller war es dunkel und kalt.",
+    "Tomasz schloss die Tür auf.",
+    "„Vorsicht“, sagte er, bevor er das Licht anmachte. „Hinter der Tür kommt noch eine Stufe.“",
+    "Samira ging langsam hinein."
+   ],
+   "enS": [
+    "In the basement it was dark and cold.",
+    "Tomasz unlocked the door.",
+    "“Careful,” he said before he switched on the light. “Behind the door there is another step.”",
+    "Samira went in slowly."
+   ],
+   "en": "In the basement it was dark and cold. Tomasz unlocked the door. “Careful,” he said before he switched on the light. “Behind the door there is another step.” Samira went in slowly.",
+   "f": [
+    {
+     "2": 6
+    },
+    {
+     "1": 18,
+     "4": 19
+    },
+    {
+     "1": 13,
+     "7": 20,
+     "11": 21
+    },
+    {
+     "1": 22,
+     "3": 23
+    }
+   ],
+   "w": [
+    [
+     14,
+     33,
+     20,
+     69,
+     70,
+     51,
+     71
+    ],
+    [
+     39,
+     72,
+     21,
+     73,
+     72
+    ],
+    [
+     74,
+     56,
+     57,
+     75,
+     57,
+     30,
+     76,
+     77,
+     78,
+     49,
+     73,
+     79,
+     80,
+     17,
+     -82
+    ],
+    [
+     0,
+     82,
+     83,
+     82
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Auf allen Regalen lag Staub.",
+    "Nur auf dem Telefon lag keiner.",
+    "An der Wand tickte eine alte Uhr.",
+    "Auf dem Tisch stand ein Becher Kaffee, und er war noch warm."
+   ],
+   "enS": [
+    "There was dust on all the shelves.",
+    "Only on the telephone there was none.",
+    "On the wall an old clock was ticking.",
+    "On the table stood a mug of coffee, and it was still warm."
+   ],
+   "en": "There was dust on all the shelves. Only on the telephone there was none. On the wall an old clock was ticking. On the table stood a mug of coffee, and it was still warm.",
+   "f": [
+    {
+     "3": 24
+    },
+    {
+     "4": 24
+    },
+    {
+     "3": 5
+    },
+    {
+     "3": 25,
+     "9": 6
+    }
+   ],
+   "w": [
+    [
+     84,
+     85,
+     86,
+     87,
+     61
+    ],
+    [
+     10,
+     84,
+     88,
+     89,
+     87,
+     90
+    ],
+    [
+     91,
+     49,
+     92,
+     16,
+     17,
+     31,
+     18
+    ],
+    [
+     84,
+     88,
+     93,
+     94,
+     95,
+     -97,
+     97,
+     51,
+     57,
+     20,
+     43,
+     98
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Neben dem Becher lag eine Liste mit Rechnungen.",
+    "Alle kamen von derselben Firma, der Elster GmbH.",
+    "Ganz unten hatte jemand etwas mit der Hand geschrieben.",
+    "„Neue Kollegin: S. Haddad“, las Samira. „Kann man ihr vertrauen?“"
+   ],
+   "enS": [
+    "Next to the mug lay a list of invoices.",
+    "They all came from the same company, Elster GmbH.",
+    "At the very bottom somebody had written something by hand.",
+    "“New colleague: S. Haddad,” Samira read. “Can she be trusted?”"
+   ],
+   "en": "Next to the mug lay a list of invoices. They all came from the same company, Elster GmbH. At the very bottom somebody had written something by hand. “New colleague: S. Haddad,” Samira read. “Can she be trusted?”",
+   "f": [
+    {
+     "3": 24
+    },
+    {
+     "1": 26
+    },
+    {
+     "2": 27,
+     "8": 28
+    },
+    {
+     "4": 29,
+     "6": 30,
+     "9": 31
+    }
+   ],
+   "w": [
+    [
+     99,
+     88,
+     96,
+     87,
+     17,
+     100,
+     101,
+     102
+    ],
+    [
+     103,
+     79,
+     104,
+     105,
+     106,
+     49,
+     107,
+     108
+    ],
+    [
+     109,
+     59,
+     110,
+     12,
+     111,
+     101,
+     49,
+     112,
+     113
+    ],
+    [
+     114,
+     115,
+     116,
+     4,
+     117,
+     0,
+     118,
+     119,
+     120,
+     -122
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Der warme Kaffee",
+ "level": "B1",
+ "blurb": "Im Keller arbeitet seit Jahren niemand mehr. Wer hat dann angerufen?",
+ "clue": {
+  "at": [
+   3,
+   2
+  ],
+  "q": "Woran merkt Samira, dass Tomasz nicht die Wahrheit sagt?",
+  "o": [
+   "Er kennt die Stufe, obwohl er nie im Archiv war.",
+   "Er hat gar keinen Schlüssel für das Archiv.",
+   "Er trinkt Tee, aber im Archiv steht Kaffee."
+  ],
+  "x": "Er warnt vor der Stufe, bevor das Licht an ist. Das kann nur jemand, der den Raum kennt."
+ },
+ "words": [
+  [
+   "Samira",
+   "a first name"
+  ],
+  [
+   "den Hörer abnehmen",
+   "to pick up the receiver"
+  ],
+  [
+   "den",
+   "the · accusative masculine"
+  ],
+  [
+   "die Buchhaltung",
+   "accounts department"
+  ],
+  [
+   "Haddad",
+   "a surname"
+  ],
+  [
+   "guten Tag",
+   "hello, good day"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "wie",
+   "how"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "atmen",
+   "to breathe"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Hintergrund, ¨-e",
+   "background"
+  ],
+  [
+   "ticken",
+   "to tick"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Uhr, -en",
+   "clock, watch"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Leitung, -en",
+   "(telephone) line"
+  ],
+  [
+   "tot",
+   "dead"
+  ],
+  [
+   "die Nebenstelle, -n",
+   "extension (telephone in a company)"
+  ],
+  [
+   "117",
+   "hundertsiebzehn: 117"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Renate",
+   "a first name"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "das Archiv, -e",
+   "archive"
+  ],
+  [
+   "der Keller, -",
+   "basement, cellar"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "niemand mehr",
+   "nobody any more"
+  ],
+  [
+   "Tomasz",
+   "a first name"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "der Hausmeister, -",
+   "caretaker, janitor"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Schlüssel, -",
+   "key"
+  ],
+  [
+   "Wilk",
+   "a surname"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Werkstatt, ¨-en",
+   "workshop"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "trinken",
+   "to drink"
+  ],
+  [
+   "der Tee, -s",
+   "tea"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "noch nie",
+   "never before"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "da unten",
+   "down there"
+  ],
+  [
+   "unten",
+   "down, at the bottom"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "der Staub",
+   "dust"
+  ],
+  [
+   "die Akte, -n",
+   "file, record"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "dabei",
+   "while doing so"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "dunkel",
+   "dark"
+  ],
+  [
+   "kalt",
+   "cold"
+  ],
+  [
+   "aufschließen",
+   "to unlock"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "Vorsicht!",
+   "careful!"
+  ],
+  [
+   "bevor",
+   "before"
+  ],
+  [
+   "das Licht, -er",
+   "light"
+  ],
+  [
+   "anmachen",
+   "to switch on"
+  ],
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "noch eine",
+   "one more"
+  ],
+  [
+   "die Stufe, -n",
+   "step (of a staircase)"
+  ],
+  [
+   "hineingehen",
+   "to go in"
+  ],
+  [
+   "langsam",
+   "slow(ly)"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "alle",
+   "all"
+  ],
+  [
+   "das Regal, -e",
+   "shelf"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "kein",
+   "none, not any"
+  ],
+  [
+   "an",
+   "on"
+  ],
+  [
+   "die Wand, ¨-e",
+   "wall"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Becher, -",
+   "mug"
+  ],
+  [
+   "der Kaffee",
+   "coffee"
+  ],
+  [
+   "warm",
+   "warm"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "die Liste, -n",
+   "list"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die Rechnung, -en",
+   "bill, invoice"
+  ],
+  [
+   "alle",
+   "all, everybody"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "die Elster, -n",
+   "magpie, here: the name of a company"
+  ],
+  [
+   "die GmbH, -s",
+   "limited company (Gesellschaft mit beschränkter Haftung)"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "die Kollegin, -nen",
+   "colleague (f.)"
+  ],
+  [
+   "S.",
+   "Samira (short)"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "vertrauen",
+   "to trust · with dative"
+  ]
+ ],
+ "forms": [
+  [
+   "abnehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abnehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "atmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ticken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "trinken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "nehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "aufschließen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufschließen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "anmachen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hineingehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hineingehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte geschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had written"
+   ]
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte geschrieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had written"
+   ]
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "Kann vertrauen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can trust"
+   ]
+  ],
+  [
+   "vertrauen",
+   "Infinitiv",
+   "base form",
+   [
+    "Kann vertrauen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can trust"
+   ]
+  ]
+ ]
+}

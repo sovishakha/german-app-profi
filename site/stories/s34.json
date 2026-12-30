@@ -1,0 +1,2271 @@
+{
+ "id": "s34",
+ "title": "Die Kunst des Reparierens",
+ "level": "B2",
+ "theme": "Konsum & Nachhaltigkeit",
+ "blurb": "In Repair-Cafés wird geschraubt, gelötet und diskutiert – über Geräte, die nicht geöffnet werden sollen.",
+ "paragraphs": [
+  {
+   "de": [
+    "Jeden zweiten Samstag öffnet im Gemeindezentrum ein sogenanntes {{Repair-Café}}.",
+    "Besucher bringen Toaster, Lampen, Fahrräder und Kopfhörer, die nicht mehr {{funktionieren}}.",
+    "Zehn Freiwillige helfen beim Suchen des Fehlers, reparieren aber nichts an Stelle der {{Besitzer}}.",
+    "Wer kommt, schraubt selbst – das ist ausdrücklich Teil des {{Konzepts}}."
+   ],
+   "enS": [
+    "Every second Saturday a so-called repair café opens in the community centre.",
+    "Visitors bring toasters, lamps, bicycles and headphones that no longer work.",
+    "Ten volunteers help with finding the fault but repair nothing in place of the owners.",
+    "Whoever comes does the unscrewing themselves – that is explicitly part of the concept."
+   ],
+   "f": [
+    {
+     "3": 0
+    },
+    {
+     "1": 1,
+     "10": 2
+    },
+    {
+     "2": 3,
+     "7": 4
+    },
+    {
+     "1": 5,
+     "2": 6,
+     "5": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     -8,
+     8
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     17,
+     18
+    ],
+    [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     29,
+     30,
+     31
+    ],
+    [
+     32,
+     33,
+     -35,
+     35,
+     36,
+     37,
+     -39,
+     39,
+     24,
+     40
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Idee stammt aus den {{Niederlanden}}.",
+    "2009 organisierte eine Journalistin in Amsterdam das erste Treffen dieser {{Art}}.",
+    "Inzwischen existieren weltweit mehr als zweitausend vergleichbare {{Initiativen}}.",
+    "Sie sind kaum organisiert, folgen aber fast überall demselben einfachen {{Grundsatz}}.",
+    "Das Anliegen der Journalistin war ausdrücklich kein {{technisches}}.",
+    "Sie wollte zeigen, wie viel Wissen in einer Nachbarschaft ungenutzt {{liegt}}.",
+    "Werkzeug und Zeit stellten von Beginn an die Teilnehmer {{selbst}}."
+   ],
+   "enS": [
+    "The idea comes from the Netherlands.",
+    "In 2009 a journalist in Amsterdam organised the first meeting of this kind.",
+    "By now more than two thousand comparable initiatives exist worldwide.",
+    "They are hardly organised, but almost everywhere follow the same simple principle.",
+    "The journalist’s concern was explicitly not a technical one.",
+    "She wanted to show how much knowledge lies unused in a neighbourhood.",
+    "Tools and time were provided by the participants themselves from the outset."
+   ],
+   "f": [
+    {
+     "2": 8
+    },
+    {
+     "1": 9
+    },
+    {
+     "1": 10
+    },
+    {
+     "1": 11,
+     "3": 12,
+     "4": 13
+    },
+    {
+     "4": 14
+    },
+    {
+     "1": 15,
+     "2": 16,
+     "10": 17
+    },
+    {
+     "3": 18
+    }
+   ],
+   "w": [
+    [
+     41,
+     42,
+     -44,
+     44,
+     45,
+     46
+    ],
+    [
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     36,
+     53,
+     54,
+     55,
+     56
+    ],
+    [
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     -64,
+     64
+    ],
+    [
+     65,
+     66,
+     67,
+     48,
+     68,
+     27,
+     69,
+     70,
+     71,
+     72,
+     -74
+    ],
+    [
+     36,
+     -75,
+     75,
+     50,
+     76,
+     38,
+     77,
+     78
+    ],
+    [
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     51,
+     85,
+     86,
+     87,
+     88
+    ],
+    [
+     89,
+     14,
+     90,
+     91,
+     92,
+     92,
+     92,
+     93,
+     94,
+     95
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Etwa sechzig Prozent der Geräte verlassen den Raum wieder {{funktionsfähig}}.",
+    "Häufig ist der Defekt banal: ein loser Kontakt, ein verstopfter Filter, ein gebrochenes {{Kabel}}.",
+    "Bei anderen Geräten scheitert die Reparatur nicht am Können, sondern an der {{Bauweise}}.",
+    "Verklebte Gehäuse und fehlende Ersatzteile machen ein Öffnen praktisch {{unmöglich}}."
+   ],
+   "enS": [
+    "About sixty per cent of the devices leave the room working again.",
+    "Often the defect is banal: a loose contact, a blocked filter, a broken cable.",
+    "With other devices the repair fails not because of skill but because of the construction.",
+    "Glued housings and missing spare parts make opening practically impossible."
+   ],
+   "f": [
+    {
+     "5": 19
+    },
+    {
+     "1": 7
+    },
+    {
+     "3": 20
+    },
+    {
+     "0": 21,
+     "5": 22
+    }
+   ],
+   "w": [
+    [
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     -106
+    ],
+    [
+     106,
+     37,
+     107,
+     108,
+     -110,
+     6,
+     -111,
+     111,
+     6,
+     -113,
+     113,
+     6,
+     114,
+     115
+    ],
+    [
+     116,
+     117,
+     100,
+     -119,
+     41,
+     119,
+     120,
+     118,
+     121,
+     122,
+     118,
+     75,
+     -124
+    ],
+    [
+     124,
+     -126,
+     14,
+     126,
+     -128,
+     128,
+     6,
+     129,
+     130,
+     131
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Seit 2021 gilt in der EU ein Recht auf Reparatur für bestimmte {{Produktgruppen}}.",
+    "Hersteller müssen Ersatzteile über mehrere Jahre {{bereitstellen}} und Reparaturanleitungen zugänglich machen.",
+    "Kritiker halten die Regeln für zu {{eng}}, weil viele Alltagsgeräte gar nicht erfasst sind.",
+    "Zudem entscheidet oft der Preis: Eine Reparatur lohnt sich selten, wenn ein Neugerät nur wenig mehr {{kostet}}."
+   ],
+   "enS": [
+    "Since 2021 a right to repair has applied in the EU for certain product groups.",
+    "Manufacturers must supply spare parts for several years and make repair instructions accessible.",
+    "Critics consider the rules too narrow, because many everyday devices are not covered at all.",
+    "In addition price often decides: a repair rarely pays off if a new device costs only a little more."
+   ],
+   "f": [
+    {
+     "2": 23
+    },
+    {
+     "1": 24,
+     "6": 25,
+     "10": 26
+    },
+    {
+     "1": 27,
+     "12": 28,
+     "13": 29
+    },
+    {
+     "1": 30,
+     "7": 31,
+     "16": 32
+    }
+   ],
+   "w": [
+    [
+     132,
+     133,
+     -135,
+     51,
+     75,
+     135,
+     6,
+     136,
+     136,
+     119,
+     137,
+     138,
+     139
+    ],
+    [
+     -141,
+     141,
+     127,
+     142,
+     143,
+     144,
+     -146,
+     14,
+     146,
+     -148,
+     128
+    ],
+    [
+     148,
+     149,
+     93,
+     150,
+     149,
+     151,
+     152,
+     153,
+     154,
+     155,
+     156,
+     120,
+     -158,
+     66
+    ],
+    [
+     -159,
+     159,
+     160,
+     107,
+     161,
+     49,
+     119,
+     162,
+     163,
+     164,
+     165,
+     6,
+     166,
+     167,
+     168,
+     60,
+     169
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Rechtlich ist die Lage nicht ganz {{unproblematisch}}.",
+    "Wer sein Gerät dort reparieren lässt, verliert unter Umständen den {{Garantieanspruch}}.",
+    "Außerdem haftet niemand, wenn ein selbst geöffnetes Gerät später einen Schaden {{verursacht}}.",
+    "Deshalb unterschreiben Besucher vor Beginn eine kurze {{Erklärung}}."
+   ],
+   "enS": [
+    "Legally the situation is not entirely unproblematic.",
+    "Anyone who has their device repaired there may under certain circumstances lose their warranty claim.",
+    "Moreover nobody is liable if a self-opened device later causes damage.",
+    "That is why visitors sign a short declaration before starting."
+   ],
+   "f": [
+    {
+     "1": 7
+    },
+    {
+     "4": 33,
+     "5": 34,
+     "6": 35
+    },
+    {
+     "1": 36,
+     "6": 37,
+     "11": 38
+    },
+    {
+     "1": 39
+    }
+   ],
+   "w": [
+    [
+     170,
+     37,
+     41,
+     171,
+     120,
+     172,
+     173
+    ],
+    [
+     32,
+     174,
+     100,
+     175,
+     26,
+     176,
+     177,
+     -179,
+     178,
+     102,
+     -180
+    ],
+    [
+     180,
+     -182,
+     182,
+     165,
+     6,
+     183,
+     3,
+     100,
+     184,
+     185,
+     186,
+     -188
+    ],
+    [
+     188,
+     189,
+     9,
+     190,
+     191,
+     49,
+     192,
+     193
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Für viele Besucher ist der eigentliche Gewinn ohnehin nicht das gerettete {{Gerät}}.",
+    "Wer einmal gesehen hat, wie einfach ein Wasserkocher aufgebaut ist, verliert einen Teil seiner {{Scheu}}.",
+    "Aus Konsumenten werden Menschen, die Fragen an ein Produkt {{stellen}}.",
+    "Reparieren, sagt eine Freiwillige, sei weniger eine Technik als eine {{Haltung}}.",
+    "Wer ein Gerät einmal geöffnet hat, kauft das nächste anders {{ein}}.",
+    "Genau diese Verschiebung ist schwerer zu messen als jede {{Reparaturquote}}."
+   ],
+   "enS": [
+    "For many visitors the real gain is not the rescued device anyway.",
+    "Anyone who has once seen how simply a kettle is constructed loses part of their timidity.",
+    "Consumers become people who ask questions of a product.",
+    "Repairing, one volunteer says, is less a technique than an attitude.",
+    "Anyone who has once opened a device buys the next one differently.",
+    "It is precisely this shift that is harder to measure than any repair rate."
+   ],
+   "f": [
+    {
+     "3": 7,
+     "10": 40
+    },
+    {
+     "2": 41,
+     "3": 42,
+     "8": 43,
+     "9": 44,
+     "10": 35
+    },
+    {
+     "2": 45,
+     "9": 46
+    },
+    {
+     "1": 47,
+     "4": 48
+    },
+    {
+     "4": 49,
+     "5": 50,
+     "6": 51,
+     "10": 52
+    },
+    {
+     "3": 7,
+     "6": 53
+    }
+   ],
+   "w": [
+    [
+     137,
+     154,
+     9,
+     37,
+     107,
+     194,
+     195,
+     -197,
+     120,
+     36,
+     197,
+     100
+    ],
+    [
+     32,
+     198,
+     199,
+     200,
+     82,
+     201,
+     6,
+     202,
+     203,
+     37,
+     177,
+     185,
+     39,
+     204,
+     -206
+    ],
+    [
+     206,
+     207,
+     206,
+     208,
+     209,
+     210,
+     211,
+     6,
+     212,
+     213
+    ],
+    [
+     214,
+     215,
+     49,
+     20,
+     216,
+     217,
+     49,
+     218,
+     219,
+     49,
+     -221
+    ],
+    [
+     32,
+     6,
+     100,
+     198,
+     3,
+     200,
+     221,
+     222,
+     223,
+     224,
+     221
+    ],
+    [
+     225,
+     226,
+     -228,
+     37,
+     228,
+     229,
+     230,
+     219,
+     231,
+     232
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Werkstatt",
+  "Garantie",
+  "wegwerfen",
+  "Werkzeug",
+  "Hersteller",
+  "Kosten"
+ ],
+ "glossary": [
+  [
+   "der Defekt, -e",
+   "defect"
+  ],
+  [
+   "funktionsfähig",
+   "working, functional"
+  ],
+  [
+   "die Bauweise",
+   "construction, design"
+  ],
+  [
+   "das Ersatzteil, -e",
+   "spare part"
+  ],
+  [
+   "bereitstellen",
+   "to make available"
+  ],
+  [
+   "die Anleitung, -en",
+   "instructions"
+  ],
+  [
+   "erfassen",
+   "to cover, include"
+  ],
+  [
+   "sich lohnen",
+   "to be worth it"
+  ],
+  [
+   "die Scheu",
+   "timidity, reluctance"
+  ],
+  [
+   "die Haltung, -en",
+   "attitude"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was ist Teil des Konzepts im Repair-Café?",
+   "o": [
+    "Die Freiwilligen reparieren alles allein.",
+    "Die Besitzer schrauben selbst.",
+    "Defekte Geräte werden dort verkauft.",
+    "Besucher bekommen nur einen Rat."
+   ],
+   "a": 1,
+   "e": "Die Freiwilligen helfen beim Suchen des Fehlers, reparieren aber nicht an Stelle der Besitzer."
+  },
+  {
+   "q": "Wie viele Geräte werden wieder funktionsfähig?",
+   "o": [
+    "Etwa 20 %",
+    "Etwa 40 %",
+    "Fast alle",
+    "Etwa 60 %"
+   ],
+   "a": 3,
+   "e": "Rund sechzig Prozent verlassen den Raum funktionsfähig."
+  },
+  {
+   "q": "Woran scheitert eine Reparatur oft?",
+   "o": [
+    "Am fehlenden Können der freiwilligen Helfer.",
+    "An der kurzen Zeit am Samstag.",
+    "An verklebten Gehäusen und fehlenden Ersatzteilen.",
+    "An Besuchern, die nicht selbst schrauben wollen."
+   ],
+   "a": 2,
+   "e": "Die Bauweise verhindert das Öffnen."
+  },
+  {
+   "q": "Was regelt das Recht auf Reparatur seit 2021?",
+   "o": [
+    "Hersteller müssen Ersatzteile und Anleitungen bereitstellen.",
+    "Alle Geräte müssen nach einem Defekt kostenlos repariert werden.",
+    "Kunden dürfen jedes defekte Gerät gegen ein neues tauschen.",
+    "Reparaturen dürfen nie teurer als ein Neugerät sein."
+   ],
+   "a": 0,
+   "e": "Allerdings gilt das nur für bestimmte Produktgruppen."
+  },
+  {
+   "q": "Was ist laut Text der eigentliche Gewinn für die Besucher?",
+   "o": [
+    "Eine veränderte Haltung gegenüber Produkten.",
+    "Das Geld, das man beim Reparieren spart.",
+    "Ein Gerät, das nie wieder kaputtgeht.",
+    "Neue Freunde in der Nachbarschaft."
+   ],
+   "a": 0,
+   "e": "„Reparieren sei weniger eine Technik als eine Haltung.“"
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum manche Geräte nicht repariert werden können.",
+   "model": "Viele Gehäuse sind verklebt, sodass sie sich nicht zerstörungsfrei öffnen lassen. Außerdem fehlen häufig Ersatzteile, weil Hersteller sie nicht mehr anbieten.",
+   "kw": [
+    "verklebt",
+    "öffnen",
+    "Ersatzteile",
+    "fehlen",
+    "Hersteller"
+   ]
+  },
+  {
+   "q": "Haben Sie schon einmal etwas repariert oder reparieren lassen? 1–2 Sätze.",
+   "model": "Ich habe letztes Jahr meinen Wasserkocher selbst repariert, weil nur ein Kontakt lose war. Seitdem schaue ich bei Defekten erst einmal nach, bevor ich etwas Neues kaufe.",
+   "kw": [
+    "repariert",
+    "weil",
+    "lose",
+    "seitdem",
+    "bevor"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „schraubt“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “schraubt”."
+     ]
+    },
+    {
+     "t": "Genitiv: „des Konzepts“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “des Konzepts”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer kommt,",
+    "schraubt selbst",
+    "– das ist ausdrücklich",
+    "Teil",
+    "des Konzepts."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Inzwischen“ und nicht das Subjekt. Das Verb „existieren“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Inzwischen” stands first, not the subject. The verb “existieren” stays in second position and the subject comes after it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Inzwischen",
+    "existieren",
+    "weltweit",
+    "mehr als zweitausend",
+    "vergleichbare Initiativen."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Bei anderen Geräten“ und nicht das Subjekt. Das Verb „scheitert“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Bei anderen Geräten” stands first, not the subject. The verb “scheitert” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    }
+   ],
+   "chunks": [
+    "Bei anderen Geräten",
+    "scheitert die Reparatur",
+    "nicht",
+    "am Können,",
+    "sondern",
+    "an der Bauweise."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Zudem“ und nicht das Subjekt. Das Verb „entscheidet“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Zudem” stands first, not the subject. The verb “entscheidet” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Nebensatz mit „wenn“",
+     "d": "Nach „wenn“ wandert das konjugierte Verb ans Ende: „kostet“.",
+     "en": [
+      "Subordinate clause with “wenn”",
+      "After “wenn” the conjugated verb moves to the end: “kostet”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Zudem",
+    "entscheidet oft",
+    "der Preis:",
+    "Eine Reparatur",
+    "lohnt sich selten,",
+    "wenn ein Neugerät",
+    "nur wenig mehr kostet."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Außerdem“ und nicht das Subjekt. Das Verb „haftet“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Außerdem” stands first, not the subject. The verb “haftet” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Partizip als Adjektiv",
+     "d": "In „selbst geöffnetes Gerät“ steht ein Partizip vor dem Nomen und bekommt eine Adjektivendung. Es ersetzt einen Relativsatz.",
+     "en": [
+      "Participle as an adjective",
+      "In “selbst geöffnetes Gerät” a participle stands before the noun and takes an adjective ending. It replaces a relative clause."
+     ]
+    }
+   ],
+   "chunks": [
+    "Außerdem",
+    "haftet niemand,",
+    "wenn",
+    "ein selbst geöffnetes Gerät",
+    "später",
+    "einen Schaden verursacht."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „verliert“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “verliert”."
+     ]
+    },
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („wie einfach“) leitet den Nebensatz ein, das Verb steht am Ende: „ist“.",
+     "en": [
+      "Indirect question",
+      "The question word (“wie einfach”) opens the clause and the verb goes to the end: “ist”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer einmal gesehen hat,",
+    "wie einfach",
+    "ein Wasserkocher",
+    "aufgebaut ist,",
+    "verliert",
+    "einen Teil seiner Scheu."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "verlassen",
+   "to leave (a place) · sich verlassen auf: to rely on",
+   "verlassen"
+  ],
+  [
+   "aufbauen",
+   "to build up, construct · of a device: to be put together",
+   "aufgebaut"
+  ],
+  [
+   "das Konzept, -e",
+   "concept, plan",
+   "Konzepts"
+  ],
+  [
+   "ohnehin",
+   "anyway, in any case",
+   "ohnehin"
+  ],
+  [
+   "verursachen",
+   "to cause, bring about",
+   "verursacht"
+  ],
+  [
+   "die Initiative, -n",
+   "initiative",
+   "Initiativen"
+  ],
+  [
+   "unmöglich",
+   "impossible",
+   "unmöglich"
+  ],
+  [
+   "der Grundsatz, ¨-e",
+   "principle, basic rule",
+   "Grundsatz"
+  ],
+  [
+   "das Anliegen, -",
+   "concern, request · what someone is trying to achieve",
+   "Anliegen"
+  ]
+ ],
+ "words": [
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Samstag, -e",
+   "Saturday"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Gemeindezentrum, -zentren",
+   "community centre"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "sogenannt",
+   "so-called"
+  ],
+  [
+   "das Repair-Café, -s",
+   "repair café"
+  ],
+  [
+   "der Besucher, -",
+   "visitor"
+  ],
+  [
+   "bringen",
+   "to bring, to take"
+  ],
+  [
+   "der Toaster, -",
+   "toaster"
+  ],
+  [
+   "die Lampe, -n",
+   "lamp"
+  ],
+  [
+   "das Fahrrad, ¨-er",
+   "bicycle"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "der Kopfhörer, -",
+   "headphones"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "nicht mehr",
+   "no longer"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "der/die Freiwillige, -n",
+   "volunteer"
+  ],
+  [
+   "helfen",
+   "to help · with dative"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Suchen",
+   "searching, looking for"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Fehler, -",
+   "fault, mistake"
+  ],
+  [
+   "reparieren",
+   "to repair"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "an Stelle",
+   "in place of"
+  ],
+  [
+   "der",
+   "of the · genitive plural"
+  ],
+  [
+   "der Besitzer, -",
+   "owner"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "schrauben",
+   "to screw, to work with a screwdriver"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "ausdrücklich",
+   "explicitly, expressly"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "das Konzept, -e",
+   "concept"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Idee, -n",
+   "idea"
+  ],
+  [
+   "stammen (aus)",
+   "to come from, to date from"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Niederlande",
+   "the Netherlands"
+  ],
+  [
+   "2009",
+   "two thousand and nine (the year)"
+  ],
+  [
+   "organisieren",
+   "to organise"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Journalistin, -nen",
+   "journalist (f.)"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "Amsterdam",
+   "capital of the Netherlands"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Treffen, -",
+   "meeting"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "die Art, -en",
+   "kind, type"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "existieren",
+   "to exist"
+  ],
+  [
+   "weltweit",
+   "worldwide"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "zweitausend",
+   "two thousand"
+  ],
+  [
+   "vergleichbar",
+   "comparable"
+  ],
+  [
+   "die Initiative, -n",
+   "initiative"
+  ],
+  [
+   "sie",
+   "they: the initiatives"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "folgen",
+   "to follow"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "überall",
+   "everywhere"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "einfach",
+   "simple"
+  ],
+  [
+   "der Grundsatz, ¨-e",
+   "principle"
+  ],
+  [
+   "das Anliegen, -",
+   "concern, aim"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "technisch",
+   "technical"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "das Wissen",
+   "knowledge"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Nachbarschaft, -en",
+   "neighbourhood"
+  ],
+  [
+   "ungenutzt",
+   "unused"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "das Werkzeug, -e",
+   "tool, tools"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "stellen",
+   "here: to provide"
+  ],
+  [
+   "von Beginn an",
+   "from the beginning"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Teilnehmer, -",
+   "participant"
+  ],
+  [
+   "selbst",
+   "themselves"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "sechzig",
+   "sixty"
+  ],
+  [
+   "das Prozent, -",
+   "per cent"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "das Gerät, -e",
+   "device"
+  ],
+  [
+   "verlassen",
+   "to leave"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Raum, ¨-e",
+   "room"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "funktionsfähig",
+   "in working order"
+  ],
+  [
+   "häufig",
+   "often, frequently"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Defekt, -e",
+   "fault, defect"
+  ],
+  [
+   "banal",
+   "trivial"
+  ],
+  [
+   "lose",
+   "loose"
+  ],
+  [
+   "der Kontakt, -e",
+   "contact"
+  ],
+  [
+   "verstopft",
+   "blocked"
+  ],
+  [
+   "der Filter, -",
+   "filter"
+  ],
+  [
+   "gebrochen",
+   "broken"
+  ],
+  [
+   "das Kabel, -",
+   "cable"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "scheitern an",
+   "to fail because of"
+  ],
+  [
+   "die Reparatur, -en",
+   "repair"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "das Können",
+   "skill"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "die Bauweise, -n",
+   "construction, way it is built"
+  ],
+  [
+   "verkleben",
+   "to glue together"
+  ],
+  [
+   "das Gehäuse, -",
+   "casing, housing"
+  ],
+  [
+   "fehlend",
+   "missing, lacking"
+  ],
+  [
+   "das Ersatzteil, -e",
+   "spare part"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "das Öffnen",
+   "opening"
+  ],
+  [
+   "praktisch",
+   "practically, in practice"
+  ],
+  [
+   "unmöglich",
+   "impossible"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "2021",
+   "two thousand and twenty-one (the year)"
+  ],
+  [
+   "gelten",
+   "to apply, to be valid"
+  ],
+  [
+   "die EU",
+   "EU"
+  ],
+  [
+   "das Recht auf",
+   "the right to"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "bestimmt",
+   "certain"
+  ],
+  [
+   "die Produktgruppe, -n",
+   "product group"
+  ],
+  [
+   "der Hersteller, -",
+   "manufacturer"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "über",
+   "over, for"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "bereitstellen",
+   "to supply, to make available"
+  ],
+  [
+   "die Reparaturanleitung, -en",
+   "repair instructions"
+  ],
+  [
+   "zugänglich",
+   "accessible"
+  ],
+  [
+   "der Kritiker, -",
+   "critic"
+  ],
+  [
+   "halten für",
+   "to consider, to regard as"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "eng",
+   "tight, narrow"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "das Alltagsgerät, -e",
+   "everyday device"
+  ],
+  [
+   "gar nicht",
+   "not at all"
+  ],
+  [
+   "erfassen",
+   "to cover, to include"
+  ],
+  [
+   "zudem",
+   "in addition"
+  ],
+  [
+   "entscheiden",
+   "to decide"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "der Preis, -e",
+   "price"
+  ],
+  [
+   "sich lohnen",
+   "to be worth it"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "das Neugerät, -e",
+   "new device"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "kosten",
+   "to cost"
+  ],
+  [
+   "rechtlich",
+   "legally, legal"
+  ],
+  [
+   "die Lage, -n",
+   "situation"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "unproblematisch",
+   "unproblematic"
+  ],
+  [
+   "sein",
+   "his, their"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "lassen",
+   "to let; with sich: can be"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "unter Umständen",
+   "possibly, under certain circumstances"
+  ],
+  [
+   "der Garantieanspruch, ¨-e",
+   "warranty claim"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "haften",
+   "to be liable"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "selbst",
+   "by oneself"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Schaden, ¨-",
+   "damage"
+  ],
+  [
+   "verursachen",
+   "to cause"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "unterschreiben",
+   "to sign"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "der Beginn",
+   "beginning"
+  ],
+  [
+   "kurz",
+   "short"
+  ],
+  [
+   "die Erklärung, -en",
+   "declaration"
+  ],
+  [
+   "eigentlich",
+   "actual, real"
+  ],
+  [
+   "der Gewinn, -e",
+   "gain, profit"
+  ],
+  [
+   "ohnehin",
+   "anyway"
+  ],
+  [
+   "retten",
+   "to rescue, to save"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "einfach",
+   "simple, simply"
+  ],
+  [
+   "der Wasserkocher, -",
+   "kettle"
+  ],
+  [
+   "aufbauen",
+   "to build, to construct"
+  ],
+  [
+   "sein",
+   "his · dative feminine, genitive"
+  ],
+  [
+   "die Scheu",
+   "shyness, timidity"
+  ],
+  [
+   "aus … werden",
+   "(consumers) become …"
+  ],
+  [
+   "der Konsument, -en",
+   "consumer"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "an",
+   "to, about"
+  ],
+  [
+   "das Produkt, -e",
+   "product"
+  ],
+  [
+   "stellen",
+   "to put, to ask (a question)"
+  ],
+  [
+   "das Reparieren",
+   "repairing"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "die Technik, -en",
+   "technique"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "die Haltung, -en",
+   "attitude"
+  ],
+  [
+   "einkaufen",
+   "to buy, to shop"
+  ],
+  [
+   "das nächste",
+   "the next one"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "anders",
+   "differently, different"
+  ],
+  [
+   "genau",
+   "exactly"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Verschiebung, -en",
+   "shift"
+  ],
+  [
+   "schwer",
+   "difficult, heavy · schwerer: harder"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "messen",
+   "to measure"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Reparaturquote, -n",
+   "repair rate"
+  ]
+ ],
+ "forms": [
+  [
+   "öffnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bringen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "funktionieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "helfen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "reparieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schrauben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stammen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "organisieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "existieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "organisieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "folgen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "liegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stellen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "verlassen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "scheitern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verkleben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "müssen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bereitstellen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "halten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "erfassen",
+   "Partizip II",
+   "past participle",
+   [
+    "erfasst sind",
+    "Zustandspassiv",
+    "passive, a state",
+    "are covered"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "erfasst sind",
+    "Zustandspassiv",
+    "passive, a state",
+    "are covered"
+   ]
+  ],
+  [
+   "entscheiden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lohnen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kosten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "reparieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verlieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haften",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "öffnen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "verursachen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "unterschreiben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "retten",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   [
+    "gesehen hat",
+    "Perfekt",
+    "perfect",
+    "has seen"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "gesehen hat",
+    "Perfekt",
+    "perfect",
+    "has seen"
+   ]
+  ],
+  [
+   "aufbauen",
+   "Partizip II",
+   "past participle",
+   [
+    "aufgebaut ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is built"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "aufgebaut ist",
+    "Zustandspassiv",
+    "passive, a state",
+    "is built"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "stellen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "öffnen",
+   "Partizip II",
+   "past participle",
+   [
+    "geöffnet hat",
+    "Perfekt",
+    "perfect",
+    "has opened"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "geöffnet hat",
+    "Perfekt",
+    "perfect",
+    "has opened"
+   ]
+  ],
+  [
+   "einkaufen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einkaufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "messen",
+   "Infinitiv",
+   "base form",
+   0
+  ]
+ ]
+}

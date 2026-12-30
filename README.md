@@ -1,0 +1,78 @@
+# Profi (working name was Wortschatz; all 86 original stories plus 16 own work stories, w01 to w08 at B2 and w09 to w16 at C1)
+Plain HTML/CSS/JS, no framework. `site/` is the whole app and can go on any static host as it is.
+- `site/stories/*.json`: one file per story, `index.json` lists them.
+- `site/art/<story>.json`: the drawings of a story, scene number to SVG (one file per story, because the artifact holds at most 512 files). Groups with class `hot` are tappable, with data-de and data-en.
+- `tools/stories.js <original.html> [ids]`: splits the original file. ORDER holds corrected paragraph orders (s21).
+- `tools/gloss.js`: run after stories.js. Gives every word its meaning in context from `tools/gloss/*.txt`; a `*` marks words new at the story's level (underlined once). It fails if any word has no meaning. It also names every verb form, from `gloss/verbs.txt` (principal parts) and `gloss/forms.txt` (compound tenses, passives); `node tools/gloss.js 1` prints each verb's form for checking.
+- `tools/extra.js`: builds `stories/new.json` (words beyond the stories, from `tools/vocab/{B1,B2,C1,verbs}.txt`) and `stories/grammar.json` (from `tools/grammar/topics.txt`: 9 sentences per topic, the first 3 used in the story, the rest for later practice). All meanings, sentences and explanations are our own. It fails on a wrong format or missing verb forms.
+- Verb table: `extra.js` also builds `stories/verbs.json`: each verb in one short sentence through Infinitiv, Präsens, Präteritum and Perfekt, from `gloss/verbs.txt`, `vocab/verbs.txt` and `gloss/examples.txt`. Every new verb needs a line in examples.txt or the build fails; `node tools/extra.js 1` prints all sentences.
+- `site/fx.js`: sounds (computed, no audio files), vibration, confetti and small movements. `app.js` calls `feel(ok, element)` after every answer. Everything rests when the device asks for reduced motion; sound and vibration have switches on the Üben page. `tools/fx.js` tests it.
+- `tools/art.js`: draws all scenes from shared figures (`fig`). Stories after the pilot live in `tools/art/*.js`, same helpers.
+- `tools/grammar/b1.txt`, `b1p.txt`: topics shared by three stories each; sentences 1-3 belong to the first story, 4-6 to the second, 7-9 to the third.
+- `tools/sw.js`: run last after any change; rebuilds the offline file list.
+- `tools/test.js`, `tools/sync.js`: browser tests. `tools/play.js`: plays every exercise of every story and checks the layout at 320 and 390 px.
+- `tools/fit.js`: checks at eight screen sizes that drawing and text of each scene fit on one screen. `tools/speed.js`: reading aloud.
+- `tools/look.js`: type scale (five sizes, `--t1` to `--t5` in app.css), one-line descriptions, shrinking bar.
+- Last APK: versionCode 20, 0.20. Raise both for the next one.
+New version in the repository: `tools/dev/togit.sh` (after `ship.sh`) copies and commits it without key, password or APKs.
+Android: `android/build.sh <code> <name> <out.apk>` wraps `site/` in a WebView app (de.wortschatz.geschichten) with the phone's own German voice. Raise the code each time. Keep `android/wortschatz.keystore` (not in this repository, nor is its password; see the top of build.sh): without the same key an update can't be installed over the old app and progress is lost.
+Flow: read and save words, quiz on them after the story, `session('today')` = up to 12 due words + new words + one grammar topic. Five right answers (0, 1, 3, 7, 21 days) move a word to Gelernt; a mistake anywhere puts it back to the start. Settings, today's count and grammar topics sit in `S.text` (`_set`, `_day`, `gr.<id>`).
+Word-list coverage by the 86 stories (rough automatic matching): Goethe B1 list about 59 %, B2 workbook about 1,700 words missing (some are scan errors).
+Progress: localStorage key `wortschatz_app_v1`; on claude.ai also the page's db at data/users/<id>/progress.
+Not carried over yet: phase 00 "Wiederbegegnung" (reuses words from stories outside the pilot), import of old progress.
+
+## Reading aloud (0.18)
+Speeds 1x, 1.25x and 1.5x (`SPEED`). The voice is chosen in the profile (`voiceRow()`): German voices on the device, best quality first, at most eight, kept per device and not synced. Android: `voices()`, `voice(name)`, `moreVoices()` in `Main.java`. Without a choice, the best installed voice is used. Test: `node tools/dev/voice.js`. Recorded voices are not wanted for now.
+
+## Android build, from 0.17
+The first test phone (its own "Viruses & risks" scan) marked 0.16 as a high-risk virus; 0.15 was not marked. The 0.16 file held exactly what the source builds. 0.17 drops what scanners distrust: no INTERNET permission (the pages come from the APK through `shouldInterceptRequest`, which WebView asks before it would block the network), no start with the phone, no reflection, built against Android 14 instead of 6 with aapt2. The reminder is set again each time the app is opened, so after a restart of the phone it waits for the next visit. Don't add these back: The first test phone accepted 0.17 without a warning.
+
+## The Krimi "Nebenstelle 117" (0.17)
+A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes each.
+- Text: `tools/krimi/k01.txt` to `k10.txt` (format at the top of `tools/krimi.js`). Line `K` is the clue: scene.sentence, question, right answer first, two wrong ones, explanation. Meanings: `tools/gloss/k.txt` and `k01.txt` to `k10.txt`. Drawings: `tools/art/y-1.js` to `y-3.js`.
+- App: `krimi()` is the episode list, `kCard()` the card on the home page, `clue()`/`guess()` the question before the last scene, `EACH` how many finished stories open the next episode (2). Progress is `S.done.kNN.read` and `.clue`. Episodes are in `KRIMI`, never in `INDEX`, so they don't count as stories.
+- Test: `node tools/dev/krimi.js [folder for screenshots]`.
+
+## Added in 0.15 and 0.16
+- `fitW()` in app.js shrinks big words so that none is split; `tools/dev/words.js [width]` measures it. `tools/grammar/a2.txt`: A1/A2 rules without stories.
+- Meine Fehler: notes `er.g:<rule>` and `er.w:<word>` in the synced progress, `{m: times wrong, r: right since, x: 1 when gone}`. `missed()`/`fixed()` are called wherever a rule or word is answered.
+- Level tests: `tools/tests/tests.txt` -> `site/stories/tests.json` (extra.js), two reading and two listening texts per level that take turns; the rest is drawn from grammar and new words. Best result in `S.best['t.B1']`.
+- First-time pages: `INTRO` in app.js, German and English, shown once (note `_in`). Tests switch them off with `window.NOINTRO` (`dev/quiet.js`). `GUIDE` is the page "So funktioniert Profi", language in note `_about`. New feature: add it to both.
+- Reminder: `messages()` works out the texts for eight days ahead, `Reminder.java` shows today's text at the chosen time. Android only.
+- The top bar is black on every page, story colours are used only below it. Buttons carry titles only.
+- `tools/dev/mistakes.js` tests all of this; `tools/dev/ship.sh <code> <version>` builds, checks and copies a version.
+
+## Learning flow (0.8)
+- Each story is two units (UNITS in app.js). "Verstehen": due words, Lesen, Hören, Fragen, new words. "Anwenden": due words + new deck words + known grammar, Grammatik, Sätze bauen, Diktat, Sprechen, Schreiben. "Heute" shows the next one. A step counts once worked through (`done[id]['x.'+k]`), right or wrong.
+- Profil: statistics, name (`_name`), daily goal, all settings, reset. A reset writes a newer `e` into the progress; merge() lets the newer `e` win whole, so an old copy on another device can't restore it.
+- Recordings (Sprechen) stay in memory only. "Text mit Auftrag kopieren" (aiPrompt) copies the learner's text with task, story, level, words, grammar and the wanted answer. No AI in the app.
+- Never change: package id de.wortschatz.geschichten, signing key, storage key wortschatz_app_v1. Otherwise progress is lost on update.
+- `tools/unit.js` walks through both units, profile and reset; `tools/icon.js` draws all icons.
+- Files on the shared folder get content-credential tags added to SVG and PNG. Before building, regenerate them there with `node tools/art.js` and `node tools/icon.js`.
+- B2 and C1 stories use `gloss/b2.txt` first, then the B1 lists. Topics are in `grammar/b2.txt`; a third story slot can still be free. Shared drawing helpers for them: `HB` at the top of `art/b2-1.js`.
+- `tools/dev/`: `dump.js <ids>` prints source stories, `found.js <ids>` every word with its chosen meaning, `six.py <out.png> <ids>` drawings as one sheet, `run.sh "<new ids>"` all tests at once (about 90 s). `vocab/todo.tsv`: frequency words not yet in any story or word list when it was made.
+- Steps for a batch: ids, COLOR, COVER, FIX in stories.js; `gloss/<id>.txt` and `gloss/b2.txt`; `gloss.js verbs` until no MISSING/UNUSED/CHAIN/FORM; verbs, forms (chains and `+` plural presents), examples; three topics per story in `grammar/`; words in `vocab/`; drawings; art.js, sw.js, run.sh.
+- Own work stories: `tools/own/<id>.txt`, read by `tools/own.js`. `# id | title | level | theme | blurb`; `==` new paragraph; `sentence with one {{gap}} = English`; `X` distractors; `G` glossary; `Q question | 4 answers ; | number | why`; `W` writing task with model and key words; `B p s chunk / chunk | tag | title | text`; `C` cards; `T mail|call | title | subject or spoken message`, then lines with `{{right;wrong;wrong}}`.
+- Exercise "Im Beruf" (key j, `job()` in app.js) shows only for stories with a `task`.
+- Chains with the same word twice in a sentence: write `habe#1` and `habe#2` in forms.txt.
+- Exercise "Vortrag" (key o, `talk()` in app.js) shows only for stories with a `talk` (C1 work stories). In the own story file, after `T`: `V topic | 4 points ; | phrases ; | model`, two lines `N question | model answer`, `L situation | what the colleague says | phrases ; | model`. A `W` line can carry a fourth part with set phrases. Check with `node tools/dev/talk.js <id>`.
+- `MOVE` in stories.js moves sentences between paragraphs. `tools/dev/gl.js <ids>` prints each word with the meaning shown, `tools/dev/left.py` the frequency words not covered yet.
+- Since 0.14: tabs are Geschichten (home), Üben, Wortkasten, Profil. `home()` shows the story of the day, three short ways and `list()` with the level filter (`_set.fl`). Grammar has its own page `grammatik()`. "Einzeln üben" opens one exercise with `solo`.
+- Listening follows reading: `order()` mixes the scenes, items h0 to h2 ask for the picture, h3 to h5 for a word by ear. `player()`/`playAll()` play sentence by sentence with an estimated progress line; render() always stops the sound. Android reports the word position with onRangeStart (wortAt).
+- Daily goal: `_goal.h` holds [day, points] pairs, so earlier days keep the goal they had. Default 20.
+
+## Added in 0.19
+- Explanations in German or English: `bi(de,en)` puts both on the page, the class `xl-en` on <html> shows one, `biBtn()` is the switch, the choice is `_set.xl` (also in the profile). English texts: `tools/grammar/en.txt` (rule: id | title | what | how | why) and `tools/grammar/x/*.txt` (`@ id`, then nine short explanations in the order of the sentences). extra.js fails if one is missing.
+- `tools/grammar/more.txt`: five rules without a story, level given as `+B2`.
+- `tools/options/*.txt` + `tools/options.js`: rewritten answers for the story questions, of similar length. The app also shuffles the answers.
+- `tools/build/*.txt` + `tools/build.js`: pieces and notes for "Sätze bauen" (the notes in the original file were often wrong); `own-en.txt` holds the English notes of w01 to w16.
+- `plan()` adds no words from beyond the stories while more than 20 reviews are due.
+- Tests: `dev/english.js [dir]` (the switch), `dev/weeks.js <level> <days> <share right>` (follows a learner over weeks and checks streak, reviews, Krimi, reset).
+
+## Added in 0.20
+- **A word marks its object, not the person.** `ONLY` in `tools/art.js` names 58 words and the part of the figure they mean (`front` what is held, `glasses`, `cap`, `torso`, `hand`, `rest` …). A new hot that names a thing held or worn by a figure needs an entry there. `tools/dev/hots.js` lists all hots.
+- **Speech as text.** The retelling and the C1 talk have "Meine Aufnahme als Text": `Hearing.java` gives the recording (16 kHz) to the phone's own speech recognition, the offline one first. If the phone can't take a recording, the learner dictates live or types. Needs Android 13 for recordings. `saidPrompt()` builds the text for an AI tool. The sound itself is never stored. Test: `tools/dev/text.js`. Not tested on a real phone.
+- **Translate for selected text**: `<queries>` in the manifest names `PROCESS_TEXT`; since Android 11 an app doesn't see those actions of other apps without it.
+- **Icon**: the P wears a hat in black, red and gold (`tools/icon.js`).
+- **Krimi**: three stories per episode (`EACH`). What was open under the old rule stays open (`_kr`).
+- `play.js` also fails when a button sits behind text on the same line.

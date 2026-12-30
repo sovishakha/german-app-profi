@@ -1,0 +1,2324 @@
+{
+ "id": "w15",
+ "title": "Stand 14",
+ "level": "C1",
+ "theme": "Beruf & Messe",
+ "blurb": "Drei Tage lang verkauft Pavel eine Pumpe, und am besten gelingt es ihm, als sie nicht läuft.",
+ "paragraphs": [
+  {
+   "de": [
+    "Stand 14 lag genau zwischen den Toiletten und dem {{Notausgang}}.",
+    "„Da kommt wenigstens jeder einmal {{vorbei}}“, hatte die Chefin gesagt.",
+    "Pavel Novák baute die Pumpe auf, ein blaues Gerät, kaum größer als ein {{Brotkasten}}.",
+    "Sie konnte Wasser reinigen, ohne {{Strom}} zu brauchen, was man ihr leider nicht ansah."
+   ],
+   "enS": [
+    "Stand 14 was exactly between the toilets and the emergency exit.",
+    "“At least everybody passes by there once,” the boss had said.",
+    "Pavel Novák set up the pump, a blue device hardly bigger than a bread bin.",
+    "It could clean water without needing electricity, which unfortunately you could not tell by looking at it."
+   ],
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "1": 1,
+     "5": 2,
+     "6": 3,
+     "9": 4
+    },
+    {
+     "2": 5,
+     "5": 6
+    },
+    {
+     "1": 7,
+     "3": 8,
+     "7": 9,
+     "13": 10
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     11,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     19,
+     20,
+     21,
+     16,
+     22,
+     21,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     23,
+     29
+    ],
+    [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     -44
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am ersten Tag sagte er {{hundertmal}} denselben Satz.",
+    "„Unsere innovative Lösung optimiert die {{Wasseraufbereitung}} im Außenbereich.“",
+    "Die Leute nickten, nahmen einen {{Kugelschreiber}} und gingen weiter.",
+    "Gegen Abend fragte ein {{Mädchen}}, was das blaue Ding eigentlich mache.",
+    "„Es macht aus {{schmutzigem}} Wasser sauberes“, sagte Pavel und hörte sich selbst zum ersten Mal zu.",
+    "„Sagen Sie das doch gleich“, meinte das Mädchen und nahm {{zwei}} Kugelschreiber."
+   ],
+   "enS": [
+    "On the first day he said the same sentence a hundred times.",
+    "“Our innovative solution optimises outdoor water treatment.”",
+    "People nodded, took a ballpoint pen and walked on.",
+    "Towards evening a girl asked what the blue thing actually did.",
+    "“It turns dirty water into clean water,” said Pavel and listened to himself for the first time.",
+    "“Why don’t you say so right away,” said the girl and took two pens."
+   ],
+   "f": [
+    {
+     "3": 11
+    },
+    {
+     "3": 12
+    },
+    {
+     "2": 13,
+     "3": 14,
+     "7": 15,
+     "8": 16
+    },
+    {
+     "2": 17,
+     "10": 18
+    },
+    {
+     "1": 19,
+     "6": 11,
+     "9": 20,
+     "15": 21
+    },
+    {
+     "0": 22,
+     "5": 23,
+     "9": 24
+    }
+   ],
+   "w": [
+    [
+     44,
+     45,
+     46,
+     18,
+     47,
+     48,
+     49,
+     50
+    ],
+    [
+     51,
+     52,
+     53,
+     54,
+     16,
+     -56,
+     56,
+     -58
+    ],
+    [
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     7,
+     64,
+     64
+    ],
+    [
+     65,
+     66,
+     67,
+     23,
+     68,
+     38,
+     69,
+     24,
+     70,
+     71,
+     72
+    ],
+    [
+     73,
+     74,
+     74,
+     75,
+     32,
+     76,
+     18,
+     19,
+     7,
+     77,
+     78,
+     79,
+     80,
+     45,
+     81,
+     77
+    ],
+    [
+     18,
+     82,
+     69,
+     83,
+     84,
+     85,
+     69,
+     68,
+     7,
+     61,
+     86,
+     63
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am zweiten Tag stellte er zwei {{Gläser}} hin, ein trübes und ein klares.",
+    "Nun blieben die Leute stehen, und einige {{tranken}} sogar.",
+    "Eine Frau in {{Wanderschuhen}} stellte Fragen, die nicht im Prospekt beantwortet wurden.",
+    "Was passiere, wenn der Filter {{verstopft}}, wer ihn wechsle und was er koste?",
+    "Pavel antwortete, so gut er konnte, und notierte, was er nicht {{wusste}}."
+   ],
+   "enS": [
+    "On the second day he put out two glasses, one cloudy and one clear.",
+    "Now people stopped, and some even drank.",
+    "A woman in hiking boots asked questions that were not answered in the brochure.",
+    "What happened if the filter got blocked, who changed it and what did it cost?",
+    "Pavel answered as well as he could and noted down what he did not know."
+   ],
+   "f": [
+    {
+     "3": 25,
+     "7": 26
+    },
+    {
+     "1": 27,
+     "4": 28,
+     "7": 29
+    },
+    {
+     "4": 30,
+     "10": 31,
+     "11": 32
+    },
+    {
+     "1": 33,
+     "5": 34,
+     "8": 35,
+     "12": 36
+    },
+    {
+     "1": 37,
+     "5": 38,
+     "7": 39,
+     "11": 40
+    }
+   ],
+   "w": [
+    [
+     44,
+     87,
+     46,
+     88,
+     47,
+     86,
+     89,
+     88,
+     23,
+     -91,
+     7,
+     23,
+     91
+    ],
+    [
+     92,
+     93,
+     58,
+     59,
+     93,
+     7,
+     94,
+     95,
+     96
+    ],
+    [
+     97,
+     98,
+     99,
+     100,
+     101,
+     101,
+     102,
+     42,
+     56,
+     -104,
+     104,
+     105
+    ],
+    [
+     38,
+     106,
+     107,
+     108,
+     109,
+     -111,
+     111,
+     112,
+     113,
+     7,
+     38,
+     47,
+     114
+    ],
+    [
+     19,
+     115,
+     116,
+     117,
+     47,
+     31,
+     7,
+     118,
+     38,
+     47,
+     42,
+     119
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am dritten Tag gab die Pumpe um elf Uhr den {{Geist}} auf.",
+    "Ausgerechnet da kam die Frau in den Wanderschuhen {{zurück}}, und zwar mit drei Kollegen.",
+    "Pavel hätte das {{Tuch}} darüberlegen und von einer Pause sprechen können.",
+    "Stattdessen {{schraubte}} er das Gerät vor ihren Augen auf.",
+    "„Der Filter ist {{verstopft}}“, sagte er, „drei Tage Messewasser, das schafft selbst sie nicht.“"
+   ],
+   "enS": [
+    "On the third day the pump gave up the ghost at eleven o’clock.",
+    "Just then the woman in the hiking boots came back, and with three colleagues.",
+    "Pavel could have put the cloth over it and talked about a break.",
+    "Instead he unscrewed the device in front of their eyes.",
+    "“The filter is blocked,” he said, “three days of trade fair water, not even she can manage that.”"
+   ],
+   "f": [
+    {
+     "3": 41,
+     "11": 42
+    },
+    {
+     "2": 43,
+     "8": 44
+    },
+    {
+     "1": 45,
+     "4": 46,
+     "9": 47,
+     "10": 48
+    },
+    {
+     "1": 49,
+     "8": 50
+    },
+    {
+     "2": 51,
+     "3": 52,
+     "4": 11,
+     "10": 53
+    }
+   ],
+   "w": [
+    [
+     44,
+     120,
+     46,
+     -122,
+     16,
+     22,
+     122,
+     123,
+     124,
+     121,
+     121,
+     121
+    ],
+    [
+     125,
+     10,
+     126,
+     16,
+     98,
+     99,
+     5,
+     100,
+     126,
+     127,
+     127,
+     128,
+     129,
+     130
+    ],
+    [
+     19,
+     131,
+     69,
+     132,
+     133,
+     7,
+     134,
+     135,
+     136,
+     137,
+     138
+    ],
+    [
+     139,
+     -141,
+     47,
+     69,
+     25,
+     141,
+     142,
+     143,
+     140
+    ],
+    [
+     108,
+     109,
+     144,
+     110,
+     18,
+     47,
+     129,
+     46,
+     145,
+     69,
+     146,
+     147,
+     30,
+     42
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Wechsel dauerte vier {{Minuten}}, und die Frau sah dabei auf ihre Uhr.",
+    "„Ohne {{Werkzeug}}?“, fragte sie, und Pavel hielt eine Münze hoch.",
+    "Sie betreibe vierzig Berghütten, sagte sie, und dort gehe {{ständig}} etwas kaputt.",
+    "Ein Gerät, das nie versagt, glaube sie {{niemandem}}.",
+    "Eines, das ein Hüttenwirt mit einer {{Münze}} reparieren könne, sei etwas anderes."
+   ],
+   "enS": [
+    "Changing it took four minutes, and the woman looked at her watch while he did it.",
+    "“Without tools?” she asked, and Pavel held up a coin.",
+    "She ran forty mountain huts, she said, and something was always breaking down there.",
+    "A device that never fails, she would not believe anybody about that.",
+    "One that a hut keeper could repair with a coin was a different matter."
+   ],
+   "f": [
+    {
+     "2": 54,
+     "8": 55
+    },
+    {
+     "2": 17,
+     "6": 56,
+     "9": 57
+    },
+    {
+     "1": 58,
+     "4": 11,
+     "8": 59,
+     "11": 60
+    },
+    {
+     "4": 61,
+     "5": 62
+    },
+    {
+     "7": 63,
+     "8": 64,
+     "9": 65
+    }
+   ],
+   "w": [
+    [
+     108,
+     148,
+     149,
+     150,
+     151,
+     7,
+     16,
+     98,
+     152,
+     153,
+     154,
+     155,
+     156
+    ],
+    [
+     34,
+     157,
+     67,
+     30,
+     7,
+     19,
+     158,
+     97,
+     159,
+     158
+    ],
+    [
+     30,
+     160,
+     161,
+     162,
+     18,
+     30,
+     7,
+     163,
+     164,
+     165,
+     166,
+     164
+    ],
+    [
+     23,
+     25,
+     167,
+     168,
+     -170,
+     170,
+     30,
+     171
+    ],
+    [
+     172,
+     69,
+     23,
+     173,
+     128,
+     135,
+     159,
+     174,
+     175,
+     176,
+     166,
+     177
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Auf der Rückfahrt schrieb Pavel den {{Bericht}} für seine Chefin.",
+    "Unter „Standlage“ trug er ein: {{hervorragend}}.",
+    "Unter „Besondere {{Vorkommnisse}}“ stand: Pumpe ausgefallen, vierzig Stück verkauft.",
+    "Übrig geblieben waren {{neunhundert}} Kugelschreiber."
+   ],
+   "enS": [
+    "On the way back Pavel wrote the report for his boss.",
+    "Under “location of the stand” he entered: excellent.",
+    "Under “special incidents” it said: pump broke down, forty units sold.",
+    "Nine hundred pens were left over."
+   ],
+   "f": [
+    {
+     "3": 66
+    },
+    {
+     "2": 67,
+     "4": 68
+    },
+    {
+     "3": 69,
+     "5": 70,
+     "8": 71
+    },
+    {
+     "1": 72,
+     "2": 73
+    }
+   ],
+   "w": [
+    [
+     154,
+     178,
+     179,
+     180,
+     19,
+     181,
+     182,
+     183,
+     184,
+     17
+    ],
+    [
+     185,
+     186,
+     187,
+     47,
+     187,
+     188
+    ],
+    [
+     185,
+     189,
+     -191,
+     191,
+     22,
+     192,
+     161,
+     193,
+     194
+    ],
+    [
+     195,
+     195,
+     196,
+     197,
+     63
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Rabatt",
+  "Vertrag",
+  "Kaffee",
+  "Plakat",
+  "Kunde",
+  "Werbung"
+ ],
+ "glossary": [
+  [
+   "die Messe, -n",
+   "trade fair"
+  ],
+  [
+   "der Stand, ¨-e",
+   "stand"
+  ],
+  [
+   "der Prospekt, -e",
+   "brochure"
+  ],
+  [
+   "der Notausgang, ¨-e",
+   "emergency exit"
+  ],
+  [
+   "die Wasseraufbereitung",
+   "water treatment"
+  ],
+  [
+   "trüb",
+   "cloudy, murky"
+  ],
+  [
+   "verstopfen",
+   "to block, to clog"
+  ],
+  [
+   "den Geist aufgeben",
+   "to give up the ghost, to break down"
+  ],
+  [
+   "betreiben",
+   "to run, to operate"
+  ],
+  [
+   "das Vorkommnis, -se",
+   "incident"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum hört am ersten Tag niemand richtig zu?",
+   "o": [
+    "Pavels Satz ist kompliziert und sagt wenig.",
+    "Pavel spricht zu leise und sehr schnell.",
+    "Die Pumpe ist schon am Morgen kaputt.",
+    "Der Stand liegt in einer anderen Halle."
+   ],
+   "a": 0,
+   "e": "„Innovative Lösung“: Niemand versteht, was das Gerät tut."
+  },
+  {
+   "q": "Wer hilft Pavel, besser zu erklären?",
+   "o": [
+    "Seine Chefin am Telefon nach dem ersten Tag.",
+    "Eine Frau in Wanderschuhen mit vielen Fragen.",
+    "Ein Mädchen mit einer einfachen Frage.",
+    "Ein Kollege vom Stand nebenan."
+   ],
+   "a": 2,
+   "e": "Danach sagt er: Aus schmutzigem Wasser wird sauberes."
+  },
+  {
+   "q": "Was tut Pavel, als die Pumpe ausfällt?",
+   "o": [
+    "Er legt schnell ein Tuch darüber.",
+    "Er öffnet sie vor den Besuchern.",
+    "Er ruft sofort seine Chefin an.",
+    "Er schließt den Stand bis morgen."
+   ],
+   "a": 1,
+   "e": "Er zeigt offen, was kaputt ist."
+  },
+  {
+   "q": "Was überzeugt die Frau?",
+   "o": [
+    "Dass ein solches Gerät niemals versagen kann.",
+    "Dass es billiger ist als andere Pumpen.",
+    "Dass es in Berghütten schon oft benutzt wird.",
+    "Dass man es leicht selbst reparieren kann."
+   ],
+   "a": 3,
+   "e": "Eine Münze und vier Minuten genügen."
+  },
+  {
+   "q": "Was ist an Pavels Bericht komisch?",
+   "o": [
+    "Er berichtet nur über die Kugelschreiber.",
+    "Er lobt den schlechtesten Tag am meisten.",
+    "Er enthält gar keine einzige Zahl.",
+    "Ausfall und Erfolg stehen in einer Zeile."
+   ],
+   "a": 3,
+   "e": "Pumpe ausgefallen, vierzig Stück verkauft."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum gerade der Ausfall der Pumpe zum Erfolg geführt hat.",
+   "model": "Gerade weil die Pumpe ausfiel, konnte Pavel zeigen, wie schnell sie sich reparieren lässt. Für die Betreiberin der Berghütten war das wichtiger als jedes Versprechen.",
+   "kw": [
+    "Gerade weil",
+    "reparieren lässt",
+    "wichtiger als"
+   ]
+  },
+  {
+   "q": "Schreiben Sie der Frau, die sich für vierzig Pumpen interessiert: Bedanken Sie sich, fassen Sie das Gespräch zusammen, beantworten Sie eine offene Frage und schlagen Sie den nächsten Schritt vor.",
+   "model": "Sehr geehrte Frau Gruber, herzlichen Dank für Ihren Besuch an unserem Stand und die vielen genauen Fragen. Wie besprochen suchen Sie für Ihre vierzig Hütten ein Gerät, das ohne Strom arbeitet und sich vor Ort reparieren lässt. Offen geblieben war, wie lange ein Filter hält: Bei normaler Nutzung sind es etwa sechs Monate, ein Ersatzfilter kostet achtzehn Euro. Gern stellen wir Ihnen zwei Geräte für einen Monat kostenlos zum Testen zur Verfügung. Danach könnten wir in Ruhe über Mengen und Preise sprechen. Wäre Ihnen eine Lieferung in der kommenden Woche recht? Mit freundlichen Grüßen",
+   "kw": [
+    "Wie besprochen",
+    "Offen geblieben",
+    "zur Verfügung",
+    "Danach",
+    "Wäre"
+   ],
+   "ph": [
+    "Herzlichen Dank für …",
+    "Wie besprochen …",
+    "Offen geblieben war noch die Frage, …",
+    "Gern stellen wir Ihnen … zur Verfügung.",
+    "Als nächsten Schritt schlage ich vor, …"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Relativsatz mit „was“",
+     "d": "„was“ bezieht sich auf den ganzen Satz davor.",
+     "en": [
+      "Relative clause with “was”",
+      "“was” refers to the whole sentence before it (which …)."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie konnte",
+    "Wasser reinigen,",
+    "ohne",
+    "Strom",
+    "zu brauchen,",
+    "was",
+    "man ihr leider",
+    "nicht ansah."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Indirekte Frage",
+     "d": "In der indirekten Frage steht das Verb am Ende, hier im Konjunktiv I.",
+     "en": [
+      "Indirect question",
+      "In an indirect question the verb goes to the end, here in the Konjunktiv I."
+     ]
+    }
+   ],
+   "chunks": [
+    "Gegen Abend",
+    "fragte",
+    "ein Mädchen,",
+    "was",
+    "das blaue Ding",
+    "eigentlich",
+    "mache."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz im Passiv",
+     "d": "„die“ meint die Fragen, deshalb Plural: wurden.",
+     "en": [
+      "Relative clause in the passive",
+      "“die” refers to the questions, so it is plural: wurden."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eine Frau",
+    "in Wanderschuhen",
+    "stellte Fragen,",
+    "die",
+    "nicht im Prospekt",
+    "beantwortet",
+    "wurden."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "hätte … können",
+     "d": "So wäre es möglich gewesen, aber er hat es nicht getan.",
+     "en": [
+      "hätte … können (could have)",
+      "It would have been possible, but he did not do it."
+     ]
+    }
+   ],
+   "chunks": [
+    "Pavel",
+    "hätte",
+    "das Tuch",
+    "darüberlegen",
+    "und von einer Pause",
+    "sprechen",
+    "können."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Objekt am Satzanfang",
+     "d": "jemandem etwas glauben: Das „Etwas“ steht hier vorn und wird betont.",
+     "en": [
+      "The object comes first",
+      "jemandem etwas glauben: here the “something” comes first and is stressed."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein Gerät,",
+    "das",
+    "nie",
+    "versagt,",
+    "glaube sie",
+    "niemandem."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "Das Partizip steht vorn, die Pointe kommt am Schluss.",
+     "en": [
+      "Participle in first position",
+      "The participle comes first; the punch line comes at the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Übrig",
+    "geblieben",
+    "waren",
+    "neunhundert",
+    "Kugelschreiber."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "ansehen",
+   "here: to tell by looking",
+   "ansah"
+  ],
+  [
+   "optimieren",
+   "to optimise",
+   "optimiert"
+  ],
+  [
+   "notieren",
+   "to note down",
+   "notierte"
+  ],
+  [
+   "ausgerechnet",
+   "of all people / times, just",
+   "Ausgerechnet"
+  ],
+  [
+   "stattdessen",
+   "instead",
+   "Stattdessen"
+  ],
+  [
+   "versagen",
+   "to fail",
+   "versagt"
+  ],
+  [
+   "ständig",
+   "constantly",
+   "ständig"
+  ],
+  [
+   "ausfallen",
+   "to break down, to fail",
+   "ausgefallen"
+  ]
+ ],
+ "task": {
+  "kind": "call",
+  "title": "Sprachnachricht von Frau Gruber",
+  "say": "Guten Tag, Herr Novák, hier spricht Gruber von den Berghütten Oberland. Meine Kollegen sind einverstanden, wir möchten vierzig Pumpen bestellen. Zwölf davon bräuchten wir allerdings schon vor dem 15. Mai, weil dann die ersten Hütten öffnen. Der Rest hat Zeit bis Ende Juni. Dazu bitte pro Gerät zwei Ersatzfilter. Eine Frage noch: Gibt es die Anleitung auch auf Italienisch? Zwei unserer Wirte kommen aus Südtirol. Schicken Sie mir das Angebot bitte per E-Mail, telefonisch bin ich diese Woche schlecht zu erreichen.",
+  "text": [
+   "Kundin: Frau {{Gruber;Huber;Graber}}, Berghütten Oberland",
+   "Bestellung: {{40;14;44}} Pumpen",
+   "Erste Lieferung: {{12;20;2}} Stück vor dem {{15. Mai;5. Mai;15. Juni}}",
+   "Rest: bis Ende {{Juni;Juli;Mai}}",
+   "Zubehör: {{80;40;12}} Ersatzfilter",
+   "Klären: Anleitung auf {{Italienisch;Tschechisch;Englisch}}",
+   "Angebot {{per E-Mail;telefonisch;per Post}} schicken"
+  ]
+ },
+ "talk": {
+  "ask": [
+   {
+    "q": "Ist das nicht einfach zu teuer?",
+    "a": "Auf den ersten Blick schon. Rechnet man aber Benzin und Parkgebühren dagegen, hatte ich das Geld nach einem Jahr wieder heraus."
+   },
+   {
+    "q": "Was würden Sie an dem Produkt ändern?",
+    "a": "Ich würde einen festen Deckel ergänzen, damit die Sachen trocken bleiben. Alles andere gefällt mir so, wie es ist."
+   }
+  ],
+  "topic": "Stellen Sie ein Produkt vor, das Ihren Alltag wirklich verbessert hat.",
+  "points": [
+   "Was es ist und was es kann",
+   "Wie Ihr Alltag vorher aussah",
+   "Nachteile oder Grenzen",
+   "Wem Sie es empfehlen würden"
+  ],
+  "phrases": [
+   "Ich möchte Ihnen heute … vorstellen.",
+   "Bevor ich … hatte, musste ich …",
+   "Einen Nachteil möchte ich nicht verschweigen: …",
+   "Empfehlen würde ich es allen, die …"
+  ],
+  "model": "Ich möchte Ihnen heute etwas ganz Einfaches vorstellen: meinen Fahrradanhänger. Er trägt vierzig Kilo und lässt sich in einer Minute zusammenklappen. Bevor ich ihn hatte, musste ich für jeden Einkauf das Auto nehmen und lange einen Parkplatz suchen. Einen Nachteil möchte ich nicht verschweigen: Bei Regen wird alles nass, und bergauf merkt man das Gewicht. Empfehlen würde ich ihn allen, die in der Stadt wohnen und keine Lust auf Staus haben. Gern beantworte ich jetzt Ihre Fragen.",
+  "solve": {
+   "q": "Ihre Firma hat für die nächste Messe nur Geld für eine Sache: einen besseren Platz oder einen Film über das Produkt.",
+   "say": "Wir nehmen den besseren Platz. Ein guter Platz ist alles.",
+   "phrases": [
+    "Da bin ich nur teilweise deiner Meinung.",
+    "Die Erfahrung hat gezeigt, dass …",
+    "Ließe sich beides verbinden, indem … ?",
+    "Dann halten wir fest, dass …"
+   ],
+   "model": "Da bin ich nur teilweise deiner Meinung. Die Erfahrung hat gezeigt, dass die Leute stehen bleiben, wenn sie etwas ausprobieren können. Einen Film können wir danach das ganze Jahr zeigen. Ließe sich beides verbinden, indem wir mit dem Handy selbst einen kurzen Film drehen? Dann bliebe Geld für einen etwas besseren Platz. Halten wir fest, dass ich nach den Preisen frage und du einen Entwurf für den Film machst."
+  }
+ },
+ "words": [
+  [
+   "der Stand, ¨-e",
+   "stand"
+  ],
+  [
+   "14",
+   "fourteen"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Toilette, -n",
+   "toilet"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Notausgang, ¨-e",
+   "emergency exit"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "vorbeikommen",
+   "to come past, to drop by"
+  ],
+  [
+   "wenigstens",
+   "at least"
+  ],
+  [
+   "jeder",
+   "everybody"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Chefin, -nen",
+   "boss (f.)"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "Pavel",
+   "a first name"
+  ],
+  [
+   "Novák",
+   "a surname"
+  ],
+  [
+   "aufbauen",
+   "to set up"
+  ],
+  [
+   "die Pumpe, -n",
+   "pump"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "blau",
+   "blue"
+  ],
+  [
+   "das Gerät, -e",
+   "device"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "groß",
+   "big · größer: bigger"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "der Brotkasten, ¨-",
+   "bread bin"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "das Wasser",
+   "water"
+  ],
+  [
+   "reinigen",
+   "to clean"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "der Strom",
+   "electricity"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "leider",
+   "unfortunately"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "ansehen",
+   "here: to tell (something about somebody) by looking"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "hundertmal",
+   "a hundred times"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "innovativ",
+   "innovative"
+  ],
+  [
+   "die Lösung, -en",
+   "solution"
+  ],
+  [
+   "optimieren",
+   "to optimise"
+  ],
+  [
+   "die Wasseraufbereitung",
+   "water treatment"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Außenbereich, -e",
+   "outdoor area"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "nicken",
+   "to nod"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Kugelschreiber, -",
+   "ballpoint pen"
+  ],
+  [
+   "weitergehen",
+   "to walk on"
+  ],
+  [
+   "gegen",
+   "towards (a time)"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "das Mädchen, -",
+   "girl"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Ding, -e",
+   "thing"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "machen aus",
+   "to turn into, to make from"
+  ],
+  [
+   "schmutzig",
+   "dirty"
+  ],
+  [
+   "sauber",
+   "clean"
+  ],
+  [
+   "zuhören",
+   "to listen"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "Sie",
+   "you · polite"
+  ],
+  [
+   "doch",
+   "why don’t you · particle"
+  ],
+  [
+   "gleich",
+   "right away"
+  ],
+  [
+   "meinen",
+   "to say, to think"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "hinstellen",
+   "to put out, to put down"
+  ],
+  [
+   "das Glas, ¨-er",
+   "glass"
+  ],
+  [
+   "trüb",
+   "cloudy, murky"
+  ],
+  [
+   "klar",
+   "clear"
+  ],
+  [
+   "nun",
+   "now"
+  ],
+  [
+   "stehen bleiben",
+   "to stop"
+  ],
+  [
+   "einige",
+   "some, several"
+  ],
+  [
+   "trinken",
+   "to drink"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "der Wanderschuh, -e",
+   "hiking boot"
+  ],
+  [
+   "eine Frage stellen",
+   "to ask a question"
+  ],
+  [
+   "die",
+   "which, that (plural)"
+  ],
+  [
+   "der Prospekt, -e",
+   "brochure"
+  ],
+  [
+   "beantworten",
+   "to answer"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Filter, -",
+   "filter"
+  ],
+  [
+   "verstopfen",
+   "to block, to clog"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "wechseln",
+   "to change"
+  ],
+  [
+   "kosten",
+   "to cost"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "gut",
+   "good, well"
+  ],
+  [
+   "notieren",
+   "to note down"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "den Geist aufgeben",
+   "to give up the ghost, to break down"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "Uhr",
+   "o’clock"
+  ],
+  [
+   "ausgerechnet",
+   "just then, of all times"
+  ],
+  [
+   "zurückkommen",
+   "to come back"
+  ],
+  [
+   "und zwar",
+   "and … at that, namely"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "das Tuch, ¨-er",
+   "cloth"
+  ],
+  [
+   "darüberlegen",
+   "to put over it"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Pause, -n",
+   "break"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "stattdessen",
+   "instead"
+  ],
+  [
+   "aufschrauben",
+   "to unscrew"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "ihr",
+   "their"
+  ],
+  [
+   "das Auge, -n",
+   "eye"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "das Messewasser",
+   "water from the trade fair"
+  ],
+  [
+   "schaffen",
+   "to manage"
+  ],
+  [
+   "selbst",
+   "even"
+  ],
+  [
+   "der Wechsel, -",
+   "change"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Uhr, -en",
+   "o'clock; clock"
+  ],
+  [
+   "das Werkzeug, -e",
+   "tool, tools"
+  ],
+  [
+   "hochhalten",
+   "to hold up"
+  ],
+  [
+   "die Münze, -n",
+   "coin"
+  ],
+  [
+   "betreiben",
+   "to run, to operate"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "die Berghütte, -n",
+   "mountain hut"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "kaputtgehen",
+   "to break"
+  ],
+  [
+   "ständig",
+   "constantly"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "das",
+   "which, that"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "versagen",
+   "to fail"
+  ],
+  [
+   "glauben",
+   "to believe"
+  ],
+  [
+   "niemand",
+   "nobody · dative"
+  ],
+  [
+   "ein",
+   "one"
+  ],
+  [
+   "der Hüttenwirt, -e",
+   "hut keeper"
+  ],
+  [
+   "reparieren",
+   "to repair"
+  ],
+  [
+   "können",
+   "can, could · reported speech"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "andere",
+   "other, different"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Rückfahrt, -en",
+   "journey back"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Bericht, -e",
+   "report"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "die Standlage, -n",
+   "location of the stand"
+  ],
+  [
+   "eintragen",
+   "to enter (in a form)"
+  ],
+  [
+   "hervorragend",
+   "excellent"
+  ],
+  [
+   "besondere",
+   "special"
+  ],
+  [
+   "das Vorkommnis, -se",
+   "incident"
+  ],
+  [
+   "stehen",
+   "to stand, here: to be written"
+  ],
+  [
+   "ausfallen",
+   "to break down, to fail"
+  ],
+  [
+   "das Stück, -e",
+   "piece"
+  ],
+  [
+   "verkaufen",
+   "to sell"
+  ],
+  [
+   "übrig bleiben",
+   "to be left over"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "neunhundert",
+   "nine hundred"
+  ]
+ ],
+ "forms": [
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorbeikommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "vorbeikommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gesagt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said"
+   ]
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gesagt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had said"
+   ]
+  ],
+  [
+   "aufbauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufbauen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "konnte reinigen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could clean"
+   ]
+  ],
+  [
+   "reinigen",
+   "Infinitiv",
+   "base form",
+   [
+    "konnte reinigen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could clean"
+   ]
+  ],
+  [
+   "brauchen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "ansehen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "optimieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "nicken",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "nehmen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "weitergehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "weitergehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zuhören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zuhören",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sagen",
+   "Imperativ",
+   "command, to Sie",
+   0
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinstellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinstellen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "stehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "trinken",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "stellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beantworten",
+   "Partizip II",
+   "past participle",
+   [
+    "beantwortet wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were answered"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "beantwortet wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were answered"
+   ]
+  ],
+  [
+   "passieren",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "verstopfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wechseln",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "kosten",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "notieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufgeben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufgeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zurückkommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückkommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte darüberlegen sprechen können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have put over it, could have talked"
+   ]
+  ],
+  [
+   "darüberlegen",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte darüberlegen sprechen können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have put over it, could have talked"
+   ]
+  ],
+  [
+   "sprechen",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte darüberlegen sprechen können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have put over it, could have talked"
+   ]
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte darüberlegen sprechen können",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "possible in the past, but not done",
+    "could have put over it, could have talked"
+   ]
+  ],
+  [
+   "aufschrauben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufschrauben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist verstopft",
+    "Zustandspassiv",
+    "passive, a state",
+    "is blocked"
+   ]
+  ],
+  [
+   "verstopfen",
+   "Partizip II",
+   "past participle",
+   [
+    "ist verstopft",
+    "Zustandspassiv",
+    "passive, a state",
+    "is blocked"
+   ]
+  ],
+  [
+   "schaffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dauern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hochhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hochhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "betreiben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "kaputtgehen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "kaputtgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "versagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "glauben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "reparieren",
+   "Infinitiv",
+   "base form",
+   [
+    "reparieren könne",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "could repair"
+   ]
+  ],
+  [
+   "können",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "reparieren könne",
+    "Modalverb + Infinitiv",
+    "modal verb, reported speech",
+    "could repair"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "eintragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "eintragen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausfallen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "verkaufen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "bleiben",
+   "Partizip II",
+   "past participle",
+   [
+    "geblieben waren",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been left"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "geblieben waren",
+    "Plusquamperfekt",
+    "past perfect",
+    "had been left"
+   ]
+  ]
+ ]
+}

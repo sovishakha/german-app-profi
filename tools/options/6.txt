@@ -1,0 +1,98 @@
+s47 1 | Sie dauert länger als der Bau selbst. / Sie ist den Ingenieuren zu langweilig. / Sie wird vom Bund ausdrücklich verboten.
+s47 2 | Langsam und gleichmäßig. / Nur in den ersten Jahren. / Gar nicht, sie sinken sogar.
+s47 3 | Es fehlen geeignete Geräte, um den Zustand von Beton zu messen. / Die Daten sind geheim und dürfen nicht veröffentlicht werden. / Es gibt zu viele Prüfingenieure mit unterschiedlichen Meinungen.
+s47 4 | Veröffentlichte Daten führen automatisch zur Sperrung einer Brücke. / Solche Berichte sind rechtlich bisher gar nicht zulässig. / Eine Veröffentlichung kostet mehr als die Sanierung selbst.
+s47 5 | Auf den Verkauf der Brücken an private Firmen. / Auf eine kürzere Amtszeit für Politiker. / Auf mehr Neubau statt teurer Sanierung.
+s48 1 | Sie schalten menschliche Vorurteile vollständig aus. / Sie treffen fast immer die richtige Entscheidung. / Sie machen jede Entscheidung für alle anfechtbar.
+s48 2 | Weil moderne Modelle dafür noch viel zu langsam rechnen. / Weil es bisher keine Gesetze für solche Systeme gibt. / Weil die Betreiber ihre Zahlen nicht veröffentlichen.
+s48 3 | Ausdrücklich in einem öffentlichen Gremium. / Erst später in einem Verfahren vor Gericht. / Vorab durch eine Abstimmung der Betroffenen.
+s48 4 | Eine einheitliche Metrik. / Eine größere Datenmenge. / Menschliches Bauchgefühl.
+s48 5 | Sie sollten zuerst lernen, wie solche Modelle technisch funktionieren. / Sie sollten nicht so viel Transparenz von den Betreibern verlangen. / Sie sollten Entscheidungen von Behörden nie in Frage stellen.
+s49 1 | Als vollständig richtig und gut belegt. / Als widerlegt und nicht mehr erwähnenswert. / Als neu und bisher kaum untersucht.
+s49 2 | Neue pädagogische Einsichten. / Porträts in Museen. / Kinder als Konsumenten.
+s49 3 | Als Ergebnis reiner Zuwendung. / Als natürliche Gegebenheit. / Als Forderung der Kirchen.
+s49 4 | Nur zu einem immer früheren Ende. / Nur zu einer immer längeren Kindheit. / Sie bleiben seit 1989 unverändert.
+s49 5 | Aus alten Porträts keine Schlüsse über die Gesellschaft mehr zu ziehen. / Über Schule und Arbeitsmarkt getrennt von der Kindheit zu sprechen. / Die Bedürfnisse von Kindern heute wie damals als gleich anzunehmen.
+s50 1 | Sie gilt in allen Gebieten in gleicher Weise. / Sie ist durch viele Daten eindeutig widerlegt. / Sie trifft besonders stark auf die Statistik zu.
+s50 2 | Möglichst schnell in vielen Datenbanken suchen zu können. / Fakten aus der Ausbildung lange im Gedächtnis zu behalten. / Sich über möglichst viele Themen unterhalten zu können.
+s50 3 | Fakten veralten in den meisten Gebieten überhaupt nicht. / In Prüfungen wird am Ende fast nur Faktenwissen verlangt. / Außenstehende glauben nur Menschen mit vielen Fakten.
+s50 4 | Sie macht das Urteil langsamer, aber immer zuverlässiger. / Sie ersetzt Wissen und macht Weiterbildung überflüssig. / Sie hilft nur bei ungewöhnlichen, nicht bei typischen Fällen.
+s50 5 | Möglichst viele Gebiete kurz kennenlernen. / Auf veraltete Fakten ganz verzichten. / Nur noch praktische Fähigkeiten üben.
+w01 2 | Dass die Stelle schon vor Wochen besetzt worden sei. / Dass ihr für die Stelle eine Ausbildung fehle. / Dass ihr Anschreiben zu kurz gewesen sei.
+w01 3 | Sie hatte im Ausland gearbeitet und eine Sprache gelernt. / Sie hatte studiert und nebenbei Kurse gegeben. / Sie hatte einen Sportverein gegründet und ihn geleitet.
+w01 4 | Mit einer Entschuldigung für die Lücke. / Mit den Jahreszahlen aller Stellen. / Mit „Hiermit bewerbe ich mich“.
+w01 5 | Sie kannte das neue Buchungsprogramm besser als alle anderen. / Sie verlangte weniger Geld als die anderen Bewerberinnen. / Außer ihr hatte sich niemand auf die Stelle beworben.
+w02 1 | Er war zuerst zum falschen Gebäude gegangen. / Sein Bus hatte zwanzig Minuten Verspätung. / Er hatte die Mappe mit den Formularen vergessen.
+w02 2 | Man schickt dem Pförtner bis mittags eine Nachricht. / Man trägt es am Gerät im Flur selbst ein. / Man ruft erst nach drei Tagen in der Firma an.
+w02 3 | Alle duzen sich vom ersten Tag an. / Es ist in der ganzen Firma verboten. / Nur neue Kollegen werden geduzt.
+w02 4 | Er hatte alle am Tisch einfach geduzt. / Er hatte Kaffee über den Tisch verschüttet. / Er hatte schlecht über Herrn Brandt gesprochen.
+w02 5 | Er ging schnell hinaus. / Er kaufte eine neue Tasse. / Er entschuldigte sich lange.
+w03 1 | Eine Meinung. / Ein Thema. / Eine Seite.
+w03 2 | Die Besprechung zu wiederholen. / Die Geschäftsführerin zu fragen. / Drei Spalten anzulegen.
+w03 3 | Als Bericht über jede einzelne Minute. / Als Liste mit allen Meinungen. / Nach den Namen der Teilnehmer.
+w03 4 | Sie hatte seine Mail noch nicht bekommen. / Sie wollte den Umzug sofort absagen. / Sie wollte ihn für das Protokoll loben.
+w03 5 | Es gibt gar keine Besprechungen mehr. / Ines schreibt jetzt alle Protokolle. / Die Aufgaben verteilt der Verkaufsleiter.
+w04 1 | Ihr Telefon funktionierte nicht mehr richtig. / Ihr Monteur war nicht gekommen. / Ihre Rechnung war viel zu hoch.
+w04 2 | Der Chef hatte es ihr verboten. / Die Nachricht war schon gelöscht. / Die Dame wollte keinen Rückruf.
+w04 3 | Die Stimme eines Friseurs. / Ein Brief der alten Dame. / Ein Tipp von ihrem Chef.
+w04 4 | Er schrieb eine besonders hohe Rechnung. / Er ärgerte sich über die lange Suche. / Er fuhr selbst zu Frau Albers.
+w04 5 | Es gibt sie nicht mehr. / Die Kunden füllen sie aus. / Sie sind jetzt größer.
+w05 1 | Zwei von zwölf Kisten fehlten. / Die meisten Fliesen waren kaputt. / Die Fliesen kamen vier Tage zu spät.
+w05 2 | Sie ließ den Fliesenleger schon anfangen. / Sie schrieb sofort eine lange Reklamation. / Sie packte alle zwölf Kisten wieder ein.
+w05 4 | Eine Rechnung und eine Drohung. / Eine lange Beschreibung ihres Ärgers. / Eine Bitte um zwanzig Prozent Rabatt.
+w05 5 | Rosa hatte bei der Bestellung die falsche Nummer angegeben. / Der Händler hatte keine grünen Fliesen mehr auf Lager. / Der Fahrer hatte die Kisten bei der falschen Pension geholt.
+w06 1 | Seiner war kaputt, und es gab keinen anderen. / Für ihn galt die Vorschrift nach dreißig Jahren nicht. / Er hatte ihn Jannis geliehen, der keinen besaß.
+w06 2 | Bei großer Hitze darf man den Helm abnehmen. / Nur Auszubildende müssen einen Helm tragen. / Besucher dürfen ohne Helm auf die Baustelle.
+w06 3 | Werner rutschte vom Gerüst. / Jannis verlor seinen Helm. / Ein Rohr fiel vom Kran.
+w06 4 | Weil Werner sich dabei schwer verletzt hatte. / Weil Jannis es ausdrücklich verlangt hatte. / Weil der Kollege auf dem Kran gehen musste.
+w06 5 | Im Sommer wird an heißen Tagen nicht mehr gearbeitet. / Werner arbeitet jetzt auf einer anderen Baustelle. / Auszubildende dürfen nicht mehr auf das Gerüst.
+w07 1 | Die Zahlen waren im letzten Jahr schlechter geworden. / Mehrere Kunden hatten sich bei ihr beschwert. / Gregor wollte öfter im Büro arbeiten.
+w07 2 | Außer Anouk kam an diesem Tag niemand ins Büro. / Es gab nicht genug Stühle und Tische für alle. / Alle redeten so laut, dass keiner arbeiten konnte.
+w07 3 | Sie finde den festen Tag im Büro völlig überflüssig. / Sie wolle wegen der langen Fahrt bald kündigen. / Sie arbeite zu Hause viel lieber als im Büro.
+w07 4 | Alle tragen Kopfhörer. / Jeder arbeitet für sich allein. / Alle essen getrennt.
+w07 5 | Das Team arbeitet messbar schneller. / Gregor wohnt jetzt in der Nähe. / Das Büro ist jeden Tag voll.
+w08 1 | Seine Firma hatte keine Arbeit mehr. / Er hatte seinen Führerschein verloren. / Er wollte nachts bei den Kindern sein.
+w08 2 | Warum er sich so spät gemeldet habe. / Wie viel er als Fahrer verdient habe. / Ob er für eine Stelle umziehen könne.
+w08 3 | Er war vom ersten Tag an der Beste. / Er stritt oft mit dem jungen Lehrer. / Er kam mit den anderen nicht zurecht.
+w08 4 | Sie sprach mit seinem Lehrer. / Sie schrieb seine Formeln ab. / Sie suchte ihm ein Praktikum.
+w08 5 | Er kannte alle Formeln auswendig. / Er arbeitete schneller als andere. / Er verlangte weniger Geld.
+w09 1 | Mit einem Lob. / Mit einem Witz. / Mit einer Entschuldigung.
+w09 2 | Wie viel Geld die Möbelwerke Harder haben. / Wer das zweite Angebot machen könnte. / Seit wann Herr Voss Einkäufer ist.
+w09 3 | Die Scharniere sind schlecht. / Der Chef ist gegen Leyla. / Die Ware kommt zu spät.
+w09 4 | Harder bezahlt jede Lieferung im Voraus. / Harder nimmt doppelt so viele Teile ab. / Harder zahlt drei Prozent mehr pro Stück.
+w09 5 | Weil ihr Chef sie danach fragt. / Damit Voss sie lesen kann. / Weil sie sich oft verrechnet.
+w10 1 | Weil zwei verschiedene Kurven übereinanderliegen. / Weil die Zahlen aus dem Frühjahr erfunden sind. / Weil die Achse bis hundert reicht.
+w10 2 | Die Umfrage ist schon mehrere Jahre alt. / Gefragt wurden nur Mitarbeiter der Firma. / Die Fragen wurden im Frühjahr geändert.
+w10 3 | Hollmann soll befördert werden. / Der Vorstand will Ruta prüfen. / Ein Kunde hat sich beschwert.
+w10 4 | Laut in der Sitzung. / Per E-Mail an alle. / Gar nicht, sie schweigt.
+w10 5 | Einen noch steileren Anstieg auf neuen Achsen. / Die Namen aller befragten Kunden. / Zwei neue Stellen für den Service.
+w11 1 | Dass das Gespräch eine Stunde dauert. / Dass Amara gern kündigen möchte. / Dass es einen Leitfaden gibt.
+w11 2 | Sie unterbricht oft ihre Kollegen. / Ihre Projekte dauern viel zu lange. / Sie bereitet sich schlecht vor.
+w11 3 | Dass es viel zu viele Sitzungen gibt. / Dass sie öfter redet als andere. / Dass Renner nie dabei war.
+w11 4 | Dass er den Leitfaden nie gelesen hat. / Dass er Amaras Projekt gar nicht kennt. / Dass er selbst am häufigsten unterbrochen wird.
+w11 5 | Sie will ihm zu dem guten Gespräch gratulieren. / Sie hat das Formular nicht rechtzeitig bekommen. / Sie möchte mit Amara über ihre Ziele reden.
+w12 1 | Dass die Firma immer größer wird. / Dass alle dieselbe Tür benutzen. / Dass viele E-Mails verloren gehen.
+w12 2 | Man darf nur eine Minute sprechen und muss danach schweigen. / Man muss dem anderen seine Fehler aufschreiben. / Man darf während des Gesprächs nichts essen.
+w12 3 | Er telefoniert selbst viel mit Kunden. / Er kann Petrova von Anfang an nicht leiden. / Er friert bei offener Tür im Winter.
+w12 4 | Sie wartet dort auf ihre Kunden. / Sie möchte ihre Kollegen kontrollieren. / Sie hört das Telefon sonst nicht.
+w12 5 | Die Tür wird ganz entfernt. / Haas arbeitet künftig zu Hause. / Die Geschäftsleitung entscheidet.
+w13 1 | Er ist viel zu lang. / Er gilt nur sonntags. / Er enthält einen Fehler.
+w13 2 | Mit einem verlorenen Schlüssel. / Mit einer Kündigung. / Mit einer defekten Kaffeemaschine.
+w13 3 | Der Mechaniker hat ihr einen Witz erzählt. / Tunç hat den Satz falsch vorgelesen. / Es war wirklich jedes Mal ein Notfall.
+w13 4 | Eine Drohung des Betriebsrats. / Ein Gespräch über Vertrauen. / Ein Angebot mit mehr Geld.
+w13 5 | Sie müssen später zurückrufen. / Sie geben ihr Handy ab. / Sie arbeiten dafür samstags.
+w14 1 | Sie hat Daten an einen Patienten verschickt. / Sie hat die Tagesliste ausgedruckt. / Sie hat Tee auf das Gerät verschüttet.
+w14 2 | Er wollte seinen Namen nicht sagen. / Er war zu ihr sofort sehr unfreundlich. / Er lief mit dem Handy schnell hinaus.
+w14 3 | Sie hat gleich Feierabend. / Ein Patient wartet schon lange. / Jana kommt oft zu spät.
+w14 4 | Dass Jana während der Arbeit Tee trinkt. / Dass Patienten in der Praxis Handys haben. / Dass das Plakat an der falschen Stelle hängt.
+w14 5 | Die ganze Liste mit dreißig Namen. / Jana am Empfang vor dem Bildschirm. / Einen schwarzen, gesperrten Bildschirm.
+w15 1 | Pavel spricht zu leise und sehr schnell. / Die Pumpe ist schon am Morgen kaputt. / Der Stand liegt in einer anderen Halle.
+w15 2 | Seine Chefin am Telefon nach dem ersten Tag. / Eine Frau in Wanderschuhen mit vielen Fragen. / Ein Kollege vom Stand nebenan.
+w15 3 | Er legt schnell ein Tuch darüber. / Er ruft sofort seine Chefin an. / Er schließt den Stand bis morgen.
+w15 4 | Dass ein solches Gerät niemals versagen kann. / Dass es billiger ist als andere Pumpen. / Dass es in Berghütten schon oft benutzt wird.
+w15 5 | Er berichtet nur über die Kugelschreiber. / Er lobt den schlechtesten Tag am meisten. / Er enthält gar keine einzige Zahl.
+w16 1 | Als Kündigung. / Als Rechnung. / Als Beleidigung.
+w16 2 | Fleißig und sehr erfolgreich. / Immer freundlich und pünktlich. / Neu, aber schnell gelernt.
+w16 3 | Chefs schreiben meistens nicht gern. / Sekretärinnen haben sie erfunden. / Zeugnisse müssen sehr kurz sein.
+w16 4 | Er war mit ihrer Arbeit unzufrieden. / Er wollte ihr damit schaden. / Er hat sich beim Tippen vertan.
+w16 5 | An einem besonders langen Text. / An der Unterschrift des Chefs. / An den Wünschen für die Zukunft.

@@ -1,0 +1,60 @@
+# w04 | Bitte um Rückruf | B2 | Arbeit & Telefon | Elf Grad in der Wohnung und eine Nummer, der zwei Ziffern fehlen.
+==
+Im Januar klingelte das Telefon der Heizungsfirma Krüger fast ohne {{Pause}}. = In January the phone of the heating company Krüger rang almost without a break.
+Wenn es draußen friert, fallen in der ganzen Stadt Heizungen {{aus}}. = When it is freezing outside, heating systems break down all over the city.
+Lejla nahm die Anrufe an, beruhigte die Kunden und verteilte die {{Termine}}. = Lejla took the calls, calmed the customers and allocated the appointments.
+Für jeden Anruf schrieb sie einen gelben {{Zettel}}. = For every call she wrote a yellow slip.
+==
+Am Dienstagabend hörte sie noch schnell den Anrufbeantworter {{ab}}. = On Tuesday evening she quickly checked the answering machine.
+Eine ältere Dame sprach leise und entschuldigte sich für die {{Störung}}. = An elderly lady spoke quietly and apologised for the disturbance.
+In ihrer Wohnung seien es seit gestern nur noch elf {{Grad}}. = In her flat it had been only eleven degrees since yesterday.
+Dann nannte sie ihre Nummer, aber im Hintergrund fuhr gerade eine Straßenbahn {{vorbei}}. = Then she gave her number, but in the background a tram was just passing.
+Die letzten beiden Ziffern waren nicht zu {{verstehen}}. = The last two digits could not be made out.
+Ihren Namen hatte sie in der Aufregung ganz {{vergessen}}. = In the excitement she had completely forgotten to give her name.
+==
+„Sie wird sich schon wieder melden“, sagte der Chef und zog seine Jacke {{an}}. = “She will get in touch again,” said the boss and put on his jacket.
+Lejla war sich da nicht so {{sicher}}. = Lejla was not so sure about that.
+Wer sich für eine Störung entschuldigt, ruft vielleicht kein zweites Mal {{an}}. = Anyone who apologises for disturbing may not call a second time.
+Sie hörte die Nachricht noch fünfmal und achtete auf jedes {{Geräusch}}. = She listened to the message five more times and paid attention to every sound.
+Kurz vor dem Ende sagte eine Stimme in der Bahn: „Nächster Halt, {{Marienplatz}}.“ = Shortly before the end a voice in the tram said: “Next stop, Marienplatz.”
+==
+In der Kundenkartei gab es am Marienplatz vierzehn {{Adressen}}. = In the customer file there were fourteen addresses on Marienplatz.
+Drei davon passten zu den ersten Ziffern der {{Telefonnummer}}. = Three of them matched the first digits of the phone number.
+Beim ersten Anruf meldete sich ein Friseur, beim zweiten {{niemand}}. = At the first call a hairdresser answered, at the second nobody.
+Beim dritten sagte eine leise Stimme: „Ich wollte wirklich keine Umstände {{machen}}.“ = At the third a quiet voice said: “I really didn’t want to cause any trouble.”
+Lejla wiederholte Namen, Adresse und Nummer, bis alles {{stimmte}}. = Lejla repeated the name, address and number until everything was right.
+==
+Eine Stunde später stand ein Monteur in der kalten {{Küche}}. = An hour later a fitter was standing in the cold kitchen.
+Kaputt war nur eine Pumpe, die Reparatur dauerte zwanzig {{Minuten}}. = Only a pump was broken, the repair took twenty minutes.
+Frau Albers trug drei Pullover und bestand darauf, ihm Tee zu {{kochen}}. = Ms Albers was wearing three jumpers and insisted on making him tea.
+Die Rechnung, fand der Chef am nächsten Tag, könne man diesmal {{vergessen}}. = They could forget the bill this time, the boss decided the next day.
+==
+Auf Lejlas Vorschlag wurde die Ansage auf dem Anrufbeantworter {{geändert}}. = At Lejla’s suggestion the message on the answering machine was changed.
+Jetzt bittet eine freundliche Stimme darum, Namen und Nummer zweimal zu {{nennen}}. = Now a friendly voice asks callers to give their name and number twice.
+Auf den gelben Zetteln gibt es seitdem vier feste {{Felder}}. = Since then there have been four fixed fields on the yellow slips.
+Wer hat angerufen, wann, warum und unter welcher {{Nummer}}? = Who called, when, why and on which number?
+Ganz unten steht in Lejlas Schrift: „Im Zweifel noch einmal {{hinhören}}.“ = At the very bottom it says in Lejla’s handwriting: “If in doubt, listen again.”
+X Rechnung, besetzt, auflegen, Vertrag, verbinden, Durchwahl
+G der Rückruf, -e=return call ; ausfallen=to break down ; der Anrufbeantworter, -=answering machine ; abhören=to listen to (messages) ; die Störung, -en=disturbance, also: fault ; die Ziffer, -n=digit ; der Hintergrund, ¨-e=background ; der Monteur, -e=fitter, mechanic ; Umstände machen=to cause trouble ; im Zweifel=if in doubt
+Q Welches Problem hatte die ältere Dame? | Ihr Telefon war kaputt. ; In ihrer Wohnung waren es nur elf Grad. ; Ihre Rechnung war falsch. ; Sie hatte einen Termin verpasst. | 2 | Ihre Heizung war seit gestern ausgefallen.
+Q Warum konnte Lejla nicht einfach zurückrufen? | Der Name und zwei Ziffern fehlten. ; Es war zu spät am Abend. ; Der Chef hatte es verboten. ; Der Anrufbeantworter war gelöscht. | 1 | Eine Straßenbahn hatte die letzten Ziffern übertönt.
+Q Was brachte Lejla auf die richtige Spur? | Die Stimme der Dame. ; Ein Brief. ; Eine Ansage in der Straßenbahn. ; Der Monteur. | 3 | Man hörte: „Nächster Halt, Marienplatz.“
+Q Wie reagierte der Chef am Ende? | Er schrieb eine hohe Rechnung. ; Er ärgerte sich über Lejla. ; Er rief Frau Albers an. ; Er wollte kein Geld für die Reparatur. | 4 | Die Rechnung könne man diesmal vergessen, fand er.
+Q Was ist an den gelben Zetteln neu? | Sie sind größer. ; Sie haben vier feste Felder. ; Die Kunden füllen sie aus. ; Es gibt sie nicht mehr. | 2 | Wer, wann, warum und unter welcher Nummer.
+W Erklären Sie in 1–2 Sätzen, wie Lejla die Kundin gefunden hat. | Lejla hörte im Hintergrund der Nachricht den Namen einer Haltestelle. Danach suchte sie in der Kundenkartei nach passenden Adressen und rief dort an. | im Hintergrund ; Haltestelle ; Kundenkartei ; suchte ; rief
+W Sprechen Sie auf einen Anrufbeantworter: Wer sind Sie, worum geht es, wann sind Sie erreichbar? Schreiben Sie den Text auf. | Guten Tag, hier spricht Daniel Roth, ich wiederhole: Roth. Bei mir ist die Heizung ausgefallen. Bitte rufen Sie mich bis 18 Uhr unter 0176 445 302 zurück. | hier spricht ; ich wiederhole ; Es geht um ; rufen Sie mich ; zurück ; erreichbar
+B 0 1 Wenn / es draußen / friert, / fallen / in der ganzen Stadt / Heizungen / aus. | neben | Der wenn-Satz steht vorn | Nach dem Nebensatz kommt sofort das Verb. „aus“ von „ausfallen“ steht am Ende.
+B 1 5 Ihren Namen / hatte / sie / in der Aufregung / ganz / vergessen. | vorfeld | Das Objekt steht vorn | „Ihren Namen“ ist das Objekt und wird betont. Das Subjekt „sie“ folgt nach dem Verb.
+B 2 2 Wer / sich für eine Störung / entschuldigt, / ruft / vielleicht / kein zweites Mal / an. | frei | Satz mit „wer“ | „Wer“ bedeutet: jeder, der. Im Hauptsatz folgt sofort das Verb.
+B 3 4 Lejla / wiederholte / Namen, Adresse und Nummer, / bis / alles / stimmte. | neben | Nebensatz mit „bis“ | „bis“ zeigt, wann eine Handlung aufhört. Das Verb steht am Ende.
+B 4 2 Frau Albers / trug drei Pullover / und bestand / darauf, / ihm Tee / zu / kochen. | inf | bestehen auf + zu | „darauf“ weist auf den Infinitivsatz hin: Sie bestand darauf, Tee zu kochen.
+B 5 1 Jetzt / bittet / eine freundliche Stimme / darum, / Namen und Nummer / zweimal / zu / nennen. | inf | bitten um + zu | „darum“ weist auf das hin, was danach kommt: zweimal zu nennen.
+C beruhigen=to calm=beruhigte ; verteilen=to distribute, to allocate=verteilte ; das Geräusch, -e=sound, noise=Geräusch ; die Kartei, -en=card file=Kundenkartei ; achten auf=to pay attention to=achtete ; der Vorschlag, ¨-e=suggestion=Vorschlag ; stimmen=to be right=stimmte ; die Ansage, -n=recorded message=Ansage
+T call | Nachricht auf dem Anrufbeantworter | Guten Tag, hier spricht Markus Behrend von der Hausverwaltung Nord, Behrend mit d am Ende. Es geht um das Haus in der Lindenstraße 17. Dort ist seit heute Morgen das Wasser im zweiten Stock kalt. Drei Familien sind betroffen, eine davon hat ein Baby. Könnten Sie bitte noch heute jemanden schicken? Ich bin bis 17 Uhr im Büro, danach nur mobil. Meine Nummer ist 0171 62 40 95. Ich wiederhole: 0171 62 40 95. Vielen Dank und auf Wiederhören.
+Anruf von: Herrn {{Behrend;Berend;Behrens}}, Hausverwaltung Nord
+Adresse: {{Lindenstraße 17;Lindenstraße 70;Lindenallee 17}}
+Problem: kein {{warmes Wasser;kaltes Wasser;Strom}} im zweiten Stock
+Betroffen: {{drei Familien;zwei Familien;eine Familie}}
+Dringend: Monteur bitte {{noch heute;morgen früh;bis Freitag}} schicken
+Im Büro erreichbar: bis {{17 Uhr;7 Uhr;18 Uhr}}
+Rückruf unter: 0171 {{62 40 95;26 40 95;62 14 95}}

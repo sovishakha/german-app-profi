@@ -1,0 +1,63 @@
+# w10 | Die Folie Nummer neun | C1 | Beruf & Zahlen | Eine Kurve zeigt steil nach oben, und nur eine im Raum schaut auf die Achse.
+==
+Folie neun zeigte eine Kurve, die steil nach oben {{ging}}. = Slide nine showed a curve that rose steeply.
+Im Besprechungsraum nickten alle, denn steigende Kurven {{mochte}} man hier. = Everybody in the meeting room nodded, because rising curves were popular here.
+„Die Zufriedenheit unserer Kunden ist {{explodiert}}“, sagte Bereichsleiter Hollmann. = “Our customers’ satisfaction has exploded,” said divisional manager Hollmann.
+Ruta Kazlauskas, seit fünf Wochen im Controlling, sah auf den linken {{Rand}} der Grafik. = Ruta Kazlauskas, in controlling for five weeks, looked at the left edge of the chart.
+Dort begann die Achse nicht bei null, sondern bei {{einundachtzig}}. = There the axis did not start at zero but at eighty-one.
+==
+Der Anstieg betrug, genau genommen, anderthalb {{Punkte}}. = The rise was, strictly speaking, one and a half points.
+Zudem waren im Frühjahr nur noch zweihundert Kunden befragt worden statt wie zuvor {{tausend}}. = Moreover, only two hundred customers had been surveyed in spring instead of a thousand as before.
+Bei so wenigen Antworten schwankt ein Wert schon durch {{Zufall}} um ein paar Punkte. = With so few answers a value varies by a few points through chance alone.
+Falsch war an der Folie also {{nichts}}, irreführend war sie trotzdem. = So nothing on the slide was wrong, yet it was misleading.
+==
+Ruta überlegte, ob sie sich {{melden}} sollte. = Ruta considered whether she should put up her hand.
+Hollmann galt als jemand, der sich Kritik lange {{merkte}}. = Hollmann was known as somebody who remembered criticism for a long time.
+Andererseits hing von dieser Kurve ab, ob zwei Servicestellen gestrichen {{wurden}}. = On the other hand, it depended on this curve whether two service jobs were cut.
+Wenn die Kunden ohnehin zufrieden seien, so das Argument, brauche man weniger {{Personal}}. = If the customers were satisfied anyway, the argument went, fewer staff were needed.
+In der Pause bat sie ihn deshalb um fünf {{Minuten}}. = In the break she therefore asked him for five minutes.
+==
+Sie sagte nicht, dass die Grafik {{täusche}}. = She did not say that the chart was deceptive.
+Sie sagte, sie habe eine Frage, auf die der Vorstand vermutlich auch {{komme}}. = She said she had a question that the board would probably come up with too.
+Dann zeichnete sie dieselben Werte noch einmal, diesmal auf einer Achse von null bis {{hundert}}. = Then she drew the same values again, this time on an axis from zero to a hundred.
+Aus dem Berg wurde eine {{Linie}}, so flach wie der Tisch. = The mountain turned into a line as flat as the table.
+Hollmann betrachtete das Blatt, ohne eine {{Miene}} zu verziehen. = Hollmann looked at the sheet without moving a muscle.
+==
+„Wer hat das sonst noch {{gesehen}}?“, fragte er schließlich. = “Who else has seen this?” he asked at last.
+„Bisher nur wir {{beide}}“, sagte Ruta. = “Only the two of us so far,” said Ruta.
+Er faltete das Blatt und steckte es in die {{Jacke}}. = He folded the sheet and put it in his jacket.
+Den Rest der Sitzung verbrachte sie damit, im Kopf Bewerbungen zu {{schreiben}}. = She spent the rest of the meeting writing job applications in her head.
+==
+Am Montag lag eine neue Fassung der Präsentation im gemeinsamen {{Ordner}}. = On Monday a new version of the presentation was in the shared folder.
+Folie neun zeigte nun eine beinahe waagerechte Linie und darunter die Zahl der {{Befragten}}. = Slide nine now showed an almost horizontal line and below it the number of people surveyed.
+„Zufriedenheit stabil auf hohem Niveau, Aussagekraft {{begrenzt}}“, stand daneben. = “Satisfaction stable at a high level, limited significance,” it said next to it.
+Unten rechts, in sehr kleiner {{Schrift}}, stand: Hinweis R. Kazlauskas. = At the bottom right, in very small print, it said: pointed out by R. Kazlauskas.
+Die beiden Stellen wurden vorerst nicht {{gestrichen}}. = For the time being the two jobs were not cut.
+X Bericht, Umfrage, Prozent, Vorstand, Tabelle, Ergebnis
+G die Folie, -n=slide ; die Achse, -n=axis ; der Bereichsleiter, -=divisional manager ; das Controlling=controlling, financial planning ; irreführend=misleading ; schwanken=to vary, to fluctuate ; der Vorstand, ¨-e=executive board ; die Aussagekraft=significance, how much something tells you ; waagerecht=horizontal ; streichen=to cut, to cancel
+Q Warum sieht der Anstieg auf der Folie so groß aus? | Weil die Zahlen erfunden sind. ; Weil die Achse erst bei einundachtzig beginnt. ; Weil zwei Kurven zu sehen sind. ; Weil die Farbe täuscht. | 2 | In Wahrheit sind es anderthalb Punkte.
+Q Welches zweite Problem erkennt Ruta? | Es wurden viel weniger Kunden befragt. ; Die Umfrage ist zehn Jahre alt. ; Die Fragen fehlen. ; Der Vorstand hat selbst geantwortet. | 1 | Statt tausend waren es nur zweihundert.
+Q Warum ist die Kurve so wichtig? | Hollmann möchte befördert werden. ; Ein Kunde hat sich beschwert. ; Davon hängen zwei Stellen ab. ; Ruta hat sie gezeichnet. | 3 | Zufriedene Kunden, so das Argument, brauchen weniger Service.
+Q Wie spricht Ruta das Problem an? | Laut in der Sitzung. ; Per E-Mail an den Vorstand. ; Gar nicht. ; Unter vier Augen, als Frage. | 4 | Sie bittet ihn in der Pause um fünf Minuten.
+Q Was zeigt die neue Folie? | Einen noch steileren Anstieg. ; Gar keine Zahlen mehr. ; Eine fast flache Linie und die Zahl der Befragten. ; Nur Rutas Namen. | 3 | Dazu steht dort, wie begrenzt die Aussagekraft ist.
+W Erklären Sie in 1–2 Sätzen, warum eine Grafik täuschen kann, obwohl alle Zahlen stimmen. | Beginnt die Achse nicht bei null, wirkt ein kleiner Unterschied riesig. Die Zahlen stimmen zwar, der Eindruck ist aber falsch. | Achse ; wirkt ; zwar ; Eindruck
+W Beschreiben Sie eine Entwicklung in Ihrem Betrieb oder Land für einen kurzen Bericht: Was hat sich verändert, um wie viel, warum, und was folgt daraus? | Die Zahl der Krankheitstage ist in unserem Betrieb im vergangenen Jahr von zwölf auf fünfzehn Tage pro Person gestiegen, das entspricht einem Plus von einem Viertel. Besonders deutlich fiel der Anstieg im Winter aus. Zurückzuführen ist er vor allem auf eine Grippewelle, möglicherweise aber auch auf die vielen Überstunden vor Weihnachten. Der Vergleich ist allerdings nur begrenzt aussagekräftig, da im Vorjahr viele zu Hause gearbeitet haben. Um die Zahl wieder zu senken, sollten Überstunden künftig früher ausgeglichen werden. | gestiegen ; entspricht ; Zurückzuführen ; allerdings ; senken | Im Vergleich zum Vorjahr ist … um … gestiegen. ; Das entspricht einem Anteil von … ; Zurückzuführen ist das auf … ; Auffällig ist, dass … ; Die Zahlen sind nur begrenzt aussagekräftig, weil …
+B 0 4 Dort / begann / die Achse / nicht bei null, / sondern / bei einundachtzig. | vorfeld | nicht …, sondern … | „sondern“ korrigiert, was nach „nicht“ steht.
+B 2 2 Andererseits / hing / von dieser Kurve ab, / ob / zwei Servicestellen / gestrichen / wurden. | neben | abhängen von + ob | Was abhängt, steht im Nebensatz mit „ob“. Das Verb steht am Ende.
+B 3 1 Sie sagte, / sie habe / eine Frage, / auf die / der Vorstand / vermutlich / auch komme. | ki | Indirekte Rede und Relativsatz | auf eine Frage kommen: auf die … komme. Beide Verben stehen im Konjunktiv I.
+B 3 4 Hollmann / betrachtete / das Blatt, / ohne / eine Miene / zu verziehen. | inf | ohne … zu | Eine Miene verziehen: etwas im Gesicht zeigen. Er zeigt also nichts.
+B 4 3 Den Rest / der Sitzung / verbrachte sie / damit, / im Kopf / Bewerbungen / zu schreiben. | inf | verbringen mit | „damit“ kündigt den Infinitiv an: Womit verbrachte sie den Rest?
+B 5 4 Die beiden Stellen / wurden / vorerst / nicht / gestrichen. | passiv | Passiv im Präteritum | Wichtig ist, was passiert, nicht, wer es entschieden hat.
+C der Anstieg, -e=rise, increase=Anstieg ; betragen=to amount to=betrug ; genau genommen=strictly speaking=genommen ; galt als=was regarded as=galt ; ohnehin=anyway=ohnehin ; vermutlich=presumably=vermutlich ; beinahe=almost=beinahe ; vorerst=for the time being=vorerst
+T mail | E-Mail an das Team | Betreff: Kundenbefragung, geänderte Folie 9
+Liebe Kolleginnen und Kollegen,
+im Anhang finden Sie die {{überarbeitete;übertriebene;überraschte}} Fassung der Präsentation. Auf Folie 9 {{beginnt;beträgt;besteht}} die Achse nun bei null.
+Die Zufriedenheit ist {{gegenüber;gegenseitig;entgegen}} dem Vorjahr um anderthalb Punkte {{gestiegen;gesteigert;gesunken}}.
+Da nur zweihundert Personen {{befragt;gefragt nach;beantwortet}} wurden, ist die Aussagekraft {{begrenzt;beendet;beschädigt}}.
+{{Zurückzuführen;Zurückzugeben;Zurückzukommen}} ist die kleinere Zahl auf die neue Software. Im Herbst befragen wir wieder tausend Kunden.
+Viele Grüße
+Ruta Kazlauskas
+V Können Zahlen lügen? | Ein Beispiel für eine Zahl oder Grafik, die täuscht ; Warum Menschen Zahlen leicht glauben ; Worauf man achten sollte ; Was Schulen oder Betriebe tun können | Auf den ersten Blick scheint …, bei genauerem Hinsehen … ; Ein typisches Beispiel dafür ist … ; Das liegt vor allem daran, dass … ; Daraus ziehe ich den Schluss, dass … | Meine Damen und Herren, können Zahlen lügen? Auf den ersten Blick scheint das unmöglich, bei genauerem Hinsehen sieht es anders aus. Ein typisches Beispiel dafür ist Werbung: Neun von zehn Personen empfehlen ein Produkt, befragt wurden aber nur zwanzig. Wir glauben solchen Angaben gern, und das liegt vor allem daran, dass Zahlen neutral wirken. Man sollte deshalb immer fragen, wer gezählt hat, wie viele es waren und womit verglichen wird. Daraus ziehe ich den Schluss, dass nicht die Zahlen lügen, sondern höchstens die Menschen, die sie auswählen.
+N Ist es nicht Aufgabe der Medien, uns Zahlen richtig zu erklären? | Doch, das ist ihre Aufgabe, und viele machen das sehr gut. Trotzdem haben Redaktionen wenig Zeit, deshalb sollte jeder selbst nach der Quelle schauen.
+N Was würden Sie tun, wenn Ihre Chefin eine falsche Grafik zeigt? | Ich würde sie nicht vor allen korrigieren, sondern nach der Sitzung ansprechen. Am besten bringe ich gleich eine verbesserte Fassung mit.
+L Sie und ein Kollege bereiten eine Präsentation für die Geschäftsleitung vor. Eine Zahl ist schlechter als erwartet. | Komm, die Zahl lassen wir einfach weg. Danach fragt bestimmt niemand. | Da habe ich ehrlich gesagt Bedenken. ; Stell dir vor, jemand fragt doch danach. ; Ich hätte einen anderen Vorschlag: … ; Könnten wir uns darauf verständigen? | Da habe ich ehrlich gesagt Bedenken. Stell dir vor, jemand fragt doch danach, dann glaubt man uns auch die anderen Zahlen nicht mehr. Ich hätte einen anderen Vorschlag: Wir zeigen die Zahl offen und sagen gleich dazu, was wir ändern wollen. Könnten wir uns darauf verständigen?

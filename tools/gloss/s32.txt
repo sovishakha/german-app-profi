@@ -1,0 +1,17 @@
+ihr@0.0=ihr|her
+erkannte@0.0 wieder@0.0=wiedererkennen|to recognise (from before)
+Boden@0.1=der Boden, ¨-|soil, ground
+spülte@0.2 weg@0.2=wegspülen|to wash away
+um@0.3=um|by (an amount)
+lagen@1.0 zurück@1.0=zurückliegen|to lie in the past
+ohne@1.1 dass@1.1 ohne@3.3 dass@3.3=ohne dass|without (something happening)
+Pflanzen@2.1=das Pflanzen|planting
+vor@2.2=vor|from, against
+führten@2.3=führen|to keep (a record)
+Protokoll@2.3 Protokoll@4.3=das Protokoll, -e|written record, log*
+gehören@3.3 zur@3.3=gehören zu|to be part of
+Diese@4.2=diese|this, the latter
+dabei@4.3=dabei|here, in the process
+vor@5.2=vor|before
+rein@5.2=rein|purely
+weiter@1.0=weit|far (comparative: further)

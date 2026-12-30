@@ -1,0 +1,64 @@
+# w16 | Stets bemüht | C1 | Beruf & Arbeitszeugnis | Im Zeugnis steht kein einziges böses Wort, und genau das ist das Problem.
+==
+Das Zeugnis kam an einem Dienstag und klang {{wunderbar}}. = The reference came on a Tuesday and sounded wonderful.
+„Frau Osei war stets bemüht, ihre Aufgaben zu unserer {{Zufriedenheit}} zu erledigen.“ = “Ms Osei always made an effort to complete her tasks to our satisfaction.”
+Abena Osei hängte es in der {{Küche}} auf und fotografierte es für ihre Mutter. = Abena Osei put it up in the kitchen and photographed it for her mother.
+Vier Jahre hatte sie im Lager der {{Druckerei}} gearbeitet, zuletzt als Schichtleiterin. = She had worked in the warehouse of the printing company for four years, most recently as shift supervisor.
+Dass etwas nicht {{stimmte}}, merkte erst ihre Nachbarin beim Kaffee. = Only her neighbour noticed over coffee that something was not right.
+==
+Frau Wieland war dreißig Jahre lang {{Sekretärin}} gewesen und las den Text zweimal. = Frau Wieland had been a secretary for thirty years and read the text twice.
+„Kind“, sagte sie, „‚bemüht‘ heißt: Sie hat es {{versucht}} und nicht geschafft.“ = “My dear,” she said, “‘made an effort’ means: she tried and did not manage it.”
+Ein Arbeitszeugnis müsse nämlich {{wohlwollend}} formuliert sein. = A reference has to be worded kindly, you see, she said.
+Also habe sich mit den Jahren eine Art {{Geheimsprache}} entwickelt, in der auch Tadel wie Lob klinge. = So over the years a kind of secret language had developed in which even criticism sounded like praise.
+Abena nahm das Blatt von der {{Wand}}. = Abena took the sheet off the wall.
+==
+An jenem Abend lernte sie, dass man ein Zeugnis von hinten {{liest}}. = That evening she learned that you read a reference from the back.
+Es fehlte der Satz, dass man ihr {{Ausscheiden}} bedaure. = The sentence saying that they regretted her leaving was missing.
+Es fehlte der {{Dank}}, und es fehlten die guten Wünsche für die Zukunft. = The thanks were missing, and the good wishes for the future were missing.
+Das Verhalten gegenüber Kollegen war erwähnt, das gegenüber {{Vorgesetzten}} nicht. = Her conduct towards colleagues was mentioned, that towards superiors was not.
+Was nicht dastand, sagte mehr als alles, was {{dastand}}. = What was not there said more than everything that was.
+==
+Am nächsten Morgen rief sie {{Herrn}} Dressler an, ihren früheren Chef. = The next morning she called Herr Dressler, her former boss.
+Sie hatte sich drei Sätze {{zurechtgelegt}} und las sie vom Zettel ab. = She had prepared three sentences and read them from her note.
+„Ich möchte Sie bitten, das Zeugnis zu {{berichtigen}}“, begann sie. = “I would like to ask you to correct the reference,” she began.
+„Aber da steht doch nur {{Gutes}}!“, rief Dressler, und er klang ehrlich erschrocken. = “But there are only good things in it!” cried Dressler, and he sounded honestly shocked.
+Er habe noch nie eins geschrieben und die Sätze aus dem {{Internet}} zusammengesucht. = He had never written one before, he said, and had collected the sentences from the internet.
+„Bemüht“ habe ihm besonders gut {{gefallen}}, weil sie sich doch immer solche Mühe gegeben habe. = He had particularly liked “made an effort”, because she had always taken such trouble.
+==
+Abena hätte beinahe {{gelacht}}. = Abena almost laughed.
+Kein Tadel also, nur ein {{Anfänger}} in einer Sprache, die niemand offiziell spricht. = So no criticism, only a beginner in a language that nobody officially speaks.
+Sie diktierte, und er {{tippte}} mit zwei Fingern, was man deutlich hörte. = She dictated, and he typed with two fingers, which could be heard clearly.
+Aus „bemüht“ wurde „stets zu unserer vollsten {{Zufriedenheit}}“. = “Made an effort” became “always to our fullest satisfaction”.
+„Vollsten?“, fragte Dressler, „das gibt es doch {{grammatisch}} gar nicht.“ = “Fullest?” asked Dressler, “grammatically that does not even exist.”
+„Eben“, sagte Abena, „daran {{erkennt}} man die Note Eins.“ = “Exactly,” said Abena, “that is how you recognise the top mark.”
+==
+Das neue Zeugnis hängt nun an derselben {{Stelle}}. = The new reference now hangs in the same place.
+Die Stelle als Lagerleiterin bekam sie im {{März}}. = She got the job as warehouse manager in March.
+Seither schreibt sie die Zeugnisse für ihre {{Leute}} selbst. = Since then she has written the references for her people herself.
+Und jeder darf seines vorher {{lesen}}, von hinten nach vorn. = And everyone may read theirs beforehand, from back to front.
+X Bewerbung, Kündigung, Gehalt, Vertrag, Prüfung, Note
+G das Arbeitszeugnis, -se=reference from an employer ; stets=always ; bemüht=making an effort, trying hard ; wohlwollend=kind, benevolent ; der Tadel, -=criticism, reproach ; das Ausscheiden=leaving (a job) ; bedauern=to regret ; der/die Vorgesetzte, -n=superior ; berichtigen=to correct ; die Schichtleiterin, -nen=shift supervisor (female)
+Q Wie versteht Abena das Zeugnis zuerst? | Als Kündigung. ; Als großes Lob. ; Als Rechnung. ; Als Scherz. | 2 | Sie hängt es auf und schickt ihrer Mutter ein Foto.
+Q Was bedeutet „stets bemüht“ in einem Zeugnis? | Sehr fleißig. ; Immer pünktlich. ; Versucht, aber nicht geschafft. ; Immer freundlich. | 3 | Das erklärt ihr Frau Wieland.
+Q Warum gibt es diese „Geheimsprache“? | Ein Zeugnis soll wohlwollend klingen. ; Chefs schreiben ungern. ; Früher war Papier teuer. ; Es ist gesetzlich verboten, Zeugnisse zu schreiben. | 1 | Deshalb klingt auch Tadel wie Lob.
+Q Warum hat Dressler „bemüht“ geschrieben? | Er war unzufrieden. ; Er wollte sich rächen. ; Die Sekretärin hat sich vertippt. ; Er kannte die Bedeutung nicht. | 4 | Er meinte es als Lob für ihre Mühe.
+Q Woran erkennt man die beste Note? | An der Länge. ; An einer Form, die es eigentlich nicht gibt. ; Am Datum. ; An der Unterschrift. | 2 | „voll“ lässt sich eigentlich nicht steigern: vollsten.
+W Erklären Sie in 1–2 Sätzen, was es bedeutet, ein Zeugnis „von hinten“ zu lesen. | Am Ende eines Zeugnisses stehen normalerweise Dank, Bedauern und gute Wünsche. Fehlen diese Sätze, war der Arbeitgeber vermutlich nicht zufrieden, auch wenn der übrige Text freundlich klingt. | Fehlen ; vermutlich ; auch wenn
+W Bitten Sie Ihren früheren Arbeitgeber schriftlich, Ihr Zeugnis zu ändern: Nennen Sie den Anlass, zwei konkrete Punkte, Ihren Wunsch und eine Frist. | Sehr geehrter Herr Dressler, vielen Dank für das Arbeitszeugnis vom 4. November. Beim Lesen sind mir zwei Punkte aufgefallen, die ich Sie zu berichtigen bitte. Die Formulierung „stets bemüht“ wird üblicherweise als schlechte Bewertung verstanden, obwohl Sie mit meiner Arbeit nach eigener Aussage sehr zufrieden waren. Außerdem fehlt der Hinweis, dass ich zuletzt als Schichtleiterin tätig war. Einen Vorschlag für beide Stellen habe ich beigefügt. Da ich mich zurzeit bewerbe, wäre ich Ihnen dankbar, wenn Sie mir die neue Fassung bis zum 25. November zuschicken könnten. Mit freundlichen Grüßen | aufgefallen ; Formulierung ; obwohl ; beigefügt ; wäre ich Ihnen dankbar | Beim Lesen ist mir aufgefallen, dass … ; Diese Formulierung wird üblicherweise als … verstanden. ; Ich bitte Sie daher, … ; Einen Vorschlag habe ich beigefügt. ; Ich wäre Ihnen dankbar, wenn … bis zum …
+B 0 4 Dass / etwas / nicht stimmte, / merkte / erst ihre Nachbarin / beim Kaffee. | vorfeld | dass-Satz am Anfang | Der dass-Satz ist das Objekt. Danach folgt sofort das Verb: merkte.
+B 2 0 An jenem Abend / lernte sie, / dass / man / ein Zeugnis / von hinten / liest. | neben | dass … | „jener“ zeigt auf etwas, das weiter weg ist: an jenem Abend.
+B 2 4 Was / nicht dastand, / sagte / mehr / als alles, / was dastand. | rel | was … als Subjekt | Der ganze Satz „Was nicht dastand“ ist das Subjekt.
+B 3 4 Er habe / noch nie / eins geschrieben / und die Sätze / aus dem Internet / zusammengesucht. | ki | Konjunktiv I der Vergangenheit | habe gehört zu beiden Partizipien: geschrieben und zusammengesucht.
+B 4 2 Sie diktierte, / und er tippte / mit zwei Fingern, / was / man / deutlich hörte. | rel | Relativsatz mit „was“ | „was“ meint die ganze Situation, nicht die Finger.
+B 5 3 Und / jeder / darf / seines / vorher lesen, / von hinten / nach vorn. | klammer | Modalverb und Infinitiv | „seines“ steht für „sein Zeugnis“.
+C zuletzt=most recently, last=zuletzt ; nämlich=you see, that is because=nämlich ; das Verhalten=conduct, behaviour=Verhalten ; erwähnen=to mention=erwähnt ; sich etwas zurechtlegen=to prepare (words)=zurechtgelegt ; sich Mühe geben=to take trouble, to make an effort=Mühe ; beinahe=almost=beinahe ; seither=since then=Seither
+T mail | Arbeitszeugnis | Zeugnis für Frau Abena Osei
+Frau Osei war vom 1. Oktober 2021 bis zum 31. Oktober 2025 in unserem Lager {{tätig;tätlich;fähig}}, zuletzt als Schichtleiterin.
+Sie {{verfügt;verfasst;verfolgt}} über sehr gute Fachkenntnisse und arbeitete stets {{zuverlässig;zulässig;nachlässig}}.
+Die ihr {{übertragenen;übertriebenen;überholten}} Aufgaben erledigte sie {{stets zu unserer vollsten Zufriedenheit;meist zu unserer Zufriedenheit;im Großen und Ganzen zufriedenstellend}}.
+Ihr Verhalten gegenüber Vorgesetzten und Kollegen war jederzeit {{einwandfrei;einwandreich;einfach}}.
+Frau Osei verlässt uns auf eigenen Wunsch. Wir {{bedauern;bedanken;bedienen}} ihr Ausscheiden sehr, danken ihr und wünschen ihr weiterhin viel Erfolg.
+V Sind Zeugnisse und Noten noch zeitgemäß? | Welche Zeugnisse Sie selbst bekommen haben ; Was Noten zeigen und was nicht ; Andere Wege, jemanden kennenzulernen ; Ihre Meinung | Heutzutage wird viel darüber diskutiert, ob … ; Noten sagen zwar etwas über …, nicht aber über … ; Als Alternative bietet sich … an. ; Aus diesen Gründen bin ich der Meinung, dass … | Heutzutage wird viel darüber diskutiert, ob Zeugnisse noch zeitgemäß sind. Ich selbst habe in der Schule Noten bekommen, die wenig über mich gesagt haben. In Mathematik war ich schwach, heute plane ich große Projekte. Noten sagen zwar etwas über eine Prüfung, nicht aber über Geduld oder Teamarbeit. Als Alternative bietet sich ein Probetag an: Beide Seiten sehen sofort, ob es passt. Ganz abschaffen würde ich Zeugnisse trotzdem nicht. Aus diesen Gründen bin ich der Meinung, dass sie nur ein Teil des Bildes sein sollten.
+N Wären Bewerbungen ohne Zeugnisse nicht ungerecht? | Nicht unbedingt. Ungerecht wird es, wenn nur Beziehungen zählen. Mit einem Probetag, der für alle gleich abläuft, hätte jeder dieselbe Chance.
+N Was würden Sie in ein gutes Zeugnis schreiben? | Vor allem Beispiele. Wenn dort steht, was jemand in einem schwierigen Projekt gemacht hat, weiß ich mehr als durch jeden schönen Satz.
+L Eine Auszubildende in Ihrer Abteilung kommt oft zu spät, arbeitet aber sehr gut. Sie überlegen mit einem Kollegen, was zu tun ist. | Sie bekommt eine Abmahnung, fertig. Regeln gelten schließlich für alle. | Grundsätzlich gebe ich dir recht, allerdings … ; Bevor wir …, sollten wir … ; Vorstellbar wäre zum Beispiel … ; Falls sich nichts ändert, können wir immer noch … | Grundsätzlich gebe ich dir recht, allerdings kennen wir den Grund noch gar nicht. Bevor wir zu einer Abmahnung greifen, sollten wir in Ruhe mit ihr reden. Vielleicht passt der Bus nicht zu unserem Schichtbeginn. Vorstellbar wäre zum Beispiel, dass sie eine halbe Stunde später anfängt und länger bleibt. Falls sich nichts ändert, können wir immer noch strenger werden.

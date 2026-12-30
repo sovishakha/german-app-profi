@@ -1,0 +1,2341 @@
+{
+ "id": "e15",
+ "title": "Der Auftrag, den keiner wollte",
+ "level": "B2",
+ "theme": "Arbeit & Verantwortung",
+ "blurb": "Ein Projekt ohne klare Zuständigkeit – und die Frage, wer am Ende unterschreibt.",
+ "paragraphs": [
+  {
+   "de": [
+    "Im März erhielt die Abteilung einen Auftrag, für den niemand zuständig sein {{wollte}}.",
+    "Er umfasste die Umstellung eines Systems, das seit elf Jahren {{lief}}.",
+    "Die Geschäftsführung hatte den Termin bereits nach außen {{mitgeteilt}}.",
+    "Über den Aufwand hatte vorher niemand mit der Abteilung {{gesprochen}}."
+   ],
+   "enS": [
+    "In March the department received a job that nobody wanted to be responsible for.",
+    "It comprised the changeover of a system that had been running for eleven years.",
+    "Management had already communicated the deadline externally.",
+    "Nobody had spoken to the department beforehand about the effort involved."
+   ],
+   "f": [
+    {
+     "2": 0,
+     "11": 1,
+     "12": 2
+    },
+    {
+     "1": 3,
+     "10": 4
+    },
+    {
+     "2": 5,
+     "8": 6
+    },
+    {
+     "3": 7,
+     "9": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     -7,
+     7,
+     8,
+     9,
+     -8,
+     10,
+     11
+    ],
+    [
+     12,
+     -14,
+     3,
+     -15,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    [
+     3,
+     -23,
+     23,
+     24,
+     -26,
+     26,
+     -28,
+     27,
+     -29
+    ],
+    [
+     29,
+     24,
+     -31,
+     23,
+     31,
+     9,
+     32,
+     33,
+     4,
+     34
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der ersten Sitzung ging es zwei Stunden lang um {{Zuständigkeiten}}.",
+    "Jede Abteilung erklärte, warum die Aufgabe eigentlich woanders liegen {{müsste}}.",
+    "Erst als die Leiterin fragte, wer den Termin verteidigen wolle, wurde es {{still}}.",
+    "Dieses Schweigen war aufschlussreicher als die vorangegangene {{Diskussion}}."
+   ],
+   "enS": [
+    "In the first meeting two hours went on questions of responsibility.",
+    "Every department explained why the task ought really to lie elsewhere.",
+    "Only when the head asked who wanted to defend the deadline did it go quiet.",
+    "This silence was more revealing than the preceding discussion."
+   ],
+   "f": [
+    {
+     "4": 9
+    },
+    {
+     "2": 10,
+     "8": 11,
+     "9": 12
+    },
+    {
+     "4": 13,
+     "8": 14,
+     "9": 15,
+     "10": 16
+    },
+    {
+     "2": 17
+    }
+   ],
+   "w": [
+    [
+     35,
+     33,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     38,
+     -44
+    ],
+    [
+     44,
+     4,
+     45,
+     46,
+     3,
+     47,
+     48,
+     49,
+     50,
+     51
+    ],
+    [
+     52,
+     53,
+     3,
+     54,
+     55,
+     56,
+     24,
+     25,
+     57,
+     11,
+     58,
+     39,
+     59
+    ],
+    [
+     60,
+     61,
+     62,
+     -64,
+     64,
+     3,
+     -66,
+     66
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Man einigte sich schließlich auf eine gemeinsame {{Projektgruppe}}.",
+    "Sie bestand aus fünf Personen, von denen drei bereits voll ausgelastet {{waren}}.",
+    "Der Zeitplan sah zwölf Wochen vor und ließ keinerlei Reserve {{übrig}}.",
+    "Wer schon einmal ein solches Projekt geleitet hat, erkennt das Muster {{sofort}}.",
+    "Zusätzlich fehlte eine Person, die den Fortschritt regelmäßig {{festhielt}}.",
+    "So bemerkte niemand, dass der Rückstand bereits in Woche drei {{begann}}."
+   ],
+   "enS": [
+    "In the end they agreed on a joint project group.",
+    "It consisted of five people, three of whom were already fully occupied.",
+    "The schedule allowed for twelve weeks and left no reserve whatsoever.",
+    "Anyone who has ever led such a project recognises the pattern immediately.",
+    "In addition there was no one to record progress regularly.",
+    "So nobody noticed that the backlog had already started in week three."
+   ],
+   "f": [
+    {
+     "1": 18
+    },
+    {
+     "1": 19,
+     "11": 20
+    },
+    {
+     "2": 21,
+     "5": 22,
+     "7": 23
+    },
+    {
+     "6": 24,
+     "7": 25,
+     "8": 26
+    },
+    {
+     "1": 27,
+     "8": 28
+    },
+    {
+     "1": 29,
+     "10": 30
+    }
+   ],
+   "w": [
+    [
+     67,
+     -69,
+     69,
+     70,
+     69,
+     71,
+     72,
+     73
+    ],
+    [
+     74,
+     75,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     26,
+     81,
+     -83,
+     83
+    ],
+    [
+     84,
+     85,
+     -87,
+     87,
+     88,
+     86,
+     89,
+     90,
+     -92,
+     92,
+     90
+    ],
+    [
+     93,
+     94,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103
+    ],
+    [
+     104,
+     105,
+     71,
+     77,
+     106,
+     24,
+     107,
+     108,
+     -110
+    ],
+    [
+     110,
+     111,
+     9,
+     112,
+     84,
+     -114,
+     26,
+     35,
+     88,
+     80,
+     114
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In Woche sechs stellte sich heraus, dass ein Teil der Daten nicht übertragbar {{war}}.",
+    "Damit ließ sich der Termin nicht mehr halten, was alle Beteiligten {{wussten}}.",
+    "Gesagt hat es zunächst niemand, weil niemand die schlechte Nachricht überbringen {{wollte}}.",
+    "Erst zwei Wochen später ging die Information nach {{oben}}."
+   ],
+   "enS": [
+    "In week six it turned out that some of the data could not be transferred.",
+    "That meant the deadline could no longer be met, which everyone involved knew.",
+    "At first nobody said so, because nobody wanted to deliver the bad news.",
+    "Only two weeks later did the information go upwards."
+   ],
+   "f": [
+    {
+     "3": 31,
+     "5": 32,
+     "13": 17
+    },
+    {
+     "1": 33,
+     "7": 34,
+     "11": 35
+    },
+    {
+     "0": 36,
+     "1": 37,
+     "10": 38,
+     "11": 39
+    },
+    {
+     "4": 9
+    }
+   ],
+   "w": [
+    [
+     35,
+     88,
+     115,
+     116,
+     116,
+     116,
+     112,
+     95,
+     117,
+     33,
+     118,
+     119,
+     -121,
+     62
+    ],
+    [
+     121,
+     122,
+     122,
+     84,
+     25,
+     119,
+     123,
+     124,
+     125,
+     126,
+     -128,
+     128
+    ],
+    [
+     129,
+     99,
+     39,
+     130,
+     9,
+     131,
+     9,
+     3,
+     132,
+     133,
+     -135,
+     11
+    ],
+    [
+     52,
+     40,
+     88,
+     135,
+     136,
+     3,
+     137,
+     138,
+     138
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Diese Verzögerung kostete mehr als der technische Fehler {{selbst}}.",
+    "Untersuchungen zu Projekten zeigen regelmäßig dasselbe {{Bild}}.",
+    "Nicht das Scheitern ist das eigentliche Problem, sondern der Zeitpunkt, an dem es zugegeben {{wird}}.",
+    "Firmen, die schlechte Nachrichten belohnen statt bestrafen, verlieren dadurch messbar weniger {{Geld}}.",
+    "Untersucht wurden dafür mehrere hundert Vorhaben in verschiedenen {{Branchen}}.",
+    "Der Zusammenhang zwischen früher Meldung und geringerem Schaden gilt als {{gesichert}}.",
+    "Umgesetzt wird diese Erkenntnis dennoch selten, weil sie Vorgesetzte {{betrifft}}."
+   ],
+   "enS": [
+    "This delay cost more than the technical fault itself.",
+    "Studies of projects regularly show the same picture.",
+    "It is not failure that is the real problem but the point at which it is admitted.",
+    "Firms that reward bad news instead of punishing it lose measurably less money as a result.",
+    "Several hundred undertakings in various industries were examined for this.",
+    "The connection between early reporting and lower damage is considered established.",
+    "This insight is nevertheless rarely implemented, because it concerns superiors."
+   ],
+   "f": [
+    {
+     "2": 40
+    },
+    {
+     "3": 41
+    },
+    {
+     "3": 42,
+     "13": 43,
+     "14": 44
+    },
+    {
+     "4": 45,
+     "6": 46,
+     "7": 47
+    },
+    {
+     "0": 48,
+     "1": 49
+    },
+    {
+     "8": 50
+    },
+    {
+     "0": 51,
+     "1": 52,
+     "9": 53
+    }
+   ],
+   "w": [
+    [
+     139,
+     -141,
+     141,
+     123,
+     64,
+     84,
+     142,
+     143,
+     144
+    ],
+    [
+     145,
+     146,
+     97,
+     147,
+     108,
+     148,
+     149
+    ],
+    [
+     119,
+     101,
+     150,
+     151,
+     101,
+     152,
+     153,
+     154,
+     84,
+     155,
+     156,
+     157,
+     39,
+     -159,
+     159
+    ],
+    [
+     160,
+     161,
+     132,
+     162,
+     163,
+     164,
+     165,
+     166,
+     167,
+     -169,
+     169,
+     170
+    ],
+    [
+     171,
+     172,
+     173,
+     174,
+     175,
+     -177,
+     35,
+     177,
+     178
+    ],
+    [
+     84,
+     179,
+     180,
+     181,
+     182,
+     89,
+     183,
+     184,
+     185,
+     185,
+     186
+    ],
+    [
+     -188,
+     159,
+     139,
+     -189,
+     -190,
+     190,
+     131,
+     191,
+     -193,
+     -194
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das Projekt wurde im September abgeschlossen, elf Wochen später als {{geplant}}.",
+    "In der Nachbesprechung stand ein Satz, den die Leiterin selbst {{vorschlug}}.",
+    "„Wir haben nicht zu spät gemerkt, sondern zu spät {{gesagt}}.“",
+    "Seither gilt in der Abteilung eine Regel: schlechte Zahlen gehen am selben Tag {{raus}}."
+   ],
+   "enS": [
+    "The project was completed in September, eleven weeks later than planned.",
+    "In the review there was one sentence that the head herself proposed.",
+    "\"We did not notice too late; we said it too late.\"",
+    "Since then a rule has applied in the department: bad figures go out the same day."
+   ],
+   "f": [
+    {
+     "2": 54,
+     "5": 55,
+     "10": 56
+    },
+    {
+     "3": 57,
+     "10": 58
+    },
+    {
+     "1": 59,
+     "5": 60,
+     "9": 61
+    },
+    {
+     "1": 50,
+     "9": 62,
+     "13": 63
+    }
+   ],
+   "w": [
+    [
+     101,
+     97,
+     58,
+     0,
+     194,
+     195,
+     19,
+     88,
+     135,
+     64,
+     196
+    ],
+    [
+     35,
+     33,
+     -198,
+     198,
+     95,
+     199,
+     8,
+     3,
+     54,
+     200,
+     201
+    ],
+    [
+     202,
+     203,
+     119,
+     204,
+     205,
+     206,
+     154,
+     204,
+     205,
+     129
+    ],
+    [
+     -208,
+     -209,
+     35,
+     33,
+     4,
+     71,
+     209,
+     132,
+     210,
+     211,
+     212,
+     213,
+     214,
+     211
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Vertrag",
+  "Kunde",
+  "Budget",
+  "Bericht",
+  "Termin",
+  "Kollege"
+ ],
+ "glossary": [
+  [
+   "die Umstellung, -en",
+   "changeover, switch"
+  ],
+  [
+   "die Geschäftsführung",
+   "management, executive board"
+  ],
+  [
+   "die Zuständigkeit, -en",
+   "responsibility, remit"
+  ],
+  [
+   "aufschlussreich",
+   "revealing, informative"
+  ],
+  [
+   "ausgelastet",
+   "fully occupied, at capacity"
+  ],
+  [
+   "die Reserve, -n",
+   "margin, reserve"
+  ],
+  [
+   "übertragbar",
+   "transferable"
+  ],
+  [
+   "überbringen",
+   "to deliver (news)"
+  ],
+  [
+   "die Verzögerung, -en",
+   "delay"
+  ],
+  [
+   "die Nachbesprechung, -en",
+   "review, debrief"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was war an dem Auftrag von Anfang an problematisch?",
+   "o": [
+    "Das System war erst ein Jahr alt und lief noch ohne jedes Problem.",
+    "Der Kunde hatte den Auftrag schon einmal an eine andere Firma gegeben.",
+    "Der Termin war schon nach außen mitgeteilt, ohne mit der Abteilung zu sprechen.",
+    "Die Geschäftsführung wollte dafür kein Geld und kein Personal geben."
+   ],
+   "a": 2,
+   "e": "Über den Aufwand hatte niemand vorher gesprochen."
+  },
+  {
+   "q": "Was geschah, als die Leiterin nach dem Termin fragte?",
+   "o": [
+    "Es wurde still.",
+    "Alle meldeten sich gleichzeitig.",
+    "Die Sitzung wurde sofort vertagt.",
+    "Man stimmte über den Termin ab."
+   ],
+   "a": 0,
+   "e": "Dieses Schweigen war aufschlussreicher als die Diskussion."
+  },
+  {
+   "q": "Was stellte sich in Woche sechs heraus?",
+   "o": [
+    "Zwei Personen aus der Gruppe hatten gekündigt.",
+    "Das Geld für das Projekt war aufgebraucht.",
+    "Der Kunde wollte das System nicht mehr.",
+    "Ein Teil der Daten war nicht übertragbar."
+   ],
+   "a": 3,
+   "e": "Damit war der Termin nicht mehr zu halten."
+  },
+  {
+   "q": "Was kostete laut Text mehr als der Fehler selbst?",
+   "o": [
+    "Die technische Lösung für die Daten.",
+    "Die zwei Wochen, bis es jemand sagte.",
+    "Die lange Nachbesprechung im September.",
+    "Die fünf Personen in der Projektgruppe."
+   ],
+   "a": 1,
+   "e": "Entscheidend ist der Zeitpunkt, an dem ein Scheitern zugegeben wird."
+  },
+  {
+   "q": "Welche Regel gilt seither?",
+   "o": [
+    "Kein Projekt beginnt mehr ohne Zeitreserve.",
+    "Schlechte Zahlen gehen am selben Tag raus.",
+    "Die Gruppe trifft sich einmal pro Woche.",
+    "Schlechte Zahlen werden zuerst intern geprüft."
+   ],
+   "a": 1,
+   "e": "„Wir haben nicht zu spät gemerkt, sondern zu spät gesagt.“"
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, warum die Verzögerung teurer war als der Fehler.",
+   "model": "Der technische Fehler war behebbar, aber zwei Wochen lang wusste die Führung nichts davon. Nicht das Scheitern ist das eigentliche Problem, sondern der Zeitpunkt, an dem es zugegeben wird.",
+   "kw": [
+    "Fehler",
+    "wusste",
+    "Scheitern",
+    "Zeitpunkt",
+    "zugegeben"
+   ]
+  },
+  {
+   "q": "Wie würden Sie eine schlechte Nachricht im Team weitergeben? 1–2 Sätze.",
+   "model": "Ich würde sie am selben Tag weitergeben und gleich einen Vorschlag mitliefern, wie es weitergehen kann. Wer schlechte Nachrichten bestraft, bekommt sie beim nächsten Mal noch später.",
+   "kw": [
+    "weitergeben",
+    "selben Tag",
+    "Vorschlag",
+    "bestraft",
+    "später"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Über den Aufwand“ und nicht das Subjekt. Das Verb „hatte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Über den Aufwand” stands first, not the subject. The verb “hatte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „gesprochen“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “gesprochen”: this had already happened before the other events."
+     ]
+    }
+   ],
+   "chunks": [
+    "Über den Aufwand",
+    "hatte vorher",
+    "niemand",
+    "mit der Abteilung",
+    "gesprochen."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Erst als“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „wurde“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Erst als” fills position one. So the verb of the main clause follows at once: “wurde”."
+     ]
+    },
+    {
+     "t": "Indirekte Frage",
+     "d": "Das Fragewort („wer“) leitet den Nebensatz ein, das Verb steht am Ende: „wolle“.",
+     "en": [
+      "Indirect question",
+      "The question word (“wer”) opens the clause and the verb goes to the end: “wolle”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Erst als",
+    "die Leiterin fragte,",
+    "wer den Termin",
+    "verteidigen wolle,",
+    "wurde es",
+    "still."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „erkennt“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “erkennt”."
+     ]
+    },
+    {
+     "t": "Perfekt",
+     "d": "„hat“ und „geleitet“: Das ist vorbei, aber das Ergebnis zählt noch.",
+     "en": [
+      "Perfect tense (Perfekt)",
+      "“hat” and “geleitet”: this is over, but the result still matters."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer schon einmal",
+    "ein solches Projekt",
+    "geleitet hat,",
+    "erkennt",
+    "das Muster",
+    "sofort."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „In Woche sechs“ und nicht das Subjekt. Das Verb „stellte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“In Woche sechs” stands first, not the subject. The verb “stellte” stays in second position and the subject comes after it."
+     ]
+    },
+    {
+     "t": "Verb mit „sich“: sich herausstellen",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich herausstellen",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    }
+   ],
+   "chunks": [
+    "In Woche sechs",
+    "stellte sich heraus,",
+    "dass ein Teil",
+    "der Daten",
+    "nicht übertragbar",
+    "war."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Relativsatz mit „an dem“",
+     "d": "„an dem“ gehört zu „der Zeitpunkt“. Die Präposition verlangt hier den Dativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “an dem”",
+      "“an dem” refers to “der Zeitpunkt”. The preposition takes the dative here. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Nicht das Scheitern",
+    "ist",
+    "das eigentliche Problem,",
+    "sondern der Zeitpunkt,",
+    "an dem es",
+    "zugegeben wird."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "nicht …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „nicht“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "nicht …, sondern … (not … but …)",
+      "“sondern” corrects what comes after “nicht”. You cannot use “aber” here."
+     ]
+    },
+    {
+     "t": "Perfekt",
+     "d": "„haben“ und „gemerkt … gesagt“: Das ist vorbei, aber das Ergebnis zählt noch.",
+     "en": [
+      "Perfect tense (Perfekt)",
+      "“haben” and “gemerkt … gesagt”: this is over, but the result still matters."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Wir haben",
+    "nicht zu spät",
+    "gemerkt,",
+    "sondern",
+    "zu spät",
+    "gesagt.“"
+   ]
+  }
+ ],
+ "core": [
+  [
+   "mitteilen",
+   "to inform, communicate · sich mitteilen: to open up",
+   "mitgeteilt"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting, session",
+   "Sitzung"
+  ]
+ ],
+ "words": [
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "erhalten",
+   "to receive"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Abteilung, -en",
+   "department"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Auftrag, ¨-e",
+   "job, order, assignment"
+  ],
+  [
+   "zuständig für",
+   "responsible for"
+  ],
+  [
+   "der",
+   "which · accusative, relative pronoun"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "umfassen",
+   "to comprise, to include"
+  ],
+  [
+   "die Umstellung, -en",
+   "changeover, switch"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "das System, -e",
+   "system"
+  ],
+  [
+   "das",
+   "which · relative pronoun"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "laufen",
+   "to run, to work"
+  ],
+  [
+   "die Geschäftsführung, -en",
+   "management"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Termin, -e",
+   "appointment"
+  ],
+  [
+   "bereits",
+   "already"
+  ],
+  [
+   "nach außen",
+   "to the outside world"
+  ],
+  [
+   "mitteilen",
+   "to communicate, to tell"
+  ],
+  [
+   "über",
+   "about"
+  ],
+  [
+   "der Aufwand",
+   "effort, expense"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "die Sitzung, -en",
+   "meeting"
+  ],
+  [
+   "gehen um",
+   "to be about"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "die Zuständigkeit, -en",
+   "responsibility (who is in charge)"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "die Aufgabe, -n",
+   "task, exercise"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "woanders",
+   "somewhere else"
+  ],
+  [
+   "liegen",
+   "to lie, to belong (with)"
+  ],
+  [
+   "müssen",
+   "ought to, would have to"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "die Leiterin, -nen",
+   "head, manager (f.)"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "verteidigen",
+   "to defend"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "still",
+   "quiet"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "das Schweigen",
+   "silence"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "aufschlussreich",
+   "revealing, informative"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "vorangegangen",
+   "previous, preceding"
+  ],
+  [
+   "die Diskussion, -en",
+   "discussion"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "sich einigen",
+   "to agree"
+  ],
+  [
+   "sich einigen auf",
+   "to agree on"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "gemeinsam",
+   "joint, shared"
+  ],
+  [
+   "die Projektgruppe, -n",
+   "project group"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "bestehen aus",
+   "to consist of"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "die Person, -en",
+   "person"
+  ],
+  [
+   "von",
+   "of"
+  ],
+  [
+   "die",
+   "which, whom · dative plural, relative pronoun"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "voll",
+   "full"
+  ],
+  [
+   "ausgelastet",
+   "at full capacity, fully occupied"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Zeitplan, ¨-e",
+   "schedule"
+  ],
+  [
+   "vorsehen",
+   "to provide for, to plan"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "übrig lassen",
+   "to leave (over)"
+  ],
+  [
+   "keinerlei",
+   "no … at all"
+  ],
+  [
+   "die Reserve, -n",
+   "reserve"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "schon einmal",
+   "ever, before"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "solch",
+   "such"
+  ],
+  [
+   "das Projekt, -e",
+   "project"
+  ],
+  [
+   "leiten",
+   "to lead, to manage"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "erkennen",
+   "to recognise"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Muster, -",
+   "pattern"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "zusätzlich",
+   "in addition"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "die",
+   "who · relative pronoun"
+  ],
+  [
+   "der Fortschritt, -e",
+   "progress"
+  ],
+  [
+   "regelmäßig",
+   "regularly, regular"
+  ],
+  [
+   "festhalten",
+   "to record, to write down"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "bemerken",
+   "to notice"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "der Rückstand, ¨-e",
+   "backlog, delay"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "sich herausstellen",
+   "to turn out"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "die Daten (plural)",
+   "data"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "übertragbar",
+   "transferable"
+  ],
+  [
+   "damit",
+   "with that, so"
+  ],
+  [
+   "sich lassen",
+   "can be (done)"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "halten",
+   "to keep, to meet"
+  ],
+  [
+   "was",
+   "which · refers to the whole clause"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "der Beteiligte, -n",
+   "person involved"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "die Nachricht, -en",
+   "message"
+  ],
+  [
+   "überbringen",
+   "to deliver (news)"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "gehen",
+   "to go"
+  ],
+  [
+   "die Information, -en",
+   "information"
+  ],
+  [
+   "nach oben",
+   "up, to management"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Verzögerung, -en",
+   "delay"
+  ],
+  [
+   "kosten",
+   "to cost"
+  ],
+  [
+   "technisch",
+   "technical"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "selbst",
+   "itself"
+  ],
+  [
+   "die Untersuchung, -en",
+   "study, investigation"
+  ],
+  [
+   "zu",
+   "on, about"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "derselbe",
+   "the same (neuter)"
+  ],
+  [
+   "das Bild, -er",
+   "picture, image"
+  ],
+  [
+   "das Scheitern",
+   "failure, failing"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "eigentlich",
+   "actual, real"
+  ],
+  [
+   "das Problem, -e",
+   "problem"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "der Zeitpunkt, -e",
+   "moment, point in time"
+  ],
+  [
+   "an",
+   "at"
+  ],
+  [
+   "der",
+   "which · dative, relative pronoun"
+  ],
+  [
+   "zugeben",
+   "to admit"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "die",
+   "which · relative pronoun"
+  ],
+  [
+   "die Nachricht, -en",
+   "news, message"
+  ],
+  [
+   "belohnen",
+   "to reward"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "bestrafen",
+   "to punish"
+  ],
+  [
+   "verlieren",
+   "to lose"
+  ],
+  [
+   "dadurch",
+   "as a result, through that"
+  ],
+  [
+   "messbar",
+   "measurably"
+  ],
+  [
+   "wenig",
+   "little · weniger: less"
+  ],
+  [
+   "das Geld",
+   "money"
+  ],
+  [
+   "untersuchen",
+   "to examine, to study"
+  ],
+  [
+   "werden",
+   "were, became · past of werden"
+  ],
+  [
+   "dafür",
+   "for this"
+  ],
+  [
+   "mehrere",
+   "several"
+  ],
+  [
+   "hundert",
+   "hundred"
+  ],
+  [
+   "das Vorhaben, -",
+   "plan, undertaking"
+  ],
+  [
+   "verschieden",
+   "different, various"
+  ],
+  [
+   "die Branche, -n",
+   "industry, sector"
+  ],
+  [
+   "der Zusammenhang, ¨-e",
+   "connection"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "früh",
+   "early · früher: earlier"
+  ],
+  [
+   "die Meldung, -en",
+   "report, notification"
+  ],
+  [
+   "gering",
+   "small, low"
+  ],
+  [
+   "der Schaden, ¨-",
+   "damage"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "gesichert",
+   "certain, proven"
+  ],
+  [
+   "umsetzen",
+   "to put into practice"
+  ],
+  [
+   "die Erkenntnis, -se",
+   "insight, realisation"
+  ],
+  [
+   "dennoch",
+   "nevertheless"
+  ],
+  [
+   "selten",
+   "rare, rarely"
+  ],
+  [
+   "sie",
+   "it: this insight"
+  ],
+  [
+   "der Vorgesetzte, -n",
+   "superior, boss"
+  ],
+  [
+   "betreffen",
+   "to concern, to affect"
+  ],
+  [
+   "der September",
+   "September"
+  ],
+  [
+   "abschließen",
+   "to complete"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "die Nachbesprechung, -en",
+   "debriefing, review"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "vorschlagen",
+   "to suggest"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "zu",
+   "too"
+  ],
+  [
+   "spät",
+   "late"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "seither",
+   "since then"
+  ],
+  [
+   "gelten",
+   "to apply, to be valid"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "rausgehen",
+   "to go out (spoken for: hinausgehen)"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ]
+ ],
+ "forms": [
+  [
+   "erhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   [
+    "sein wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to be"
+   ]
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "sein wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to be"
+   ]
+  ],
+  [
+   "umfassen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "laufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte mitgeteilt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had communicated"
+   ]
+  ],
+  [
+   "mitteilen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte mitgeteilt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had communicated"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gesprochen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had spoken"
+   ]
+  ],
+  [
+   "sprechen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gesprochen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had spoken"
+   ]
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Infinitiv",
+   "base form",
+   [
+    "liegen müsste",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "ought to lie"
+   ]
+  ],
+  [
+   "müssen",
+   "Konjunktiv II",
+   "ought to",
+   [
+    "liegen müsste",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "ought to lie"
+   ]
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verteidigen",
+   "Infinitiv",
+   "base form",
+   [
+    "verteidigen wolle",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to defend"
+   ]
+  ],
+  [
+   "wollen",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "verteidigen wolle",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to defend"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bestehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "vorsehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorsehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "leiten",
+   "Partizip II",
+   "past participle",
+   [
+    "geleitet hat",
+    "Perfekt",
+    "perfect",
+    "has led"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "geleitet hat",
+    "Perfekt",
+    "perfect",
+    "has led"
+   ]
+  ],
+  [
+   "erkennen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fehlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "festhalten",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "bemerken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "herausstellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "herausstellen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   [
+    "ließ halten",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "could be met"
+   ]
+  ],
+  [
+   "halten",
+   "Infinitiv",
+   "base form",
+   [
+    "ließ halten",
+    "sich lassen + Infinitiv",
+    "can be done",
+    "could be met"
+   ]
+  ],
+  [
+   "wissen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "Gesagt hat",
+    "Perfekt",
+    "perfect",
+    "said"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "Gesagt hat",
+    "Perfekt",
+    "perfect",
+    "said"
+   ]
+  ],
+  [
+   "überbringen",
+   "Infinitiv",
+   "base form",
+   [
+    "überbringen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to deliver"
+   ]
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "überbringen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to deliver"
+   ]
+  ],
+  [
+   "kosten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zugeben",
+   "Partizip II",
+   "past participle",
+   [
+    "zugegeben wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is admitted"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "zugegeben wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is admitted"
+   ]
+  ],
+  [
+   "belohnen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bestrafen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verlieren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "untersuchen",
+   "Partizip II",
+   "past participle",
+   [
+    "Untersucht wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were examined"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "Untersucht wurden",
+    "Vorgangspassiv",
+    "passive, an action",
+    "were examined"
+   ]
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umsetzen",
+   "Partizip II",
+   "past participle",
+   [
+    "Umgesetzt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is put into practice"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "Umgesetzt wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is put into practice"
+   ]
+  ],
+  [
+   "betreffen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde abgeschlossen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was completed"
+   ]
+  ],
+  [
+   "abschließen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde abgeschlossen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was completed"
+   ]
+  ],
+  [
+   "planen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorschlagen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, wir",
+   [
+    "haben gemerkt gesagt",
+    "Perfekt",
+    "perfect",
+    "noticed, said"
+   ]
+  ],
+  [
+   "merken",
+   "Partizip II",
+   "past participle",
+   [
+    "haben gemerkt gesagt",
+    "Perfekt",
+    "perfect",
+    "noticed, said"
+   ]
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "haben gemerkt gesagt",
+    "Perfekt",
+    "perfect",
+    "noticed, said"
+   ]
+  ],
+  [
+   "rausgehen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "rausgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}
