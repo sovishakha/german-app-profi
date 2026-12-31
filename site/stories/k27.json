@@ -1,0 +1,1256 @@
+{
+ "id": "k27",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Eine Entschuldigung ist wie ein Schrank: Wenn ein Teil fehlt, fällt er um.",
+    "Meine erste Version ging so: „Es tut mir leid, aber du hättest ja auch was sagen können.“",
+    "„Aber“ darf nicht rein, hat meine Schwester gesagt, mit „aber“ kannst du es gleich lassen."
+   ],
+   "enS": [
+    "An apology is like a wardrobe: if one piece is missing, it falls over.",
+    "My first version went like this: “I’m sorry, but you could have said something too.”",
+    "“But” mustn’t be in it, my sister said, with a “but” you might as well not bother."
+   ],
+   "en": "An apology is like a wardrobe: if one piece is missing, it falls over. My first version went like this: “I’m sorry, but you could have said something too.” “But” mustn’t be in it, my sister said, with a “but” you might as well not bother.",
+   "f": [
+    {
+     "2": 0,
+     "9": 1,
+     "10": 2,
+     "12": 3
+    },
+    {
+     "3": 4,
+     "6": 5,
+     "8": 6,
+     "15": 7,
+     "16": 8
+    },
+    {
+     "1": 9,
+     "4": 10,
+     "7": 11,
+     "14": 12
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     4,
+     7,
+     8,
+     9,
+     10,
+     9
+    ],
+    [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    [
+     20,
+     28,
+     29,
+     30,
+     31,
+     11,
+     32,
+     26,
+     33,
+     20,
+     34,
+     21,
+     16,
+     35,
+     36
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Also hab ich vor Jules Haustür geklingelt, mit einer Tüte Kekse, drei Sorten.",
+    "„Ich hab dein Geheimnis verraten, und dann hab ich dich angelogen“, hab ich gesagt.",
+    "„Das war feige. Es tut mir leid.“",
+    "Mehr nicht."
+   ],
+   "enS": [
+    "So I rang Jule’s doorbell with a bag of biscuits, three kinds.",
+    "“I gave away your secret, and then I lied to you,” I said.",
+    "“That was cowardly. I’m sorry.”",
+    "Nothing more."
+   ],
+   "en": "So I rang Jule’s doorbell with a bag of biscuits, three kinds. “I gave away your secret, and then I lied to you,” I said. “That was cowardly. I’m sorry.” Nothing more.",
+   "f": [
+    {
+     "6": 13
+    },
+    {
+     "4": 14,
+     "10": 15,
+     "13": 11
+    },
+    {
+     "1": 16,
+     "4": 5,
+     "6": 6
+    },
+    {}
+   ],
+   "w": [
+    [
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     33,
+     44,
+     45,
+     46,
+     47,
+     48
+    ],
+    [
+     39,
+     38,
+     49,
+     50,
+     -52,
+     52,
+     53,
+     38,
+     39,
+     54,
+     -56,
+     38,
+     39,
+     26
+    ],
+    [
+     56,
+     57,
+     -59,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     59,
+     29
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie hat mich angeguckt, ziemlich lange.",
+    "„Verziehen hab ich dir noch nicht“, hat sie gesagt und die Tüte genommen.",
+    "„Aber komm rein, es zieht.“"
+   ],
+   "enS": [
+    "She looked at me for quite a long time.",
+    "“I haven’t forgiven you yet,” she said and took the bag.",
+    "“But come in, there’s a draught.”"
+   ],
+   "en": "She looked at me for quite a long time. “I haven’t forgiven you yet,” she said and took the bag. “But come in, there’s a draught.”",
+   "f": [
+    {
+     "1": 10,
+     "3": 17
+    },
+    {
+     "0": 18,
+     "6": 10,
+     "8": 11,
+     "12": 19
+    },
+    {}
+   ],
+   "w": [
+    [
+     60,
+     31,
+     61,
+     62,
+     63,
+     64
+    ],
+    [
+     -66,
+     38,
+     39,
+     66,
+     67,
+     29,
+     31,
+     68,
+     26,
+     52,
+     69,
+     45,
+     70
+    ],
+    [
+     20,
+     71,
+     30,
+     16,
+     72
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Küchentisch hab ich ihr den Spiegel gezeigt, den Ärmel und den Auftrag.",
+    "„Der hat uns fotografieren lassen?“, hat sie gefragt.",
+    "„Oder der Techniker hat’s einfach gemacht und ihm geschickt.",
+    "Aber wer legt dir das unters Auto, wenn nicht er?“"
+   ],
+   "enS": [
+    "At the kitchen table I showed her the mirror, the sleeve and the order.",
+    "“He had us photographed?” she asked.",
+    "“Or the technician just did it and sent it to him.",
+    "But who would put it on your car if not him?”"
+   ],
+   "en": "At the kitchen table I showed her the mirror, the sleeve and the order. “He had us photographed?” she asked. “Or the technician just did it and sent it to him. But who would put it on your car if not him?”",
+   "f": [
+    {
+     "7": 20
+    },
+    {
+     "1": 10,
+     "3": 21,
+     "4": 12,
+     "5": 10,
+     "7": 22
+    },
+    {
+     "5": 23,
+     "8": 24
+    },
+    {
+     "2": 25
+    }
+   ],
+   "w": [
+    [
+     73,
+     74,
+     38,
+     39,
+     75,
+     76,
+     77,
+     78,
+     76,
+     79,
+     52,
+     76,
+     80
+    ],
+    [
+     81,
+     31,
+     82,
+     83,
+     84,
+     31,
+     68,
+     85
+    ],
+    [
+     86,
+     81,
+     87,
+     88,
+     89,
+     90,
+     52,
+     91,
+     92
+    ],
+    [
+     20,
+     93,
+     94,
+     66,
+     95,
+     96,
+     97,
+     6,
+     29,
+     10
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jule hat ihr Handy rausgeholt.",
+    "„Gestern Abend hat er geschrieben: Wäre doch schade, wenn das die Falschen sehen.“",
+    "Sie hat ganz leise geredet.",
+    "„Ich dachte, er meint uns zwei. Er meint das Foto.“"
+   ],
+   "enS": [
+    "Jule took out her phone.",
+    "“Last night he wrote: It would be a pity if the wrong people saw this.”",
+    "She was speaking very quietly.",
+    "“I thought he meant the two of us. He means the photo.”"
+   ],
+   "en": "Jule took out her phone. “Last night he wrote: It would be a pity if the wrong people saw this.” She was speaking very quietly. “I thought he meant the two of us. He means the photo.”",
+   "f": [
+    {
+     "1": 10,
+     "4": 26
+    },
+    {
+     "2": 10,
+     "4": 27,
+     "12": 28
+    },
+    {
+     "1": 10,
+     "4": 29
+    },
+    {
+     "1": 30,
+     "3": 31,
+     "7": 31
+    }
+   ],
+   "w": [
+    [
+     98,
+     31,
+     75,
+     99,
+     100
+    ],
+    [
+     101,
+     102,
+     31,
+     10,
+     103,
+     104,
+     105,
+     106,
+     6,
+     95,
+     107,
+     108,
+     109
+    ],
+    [
+     60,
+     31,
+     110,
+     111,
+     112
+    ],
+    [
+     39,
+     113,
+     10,
+     114,
+     82,
+     115,
+     10,
+     114,
+     95,
+     116
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann hat sie ein leeres Heft aus der Schublade geholt und ein Datum auf die erste Seite geschrieben.",
+    "„Jede Nachricht, jede Schicht, jeder Strauß“, hat sie gesagt.",
+    "„Und du, Tarek, du schreibst auf, was du gesehen hast. Diesmal genau.“"
+   ],
+   "enS": [
+    "Then she took an empty exercise book out of the drawer and wrote a date on the first page.",
+    "“Every message, every shift, every bunch of flowers,” she said.",
+    "“And you, Tarek, you write down what you saw. Accurately this time.”"
+   ],
+   "en": "Then she took an empty exercise book out of the drawer and wrote a date on the first page. “Every message, every shift, every bunch of flowers,” she said. “And you, Tarek, you write down what you saw. Accurately this time.”",
+   "f": [
+    {
+     "1": 10,
+     "9": 32,
+     "17": 27
+    },
+    {
+     "6": 10,
+     "8": 11
+    },
+    {
+     "4": 33,
+     "5": 34,
+     "8": 35
+    }
+   ],
+   "w": [
+    [
+     53,
+     31,
+     68,
+     4,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     52,
+     4,
+     123,
+     124,
+     69,
+     12,
+     125,
+     103
+    ],
+    [
+     126,
+     127,
+     126,
+     128,
+     129,
+     130,
+     31,
+     68,
+     26
+    ],
+    [
+     52,
+     21,
+     131,
+     21,
+     132,
+     132,
+     133,
+     21,
+     109,
+     134,
+     135,
+     136
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Es tut mir leid",
+ "level": "B2",
+ "blurb": "Tarek übt eine Entschuldigung. Sie ist kürzer, als er dachte.",
+ "clue": {
+  "at": [
+   4,
+   1
+  ],
+  "q": "Wie ist Philipps Satz „Wäre doch schade“ gemeint?",
+  "o": [
+   "Als Drohung.",
+   "Als Entschuldigung.",
+   "Als Kompliment für das Foto."
+  ],
+  "x": "Der Konjunktiv macht den Satz höflich, aber nicht freundlich. Gemeint ist: Ich kann das Foto anderen zeigen."
+ },
+ "words": [
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Entschuldigung, -en",
+   "apology"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "der Schrank, ¨-e",
+   "cupboard"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "umfallen",
+   "to fall over"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "die Version, -en",
+   "version"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "tun",
+   "to do"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "leidtun",
+   "to be sorry · es tut mir leid: I’m sorry"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "ja",
+   "(as you know)"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "was",
+   "something · spoken for: etwas"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "hereinkommen",
+   "to come in · spoken: reinkommen"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "die Schwester, -n",
+   "sister"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "können",
+   "can · present, du"
+  ],
+  [
+   "gleich",
+   "just as well"
+  ],
+  [
+   "lassen",
+   "to let; with sich: can be"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "haben",
+   "have · spoken for: habe"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "Jule",
+   "Jule’s · genitive"
+  ],
+  [
+   "die Haustür, -en",
+   "front door"
+  ],
+  [
+   "klingeln",
+   "to ring"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Tüte, -n",
+   "(paper or plastic) bag"
+  ],
+  [
+   "der Keks, -e",
+   "biscuit"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Sorte, -n",
+   "kind, type"
+  ],
+  [
+   "dein",
+   "your"
+  ],
+  [
+   "das Geheimnis, -se",
+   "secret"
+  ],
+  [
+   "verraten",
+   "to give away, to betray"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "du",
+   "you · accusative of du"
+  ],
+  [
+   "anlügen",
+   "to lie to"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "feige",
+   "cowardly"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "angucken",
+   "to look at"
+  ],
+  [
+   "ziemlich",
+   "quite, fairly"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "verzeihen",
+   "to forgive"
+  ],
+  [
+   "du",
+   "you, to you · dative of du"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "kommen",
+   "to come · imperative"
+  ],
+  [
+   "es zieht",
+   "there is a draught"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Küchentisch, -e",
+   "kitchen table"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Spiegel, -",
+   "mirror"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "der Ärmel, -",
+   "sleeve"
+  ],
+  [
+   "der Auftrag, ¨-e",
+   "job, order, assignment"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "fotografieren",
+   "to photograph"
+  ],
+  [
+   "lassen",
+   "to have (something done)"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "der Techniker, -",
+   "technician"
+  ],
+  [
+   "haben",
+   "has … it · hat + es"
+  ],
+  [
+   "einfach",
+   "simple, simply"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "schicken",
+   "to send"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "legen",
+   "to put"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "unter",
+   "under the · unter + das"
+  ],
+  [
+   "das Auto, -s",
+   "car"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "rausholen",
+   "to take out (spoken German)"
+  ],
+  [
+   "gestern",
+   "yesterday"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "schade",
+   "a pity"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Falsche, -n",
+   "the wrong person"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "leise",
+   "quiet"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "denken",
+   "to think"
+  ],
+  [
+   "meinen",
+   "to think, to say"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "das Heft, -e",
+   "notebook, exercise book"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Schublade, -n",
+   "drawer"
+  ],
+  [
+   "holen",
+   "to fetch, to take"
+  ],
+  [
+   "das Datum, Daten",
+   "date"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Nachricht, -en",
+   "message"
+  ],
+  [
+   "die Schicht, -en",
+   "shift"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "der Strauß, ¨-e",
+   "bunch (of flowers)"
+  ],
+  [
+   "Tarek",
+   "a first name"
+  ],
+  [
+   "aufschreiben",
+   "to write down"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "diesmal",
+   "this time"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ]
+ ],
+ "forms": [
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umfallen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "umfallen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "tun",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "leidtun",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "klingeln",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "verraten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "anlügen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "angucken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "verzeihen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "nehmen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "zeigen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "fotografieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "machen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schicken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "legen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rausholen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "reden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "denken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "meinen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "holen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "aufschreiben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

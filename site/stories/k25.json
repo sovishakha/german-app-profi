@@ -1,0 +1,1261 @@
+{
+ "id": "k25",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "„Ein paar Blumen, ein paar Nachrichten, mein Gott“, hat Ralf in der Pause gesagt.",
+    "„Andere Frauen würden sich freuen.“",
+    "„Wer was mit dem Chef anfängt, muss sich nicht wundern“, hat die Neue von der Kasse gemeint."
+   ],
+   "enS": [
+    "“A few flowers, a few messages, good grief,” Ralf said during the break.",
+    "“Other women would be happy.”",
+    "“If you start something with the boss, you shouldn’t be surprised,” said the new woman from the checkout."
+   ],
+   "en": "“A few flowers, a few messages, good grief,” Ralf said during the break. “Other women would be happy.” “If you start something with the boss, you shouldn’t be surprised,” said the new woman from the checkout.",
+   "f": [
+    {
+     "8": 0,
+     "13": 1
+    },
+    {
+     "4": 2
+    },
+    {
+     "5": 3,
+     "6": 4,
+     "9": 5,
+     "10": 0,
+     "16": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     15,
+     24,
+     25,
+     6,
+     26,
+     27,
+     28,
+     9,
+     29,
+     30
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ich saß dabei und hab mein Ei gepellt.",
+    "Eigentlich wollte ich mich raushalten, darin bin ich Weltmeister.",
+    "Aber Jules Stuhl war leer, seit Tagen schon, sie hat ihr Brot im Auto gegessen."
+   ],
+   "enS": [
+    "I was sitting there peeling my egg.",
+    "Actually I wanted to stay out of it, I’m world champion at that.",
+    "But Jule’s chair was empty, had been for days, she ate her sandwich in the car."
+   ],
+   "en": "I was sitting there peeling my egg. Actually I wanted to stay out of it, I’m world champion at that. But Jule’s chair was empty, had been for days, she ate her sandwich in the car.",
+   "f": [
+    {
+     "1": 7,
+     "2": 8,
+     "7": 9
+    },
+    {
+     "1": 10,
+     "4": 11
+    },
+    {
+     "3": 12,
+     "9": 0,
+     "14": 13
+    }
+   ],
+   "w": [
+    [
+     31,
+     32,
+     33,
+     34,
+     35,
+     4,
+     36,
+     -38
+    ],
+    [
+     38,
+     39,
+     31,
+     40,
+     -42,
+     42,
+     43,
+     31,
+     44
+    ],
+    [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     6,
+     54,
+     55,
+     56,
+     57,
+     58
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Darf ich mal was fragen?“, hat Gerlinde gesagt und ihre Tasse abgestellt.",
+    "„Wie oft muss eine Frau hier eigentlich Nein sagen, bis es einer hört?“",
+    "Stille.",
+    "Man hat nur noch den Kühlschrank gehört."
+   ],
+   "enS": [
+    "“May I ask something?” said Gerlinde, putting down her cup.",
+    "“How often does a woman actually have to say no here until somebody hears it?”",
+    "Silence.",
+    "All you could hear was the fridge."
+   ],
+   "en": "“May I ask something?” said Gerlinde, putting down her cup. “How often does a woman actually have to say no here until somebody hears it?” Silence. All you could hear was the fridge.",
+   "f": [
+    {
+     "0": 14,
+     "4": 15,
+     "5": 0,
+     "7": 1,
+     "11": 16
+    },
+    {
+     "2": 4,
+     "8": 17,
+     "12": 18
+    },
+    {},
+    {
+     "1": 0,
+     "6": 19
+    }
+   ],
+   "w": [
+    [
+     59,
+     31,
+     60,
+     18,
+     61,
+     6,
+     62,
+     11,
+     34,
+     63,
+     64,
+     65
+    ],
+    [
+     66,
+     67,
+     23,
+     68,
+     69,
+     70,
+     38,
+     71,
+     11,
+     72,
+     73,
+     74,
+     75
+    ],
+    [
+     76
+    ],
+    [
+     77,
+     6,
+     78,
+     79,
+     80,
+     81,
+     75
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Sich verlieben ist kein Verbrechen“, hat sie weitergeredet.",
+    "„Schluss machen auch nicht.",
+    "Aber der Mann schreibt ihren Dienstplan!",
+    "Und wenn einer die Macht dazu hat, ist das keine Romantik mehr, das ist Druck.“"
+   ],
+   "enS": [
+    "“Falling in love is not a crime,” she went on.",
+    "“Neither is breaking up.",
+    "But the man writes her rota!",
+    "And if somebody has that kind of power, it’s no longer romance, it’s pressure.”"
+   ],
+   "en": "“Falling in love is not a crime,” she went on. “Neither is breaking up. But the man writes her rota! And if somebody has that kind of power, it’s no longer romance, it’s pressure.”",
+   "f": [
+    {
+     "1": 20,
+     "2": 21,
+     "5": 0,
+     "7": 22
+    },
+    {
+     "1": 23
+    },
+    {
+     "3": 24
+    },
+    {
+     "6": 0,
+     "7": 21,
+     "13": 21
+    }
+   ],
+   "w": [
+    [
+     82,
+     82,
+     83,
+     84,
+     85,
+     6,
+     53,
+     86
+    ],
+    [
+     87,
+     88,
+     89,
+     24
+    ],
+    [
+     45,
+     90,
+     91,
+     92,
+     93,
+     94
+    ],
+    [
+     34,
+     95,
+     74,
+     26,
+     96,
+     97,
+     6,
+     83,
+     98,
+     99,
+     100,
+     101,
+     98,
+     83,
+     102
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ralf ist aufgestanden und hat seinen Stuhl angeschoben.",
+    "„Ich mein ja nur“, hat er gebrummt.",
+    "An der Tür ist er noch mal stehen geblieben.",
+    "„Mir hat er gesagt, sie würde ihm nachlaufen. Und ich Idiot hab’s geglaubt.“"
+   ],
+   "enS": [
+    "Ralf got up and pushed his chair in.",
+    "“I’m only saying,” he grumbled.",
+    "At the door he stopped once more.",
+    "“He told me she was running after him. And I, like an idiot, believed it.”"
+   ],
+   "en": "Ralf got up and pushed his chair in. “I’m only saying,” he grumbled. At the door he stopped once more. “He told me she was running after him. And I, like an idiot, believed it.”",
+   "f": [
+    {
+     "1": 21,
+     "2": 25,
+     "4": 0,
+     "7": 26
+    },
+    {
+     "4": 0,
+     "6": 27
+    },
+    {
+     "3": 21,
+     "7": 28,
+     "8": 29
+    },
+    {
+     "1": 0,
+     "3": 1,
+     "7": 30,
+     "12": 31
+    }
+   ],
+   "w": [
+    [
+     7,
+     83,
+     103,
+     34,
+     6,
+     104,
+     47,
+     105
+    ],
+    [
+     31,
+     4,
+     106,
+     78,
+     6,
+     107,
+     -109
+    ],
+    [
+     109,
+     9,
+     110,
+     83,
+     107,
+     79,
+     60,
+     111,
+     112
+    ],
+    [
+     113,
+     6,
+     107,
+     11,
+     53,
+     14,
+     114,
+     -116,
+     34,
+     31,
+     116,
+     117,
+     118
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Abend hab ich Jule zum Parkplatz begleitet, damit sie nicht allein geht.",
+    "Unter ihrem Scheibenwischer steckte ein Foto.",
+    "Es zeigte sie und Philipp in der Musterküche, und es war von der Treppe aus gemacht."
+   ],
+   "enS": [
+    "In the evening I walked Jule to the car park so that she wouldn’t have to go alone.",
+    "There was a photo under her windscreen wiper.",
+    "It showed her and Philipp in the show kitchen, and it had been taken from the stairs."
+   ],
+   "en": "In the evening I walked Jule to the car park so that she wouldn’t have to go alone. There was a photo under her windscreen wiper. It showed her and Philipp in the show kitchen, and it had been taken from the stairs.",
+   "f": [
+    {
+     "7": 32,
+     "12": 33
+    },
+    {
+     "3": 34
+    },
+    {
+     "1": 35,
+     "10": 12,
+     "15": 36
+    }
+   ],
+   "w": [
+    [
+     119,
+     120,
+     35,
+     31,
+     121,
+     122,
+     123,
+     124,
+     125,
+     53,
+     24,
+     126,
+     127
+    ],
+    [
+     128,
+     129,
+     -131,
+     -132,
+     0,
+     132
+    ],
+    [
+     73,
+     133,
+     53,
+     34,
+     134,
+     8,
+     9,
+     135,
+     34,
+     73,
+     48,
+     28,
+     9,
+     136,
+     137,
+     138
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Selbst schuld?",
+ "level": "B2",
+ "blurb": "Was die einen harmlos finden und die anderen längst nicht mehr.",
+ "clue": {
+  "at": [
+   4,
+   3
+  ],
+  "q": "Wer hat die falsche Geschichte über Jule erzählt?",
+  "o": [
+   "Philipp selbst.",
+   "Ralf hat sie erfunden.",
+   "Gerlinde."
+  ],
+  "x": "„Mir hat er gesagt, sie würde ihm nachlaufen“: Mit „würde“ gibt Ralf Philipps Worte wieder. Dass er sie geglaubt hat, bereut er jetzt."
+ },
+ "words": [
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "ein paar",
+   "a few"
+  ],
+  [
+   "die Blume, -n",
+   "flower"
+  ],
+  [
+   "die Nachricht, -en",
+   "news, message"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "der Gott, ¨-er",
+   "God, god"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "Ralf",
+   "a first name"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Pause, -n",
+   "break"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "andere",
+   "others, other people"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "sich freuen",
+   "to be happy"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "was",
+   "something · spoken for: etwas"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "etwas anfangen mit",
+   "to start something with"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "sich wundern",
+   "to be surprised"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Kasse, -n",
+   "till, checkout"
+  ],
+  [
+   "meinen",
+   "to mean"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "dabeisitzen",
+   "to sit there too"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "haben",
+   "have · spoken for: habe"
+  ],
+  [
+   "das Ei, -er",
+   "egg"
+  ],
+  [
+   "pellen",
+   "to peel"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "sich raushalten",
+   "to stay out of it (spoken German)"
+  ],
+  [
+   "darin",
+   "in it · da + in"
+  ],
+  [
+   "sein",
+   "am"
+  ],
+  [
+   "der Weltmeister, -",
+   "world champion"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "Jule",
+   "Jule’s · genitive"
+  ],
+  [
+   "der Stuhl, ¨-e",
+   "chair"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "das Brot, -e",
+   "bread, loaf"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Auto, -s",
+   "car"
+  ],
+  [
+   "essen",
+   "to eat"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "mal",
+   "(makes a question or request casual)"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Gerlinde",
+   "a first name"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Tasse, -n",
+   "cup"
+  ],
+  [
+   "abstellen",
+   "to put down"
+  ],
+  [
+   "wie",
+   "how"
+  ],
+  [
+   "oft",
+   "often"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "nein",
+   "no"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "einer",
+   "one, somebody"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "die Stille",
+   "silence"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Kühlschrank, ¨-e",
+   "fridge"
+  ],
+  [
+   "sich verlieben",
+   "to fall in love"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Verbrechen, -",
+   "crime"
+  ],
+  [
+   "weiterreden",
+   "to go on talking"
+  ],
+  [
+   "der Schluss",
+   "end"
+  ],
+  [
+   "Schluss machen",
+   "to break up"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Mann, ¨-er",
+   "man"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "ihr",
+   "her · dative plural"
+  ],
+  [
+   "der Dienstplan, ¨-e",
+   "rota"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "die Macht, ¨-e",
+   "power"
+  ],
+  [
+   "dazu",
+   "to it, for it · da + zu"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Romantik",
+   "romance"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "der Druck",
+   "pressure"
+  ],
+  [
+   "aufstehen",
+   "to get up"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "anschieben",
+   "to push in"
+  ],
+  [
+   "ja",
+   "(as you know)"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "brummen",
+   "to grumble"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "ich",
+   "me · dative"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "nachlaufen",
+   "to run after"
+  ],
+  [
+   "der Idiot, -en",
+   "idiot"
+  ],
+  [
+   "haben",
+   "have it · hab + es"
+  ],
+  [
+   "glauben",
+   "to believe"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "der Parkplatz, ¨-e",
+   "car park; parking space"
+  ],
+  [
+   "begleiten",
+   "to accompany"
+  ],
+  [
+   "damit",
+   "so that"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Scheibenwischer, -",
+   "windscreen wiper"
+  ],
+  [
+   "stecken",
+   "to be stuck, to be tucked"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "Philipp",
+   "a first name"
+  ],
+  [
+   "die Musterküche, -n",
+   "show kitchen"
+  ],
+  [
+   "die Treppe, -n",
+   "stairs"
+  ],
+  [
+   "von … aus",
+   "from"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ]
+ ],
+ "forms": [
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "freuen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "anfangen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wundern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "meinen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dabeisitzen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "pellen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "raushalten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "essen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "fragen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "abstellen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "hören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hören",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "verlieben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "weiterreden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "schreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "aufstehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "anschieben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "brummen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "stehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bleiben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "nachlaufen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "glauben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "begleiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stecken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

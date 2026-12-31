@@ -1,0 +1,11 @@
+Wer@1.0=wer|who
+denn@1.0=denn|(makes a question more lively)
+an@1.0=ansehen|to look at
+sah@1.0=ansehen|to look at
+um@4.4=um … zu|in order to
+um@5.0=um|around
+um@5.1=Angst um|for · Angst um: fear for
+nach@5.2=nachdenken|to think, to reflect
+dachte@5.2=nachdenken|to think, to reflect
+noch@1.2=noch|still
+mehr@1.5=kein … mehr|no longer any

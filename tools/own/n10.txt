@@ -1,0 +1,49 @@
+# n10 | Der langsamste Läufer der Stadt | A2+ | Sport & Freundschaft | Paul will nur ins Ziel. Das dauert.
+==
+Paul ist vierzig, trägt gern Pullover und hasst {{Sport}}. = Paul is forty, likes wearing jumpers and hates sport.
+Im Januar hat er mit seiner Schwester {{gewettet}}: Er läuft den Stadtlauf, zehn Kilometer. = In January he made a bet with his sister: he will run the city race, ten kilometres.
+„Wenn du das {{schaffst}}, putze ich ein Jahr lang deine Fenster“, hat sie gesagt. = “If you manage that, I’ll clean your windows for a year,” she said.
+Am nächsten Tag hat er sich Schuhe gekauft, die teuersten im {{Laden}}. = The next day he bought shoes, the most expensive in the shop.
+==
+Beim ersten Training ist er bis zur {{Ampel}} gekommen. = In his first training session he got as far as the traffic light.
+Dort hat er sich an ein Schild gelehnt und nach Luft {{geschnappt}}. = There he leaned against a sign and gasped for breath.
+Eine alte Frau hat gefragt, ob er einen Arzt {{braucht}}. = An old woman asked whether he needed a doctor.
+Aber am nächsten Morgen ist er {{wieder}} gelaufen. = But the next morning he ran again.
+Seine Knie taten weh, seine Muskeln {{brannten}}, und der Hund vom Nachbarn hat ihn überholt. = His knees hurt, his muscles burned, and the neighbour’s dog overtook him.
+==
+Im Mai standen dreitausend {{Läufer}} am Start. = In May three thousand runners stood at the start.
+Paul hatte die Nummer 2741 auf der {{Brust}} und eine Banane in der Hand. = Paul had the number 2741 on his chest and a banana in his hand.
+Der Schuss {{knallte}}, und alle rannten los. = The shot rang out, and everybody ran off.
+Nach zwei Minuten war Paul fast {{allein}}. = After two minutes Paul was almost alone.
+Vor ihm sah er nur noch einen Mann in einem Kostüm, eine riesige {{Kartoffel}}. = In front of him he saw only a man in a costume, a huge potato.
+==
+„Zum {{ersten}} Mal?“, fragte die Kartoffel, als Paul sie nach vier Kilometern eingeholt hatte. = “First time?” asked the potato when Paul had caught up with it after four kilometres.
+„Und zum {{letzten}} Mal“, keuchte Paul. = “And last time,” panted Paul.
+Die Kartoffel hieß Jens und sammelte Geld für ein {{Kinderkrankenhaus}}. = The potato was called Jens and was collecting money for a children’s hospital.
+Bei Kilometer sieben stolperte Jens und fiel auf das {{Pflaster}}. = At kilometre seven Jens tripped and fell on the cobbles.
+Sein Knie blutete, und mit dem Kostüm kam er nicht mehr {{hoch}}. = His knee was bleeding, and with the costume he couldn’t get up again.
+Paul hätte einfach {{weiterlaufen}} können. = Paul could simply have kept running.
+==
+Er zog die Kartoffel auf die {{Beine}}. = He pulled the potato to its feet.
+Dann gingen sie langsam {{weiter}}, Arm in Arm, wie ein altes Ehepaar. = Then they walked on slowly, arm in arm, like an old married couple.
+Die Helfer räumten schon die Tische {{weg}}. = The helpers were already clearing away the tables.
+An der letzten Kurve hörte Paul plötzlich ein lautes {{Geschrei}}. = At the last bend Paul suddenly heard loud shouting.
+Hunderte Zuschauer waren {{geblieben}}, klatschten und riefen seinen Namen. = Hundreds of spectators had stayed, clapping and calling his name.
+Ganz vorne stand seine {{Schwester}}. = Right at the front stood his sister.
+==
+Nach zwei Stunden und elf Minuten kamen sie ins {{Ziel}}, als Allerletzte. = After two hours and eleven minutes they reached the finish, the very last.
+Der Sieger war längst zu Hause unter der {{Dusche}}. = The winner had long been at home in the shower.
+Aber den größten {{Applaus}} bekamen eine Kartoffel und ein Mann im Pullover. = But the biggest applause went to a potato and a man in a jumper.
+Jetzt putzt Pauls Schwester jeden Monat seine {{Fenster}}. = Now Paul’s sister cleans his windows every month.
+Und Paul trainiert für nächstes {{Jahr}}. = And Paul is training for next year.
+Sein Kostüm ist schon fertig: Er geht als {{Tomate}}. = His costume is ready: he’s going as a tomato.
+X Schwimmbad, gewinnen, Trainer, müde, Regen, Kaffee
+G das Ziel, -e=finish, goal ; der Läufer, -=runner ; wetten=to bet ; das Knie, -=knee ; der Muskel, -n=muscle ; stolpern=to trip, to stumble ; bluten=to bleed ; das Kostüm, -e=costume ; überholen=to overtake ; der Zuschauer, -=spectator
+Q Warum lief Paul beim Stadtlauf mit? | Er wollte abnehmen. ; Er mag Sport. ; Er hatte gewettet. ; Er wollte Geld sammeln. | 3 | Seine Schwester muss jetzt ein Jahr lang seine Fenster putzen.
+Q Wie war sein erstes Training? | Kurz und anstrengend. ; Überraschend leicht. ; Schneller als geplant. ; Zusammen mit einem Hund. | 1 | Er kam nur bis zur Ampel.
+Q Wer war Jens? | Der Sieger. ; Pauls Nachbar. ; Ein Arzt. ; Ein Läufer im Kartoffelkostüm. | 4 | Er sammelte Geld für ein Kinderkrankenhaus.
+Q Was tat Paul bei Kilometer sieben? | Er lief weiter. ; Er half Jens auf. ; Er gab auf. ; Er rief seine Schwester. | 2 | Danach gingen beide Arm in Arm weiter.
+Q Warum bekamen die beiden den größten Applaus? | Sie waren die Schnellsten. ; Sie hatten das teuerste Kostüm. ; Sie waren zusammen ins Ziel gekommen, obwohl sie die Letzten waren. ; Der Sieger war schon weg. | 3 | Die Zuschauer hatten auf sie gewartet.
+W Erzählen Sie in 1–2 Sätzen, warum Paul als Letzter ins Ziel kam. | Paul hat einem Läufer geholfen, der gestürzt war. Danach sind beide langsam zusammen ins Ziel gegangen. | geholfen ; gestürzt ; zusammen ; Ziel
+W Welchen Sport machen Sie, oder welchen würden Sie gern machen? Schreiben Sie zwei Sätze. | Ich gehe zweimal pro Woche schwimmen. Wenn ich mehr Zeit hätte, würde ich auch tanzen lernen. | zweimal ; schwimmen ; Zeit hätte ; würde
+C die Schwester, -n=sister=Schwester ; das Geld=money=Geld ; die Brust, ¨-e=chest=Brust ; die Ampel, -n=traffic light=Ampel ; die Kurve, -n=bend, curve=Kurve ; der Schuss, ¨-e=shot=Schuss ; die Dusche, -n=shower=Dusche ; hassen=to hate=hasst

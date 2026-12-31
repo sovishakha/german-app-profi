@@ -1,0 +1,48 @@
+# n02 | Der Anzug meines Vaters | A2+ | Kleidung & Familie | In zwei Stunden heiratet Emres Schwester. Seine Hose passt nicht.
+==
+Um zwölf Uhr sollte meine Schwester {{heiraten}}. = My sister was to get married at twelve o’clock.
+Um zehn stand ich in Socken vor dem {{Spiegel}} und konnte nicht atmen. = At ten I was standing in front of the mirror in my socks and couldn’t breathe.
+Der Anzug war neu gewesen, als ich ihn vor vier Jahren gekauft {{hatte}}. = The suit had been new when I had bought it four years before.
+Inzwischen war er offenbar {{geschrumpft}}. = In the meantime it had apparently shrunk.
+„Der Anzug ist nicht {{kleiner}} geworden, Emre“, sagte meine Mutter. = “The suit hasn’t got smaller, Emre,” said my mother.
+==
+Ich zog den Bauch {{ein}} und schloss den Knopf. = I pulled in my stomach and did up the button.
+Einen Moment lang sah alles {{perfekt}} aus. = For a moment everything looked perfect.
+Dann musste ich {{niesen}}. = Then I had to sneeze.
+Der Knopf flog durch das Zimmer, und hinten riss die Hose von {{oben}} bis unten. = The button flew across the room, and the trousers ripped at the back from top to bottom.
+Meine kleine Cousine lachte so sehr, dass sie sich auf den Teppich {{legen}} musste. = My little cousin laughed so much that she had to lie down on the rug.
+==
+„Keine {{Panik}}“, sagte mein Vater und ging zum Schrank. = “Don’t panic,” said my father and went to the wardrobe.
+Er holte einen dunkelblauen Anzug heraus, den ich noch nie {{gesehen}} hatte. = He took out a dark blue suit that I had never seen before.
+„Den habe ich bei meiner eigenen {{Hochzeit}} getragen.“ = “I wore this one at my own wedding.”
+Die Jacke hatte breite {{Schultern}}, und in der Tasche steckte noch ein altes Taschentuch. = The jacket had broad shoulders, and there was still an old handkerchief in the pocket.
+Ich hatte keine {{Wahl}}. = I had no choice.
+==
+Die Hose war etwas zu {{lang}}, aber meine Tante fand Nadel und Faden. = The trousers were a bit too long, but my aunt found needle and thread.
+Während sie nähte, putzte ich meine {{Schuhe}}, und mein Onkel band mir die Krawatte. = While she sewed, I cleaned my shoes, and my uncle tied my tie.
+Der Gürtel war aus braunem {{Leder}} und hatte genau ein Loch zu wenig. = The belt was made of brown leather and had exactly one hole too few.
+Mein Vater machte es mit einem {{Nagel}}. = My father made it with a nail.
+Um zwanzig vor zwölf rannten wir zum {{Auto}}. = At twenty to twelve we ran to the car.
+==
+Meine Schwester trug ein weißes Kleid und sah {{wunderschön}} aus. = My sister was wearing a white dress and looked beautiful.
+Als sie mich sah, blieb sie {{stehen}}. = When she saw me, she stopped.
+„Papas {{Anzug}}“, sagte sie leise, und ihre Augen wurden nass. = “Dad’s suit,” she said quietly, and her eyes grew wet.
+„Bitte nicht {{weinen}}“, sagte ich, „sonst weine ich auch, und dann reißt der auch noch.“ = “Please don’t cry,” I said, “or I’ll cry too, and then this one will rip as well.”
+Da lachte die ganze {{Familie}}. = Then the whole family laughed.
+==
+Beim Tanzen sagte ein Freund, dass der Anzug total {{cool}} sei. = While we were dancing, a friend said that the suit was totally cool.
+Solche alten Stücke seien wieder in {{Mode}} und richtig teuer. = Old pieces like that were in fashion again and really expensive.
+Mein Vater hörte das und wurde fünf Zentimeter {{größer}}. = My father heard that and grew five centimetres taller.
+Den alten Anzug habe ich nicht {{zurückgegeben}}. = I didn’t give the old suit back.
+Mein eigener liegt im {{Müll}}, nur den Knopf habe ich behalten. = My own is in the rubbish, I only kept the button.
+Meine Cousine hat ihn unter dem Sofa {{gefunden}}. = My cousin found it under the sofa.
+X Hemd, Mütze, kaufen, breit, Mantel, Geburtstag
+G der Anzug, ¨-e=suit ; die Hose, -n=trousers ; das Kleid, -er=dress ; der Knopf, ¨-e=button ; der Gürtel, -=belt ; die Krawatte, -n=tie ; reißen=to rip, to tear ; nähen=to sew ; der Spiegel, -=mirror ; heiraten=to marry, to get married
+Q Warum passte Emres Anzug nicht mehr? | Er war beim Waschen kleiner geworden. ; Emre hatte zugenommen. ; Es war der falsche Anzug. ; Seine Tante hatte ihn geändert. | 2 | Die Mutter sagt: Der Anzug ist nicht kleiner geworden.
+Q Wann ging die Hose kaputt? | Als Emre niesen musste. ; Als er tanzte. ; Als er ins Auto stieg. ; Als er sie kürzte. | 1 | Der Knopf flog weg, und die Hose riss.
+Q Woher kam der blaue Anzug? | Aus einem Geschäft. ; Von einem Freund. ; Vom Onkel. ; Aus dem Schrank des Vaters. | 4 | Der Vater hatte ihn bei seiner eigenen Hochzeit getragen.
+Q Was machte die Tante? | Sie putzte die Schuhe. ; Sie machte ein Loch in den Gürtel. ; Sie nähte die Hose kürzer. ; Sie band die Krawatte. | 3 | Die Hose war etwas zu lang.
+Q Warum wurde der Vater „fünf Zentimeter größer“? | Er trug neue Schuhe. ; Er war stolz. ; Er stand auf einem Stuhl. ; Er ärgerte sich. | 2 | Jemand hatte seinen alten Anzug gelobt.
+W Fassen Sie in 1–2 Sätzen zusammen, was vor der Hochzeit passiert ist. | Emres Hose ist kurz vor der Hochzeit gerissen. Deshalb hat er den alten Anzug seines Vaters angezogen. | gerissen ; deshalb ; Anzug ; angezogen
+W Was ziehen Sie zu einer Hochzeit an? Schreiben Sie zwei Sätze. | Zu einer Hochzeit ziehe ich ein blaues Kleid an. Dazu trage ich bequeme Schuhe, weil ich gern tanze. | ziehe ; an ; trage ; bequem
+C die Tante, -n=aunt=Tante ; der Onkel, -=uncle=Onkel ; der Bauch, ¨-e=stomach, belly=Bauch ; das Loch, ¨-er=hole=Loch ; das Leder=leather=Leder ; atmen=to breathe=atmen ; der Müll=rubbish=Müll ; wunderschön=beautiful=wunderschön

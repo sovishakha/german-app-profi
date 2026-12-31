@@ -1,0 +1,13 @@
+zog=einziehen|to pull in
+ein@1.0=einziehen|to pull in
+sah@1.1=aussehen|to look
+aus@1.1=aussehen|to look
+sah@4.0=aussehen|to look
+aus@4.0=aussehen|to look
+holte=herausholen|to take out
+heraus=herausholen|to take out
+oben=oben|at the top
+etwas=etwas|a little
+blieb=stehen bleiben|to stop
+stehen=stehen bleiben|to stop
+seien=sein|are, were · reported speech

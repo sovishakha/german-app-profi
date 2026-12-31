@@ -1,0 +1,1981 @@
+{
+ "id": "n09",
+ "title": "Der Drache hat Hunger",
+ "level": "A2+",
+ "theme": "Theater & Schule",
+ "blurb": "Ein Schultheater, zwei Hexen und ein Prinz, der seinen Text vergisst.",
+ "paragraphs": [
+  {
+   "de": [
+    "Einmal im Jahr spielt unsere Schule {{Theater}}, und in diesem Jahr war die 5b dran.",
+    "Das Stück hieß „Die Königin und der {{Drache}}“, geschrieben von den Kindern selbst.",
+    "Es gab einen König, einen Prinzen, drei Zwerge, einen Riesen und zwei {{Hexen}}, weil zwei Mädchen unbedingt Hexe sein wollten.",
+    "Ich bin die Lehrerin und war so nervös wie noch {{nie}}."
+   ],
+   "enS": [
+    "Once a year our school puts on a play, and this year it was class 5b’s turn.",
+    "The play was called “The Queen and the Dragon”, written by the children themselves.",
+    "There was a king, a prince, three dwarves, a giant and two witches, because two girls absolutely wanted to be the witch.",
+    "I’m the teacher and was more nervous than ever before."
+   ],
+   "f": [
+    {
+     "3": 0,
+     "11": 1
+    },
+    {
+     "2": 2,
+     "8": 3
+    },
+    {
+     "1": 4,
+     "18": 5,
+     "19": 6
+    },
+    {
+     "5": 1
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     2,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     7,
+     19,
+     -21,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    [
+     26,
+     27,
+     28,
+     29,
+     28,
+     30,
+     31,
+     -33,
+     28,
+     -34,
+     7,
+     34,
+     -36,
+     36,
+     34,
+     37,
+     38,
+     35,
+     39,
+     40
+    ],
+    [
+     41,
+     42,
+     17,
+     43,
+     7,
+     10,
+     44,
+     45,
+     46,
+     47,
+     48
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Der Saal war voll, vorne saßen die Eltern, hinten die {{Großeltern}}.",
+    "Der Vorhang ging auf, und die {{Königin}} trat auf die Bühne.",
+    "„Ein Drache hat meinen {{Schatz}} gestohlen!“, rief sie.",
+    "„Wer ihn {{besiegt}}, bekommt die Hälfte meines Reiches.“",
+    "Ihre Krone war aus Pappe und {{rutschte}} ihr über die Augen."
+   ],
+   "enS": [
+    "The hall was full, the parents sitting at the front, the grandparents at the back.",
+    "The curtain opened, and the queen stepped onto the stage.",
+    "“A dragon has stolen my treasure!” she cried.",
+    "“Whoever defeats him will get half of my kingdom.”",
+    "Her crown was made of cardboard and slipped down over her eyes."
+   ],
+   "f": [
+    {
+     "2": 1,
+     "5": 7
+    },
+    {
+     "2": 8,
+     "3": 9,
+     "7": 10,
+     "8": 9
+    },
+    {
+     "2": 11,
+     "5": 12,
+     "6": 13
+    },
+    {
+     "2": 14,
+     "3": 15
+    },
+    {
+     "2": 1,
+     "6": 16
+    }
+   ],
+   "w": [
+    [
+     19,
+     49,
+     10,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     17,
+     56
+    ],
+    [
+     19,
+     -58,
+     58,
+     58,
+     7,
+     17,
+     18,
+     59,
+     58,
+     17,
+     -61
+    ],
+    [
+     61,
+     20,
+     62,
+     63,
+     -65,
+     65,
+     66,
+     67
+    ],
+    [
+     68,
+     69,
+     -71,
+     71,
+     17,
+     72,
+     73,
+     74
+    ],
+    [
+     75,
+     76,
+     10,
+     77,
+     -79,
+     7,
+     -80,
+     80,
+     81,
+     53,
+     82
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann kam der Prinz auf einem {{Besen}}, denn ein Pferd hatten wir nicht.",
+    "Er zog sein Schwert und sagte: „Ich … ich …“, und dann sagte er gar {{nichts}} mehr.",
+    "Leon hatte seinen Text {{vergessen}}.",
+    "Im Saal wurde es {{still}}, und ich hörte mein eigenes Herz.",
+    "„Ich kämpfe {{niemals}} vor dem Mittagessen“, sagte er schließlich.",
+    "Das stand nicht im {{Stück}}."
+   ],
+   "enS": [
+    "Then came the prince on a broom, because we didn’t have a horse.",
+    "He drew his sword and said: “I … I …”, and then he said nothing at all.",
+    "Leon had forgotten his lines.",
+    "The hall went quiet, and I heard my own heart.",
+    "“I never fight before lunch,” he said at last.",
+    "That wasn’t in the play."
+   ],
+   "f": [
+    {
+     "1": 17,
+     "10": 18
+    },
+    {
+     "1": 19,
+     "2": 5,
+     "5": 20,
+     "10": 20
+    },
+    {
+     "1": 21,
+     "4": 22
+    },
+    {
+     "2": 23,
+     "7": 24
+    },
+    {
+     "1": 25,
+     "6": 20
+    },
+    {
+     "1": 26
+    }
+   ],
+   "w": [
+    [
+     83,
+     84,
+     19,
+     30,
+     85,
+     86,
+     -88,
+     88,
+     61,
+     89,
+     90,
+     91,
+     92
+    ],
+    [
+     93,
+     94,
+     39,
+     -96,
+     7,
+     96,
+     41,
+     41,
+     7,
+     83,
+     96,
+     93,
+     97,
+     98,
+     99
+    ],
+    [
+     100,
+     90,
+     101,
+     102,
+     103
+    ],
+    [
+     1,
+     49,
+     104,
+     26,
+     105,
+     7,
+     41,
+     106,
+     73,
+     107,
+     108
+    ],
+    [
+     41,
+     109,
+     110,
+     111,
+     112,
+     113,
+     96,
+     93,
+     114
+    ],
+    [
+     14,
+     115,
+     92,
+     1,
+     15
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das Publikum {{lachte}}, und Leon wurde mutig.",
+    "„Drache, hast du auch {{Hunger}}?“, rief er in die Höhle.",
+    "Der Drache bestand aus zwei Kindern unter einer grünen {{Decke}}.",
+    "Vorne schüttelte er den Kopf, hinten {{nickte}} er mit dem Schwanz.",
+    "„{{Ja}}!“, sagte endlich eine Stimme aus der Mitte."
+   ],
+   "enS": [
+    "The audience laughed, and Leon grew brave.",
+    "“Dragon, are you hungry too?” he called into the cave.",
+    "The dragon consisted of two children under a green blanket.",
+    "At the front he shook his head, at the back he nodded with his tail.",
+    "“Yes!” said a voice from the middle at last."
+   ],
+   "f": [
+    {
+     "2": 27,
+     "5": 23
+    },
+    {
+     "5": 13
+    },
+    {
+     "2": 28
+    },
+    {
+     "1": 29,
+     "6": 30
+    },
+    {
+     "1": 20
+    }
+   ],
+   "w": [
+    [
+     14,
+     116,
+     117,
+     7,
+     100,
+     104,
+     118
+    ],
+    [
+     20,
+     119,
+     120,
+     121,
+     122,
+     66,
+     93,
+     8,
+     17,
+     -124
+    ],
+    [
+     19,
+     20,
+     124,
+     124,
+     34,
+     24,
+     125,
+     126,
+     127,
+     128
+    ],
+    [
+     51,
+     129,
+     93,
+     130,
+     131,
+     55,
+     132,
+     93,
+     133,
+     112,
+     -135
+    ],
+    [
+     135,
+     96,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Nun passierte alles {{anders}} als geplant.",
+    "Die Hexen zauberten keinen Fluch, sondern eine {{Suppe}}.",
+    "Der Riese deckte den Tisch, und die Zwerge holten unsichtbare {{Teller}}.",
+    "Der Drache gab den Schatz zurück, weil man Gold nicht {{essen}} kann.",
+    "Und niemand musste {{sterben}}."
+   ],
+   "enS": [
+    "Now everything happened differently from planned.",
+    "The witches didn’t conjure up a curse but a soup.",
+    "The giant laid the table, and the dwarves fetched invisible plates.",
+    "The dragon gave the treasure back because you can’t eat gold.",
+    "And nobody had to die."
+   ],
+   "f": [
+    {
+     "1": 31,
+     "5": 32
+    },
+    {
+     "2": 33
+    },
+    {
+     "2": 34,
+     "8": 35
+    },
+    {
+     "2": 4,
+     "10": 36,
+     "11": 37
+    },
+    {
+     "2": 38,
+     "3": 39
+    }
+   ],
+   "w": [
+    [
+     142,
+     143,
+     144,
+     145,
+     146,
+     147
+    ],
+    [
+     53,
+     35,
+     -149,
+     149,
+     -151,
+     151,
+     137,
+     152
+    ],
+    [
+     19,
+     33,
+     153,
+     130,
+     154,
+     7,
+     53,
+     32,
+     155,
+     -157,
+     157
+    ],
+    [
+     19,
+     20,
+     27,
+     130,
+     64,
+     158,
+     36,
+     159,
+     160,
+     92,
+     161,
+     162
+    ],
+    [
+     7,
+     163,
+     164,
+     165
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Ende standen alle Hand in {{Hand}} da und verbeugten sich.",
+    "Die Eltern {{klatschten}} und trampelten mit den Füßen, und ein Opa pfiff durch die Finger.",
+    "„War das alles {{geplant}}?“, fragte mich der Schulleiter.",
+    "„Jedes {{Wort}}“, sagte ich.",
+    "Leon zwinkerte mir zu und biss in ein echtes {{Brötchen}}."
+   ],
+   "enS": [
+    "At the end they all stood there hand in hand and took a bow.",
+    "The parents clapped and stamped their feet, and one grandpa whistled through his fingers.",
+    "“Was all that planned?” the headmaster asked me.",
+    "“Every word,” I said.",
+    "Leon winked at me and bit into a real bread roll."
+   ],
+   "f": [
+    {
+     "2": 40,
+     "9": 41
+    },
+    {
+     "2": 42,
+     "4": 43,
+     "11": 44
+    },
+    {
+     "0": 1,
+     "3": 32,
+     "4": 45
+    },
+    {
+     "2": 20
+    },
+    {
+     "1": 46,
+     "3": 47
+    }
+   ],
+   "w": [
+    [
+     166,
+     167,
+     115,
+     168,
+     169,
+     8,
+     169,
+     170,
+     7,
+     -172,
+     172
+    ],
+    [
+     53,
+     54,
+     173,
+     7,
+     -175,
+     133,
+     23,
+     175,
+     7,
+     61,
+     176,
+     177,
+     178,
+     53,
+     179
+    ],
+    [
+     180,
+     14,
+     144,
+     147,
+     181,
+     182,
+     19,
+     183
+    ],
+    [
+     184,
+     185,
+     96,
+     41
+    ],
+    [
+     100,
+     -187,
+     187,
+     186,
+     7,
+     -189,
+     8,
+     61,
+     189,
+     190
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Lied",
+  "Direktorin",
+  "langweilig",
+  "Film",
+  "Hund",
+  "traurig"
+ ],
+ "glossary": [
+  [
+   "der Drache, -n",
+   "dragon"
+  ],
+  [
+   "die Hexe, -n",
+   "witch"
+  ],
+  [
+   "der König, -e",
+   "king"
+  ],
+  [
+   "die Königin, -nen",
+   "queen"
+  ],
+  [
+   "der Prinz, -en",
+   "prince"
+  ],
+  [
+   "der Zwerg, -e",
+   "dwarf"
+  ],
+  [
+   "der Riese, -n",
+   "giant"
+  ],
+  [
+   "das Schwert, -er",
+   "sword"
+  ],
+  [
+   "der Schatz, ¨-e",
+   "treasure"
+  ],
+  [
+   "besiegen",
+   "to defeat"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum gab es zwei Hexen?",
+   "o": [
+    "Zwei Mädchen wollten die Rolle.",
+    "So stand es im Buch.",
+    "Ein Kind war krank.",
+    "Die Lehrerin mochte Hexen."
+   ],
+   "a": 0,
+   "e": "Beide wollten unbedingt Hexe sein."
+  },
+  {
+   "q": "Was war Leons Problem?",
+   "o": [
+    "Sein Schwert war kaputt.",
+    "Er hatte Angst vor dem Drachen.",
+    "Er wusste seinen Text nicht mehr.",
+    "Er hatte Hunger."
+   ],
+   "a": 2,
+   "e": "Er sagte nur: „Ich … ich …“"
+  },
+  {
+   "q": "Wie löste er das Problem?",
+   "o": [
+    "Er lief von der Bühne.",
+    "Er erfand einen neuen Satz.",
+    "Er fragte die Lehrerin.",
+    "Er las den Text vor."
+   ],
+   "a": 1,
+   "e": "„Ich kämpfe niemals vor dem Mittagessen.“"
+  },
+  {
+   "q": "Warum gab der Drache den Schatz zurück?",
+   "o": [
+    "Der Prinz hatte ihn besiegt.",
+    "Die Königin weinte.",
+    "Die Hexen befahlen es.",
+    "Gold kann man nicht essen."
+   ],
+   "a": 3,
+   "e": "Er hatte Hunger und wollte lieber Suppe."
+  },
+  {
+   "q": "Stimmt die Antwort der Lehrerin am Ende?",
+   "o": [
+    "Ja, alles stand im Text.",
+    "Ja, sie hatte es heimlich geändert.",
+    "Nein, sie kannte das Stück nicht.",
+    "Nein, das meiste war erfunden."
+   ],
+   "a": 3,
+   "e": "Sie sagt „Jedes Wort“ mit einem Lächeln: Eigentlich lief alles anders."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie in 1–2 Sätzen zusammen, wie das Stück geendet hat.",
+   "model": "Der Prinz und der Drache haben nicht gekämpft, sondern zusammen gegessen. Der Drache hat den Schatz zurückgegeben.",
+   "kw": [
+    "gekämpft",
+    "sondern",
+    "gegessen",
+    "zurückgegeben"
+   ]
+  },
+  {
+   "q": "Haben Sie schon einmal vor Publikum gesprochen? Schreiben Sie zwei Sätze.",
+   "model": "Ich habe einmal auf einer Hochzeit eine Rede gehalten. Am Anfang war ich sehr nervös, aber dann hat es Spaß gemacht.",
+   "kw": [
+    "Rede",
+    "gehalten",
+    "nervös",
+    "Spaß"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "chunks": [
+    "Ich bin",
+    "die Lehrerin",
+    "und war so nervös",
+    "wie",
+    "noch nie."
+   ],
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Ich“ und nicht das Subjekt. Das Verb „bin“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Ich” stands first, not the subject. The verb “bin” stays in second position and the subject comes after it."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "chunks": [
+    "„Wer ihn besiegt,",
+    "bekommt",
+    "die Hälfte",
+    "meines Reiches.“"
+   ],
+   "notes": [
+    {
+     "t": "Nebensatz als Subjekt: „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Der ganze Nebensatz ist das Subjekt, danach folgt sofort das Verb: „bekommt“.",
+     "en": [
+      "A clause as the subject: “wer”",
+      "“Wer” here means “anyone who”. The whole clause is the subject, and the verb follows at once: “bekommt”."
+     ]
+    },
+    {
+     "t": "Genitiv: „meines Reiches“",
+     "d": "Der Genitiv zeigt, wozu etwas gehört. Beim Sprechen hört man oft „von“ + Dativ.",
+     "en": [
+      "Genitive: “meines Reiches”",
+      "The genitive shows what something belongs to. In spoken German you often hear “von” + dative."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "chunks": [
+    "Dann kam",
+    "der Prinz",
+    "auf einem Besen,",
+    "denn ein Pferd",
+    "hatten wir",
+    "nicht."
+   ],
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Dann“ und nicht das Subjekt. Das Verb „kam“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Dann” stands first, not the subject. The verb “kam” stays in second position and the subject comes after it."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "chunks": [
+    "Leon",
+    "hatte",
+    "seinen Text",
+    "vergessen."
+   ],
+   "notes": [
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „vergessen“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “vergessen”: this had already happened before the other events."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 1,
+   "chunks": [
+    "Die Hexen zauberten",
+    "keinen Fluch,",
+    "sondern",
+    "eine Suppe."
+   ],
+   "notes": [
+    {
+     "t": "kein …, sondern …",
+     "d": "„sondern“ korrigiert, was nach „kein“ steht. „aber“ geht hier nicht.",
+     "en": [
+      "kein …, sondern … (not a … but …)",
+      "“sondern” corrects what comes after “kein”. You cannot use “aber” here."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "chunks": [
+    "Der Drache",
+    "gab den Schatz zurück,",
+    "weil man",
+    "Gold",
+    "nicht essen kann."
+   ],
+   "notes": [
+    {
+     "t": "Trennbares Verb: zurückgeben",
+     "d": "Im Hauptsatz steht der erste Teil des Verbs an Position zwei und der andere am Ende: „gab … zurück“.",
+     "en": [
+      "Separable verb: zurückgeben",
+      "In a main clause the verb itself is in position two and its prefix goes to the end: “gab … zurück”."
+     ]
+    },
+    {
+     "t": "Modalverb im Nebensatz",
+     "d": "Im Nebensatz steht das Modalverb ganz am Ende, nach dem Infinitiv: „essen kann“.",
+     "en": [
+      "Modal verb in a subordinate clause",
+      "In a subordinate clause the modal verb comes last, after the infinitive: “essen kann”."
+     ]
+    }
+   ]
+  }
+ ],
+ "core": [
+  [
+   "das Publikum",
+   "audience",
+   "Publikum"
+  ],
+  [
+   "die Bühne, -n",
+   "stage",
+   "Bühne"
+  ],
+  [
+   "der Vorhang, ¨-e",
+   "curtain",
+   "Vorhang"
+  ],
+  [
+   "kämpfen",
+   "to fight",
+   "kämpfe"
+  ],
+  [
+   "die Höhle, -n",
+   "cave",
+   "Höhle"
+  ],
+  [
+   "der Schwanz, ¨-e",
+   "tail",
+   "Schwanz"
+  ],
+  [
+   "der Teller, -",
+   "plate",
+   "Teller"
+  ],
+  [
+   "das Gold",
+   "gold",
+   "Gold"
+  ]
+ ],
+ "words": [
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "spielen",
+   "to play"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "das Theater, -",
+   "theatre · Theater spielen: to put on a play"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "die 5b",
+   "class 5b (fifth year)"
+  ],
+  [
+   "dran sein",
+   "to be next, to have one’s turn"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Stück, -e",
+   "piece"
+  ],
+  [
+   "heißen",
+   "to be called"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Königin, -nen",
+   "queen"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Drache, -n",
+   "dragon"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "geben",
+   "to give"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der König, -e",
+   "king"
+  ],
+  [
+   "der Prinz, -en",
+   "prince"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "der Zwerg, -e",
+   "dwarf"
+  ],
+  [
+   "der Riese, -n",
+   "giant"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Hexe, -n",
+   "witch"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "das Mädchen, -",
+   "girl"
+  ],
+  [
+   "unbedingt",
+   "absolutely"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "sein",
+   "am"
+  ],
+  [
+   "die Lehrerin, -nen",
+   "teacher (f.)"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "nervös",
+   "nervous"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "der Saal, Säle",
+   "hall, room"
+  ],
+  [
+   "voll",
+   "full"
+  ],
+  [
+   "vorne",
+   "at the front"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Eltern",
+   "parents · plural"
+  ],
+  [
+   "hinten",
+   "at the back"
+  ],
+  [
+   "die Großeltern",
+   "grandparents"
+  ],
+  [
+   "der Vorhang, ¨-e",
+   "curtain"
+  ],
+  [
+   "aufgehen",
+   "to open"
+  ],
+  [
+   "treten",
+   "to step"
+  ],
+  [
+   "die Bühne, -n",
+   "stage"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "mein",
+   "my · accusative masculine"
+  ],
+  [
+   "der Schatz, ¨-e",
+   "treasure"
+  ],
+  [
+   "stehlen",
+   "to steal"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "besiegen",
+   "to defeat"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "die Hälfte, -n",
+   "half"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "das Reich, -e",
+   "kingdom"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Krone, -n",
+   "crown"
+  ],
+  [
+   "aus",
+   "(made) of"
+  ],
+  [
+   "die Pappe",
+   "cardboard"
+  ],
+  [
+   "rutschen",
+   "to slip"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "das Auge, -n",
+   "eye"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Besen, -",
+   "broom"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "das Pferd, -e",
+   "horse"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "ziehen",
+   "to pull"
+  ],
+  [
+   "das Schwert, -er",
+   "sword"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "gar nicht",
+   "not at all"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "Leon",
+   "a first name"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "der Text, -e",
+   "text"
+  ],
+  [
+   "vergessen",
+   "to forget"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "still",
+   "quiet, silent"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "das Herz, -en",
+   "heart"
+  ],
+  [
+   "kämpfen",
+   "to fight"
+  ],
+  [
+   "niemals",
+   "never"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Mittagessen, -",
+   "lunch"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "das Publikum",
+   "audience, crowd"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "mutig",
+   "brave"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "der Hunger",
+   "hunger"
+  ],
+  [
+   "die Höhle, -n",
+   "cave"
+  ],
+  [
+   "bestehen aus",
+   "to consist of"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "grün",
+   "green"
+  ],
+  [
+   "die Decke, -n",
+   "blanket"
+  ],
+  [
+   "schütteln",
+   "to shake"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Kopf, ¨-e",
+   "head"
+  ],
+  [
+   "nicken",
+   "to nod"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Schwanz, ¨-e",
+   "tail"
+  ],
+  [
+   "ja",
+   "yes"
+  ],
+  [
+   "endlich",
+   "finally, at last"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Mitte",
+   "middle"
+  ],
+  [
+   "nun",
+   "now"
+  ],
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "anders",
+   "differently, different"
+  ],
+  [
+   "als",
+   "than"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "zaubern",
+   "to conjure up, to do magic"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Fluch, ¨-e",
+   "curse"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "die Suppe, -n",
+   "soup"
+  ],
+  [
+   "den Tisch decken",
+   "to lay the table"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "holen",
+   "to fetch"
+  ],
+  [
+   "unsichtbar",
+   "invisible"
+  ],
+  [
+   "der Teller, -",
+   "plate"
+  ],
+  [
+   "zurück",
+   "back"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "das Gold",
+   "gold"
+  ],
+  [
+   "essen",
+   "to eat"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "sterben",
+   "to die"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "sich verbeugen",
+   "to bow"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "klatschen",
+   "to clap"
+  ],
+  [
+   "trampeln",
+   "to stamp"
+  ],
+  [
+   "der Fuß, ¨-e",
+   "foot"
+  ],
+  [
+   "der Opa, -s",
+   "grandpa"
+  ],
+  [
+   "pfeifen",
+   "to whistle"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "der Finger, -",
+   "finger"
+  ],
+  [
+   "sein",
+   "was"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "der Schulleiter, -",
+   "headmaster"
+  ],
+  [
+   "jeder",
+   "every, each · neuter"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "zuzwinkern",
+   "to wink at"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "beißen",
+   "to bite"
+  ],
+  [
+   "echt",
+   "real"
+  ],
+  [
+   "das Brötchen, -",
+   "bread roll"
+  ]
+ ],
+ "forms": [
+  [
+   "spielen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "heißen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "aufgehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "treten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehlen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "besiegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bekommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rutschen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "ziehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vergessen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kämpfen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bestehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schütteln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "passieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "planen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "zaubern",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "decken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "holen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "essen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sterben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "verbeugen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "klatschen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "trampeln",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "pfeifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zuzwinkern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zuzwinkern",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

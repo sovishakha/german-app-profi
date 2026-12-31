@@ -13,7 +13,7 @@ Plain HTML/CSS/JS, no framework. `site/` is the whole app and can go on any stat
 - `tools/test.js`, `tools/sync.js`: browser tests. `tools/play.js`: plays every exercise of every story and checks the layout at 320 and 390 px.
 - `tools/fit.js`: checks at eight screen sizes that drawing and text of each scene fit on one screen. `tools/speed.js`: reading aloud.
 - `tools/look.js`: type scale (five sizes, `--t1` to `--t5` in app.css), one-line descriptions, shrinking bar.
-- Last APK: versionCode 21, 0.21. Raise both for the next one.
+- Last APK: versionCode 22, 0.22. Raise both for the next one.
 New version in the repository: `tools/dev/togit.sh` (after `ship.sh`) copies and commits it without key, password or APKs.
 Android: `android/build.sh <code> <name> <out.apk>` wraps `site/` in a WebView app (de.wortschatz.geschichten) with the phone's own German voice. Raise the code each time. Keep `android/wortschatz.keystore` (neither the key nor its password is in the repository; see the top of build.sh): without the same key an update can't be installed over the old app and progress is lost.
 Flow: read and save words, quiz on them after the story, `session('today')` = up to 12 due words + new words + one grammar topic. Five right answers (0, 1, 3, 7, 21 days) move a word to Gelernt; a mistake anywhere puts it back to the start. Settings, today's count and grammar topics sit in `S.text` (`_set`, `_day`, `gr.<id>`).
@@ -68,6 +68,12 @@ A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes 
 - `tools/build/*.txt` + `tools/build.js`: pieces and notes for "Sätze bauen" (the notes in the original file were often wrong); `own-en.txt` holds the English notes of w01 to w16.
 - `plan()` adds no words from beyond the stories while more than 20 reviews are due.
 - Tests: `dev/english.js [dir]` (the switch), `dev/weeks.js <level> <days> <share right>` (follows a learner over weeks and checks streak, reviews, Krimi, reset).
+
+## Added in 0.22
+- **Season 3 "Nur Kollegen?"** (k21 to k30): an office romance that goes wrong; gossip, spoken German, what is and isn't appropriate at work. Meanings in `tools/gloss/`, drawings in `tools/art/z-2.js`.
+- **Season choice**: any season can be started. The first episode is free, then every three finished stories open one more, counted over all seasons (`kGot`, `kWait`, `kOpen` in app.js). This replaces the single chain of 0.21.
+- **Level A2+**: ten easy stories (n01 to n10, `tools/own/`, drawings in `tools/art/z-3.js`) for revision. They are optional: the path starts at B1 and never proposes them. They count as finished stories. Their grammar step repeats the first sentences of a topic (`group` in app.js).
+- `tools/dev/freq/`: measures how many of the 5,000 most frequent words the stories contain.
 
 ## Added in 0.21
 - **Büro-Serien**: the Krimi page is now a page of seasons (`SERIES` in app.js; `s` in `stories/krimi.json`). Season 1 is "Nebenstelle 117" (k01 to k10), season 2 "Wer wird hier Chef?" (k11 to k20, office drama, B2 to C1). One chain: three finished stories open the next episode, season 2 follows season 1.

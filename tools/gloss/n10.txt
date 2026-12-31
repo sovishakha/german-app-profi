@@ -1,0 +1,9 @@
+los=losrennen|to start running
+rannten=losrennen|to start running
+nach@1.1=nach Luft schnappen|to gasp for breath
+hoch=hoch|up
+Ziel=das Ziel, -e|finish
+als@5.0=als|as
+Vor@2.4=vor|in front of
+weg=wegräumen|to clear away
+gern=gern|gladly, likes to

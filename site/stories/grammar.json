@@ -3125,7 +3125,9 @@
   "stories": [
    "s02",
    "s08",
-   "b12"
+   "b12",
+   "n10",
+   "n05"
   ],
   "title": "Vergleichen: größer als, so groß wie",
   "what": "Mit dem Komparativ vergleichen Sie zwei Dinge, die nicht gleich sind.",
@@ -3236,7 +3238,9 @@
   "stories": [
    "s05",
    "s07",
-   "s10"
+   "s10",
+   "n02",
+   "n08"
   ],
   "title": "Passiv: Was wird gemacht?",
   "what": "Das Passiv zeigt, was mit einer Sache passiert. Wer es macht, ist nicht wichtig oder nicht bekannt.",
@@ -3347,7 +3351,10 @@
   "stories": [
    "s02",
    "s06",
-   "b11"
+   "b11",
+   "n03",
+   "n08",
+   "n05"
   ],
   "title": "Modalverben: müssen, können, dürfen, sollen",
   "what": "Modalverben sagen, ob etwas möglich, nötig, erlaubt oder gewünscht ist.",
@@ -3458,7 +3465,10 @@
   "stories": [
    "s08",
    "b11",
-   "b12"
+   "b12",
+   "n01",
+   "n06",
+   "n09"
   ],
   "title": "Infinitiv mit „zu“",
   "what": "Viele Verben und Ausdrücke brauchen danach einen Infinitiv mit „zu“.",
@@ -3569,7 +3579,10 @@
   "stories": [
    "s07",
    "s09",
-   "s04"
+   "s04",
+   "n01",
+   "n03",
+   "n07"
   ],
   "title": "Trennbare Verben: ich stehe auf",
   "what": "Viele Verben haben eine Vorsilbe, die sich vom Verb trennt: auf, an, ab, aus, ein, mit, um, zu.",
@@ -3680,7 +3693,9 @@
   "stories": [
    "s10",
    "s05",
-   "s07"
+   "s07",
+   "n04",
+   "n06"
   ],
   "title": "Reflexive Verben: sich treffen, sich freuen",
   "what": "Bei reflexiven Verben zeigt ein kleines Pronomen zurück auf das Subjekt.",
@@ -3791,7 +3806,10 @@
   "stories": [
    "s09",
    "s08",
-   "s03"
+   "s03",
+   "n04",
+   "n09",
+   "n08"
   ],
   "title": "Verben mit fester Präposition",
   "what": "Viele Verben haben eine feste Präposition: warten auf, denken an, suchen nach.",
@@ -3902,7 +3920,10 @@
   "stories": [
    "s06",
    "s03",
-   "b12"
+   "b12",
+   "n02",
+   "n07",
+   "n10"
   ],
   "title": "Zeit: als, wenn, während, bevor, nachdem",
   "what": "Diese Wörter verbinden zwei Sätze und zeigen, wann etwas passiert.",
@@ -4013,7 +4034,11 @@
   "stories": [
    "s02",
    "s04",
-   "s10"
+   "s10",
+   "n01",
+   "n05",
+   "n09",
+   "n07"
   ],
   "title": "deshalb, trotzdem, denn, weil",
   "what": "Diese Wörter erklären, warum etwas passiert oder warum es überrascht.",
@@ -4124,7 +4149,10 @@
   "stories": [
    "s03",
    "s04",
-   "s09"
+   "s09",
+   "n02",
+   "n06",
+   "n04"
   ],
   "title": "Relativsatz: der Mann, der …",
   "what": "Ein Relativsatz sagt mehr über eine Person oder Sache.",
@@ -4235,7 +4263,9 @@
   "stories": [
    "s05",
    "s06",
-   "b11"
+   "b11",
+   "n10",
+   "n03"
   ],
   "title": "Perfekt: ich habe geübt, ich bin gefahren",
   "what": "Mit dem Perfekt erzählen Sie im Gespräch, was passiert ist.",

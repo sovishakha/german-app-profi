@@ -198,5 +198,105 @@
   "s": 2,
   "color": "#2fa99b",
   "cover": 1
+ },
+ {
+  "id": "k21",
+  "title": "Probeliegen",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Tarek verkauft Betten und hört alles. Diesmal hört er etwas zu viel.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k22",
+  "title": "Von mir hast du das nicht",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Ein Geheimnis, drei Mittagspausen und eine Kollegin, die nichts gesagt hat.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k23",
+  "title": "Das wird man doch wohl noch sagen dürfen",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Beim Sommerfest wird getanzt, getrunken und zu viel gesagt.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k24",
+  "title": "Schluss, aus, vorbei",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Jule zieht einen Strich. Philipp tut so, als hätte er ihn nicht gesehen.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k25",
+  "title": "Selbst schuld?",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Was die einen harmlos finden und die anderen längst nicht mehr.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k26",
+  "title": "Wer steht auf der Treppe?",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Ein Foto, das keiner gemacht haben will.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k27",
+  "title": "Es tut mir leid",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Tarek übt eine Entschuldigung. Sie ist kürzer, als er dachte.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k28",
+  "title": "Zimmer 204",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Es gibt eine Stelle dafür. Sie liegt gleich neben dem Kopierer.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k29",
+  "title": "Aussage gegen Aussage",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Philipp ist charmant. Das hilft ihm diesmal nicht.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
+ },
+ {
+  "id": "k30",
+  "title": "Zimmer mit Aussicht",
+  "level": "B2",
+  "theme": "Romanze",
+  "blurb": "Eine neue Chefin, eine alte Regel und ein letzter Keks.",
+  "s": 3,
+  "color": "#ec6a94",
+  "cover": 1
  }
 ]

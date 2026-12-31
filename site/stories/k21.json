@@ -1,0 +1,1434 @@
+{
+ "id": "k21",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Ich verkaufe Betten, und wer Betten verkauft, kriegt alles mit.",
+    "Die Leute legen sich auf eine Matratze, gucken an die Decke und fangen an zu quatschen.",
+    "Über ihren Rücken, ihre Ehe, ihre Schwiegermutter.",
+    "Mit den Kollegen ist es übrigens genauso, bloß ohne Matratze."
+   ],
+   "enS": [
+    "I sell beds, and anybody who sells beds gets to hear everything.",
+    "People lie down on a mattress, look at the ceiling and start chatting.",
+    "About their back, their marriage, their mother-in-law.",
+    "It’s the same with colleagues, by the way, just without the mattress."
+   ],
+   "en": "I sell beds, and anybody who sells beds gets to hear everything. People lie down on a mattress, look at the ceiling and start chatting. About their back, their marriage, their mother-in-law. It’s the same with colleagues, by the way, just without the mattress.",
+   "f": [
+    {
+     "1": 0,
+     "6": 1,
+     "7": 2,
+     "9": 3
+    },
+    {
+     "2": 4,
+     "7": 5,
+     "12": 6,
+     "15": 7
+    },
+    {},
+    {
+     "3": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     2,
+     1,
+     5,
+     6,
+     5
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     3,
+     18,
+     15,
+     19,
+     -21
+    ],
+    [
+     21,
+     22,
+     23,
+     24,
+     25,
+     24,
+     26
+    ],
+    [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     13
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ich heiße Tarek und arbeite seit neun Jahren im Möbelhaus Morgenstern, zweiter Stock, zwischen Kissen und Teppichen.",
+    "Meine Lieblingskollegin heißt Jule.",
+    "Sie plant Küchen, lacht zu laut und klaut mir jeden Morgen einen Keks."
+   ],
+   "enS": [
+    "My name is Tarek, and I’ve been working at the Morgenstern furniture store for nine years, second floor, between cushions and rugs.",
+    "My favourite colleague is called Jule.",
+    "She plans kitchens, laughs too loudly and steals a biscuit from me every morning."
+   ],
+   "en": "My name is Tarek, and I’ve been working at the Morgenstern furniture store for nine years, second floor, between cushions and rugs. My favourite colleague is called Jule. She plans kitchens, laughs too loudly and steals a biscuit from me every morning.",
+   "f": [
+    {
+     "1": 9,
+     "4": 10
+    },
+    {
+     "2": 11
+    },
+    {
+     "1": 12,
+     "3": 13,
+     "7": 14
+    }
+   ],
+   "w": [
+    [
+     0,
+     36,
+     37,
+     3,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     3,
+     49
+    ],
+    [
+     50,
+     51,
+     36,
+     52
+    ],
+    [
+     53,
+     54,
+     55,
+     56,
+     19,
+     57,
+     3,
+     -59,
+     59,
+     60,
+     61,
+     62,
+     63
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im März haben wir einen neuen Chef bekommen: Philipp Sander, um die vierzig, schicker Anzug, weiße Zähne.",
+    "„Bei mir sind alle per du“, hat er gleich am ersten Tag gesagt.",
+    "Meine Kollegin Gerlinde, dreißig Jahre im Haus, hat nur gelächelt: „Bei mir nicht, Herr Sander.“"
+   ],
+   "enS": [
+    "In March we got a new boss: Philipp Sander, around forty, smart suit, white teeth.",
+    "“Everybody is on first-name terms with me,” he said on the very first day.",
+    "My colleague Gerlinde, thirty years in the store, just smiled: “Not with me, Mr Sander.”"
+   ],
+   "en": "In March we got a new boss: Philipp Sander, around forty, smart suit, white teeth. “Everybody is on first-name terms with me,” he said on the very first day. My colleague Gerlinde, thirty years in the store, just smiled: “Not with me, Mr Sander.”",
+   "f": [
+    {
+     "2": 15,
+     "7": 16
+    },
+    {
+     "2": 17,
+     "6": 18,
+     "12": 19
+    },
+    {
+     "7": 18,
+     "9": 20
+    }
+   ],
+   "w": [
+    [
+     42,
+     64,
+     65,
+     66,
+     62,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     7,
+     73,
+     -75,
+     75,
+     76,
+     77
+    ],
+    [
+     78,
+     59,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89
+    ],
+    [
+     50,
+     90,
+     91,
+     92,
+     93,
+     42,
+     94,
+     83,
+     95,
+     96,
+     78,
+     59,
+     97,
+     98,
+     71
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zwei Monate später hat Jule plötzlich keine Kekse mehr geklaut.",
+    "Sie hat Lippenstift getragen, dauernd aufs Handy geguckt und beim Aufräumen gesungen.",
+    "„Bist du verliebt, oder bist du krank?“, hab ich gefragt.",
+    "„Weder noch“, hat sie gesagt und ist knallrot geworden."
+   ],
+   "enS": [
+    "Two months later Jule suddenly stopped stealing biscuits.",
+    "She wore lipstick, kept looking at her phone and sang while tidying up.",
+    "“Are you in love or are you ill?” I asked.",
+    "“Neither,” she said and turned bright red."
+   ],
+   "en": "Two months later Jule suddenly stopped stealing biscuits. She wore lipstick, kept looking at her phone and sang while tidying up. “Are you in love or are you ill?” I asked. “Neither,” she said and turned bright red.",
+   "f": [
+    {
+     "3": 18,
+     "9": 21
+    },
+    {
+     "1": 18,
+     "3": 22,
+     "7": 23,
+     "11": 24
+    },
+    {
+     "9": 25
+    },
+    {
+     "2": 18,
+     "4": 19,
+     "6": 8,
+     "8": 26
+    }
+   ],
+   "w": [
+    [
+     99,
+     100,
+     101,
+     83,
+     52,
+     102,
+     103,
+     63,
+     104,
+     105
+    ],
+    [
+     53,
+     83,
+     106,
+     107,
+     108,
+     109,
+     110,
+     14,
+     3,
+     111,
+     112,
+     113
+    ],
+    [
+     114,
+     82,
+     115,
+     116,
+     114,
+     82,
+     117,
+     118,
+     0,
+     119
+    ],
+    [
+     120,
+     121,
+     83,
+     122,
+     89,
+     3,
+     30,
+     -124,
+     124
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Und dann war da dieser Donnerstag, kurz nach acht, der Laden schon zu.",
+    "Ich wollte nur das Licht ausmachen.",
+    "Aus der Musterküche kam Jules Stimme: „Nicht hier, Philipp. Wenn uns jemand sieht!“",
+    "„Um die Zeit ist doch kein Mensch mehr da“, hat er gesagt."
+   ],
+   "enS": [
+    "And then there was that Thursday, shortly after eight, the store already closed.",
+    "I only wanted to turn off the light.",
+    "From the show kitchen came Jule’s voice: “Not here, Philipp. What if somebody sees us!”",
+    "“There’s nobody left at this time,” he said."
+   ],
+   "en": "And then there was that Thursday, shortly after eight, the store already closed. I only wanted to turn off the light. From the show kitchen came Jule’s voice: “Not here, Philipp. What if somebody sees us!” “There’s nobody left at this time,” he said.",
+   "f": [
+    {
+     "2": 27
+    },
+    {
+     "1": 28,
+     "5": 29
+    },
+    {
+     "3": 30,
+     "12": 31
+    },
+    {
+     "3": 8,
+     "9": 18,
+     "11": 19
+    }
+   ],
+   "w": [
+    [
+     3,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136
+    ],
+    [
+     0,
+     137,
+     95,
+     138,
+     139,
+     140
+    ],
+    [
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     97,
+     147,
+     70,
+     148,
+     149,
+     150,
+     151
+    ],
+    [
+     152,
+     16,
+     153,
+     30,
+     154,
+     155,
+     156,
+     104,
+     127,
+     83,
+     84,
+     89
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ich bin ganz leise die Treppe runter, mit klopfendem Herzen, als wäre ich der Einbrecher.",
+    "Draußen habe ich mir geschworen, den Mund zu halten.",
+    "Ich habe es fast bis Freitagmittag geschafft."
+   ],
+   "enS": [
+    "I went down the stairs very quietly, my heart pounding, as if I were the burglar.",
+    "Outside I swore to myself to keep my mouth shut.",
+    "I almost made it to Friday lunchtime."
+   ],
+   "en": "I went down the stairs very quietly, my heart pounding, as if I were the burglar. Outside I swore to myself to keep my mouth shut. I almost made it to Friday lunchtime.",
+   "f": [
+    {
+     "11": 32
+    },
+    {
+     "1": 33,
+     "4": 34,
+     "8": 35
+    },
+    {
+     "1": 33,
+     "6": 36
+    }
+   ],
+   "w": [
+    [
+     0,
+     157,
+     158,
+     159,
+     16,
+     160,
+     161,
+     27,
+     -163,
+     163,
+     164,
+     165,
+     0,
+     133,
+     -167
+    ],
+    [
+     167,
+     65,
+     0,
+     59,
+     -169,
+     169,
+     170,
+     19,
+     171
+    ],
+    [
+     0,
+     65,
+     31,
+     172,
+     173,
+     174,
+     175
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Probeliegen",
+ "level": "B2",
+ "blurb": "Tarek verkauft Betten und hört alles. Diesmal hört er etwas zu viel.",
+ "clue": {
+  "at": [
+   4,
+   3
+  ],
+  "q": "Was meint Philipp mit „kein Mensch“?",
+  "o": [
+   "Er glaubt, dass alle schon nach Hause gegangen sind.",
+   "Er findet die Kollegen unmenschlich.",
+   "Er hat Tarek gesehen."
+  ],
+  "x": "„Kein Mensch“ heißt im gesprochenen Deutsch einfach „niemand“. Philipp fühlt sich sicher, aber Tarek ist noch da."
+ },
+ "words": [
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "verkaufen",
+   "to sell"
+  ],
+  [
+   "das Bett, -en",
+   "bed"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "mitkriegen",
+   "to hear about, to catch (spoken German)"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "sich legen",
+   "to lie down"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Matratze, -n",
+   "mattress"
+  ],
+  [
+   "gucken",
+   "to look (spoken German)"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Decke, -n",
+   "ceiling"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "quatschen",
+   "to chat (spoken German)"
+  ],
+  [
+   "über",
+   "above, over"
+  ],
+  [
+   "ihr",
+   "her · dative plural"
+  ],
+  [
+   "der Rücken, -",
+   "back, spine"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Ehe, -n",
+   "marriage"
+  ],
+  [
+   "die Schwiegermutter, ¨-",
+   "mother-in-law"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "übrigens",
+   "by the way"
+  ],
+  [
+   "genauso",
+   "just the same, in the same way"
+  ],
+  [
+   "bloß",
+   "merely, only"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "heißen",
+   "to be called"
+  ],
+  [
+   "Tarek",
+   "a first name"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Möbelhaus, ¨-er",
+   "furniture store"
+  ],
+  [
+   "Morgenstern",
+   "name of the store"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Stock, Stockwerke",
+   "floor, storey"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "das Kissen, -",
+   "cushion, pillow"
+  ],
+  [
+   "der Teppich, -e",
+   "rug, carpet"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "die Lieblingskollegin, -nen",
+   "favourite colleague (f.)"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "die Küche, -n",
+   "kitchen"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "klauen",
+   "to pinch, to steal (spoken German)"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Keks, -e",
+   "biscuit"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "bekommen",
+   "to get"
+  ],
+  [
+   "Philipp",
+   "a first name"
+  ],
+  [
+   "Sander",
+   "a surname"
+  ],
+  [
+   "um die",
+   "around, about"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "schick",
+   "smart, stylish"
+  ],
+  [
+   "der Anzug, ¨-e",
+   "suit"
+  ],
+  [
+   "weiß",
+   "white"
+  ],
+  [
+   "der Zahn, ¨-e",
+   "tooth"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "per",
+   "by, via"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "gleich",
+   "straight away"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "die Kollegin, -nen",
+   "colleague (f.)"
+  ],
+  [
+   "Gerlinde",
+   "a first name"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "lächeln",
+   "to smile"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "Herr (title)",
+   "Mr"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "klauen",
+   "to pinch, to nick"
+  ],
+  [
+   "der Lippenstift, -e",
+   "lipstick"
+  ],
+  [
+   "tragen",
+   "to wear"
+  ],
+  [
+   "dauernd",
+   "all the time"
+  ],
+  [
+   "auf",
+   "at the · auf + das"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Aufräumen",
+   "tidying, clearing out"
+  ],
+  [
+   "singen",
+   "to sing"
+  ],
+  [
+   "sein",
+   "are · present, du"
+  ],
+  [
+   "verliebt",
+   "in love"
+  ],
+  [
+   "oder",
+   "or"
+  ],
+  [
+   "krank",
+   "ill"
+  ],
+  [
+   "haben",
+   "have · spoken for: habe"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "weder noch",
+   "neither"
+  ],
+  [
+   "weder … noch",
+   "nor"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "knallrot",
+   "bright red"
+  ],
+  [
+   "werden",
+   "to become"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Donnerstag, -e",
+   "Thursday"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Laden, ¨-",
+   "shop"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "zu",
+   "closed"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Licht, -er",
+   "light"
+  ],
+  [
+   "ausmachen",
+   "to turn off"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Musterküche, -n",
+   "show kitchen"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "Jule",
+   "Jule’s · genitive"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "um",
+   "at"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being"
+  ],
+  [
+   "sein",
+   "am"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "leise",
+   "quiet"
+  ],
+  [
+   "die Treppe, -n",
+   "stairs"
+  ],
+  [
+   "runter",
+   "down · spoken for: hinunter"
+  ],
+  [
+   "klopfen",
+   "to pound, to beat · mit klopfendem Herzen"
+  ],
+  [
+   "das Herz, -en",
+   "heart"
+  ],
+  [
+   "als",
+   "as if"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "der Einbrecher, -",
+   "burglar"
+  ],
+  [
+   "draußen",
+   "outside"
+  ],
+  [
+   "schwören",
+   "to swear"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Mund, ¨-er",
+   "mouth"
+  ],
+  [
+   "den Mund halten",
+   "to keep one’s mouth shut"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "der Freitagmittag",
+   "Friday lunchtime"
+  ],
+  [
+   "schaffen",
+   "to manage, to achieve"
+  ]
+ ],
+ "forms": [
+  [
+   "verkaufen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "verkaufen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "mitkriegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "mitkriegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "legen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "gucken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "anfangen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "quatschen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "heißen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "arbeiten",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "heißen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "planen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lachen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "klauen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bekommen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lächeln",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "klauen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "tragen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "gucken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "singen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ausmachen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "schwören",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "halten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "schaffen",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

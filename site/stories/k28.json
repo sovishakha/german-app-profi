@@ -1,0 +1,1295 @@
+{
+ "id": "k28",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Zimmer 204 kannte ich nur vom Vorbeigehen, da steht der Kopierer.",
+    "Auf dem Schild steht „Personal, Frau Adeyemi“, und darunter ganz klein „Beschwerdestelle“.",
+    "Neun Jahre bin ich daran vorbeigelaufen."
+   ],
+   "enS": [
+    "I only knew room 204 from walking past, that’s where the copier is.",
+    "The sign says “Human Resources, Ms Adeyemi”, and below in tiny letters “Complaints office”.",
+    "For nine years I walked past it."
+   ],
+   "en": "I only knew room 204 from walking past, that’s where the copier is. The sign says “Human Resources, Ms Adeyemi”, and below in tiny letters “Complaints office”. For nine years I walked past it.",
+   "f": [
+    {
+     "2": 0,
+     "8": 1
+    },
+    {
+     "3": 1
+    },
+    {
+     "5": 2
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     11,
+     12,
+     13,
+     8,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     -22
+    ],
+    [
+     22,
+     23,
+     24,
+     3,
+     25,
+     26
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jule hat das Heft auf den Tisch gelegt, vierzehn Seiten.",
+    "Frau Adeyemi hat Wasser eingeschenkt und nichts beschönigt.",
+    "„Fangen Sie an, wo Sie wollen“, hat sie gesagt, „und lassen Sie sich Zeit.“"
+   ],
+   "enS": [
+    "Jule put the exercise book on the table, fourteen pages.",
+    "Ms Adeyemi poured some water and didn’t gloss over anything.",
+    "“Start wherever you like,” she said, “and take your time.”"
+   ],
+   "en": "Jule put the exercise book on the table, fourteen pages. Ms Adeyemi poured some water and didn’t gloss over anything. “Start wherever you like,” she said, “and take your time.”",
+   "f": [
+    {
+     "1": 3,
+     "7": 4
+    },
+    {
+     "2": 3,
+     "4": 5,
+     "7": 6
+    },
+    {
+     "0": 7,
+     "2": 8,
+     "5": 9,
+     "6": 3,
+     "8": 10,
+     "10": 11
+    }
+   ],
+   "w": [
+    [
+     27,
+     28,
+     29,
+     30,
+     11,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    [
+     15,
+     16,
+     28,
+     36,
+     -38,
+     17,
+     38,
+     39
+    ],
+    [
+     40,
+     41,
+     40,
+     42,
+     41,
+     43,
+     28,
+     44,
+     45,
+     17,
+     46,
+     41,
+     47,
+     48
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Bin ich nicht selbst schuld?“, hat Jule irgendwann gefragt.",
+    "„Eine Beziehung unter Kollegen ist Privatsache, die darf Ihnen niemand verbieten“, hat Frau Adeyemi gesagt.",
+    "„Aber er ist Ihr Vorgesetzter. Er hätte es melden sollen, damit ein anderer Ihre Schichten plant.“"
+   ],
+   "enS": [
+    "“Isn’t it my own fault?” Jule asked at some point.",
+    "“A relationship between colleagues is a private matter, nobody may forbid you that,” said Ms Adeyemi.",
+    "“But he is your superior. He should have reported it so that somebody else plans your shifts.”"
+   ],
+   "en": "“Isn’t it my own fault?” Jule asked at some point. “A relationship between colleagues is a private matter, nobody may forbid you that,” said Ms Adeyemi. “But he is your superior. He should have reported it so that somebody else plans your shifts.”",
+   "f": [
+    {
+     "5": 3,
+     "8": 12
+    },
+    {
+     "4": 13,
+     "7": 14,
+     "10": 15,
+     "11": 3,
+     "14": 10
+    },
+    {
+     "2": 13,
+     "6": 16,
+     "8": 17,
+     "9": 18,
+     "15": 19
+    }
+   ],
+   "w": [
+    [
+     24,
+     3,
+     49,
+     50,
+     -52,
+     28,
+     27,
+     52,
+     53
+    ],
+    [
+     54,
+     55,
+     56,
+     57,
+     58,
+     -60,
+     60,
+     61,
+     62,
+     63,
+     64,
+     28,
+     15,
+     16,
+     45
+    ],
+    [
+     65,
+     66,
+     58,
+     67,
+     68,
+     66,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Und dass er immer noch schreibt?“",
+    "„Sie haben Nein gesagt. Ab da ist es Belästigung, egal, wie viele Herzen er malt.“",
+    "Sie hat das gesagt wie eine Uhrzeit, ganz sachlich, und Jule hat zum ersten Mal seit Wochen richtig ausgeatmet."
+   ],
+   "enS": [
+    "“And the fact that he’s still writing?”",
+    "“You said no. From then on it’s harassment, no matter how many hearts he draws.”",
+    "She said it like the time of day, quite matter-of-factly, and Jule breathed out properly for the first time in weeks."
+   ],
+   "en": "“And the fact that he’s still writing?” “You said no. From then on it’s harassment, no matter how many hearts he draws.” She said it like the time of day, quite matter-of-factly, and Jule breathed out properly for the first time in weeks.",
+   "f": [
+    {
+     "5": 20
+    },
+    {
+     "1": 21,
+     "3": 10,
+     "6": 13,
+     "14": 22
+    },
+    {
+     "1": 3,
+     "3": 10,
+     "11": 3,
+     "18": 23
+    }
+   ],
+   "w": [
+    [
+     17,
+     79,
+     66,
+     80,
+     81,
+     82
+    ],
+    [
+     41,
+     83,
+     84,
+     45,
+     85,
+     7,
+     58,
+     70,
+     -87,
+     87,
+     88,
+     89,
+     90,
+     66,
+     91
+    ],
+    [
+     41,
+     28,
+     29,
+     45,
+     88,
+     54,
+     92,
+     19,
+     -94,
+     17,
+     27,
+     28,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Was passiert jetzt?“, hab ich gefragt.",
+    "„Wir müssen das prüfen, und wir müssen Sie schützen, dazu ist die Firma verpflichtet“, hat sie gesagt.",
+    "„Ihnen darf aus der Beschwerde kein Nachteil entstehen, und Ihnen als Zeuge auch nicht, Herr Mansour.“",
+    "Mein Mund war so trocken, dass ich nur genickt habe."
+   ],
+   "enS": [
+    "“What happens now?” I asked.",
+    "“We have to look into it, and we have to protect you, the company is obliged to do that,” she said.",
+    "“You must not suffer any disadvantage from the complaint, and nor must you as a witness, Mr Mansour.”",
+    "My mouth was so dry that I only nodded."
+   ],
+   "en": "“What happens now?” I asked. “We have to look into it, and we have to protect you, the company is obliged to do that,” she said. “You must not suffer any disadvantage from the complaint, and nor must you as a witness, Mr Mansour.” My mouth was so dry that I only nodded.",
+   "f": [
+    {
+     "1": 24,
+     "5": 12
+    },
+    {
+     "1": 25,
+     "3": 26,
+     "6": 25,
+     "8": 27,
+     "10": 13,
+     "14": 3,
+     "16": 10
+    },
+    {
+     "1": 14,
+     "7": 28
+    },
+    {
+     "2": 29,
+     "8": 30,
+     "9": 31
+    }
+   ],
+   "w": [
+    [
+     101,
+     102,
+     103,
+     104,
+     3,
+     53
+    ],
+    [
+     105,
+     106,
+     29,
+     107,
+     17,
+     105,
+     106,
+     41,
+     108,
+     109,
+     58,
+     110,
+     111,
+     -113,
+     28,
+     44,
+     45
+    ],
+    [
+     62,
+     61,
+     113,
+     114,
+     -116,
+     116,
+     117,
+     -119,
+     17,
+     62,
+     119,
+     -121,
+     121,
+     49,
+     122,
+     123
+    ],
+    [
+     124,
+     125,
+     126,
+     127,
+     128,
+     79,
+     3,
+     4,
+     129,
+     83
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Auf dem Flur kam uns Philipp entgegen, mit Kaffee und guter Laune.",
+    "„Na, ihr zwei? Kopierer kaputt?“",
+    "„Nein“, hat Jule gesagt und ihn dabei angesehen.",
+    "„Der funktioniert endlich.“"
+   ],
+   "enS": [
+    "In the corridor Philipp came towards us, with coffee and in a good mood.",
+    "“Well, you two? Copier broken?”",
+    "“No,” said Jule, looking at him.",
+    "“It’s finally working.”"
+   ],
+   "en": "In the corridor Philipp came towards us, with coffee and in a good mood. “Well, you two? Copier broken?” “No,” said Jule, looking at him. “It’s finally working.”",
+   "f": [
+    {
+     "3": 32,
+     "6": 33
+    },
+    {},
+    {
+     "1": 3,
+     "3": 10,
+     "7": 34
+    },
+    {
+     "1": 35
+    }
+   ],
+   "w": [
+    [
+     11,
+     12,
+     130,
+     131,
+     132,
+     133,
+     131,
+     134,
+     135,
+     17,
+     136,
+     -138
+    ],
+    [
+     138,
+     139,
+     140,
+     10,
+     141
+    ],
+    [
+     84,
+     28,
+     27,
+     45,
+     17,
+     142,
+     143,
+     144
+    ],
+    [
+     9,
+     145,
+     146
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Zimmer 204",
+ "level": "B2",
+ "blurb": "Es gibt eine Stelle dafür. Sie liegt gleich neben dem Kopierer.",
+ "clue": {
+  "at": [
+   2,
+   2
+  ],
+  "q": "Was hat Philipp nach Frau Adeyemi falsch gemacht?",
+  "o": [
+   "Er hat die Beziehung nicht gemeldet.",
+   "Er hat sich in eine Kollegin verliebt.",
+   "Er hat zu oft die Schicht gewechselt."
+  ],
+  "x": "„Er hätte es melden sollen“ heißt: Er hat es nicht getan. Die Liebe selbst ist Privatsache."
+ },
+ "words": [
+  [
+   "das Zimmer, -",
+   "room"
+  ],
+  [
+   "204",
+   "two hundred and four"
+  ],
+  [
+   "kennen",
+   "to know (a person, a place)"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "das Vorbeigehen",
+   "walking past"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Kopierer, -",
+   "photocopier"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Schild, -er",
+   "sign"
+  ],
+  [
+   "das Personal",
+   "staff"
+  ],
+  [
+   "Frau (title)",
+   "Ms, Mrs"
+  ],
+  [
+   "Adeyemi",
+   "a surname"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "darunter",
+   "below it, underneath"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "die Beschwerdestelle, -n",
+   "complaints office"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "sein",
+   "am"
+  ],
+  [
+   "daran",
+   "past it"
+  ],
+  [
+   "vorbeilaufen (an)",
+   "to walk past"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Heft, -e",
+   "notebook, exercise book"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "legen",
+   "to put"
+  ],
+  [
+   "vierzehn",
+   "fourteen"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "das Wasser",
+   "water"
+  ],
+  [
+   "einschenken",
+   "to pour"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "beschönigen",
+   "to gloss over"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "lassen",
+   "to let; with sich: can be"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "die Zeit, -en",
+   "time"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "schuld sein",
+   "to be to blame"
+  ],
+  [
+   "irgendwann",
+   "at some point"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Beziehung, -en",
+   "relationship"
+  ],
+  [
+   "unter",
+   "between, among"
+  ],
+  [
+   "der Kollege, -n",
+   "colleague"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Privatsache, -n",
+   "private matter"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "Ihnen",
+   "you · dative, polite"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "verbieten",
+   "to forbid"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "ihr",
+   "their; her"
+  ],
+  [
+   "der / die Vorgesetzte, -n",
+   "superior, manager"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "melden",
+   "to report"
+  ],
+  [
+   "sollen",
+   "should, to be supposed to"
+  ],
+  [
+   "damit",
+   "so that"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "andere",
+   "other, another"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Schicht, -en",
+   "shift"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "nein",
+   "no"
+  ],
+  [
+   "ab",
+   "from"
+  ],
+  [
+   "die Belästigung, -en",
+   "harassment"
+  ],
+  [
+   "egal",
+   "all the same, not important"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "viele",
+   "many"
+  ],
+  [
+   "das Herz, -en",
+   "heart"
+  ],
+  [
+   "malen",
+   "to paint"
+  ],
+  [
+   "die Uhrzeit, -en",
+   "time (of day)"
+  ],
+  [
+   "sachlich",
+   "factual, objective"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "richtig",
+   "properly, really"
+  ],
+  [
+   "ausatmen",
+   "to breathe out"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "haben",
+   "have · spoken for: habe"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "müssen",
+   "to have to, must"
+  ],
+  [
+   "prüfen",
+   "to check, to test"
+  ],
+  [
+   "schützen",
+   "to protect"
+  ],
+  [
+   "dazu",
+   "to it, for it · da + zu"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "verpflichtet sein zu",
+   "to be obliged to"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Beschwerde, -n",
+   "complaint"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "der Nachteil, -e",
+   "disadvantage"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "der Zeuge, -n",
+   "witness"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "Herr (title)",
+   "Mr"
+  ],
+  [
+   "Mansour",
+   "a surname"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "der Mund, ¨-er",
+   "mouth"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "trocken",
+   "dry, drily"
+  ],
+  [
+   "nicken",
+   "to nod"
+  ],
+  [
+   "der Flur, -e",
+   "hallway"
+  ],
+  [
+   "entgegenkommen",
+   "to come towards"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "Philipp",
+   "a first name"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Kaffee",
+   "coffee"
+  ],
+  [
+   "gut",
+   "good"
+  ],
+  [
+   "die Laune, -n",
+   "mood"
+  ],
+  [
+   "na",
+   "well"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "kaputt",
+   "broken"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "dabei",
+   "in doing so, in the process"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "funktionieren",
+   "to work, to function"
+  ],
+  [
+   "endlich",
+   "finally, at last"
+  ]
+ ],
+ "forms": [
+  [
+   "kennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "vorbeilaufen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "legen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "einschenken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "beschönigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anfangen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "anfangen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "wollen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verbieten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   0
+  ],
+  [
+   "melden",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sollen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "planen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "malen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausatmen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "passieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "müssen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "prüfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "schützen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "entstehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nicken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "entgegenkommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entgegenkommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "ansehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "funktionieren",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

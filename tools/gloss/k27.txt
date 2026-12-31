@@ -1,0 +1,11 @@
+um@0.0=umfallen|to fall over
+fällt=umfallen|to fall over
+gleich=gleich|just as well
+rein=hereinkommen|to come in · spoken: reinkommen
+was@0.1=was|something · spoken for: etwas
+zieht=es zieht|there is a draught
+legt=legen|to put
+Seite=die Seite, -n|page
+auf@5.2=aufschreiben|to write down
+lassen@3.1=lassen|to have (something done)
+genommen=nehmen|to take

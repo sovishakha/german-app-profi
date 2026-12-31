@@ -1,0 +1,51 @@
+# n06 | Drei Männer und ein Zelt | A2+ | Natur & Abenteuer | Kein Hotel, kein Handy, kein Plan. Was soll da schiefgehen?
+==
+„Nur wir drei, der See und die {{Sterne}}“, hatte Onkel Rainer gesagt. = “Just the three of us, the lake and the stars,” Uncle Rainer had said.
+Mein Cousin und ich glaubten ihm {{sofort}}. = My cousin and I believed him at once.
+Am Samstag fuhren wir mit einem alten Boot auf eine kleine {{Insel}}. = On Saturday we took an old boat to a small island.
+Der Himmel war blau, das Wasser {{glatt}} wie ein Spiegel. = The sky was blue, the water smooth as a mirror.
+Rainer trug einen Hut, eine Sonnenbrille und sehr kurze {{Hosen}}. = Rainer was wearing a hat, sunglasses and very short trousers.
+==
+Das Zelt hatte er seit zwanzig Jahren nicht mehr {{benutzt}}. = He hadn’t used the tent for twenty years.
+Es roch nach Käse, und eine Stange {{fehlte}}. = It smelled of cheese, and one pole was missing.
+„Kein {{Problem}}“, sagte Rainer und nahm ein Ruder vom Boot. = “No problem,” said Rainer and took an oar from the boat.
+Dann sammelten wir {{Holz}} und machten ein Feuer. = Then we collected wood and made a fire.
+Es gab Würstchen, die außen schwarz und innen {{roh}} waren. = There were sausages that were black on the outside and raw on the inside.
+Trotzdem war ich selten so {{glücklich}}. = Still, I have rarely been so happy.
+==
+Gegen zehn wurde der Wind {{stärker}}. = Around ten the wind grew stronger.
+Eine dicke Wolke schob sich vor den {{Mond}}. = A thick cloud moved in front of the moon.
+Zuerst kam der Blitz, dann der Donner, und dann kam der {{Regen}}. = First came the lightning, then the thunder, and then came the rain.
+„Das geht gleich {{vorbei}}“, rief Rainer. = “It’ll be over in a moment,” shouted Rainer.
+Zwei Minuten später flog unser Zelt über die Insel wie ein großer grüner {{Vogel}}. = Two minutes later our tent flew across the island like a big green bird.
+==
+Wir rannten unter die Bäume, nass bis auf die {{Haut}}. = We ran under the trees, soaked to the skin.
+„Nicht unter die Bäume!“, schrie mein Cousin, „da schlägt der {{Blitz}} ein!“ = “Not under the trees!” screamed my cousin, “that’s where lightning strikes!”
+Also legten wir uns hinter einen großen Stein in den {{Sand}}. = So we lay down in the sand behind a big rock.
+Meine Zähne klapperten, und im {{Gebüsch}} bewegte sich etwas. = My teeth were chattering, and something was moving in the bushes.
+„Gibt es hier Wölfe?“, fragte ich {{leise}}. = “Are there wolves here?” I asked quietly.
+„Auf einer {{Insel}}?“, sagte Rainer, aber er klang nicht sicher. = “On an island?” said Rainer, but he didn’t sound sure.
+==
+Der Wolf war eine {{Ente}}. = The wolf was a duck.
+Sie setzte sich neben uns, als wären wir alte {{Freunde}}. = She sat down next to us as if we were old friends.
+Gegen Morgen hörte der Regen auf, und über dem See lag dichter {{Nebel}}. = Towards morning the rain stopped, and thick fog lay over the lake.
+Dann ging die Sonne auf, erst rosa, dann {{golden}}. = Then the sun rose, first pink, then golden.
+Keiner von uns sagte ein {{Wort}}. = None of us said a word.
+So etwas Schönes hatte ich noch nie {{gesehen}}. = I had never seen anything so beautiful.
+==
+Unser Zelt fanden wir am anderen {{Ufer}}, in einem Baum. = We found our tent on the other shore, in a tree.
+Meine Mutter fragte am Abend, wie es {{gewesen}} sei. = In the evening my mother asked what it had been like.
+„Kalt, nass und {{gefährlich}}“, sagte ich. = “Cold, wet and dangerous,” I said.
+„Also nie {{wieder}}?“ = “So never again?”
+Mein Cousin und ich sahen uns {{an}}. = My cousin and I looked at each other.
+„Nächstes Jahr {{nehmen}} wir zwei Zelte mit“, sagte er. = “Next year we’ll take two tents,” he said.
+X Schnee, Hotel, warm, Berg, schlafen, laut
+G das Zelt, -e=tent ; die Insel, -n=island ; das Feuer, -=fire ; der Blitz, -e=lightning ; der Donner=thunder ; der Nebel=fog ; das Ufer, -=shore, bank ; der Mond=moon ; der Stern, -e=star ; die Ente, -n=duck
+Q Was fehlte am Zelt? | Ein Fenster. ; Eine Stange. ; Der Boden. ; Die Tür. | 2 | Rainer nahm stattdessen ein Ruder.
+Q Was passierte mit dem Zelt? | Es verbrannte. ; Rainer verkaufte es. ; Die Ente machte es kaputt. ; Der Wind nahm es mit. | 4 | Es flog über die Insel wie ein großer Vogel.
+Q Warum durften sie nicht unter den Bäumen bleiben? | Wegen des Blitzes. ; Wegen der Wölfe. ; Weil dort eine Ente saß. ; Weil es zu dunkel war. | 1 | Der Blitz schlägt oft in Bäume ein.
+Q Was war im Gebüsch? | Ein Wolf. ; Ein Hund. ; Eine Ente. ; Ein Mensch. | 3 | Sie setzte sich später neben die drei.
+Q Wie fanden die Jungen das Wochenende? | Langweilig. ; So schlimm, dass sie nie wieder fahren. ; Gefährlich, aber schön. ; Zu kurz. | 3 | Nächstes Jahr wollen sie zwei Zelte mitnehmen.
+W Fassen Sie in 1–2 Sätzen zusammen, was in der Nacht passiert ist. | In der Nacht gab es ein Gewitter, und der Wind hat das Zelt weggetragen. Die drei haben hinter einem Stein auf den Morgen gewartet. | Gewitter ; Wind ; Zelt ; gewartet
+W Schlafen Sie lieber im Zelt oder im Hotel? Schreiben Sie zwei Sätze. | Ich schlafe lieber im Hotel, weil ich ein richtiges Bett brauche. Im Sommer würde ich aber gern einmal zelten. | lieber ; weil ; Bett ; würde
+C das Boot, -e=boat=Boot ; der Himmel=sky=Himmel ; die Wolke, -n=cloud=Wolke ; der Wind, -e=wind=Wind ; die Haut=skin=Haut ; der Stein, -e=stone, rock=Stein ; der Zahn, ¨-e=tooth=Zähne ; schreien=to scream=schrie

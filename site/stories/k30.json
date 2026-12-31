@@ -1,0 +1,1274 @@
+{
+ "id": "k30",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Natürlich war danach nicht alles wieder gut, so läuft das nur im Film.",
+    "Manche haben Jule gemieden, andere waren plötzlich viel zu nett.",
+    "Und irgendwer hat weiter behauptet, sie hätte ihn reingelegt."
+   ],
+   "enS": [
+    "Of course not everything was fine again afterwards, it only goes like that in films.",
+    "Some people avoided Jule, others were suddenly much too nice.",
+    "And somebody kept claiming she had set him up."
+   ],
+   "en": "Of course not everything was fine again afterwards, it only goes like that in films. Some people avoided Jule, others were suddenly much too nice. And somebody kept claiming she had set him up.",
+   "f": [
+    {
+     "1": 0,
+     "8": 1
+    },
+    {
+     "1": 2,
+     "3": 3,
+     "5": 4
+    },
+    {
+     "2": 5,
+     "4": 6,
+     "6": 7,
+     "8": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     13,
+     14,
+     15,
+     -17,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    [
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     -32
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Da ist etwas passiert, womit keiner gerechnet hat.",
+    "Ralf hat sich in der Pause hingestellt, rot bis zu den Ohren.",
+    "„Mein Spruch beim Sommerfest war unter aller Sau“, hat er gesagt.",
+    "„Und wer hier noch einmal schlecht über die Jule redet, kriegt es mit mir zu tun.“"
+   ],
+   "enS": [
+    "Then something happened that nobody had expected.",
+    "Ralf stood up during the break, red to the tips of his ears.",
+    "“My remark at the summer party was absolutely dreadful,” he said.",
+    "“And anybody who speaks badly of Jule here again will have me to deal with.”"
+   ],
+   "en": "Then something happened that nobody had expected. Ralf stood up during the break, red to the tips of his ears. “My remark at the summer party was absolutely dreadful,” he said. “And anybody who speaks badly of Jule here again will have me to deal with.”",
+   "f": [
+    {
+     "1": 9,
+     "3": 10,
+     "6": 11,
+     "7": 5
+    },
+    {
+     "1": 5,
+     "6": 12
+    },
+    {
+     "4": 0,
+     "8": 5,
+     "10": 13
+    },
+    {
+     "9": 14,
+     "10": 15,
+     "15": 16
+    }
+   ],
+   "w": [
+    [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     36,
+     25
+    ],
+    [
+     38,
+     25,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     21,
+     46,
+     47
+    ],
+    [
+     48,
+     49,
+     50,
+     51,
+     1,
+     52,
+     53,
+     -55,
+     25,
+     55,
+     56
+    ],
+    [
+     23,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     15,
+     64,
+     65,
+     66,
+     67,
+     68,
+     21,
+     69
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Danke, Ralf“, hat Jule gesagt.",
+    "„Aber ich brauch keinen, der mich beschützt.",
+    "Mir reicht einer, der im richtigen Moment nicht lacht.“",
+    "Da haben wir alle in unsere Tassen geguckt, ich am längsten."
+   ],
+   "enS": [
+    "“Thank you, Ralf,” said Jule.",
+    "“But I don’t need anybody to protect me.",
+    "Somebody who doesn’t laugh at the right moment is enough for me.”",
+    "Then we all looked into our cups, me the longest."
+   ],
+   "en": "“Thank you, Ralf,” said Jule. “But I don’t need anybody to protect me. Somebody who doesn’t laugh at the right moment is enough for me.” Then we all looked into our cups, me the longest.",
+   "f": [
+    {
+     "2": 5,
+     "4": 13
+    },
+    {
+     "2": 17,
+     "6": 18
+    },
+    {
+     "1": 19,
+     "8": 20
+    },
+    {
+     "1": 2,
+     "7": 21
+    }
+   ],
+   "w": [
+    [
+     70,
+     38,
+     25,
+     15,
+     56
+    ],
+    [
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     -78
+    ],
+    [
+     78,
+     79,
+     80,
+     75,
+     11,
+     81,
+     82,
+     3,
+     83
+    ],
+    [
+     32,
+     14,
+     84,
+     85,
+     40,
+     86,
+     87,
+     88,
+     72,
+     89,
+     90
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im Oktober hat die Zentrale eine Nachfolgerin gesucht.",
+    "„Bewirb dich doch!“, hab ich zu Jule gesagt.",
+    "„Damit sie sagen, ich hätte mich hochgeschlafen?“",
+    "„Die reden sowieso“, hat Gerlinde gesagt.",
+    "„Dann sollen sie wenigstens über was Gutes reden.“"
+   ],
+   "enS": [
+    "In October head office was looking for a successor.",
+    "“Why don’t you apply!” I said to Jule.",
+    "“So that they can say I slept my way to the top?”",
+    "“They’ll talk anyway,” said Gerlinde.",
+    "“So at least let them talk about something good.”"
+   ],
+   "en": "In October head office was looking for a successor. “Why don’t you apply!” I said to Jule. “So that they can say I slept my way to the top?” “They’ll talk anyway,” said Gerlinde. “So at least let them talk about something good.”",
+   "f": [
+    {
+     "2": 5,
+     "7": 22
+    },
+    {
+     "0": 23,
+     "7": 13
+    },
+    {
+     "2": 24,
+     "4": 7
+    },
+    {
+     "1": 25,
+     "3": 5,
+     "5": 13
+    },
+    {
+     "1": 26,
+     "7": 25
+    }
+   ],
+   "w": [
+    [
+     11,
+     91,
+     25,
+     92,
+     93,
+     94,
+     95,
+     96
+    ],
+    [
+     97,
+     98,
+     99,
+     100,
+     72,
+     21,
+     15,
+     56
+    ],
+    [
+     101,
+     28,
+     56,
+     72,
+     29,
+     76,
+     -103
+    ],
+    [
+     63,
+     64,
+     -104,
+     25,
+     104,
+     56
+    ],
+    [
+     105,
+     106,
+     28,
+     107,
+     62,
+     108,
+     109,
+     64
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Seit November ist Jule Chefin vom ganzen Haus.",
+    "Ihre erste Regel hängt neben der Kaffeemaschine: „Wer über jemanden redet, redet zuerst mit ihm.“",
+    "Die zweite steht nirgends, aber alle kennen sie: Ein Nein braucht keine Begründung."
+   ],
+   "enS": [
+    "Since November Jule has been in charge of the whole store.",
+    "Her first rule hangs next to the coffee machine: “Before you talk about somebody, talk to them.”",
+    "The second isn’t written down anywhere, but everybody knows it: a no doesn’t need a reason."
+   ],
+   "en": "Since November Jule has been in charge of the whole store. Her first rule hangs next to the coffee machine: “Before you talk about somebody, talk to them.” The second isn’t written down anywhere, but everybody knows it: a no doesn’t need a reason.",
+   "f": [
+    {
+     "2": 9
+    },
+    {
+     "3": 27,
+     "10": 14,
+     "11": 14
+    },
+    {
+     "2": 28,
+     "6": 29,
+     "10": 30
+    }
+   ],
+   "w": [
+    [
+     110,
+     111,
+     33,
+     15,
+     112,
+     113,
+     114,
+     115
+    ],
+    [
+     116,
+     117,
+     118,
+     119,
+     120,
+     41,
+     121,
+     122,
+     62,
+     123,
+     64,
+     64,
+     124,
+     67,
+     125
+    ],
+    [
+     63,
+     126,
+     127,
+     128,
+     71,
+     85,
+     129,
+     28,
+     130,
+     131,
+     132,
+     133,
+     -135
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Gestern lag auf meinem Kopfkissen in der Ausstellung ein Zettel: „Verziehen. J.“",
+    "Und von meinen Keksen hat einer gefehlt."
+   ],
+   "enS": [
+    "Yesterday there was a note on my pillow in the showroom: “Forgiven. J.”",
+    "And one of my biscuits was missing."
+   ],
+   "en": "Yesterday there was a note on my pillow in the showroom: “Forgiven. J.” And one of my biscuits was missing.",
+   "f": [
+    {
+     "1": 31,
+     "10": 32
+    },
+    {
+     "4": 5,
+     "6": 33
+    }
+   ],
+   "w": [
+    [
+     135,
+     136,
+     137,
+     138,
+     139,
+     40,
+     41,
+     140,
+     130,
+     141,
+     142,
+     143
+    ],
+    [
+     23,
+     144,
+     145,
+     146,
+     25,
+     80,
+     147
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Zimmer mit Aussicht",
+ "level": "B2",
+ "blurb": "Eine neue Chefin, eine alte Regel und ein letzter Keks.",
+ "clue": {
+  "at": [
+   2,
+   2
+  ],
+  "q": "Worüber ärgert sich Jule in Wahrheit?",
+  "o": [
+   "Dass beim Sommerfest auch die anderen gelacht haben.",
+   "Dass Ralf sich zu spät entschuldigt hat.",
+   "Dass niemand sie beschützen will."
+  ],
+  "x": "„Einer, der im richtigen Moment nicht lacht“: Tarek hatte aus Reflex mitgelacht. Deshalb guckt er am längsten in seine Tasse."
+ },
+ "words": [
+  [
+   "natürlich",
+   "of course, natural"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "gut",
+   "good, well"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "laufen",
+   "to go, to work out"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Film, -e",
+   "film"
+  ],
+  [
+   "manche",
+   "some"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "meiden",
+   "to avoid"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "nett",
+   "nice"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "irgendwer",
+   "somebody"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "weiter",
+   "further, on, to keep doing something"
+  ],
+  [
+   "behaupten",
+   "to claim"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "reinlegen",
+   "to set up, to trick (spoken German)"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "rechnen mit",
+   "to expect"
+  ],
+  [
+   "kein",
+   "none, not any"
+  ],
+  [
+   "Ralf",
+   "a first name"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Pause, -n",
+   "break"
+  ],
+  [
+   "sich hinstellen",
+   "to stand up"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "das Ohr, -en",
+   "ear"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "der Spruch, ¨-e",
+   "remark"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Sommerfest, -e",
+   "summer party"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "alle",
+   "of all · genitive"
+  ],
+  [
+   "unter aller Sau",
+   "absolutely dreadful (rude idiom)"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "über",
+   "about"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "kriegen",
+   "to get (spoken German)"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "tun",
+   "to do"
+  ],
+  [
+   "danke",
+   "thank you"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "brauchen",
+   "to need · spoken for: brauche"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "beschützen",
+   "to protect"
+  ],
+  [
+   "ich",
+   "me · dative"
+  ],
+  [
+   "reichen",
+   "to be enough"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "richtig",
+   "right, correct"
+  ],
+  [
+   "der Moment, -e",
+   "moment"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "die Tasse, -n",
+   "cup"
+  ],
+  [
+   "gucken",
+   "to look (spoken German)"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "lang",
+   "long · am längsten: the longest"
+  ],
+  [
+   "der Oktober",
+   "October"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Zentrale, -n",
+   "head office"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Nachfolgerin, -nen",
+   "successor (f.)"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search for"
+  ],
+  [
+   "sich bewerben",
+   "to apply"
+  ],
+  [
+   "du",
+   "you · accusative of du"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "haben",
+   "have · spoken for: habe"
+  ],
+  [
+   "damit",
+   "with that"
+  ],
+  [
+   "sich hochschlafen",
+   "to sleep one’s way to the top (nasty phrase)"
+  ],
+  [
+   "sowieso",
+   "anyway"
+  ],
+  [
+   "Gerlinde",
+   "a first name"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sollen",
+   "should, to be supposed to"
+  ],
+  [
+   "wenigstens",
+   "at least"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "etwas Gutes",
+   "something good"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "der November",
+   "November"
+  ],
+  [
+   "die Chefin, -nen",
+   "boss (f.)"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "die Kaffeemaschine, -n",
+   "coffee machine"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "jemand",
+   "somebody · accusative"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "nirgends",
+   "nowhere"
+  ],
+  [
+   "kennen",
+   "to know"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "nein",
+   "no"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Begründung, -en",
+   "reasons given, explanation"
+  ],
+  [
+   "gestern",
+   "yesterday"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "mein",
+   "my · dative"
+  ],
+  [
+   "das Kopfkissen, -",
+   "pillow"
+  ],
+  [
+   "die Ausstellung, -en",
+   "showroom, exhibition"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "verzeihen",
+   "to forgive"
+  ],
+  [
+   "J.",
+   "initial: Jule"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "mein",
+   "my · accusative masculine"
+  ],
+  [
+   "der Keks, -e",
+   "biscuit"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ]
+ ],
+ "forms": [
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "laufen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "meiden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "behaupten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   0
+  ],
+  [
+   "reinlegen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "passieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rechnen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "hinstellen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "reden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kriegen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "tun",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present, ich · spoken for: brauche",
+   0
+  ],
+  [
+   "beschützen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "reichen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lachen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gucken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "suchen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "bewerben",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "reden",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sollen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "hängen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kennen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verzeihen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "fehlen",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

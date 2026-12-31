@@ -1,0 +1,47 @@
+# n09 | Der Drache hat Hunger | A2+ | Theater & Schule | Ein Schultheater, zwei Hexen und ein Prinz, der seinen Text vergisst.
+==
+Einmal im Jahr spielt unsere Schule {{Theater}}, und in diesem Jahr war die 5b dran. = Once a year our school puts on a play, and this year it was class 5b’s turn.
+Das Stück hieß „Die Königin und der {{Drache}}“, geschrieben von den Kindern selbst. = The play was called “The Queen and the Dragon”, written by the children themselves.
+Es gab einen König, einen Prinzen, drei Zwerge, einen Riesen und zwei {{Hexen}}, weil zwei Mädchen unbedingt Hexe sein wollten. = There was a king, a prince, three dwarves, a giant and two witches, because two girls absolutely wanted to be the witch.
+Ich bin die Lehrerin und war so nervös wie noch {{nie}}. = I’m the teacher and was more nervous than ever before.
+==
+Der Saal war voll, vorne saßen die Eltern, hinten die {{Großeltern}}. = The hall was full, the parents sitting at the front, the grandparents at the back.
+Der Vorhang ging auf, und die {{Königin}} trat auf die Bühne. = The curtain opened, and the queen stepped onto the stage.
+„Ein Drache hat meinen {{Schatz}} gestohlen!“, rief sie. = “A dragon has stolen my treasure!” she cried.
+„Wer ihn {{besiegt}}, bekommt die Hälfte meines Reiches.“ = “Whoever defeats him will get half of my kingdom.”
+Ihre Krone war aus Pappe und {{rutschte}} ihr über die Augen. = Her crown was made of cardboard and slipped down over her eyes.
+==
+Dann kam der Prinz auf einem {{Besen}}, denn ein Pferd hatten wir nicht. = Then came the prince on a broom, because we didn’t have a horse.
+Er zog sein Schwert und sagte: „Ich … ich …“, und dann sagte er gar {{nichts}} mehr. = He drew his sword and said: “I … I …”, and then he said nothing at all.
+Leon hatte seinen Text {{vergessen}}. = Leon had forgotten his lines.
+Im Saal wurde es {{still}}, und ich hörte mein eigenes Herz. = The hall went quiet, and I heard my own heart.
+„Ich kämpfe {{niemals}} vor dem Mittagessen“, sagte er schließlich. = “I never fight before lunch,” he said at last.
+Das stand nicht im {{Stück}}. = That wasn’t in the play.
+==
+Das Publikum {{lachte}}, und Leon wurde mutig. = The audience laughed, and Leon grew brave.
+„Drache, hast du auch {{Hunger}}?“, rief er in die Höhle. = “Dragon, are you hungry too?” he called into the cave.
+Der Drache bestand aus zwei Kindern unter einer grünen {{Decke}}. = The dragon consisted of two children under a green blanket.
+Vorne schüttelte er den Kopf, hinten {{nickte}} er mit dem Schwanz. = At the front he shook his head, at the back he nodded with his tail.
+„{{Ja}}!“, sagte endlich eine Stimme aus der Mitte. = “Yes!” said a voice from the middle at last.
+==
+Nun passierte alles {{anders}} als geplant. = Now everything happened differently from planned.
+Die Hexen zauberten keinen Fluch, sondern eine {{Suppe}}. = The witches didn’t conjure up a curse but a soup.
+Der Riese deckte den Tisch, und die Zwerge holten unsichtbare {{Teller}}. = The giant laid the table, and the dwarves fetched invisible plates.
+Der Drache gab den Schatz zurück, weil man Gold nicht {{essen}} kann. = The dragon gave the treasure back because you can’t eat gold.
+Und niemand musste {{sterben}}. = And nobody had to die.
+==
+Am Ende standen alle Hand in {{Hand}} da und verbeugten sich. = At the end they all stood there hand in hand and took a bow.
+Die Eltern {{klatschten}} und trampelten mit den Füßen, und ein Opa pfiff durch die Finger. = The parents clapped and stamped their feet, and one grandpa whistled through his fingers.
+„War das alles {{geplant}}?“, fragte mich der Schulleiter. = “Was all that planned?” the headmaster asked me.
+„Jedes {{Wort}}“, sagte ich. = “Every word,” I said.
+Leon zwinkerte mir zu und biss in ein echtes {{Brötchen}}. = Leon winked at me and bit into a real bread roll.
+X Lied, Direktorin, langweilig, Film, Hund, traurig
+G der Drache, -n=dragon ; die Hexe, -n=witch ; der König, -e=king ; die Königin, -nen=queen ; der Prinz, -en=prince ; der Zwerg, -e=dwarf ; der Riese, -n=giant ; das Schwert, -er=sword ; der Schatz, ¨-e=treasure ; besiegen=to defeat
+Q Warum gab es zwei Hexen? | Zwei Mädchen wollten die Rolle. ; So stand es im Buch. ; Ein Kind war krank. ; Die Lehrerin mochte Hexen. | 1 | Beide wollten unbedingt Hexe sein.
+Q Was war Leons Problem? | Sein Schwert war kaputt. ; Er hatte Angst vor dem Drachen. ; Er hatte Hunger. ; Er wusste seinen Text nicht mehr. | 4 | Er sagte nur: „Ich … ich …“
+Q Wie löste er das Problem? | Er lief von der Bühne. ; Er fragte die Lehrerin. ; Er erfand einen neuen Satz. ; Er las den Text vor. | 3 | „Ich kämpfe niemals vor dem Mittagessen.“
+Q Warum gab der Drache den Schatz zurück? | Der Prinz hatte ihn besiegt. ; Gold kann man nicht essen. ; Die Königin weinte. ; Die Hexen befahlen es. | 2 | Er hatte Hunger und wollte lieber Suppe.
+Q Stimmt die Antwort der Lehrerin am Ende? | Ja, alles stand im Text. ; Ja, sie hatte es heimlich geändert. ; Nein, das meiste war erfunden. ; Nein, sie kannte das Stück nicht. | 3 | Sie sagt „Jedes Wort“ mit einem Lächeln: Eigentlich lief alles anders.
+W Fassen Sie in 1–2 Sätzen zusammen, wie das Stück geendet hat. | Der Prinz und der Drache haben nicht gekämpft, sondern zusammen gegessen. Der Drache hat den Schatz zurückgegeben. | gekämpft ; sondern ; gegessen ; zurückgegeben
+W Haben Sie schon einmal vor Publikum gesprochen? Schreiben Sie zwei Sätze. | Ich habe einmal auf einer Hochzeit eine Rede gehalten. Am Anfang war ich sehr nervös, aber dann hat es Spaß gemacht. | Rede ; gehalten ; nervös ; Spaß
+C das Publikum=audience=Publikum ; die Bühne, -n=stage=Bühne ; der Vorhang, ¨-e=curtain=Vorhang ; kämpfen=to fight=kämpfe ; die Höhle, -n=cave=Höhle ; der Schwanz, ¨-e=tail=Schwanz ; der Teller, -=plate=Teller ; das Gold=gold=Gold

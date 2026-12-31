@@ -1,0 +1,17 @@
+lange=lang|long
+Viertel=das Viertel, -|part of town
+an@1.4=vorbei an|past
+vorbei=vorbei an|past
+nach@2.1=nach Luft schnappen|to gasp for breath
+Hause=nach Hause|(to bring) home
+gab=aufgeben|to give up
+auf@3.0=aufgeben|to give up
+an@3.1=anfangen|to begin
+sah@3.4=ansehen|to look at
+an@3.4=ansehen|to look at
+erst@3.4=erst|first
+um@4.0=um|round
+dafür=dafür|for that
+tragen=die Verantwortung tragen|to take responsibility
+an@5.4=denken an|of · denken an
+gegenüber=jemandem gegenüberstehen|to be face to face with somebody

@@ -1,0 +1,10 @@
+mit@0.0=mitkriegen|to hear about, to catch (spoken German)
+kriegt=mitkriegen|to hear about, to catch (spoken German)
+legen=sich legen|to lie down
+um@2.0=um die|around, about
+gleich=gleich|straight away
+noch@3.3=weder … noch|nor
+zu@4.0=zu|closed
+Um@4.3=um|at
+als=als|as if
+halten=den Mund halten|to keep one’s mouth shut

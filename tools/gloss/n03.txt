@@ -1,0 +1,8 @@
+schwer=schwer|heavy
+auf@0.0=aufwachen|to wake up
+ein@0.4=einschlafen|to fall asleep
+schlief=einschlafen|to fall asleep
+aus@2.4=aussehen|to look
+werden@4.4=werden|will · forms the future
+um@5.4=um … zu|in order to
+nach@3.2=riechen nach|of · riechen nach

@@ -1,0 +1,7 @@
+miteinander=miteinander|with each other
+bisschen=ein bisschen|a little bit
+was@1.0=was|something · spoken for: etwas
+zwar=und zwar|in such a way, to be precise
+angesehen=ansehen|to look at
+Erst=erst|at first
+Über=über|about

@@ -1,0 +1,1902 @@
+{
+ "id": "n04",
+ "title": "Nachts im Zoo",
+ "level": "A2+",
+ "theme": "Tiere & Arbeit",
+ "blurb": "Ein Schlüssel fehlt, und ein Käfig ist leer.",
+ "paragraphs": [
+  {
+   "de": [
+    "Seit drei Wochen arbeitet Selma als {{Nachtwächterin}} im Zoo.",
+    "Um acht gehen die letzten Besucher nach {{Hause}}, und dann gehören die Wege ihr und den Tieren.",
+    "Der alte Löwe {{schnarcht}}, die Affen streiten, und die Elefanten schlafen im Stehen.",
+    "Selma hat eine Taschenlampe, ein {{Funkgerät}} und einen Schlüssel für jede Tür.",
+    "Vor Tieren hat sie keine {{Angst}}, sagt sie, nur vor ihrem Chef."
+   ],
+   "enS": [
+    "For three weeks Selma has been working as a night guard at the zoo.",
+    "At eight the last visitors go home, and then the paths belong to her and the animals.",
+    "The old lion snores, the monkeys quarrel, and the elephants sleep standing up.",
+    "Selma has a torch, a radio and a key for every door.",
+    "She isn’t afraid of animals, she says, only of her boss."
+   ],
+   "f": [
+    {
+     "3": 0
+    },
+    {
+     "2": 1,
+     "10": 2
+    },
+    {
+     "3": 3,
+     "6": 4,
+     "10": 5
+    },
+    {
+     "1": 6
+    },
+    {
+     "2": 6,
+     "6": 7
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     -7,
+     7,
+     8
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     12,
+     20,
+     21,
+     17,
+     22,
+     23
+    ],
+    [
+     24,
+     25,
+     26,
+     -28,
+     12,
+     28,
+     29,
+     17,
+     12,
+     30,
+     31,
+     7,
+     32
+    ],
+    [
+     4,
+     33,
+     34,
+     35,
+     36,
+     -38,
+     17,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    [
+     43,
+     23,
+     33,
+     44,
+     45,
+     46,
+     47,
+     44,
+     48,
+     43,
+     49,
+     50
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Gestern um halb drei blieb sie im Vogelhaus plötzlich {{stehen}}.",
+    "Die Tür von einem Käfig stand weit {{offen}}.",
+    "Drinnen lagen nur Federn und eine halbe {{Banane}}.",
+    "Hier wohnte Rico, ein grauer {{Papagei}}, zweiunddreißig Jahre alt und sehr wertvoll.",
+    "Selmas Herz schlug bis zum {{Hals}}."
+   ],
+   "enS": [
+    "Yesterday at half past two she suddenly stopped in the bird house.",
+    "The door of one cage was wide open.",
+    "Inside lay only feathers and half a banana.",
+    "This was the home of Rico, a grey parrot, thirty-two years old and very valuable.",
+    "Selma’s heart was in her mouth."
+   ],
+   "f": [
+    {
+     "4": 8,
+     "9": 9
+    },
+    {
+     "5": 10
+    },
+    {
+     "1": 11
+    },
+    {
+     "1": 12
+    },
+    {
+     "2": 13
+    }
+   ],
+   "w": [
+    [
+     51,
+     9,
+     52,
+     1,
+     53,
+     44,
+     7,
+     54,
+     55,
+     53
+    ],
+    [
+     56,
+     42,
+     57,
+     58,
+     -60,
+     60,
+     61,
+     62
+    ],
+    [
+     63,
+     64,
+     48,
+     -66,
+     17,
+     34,
+     66,
+     67
+    ],
+    [
+     68,
+     69,
+     70,
+     36,
+     71,
+     -73,
+     73,
+     74,
+     25,
+     17,
+     75,
+     76
+    ],
+    [
+     77,
+     78,
+     79,
+     80,
+     81,
+     82
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Hatte ihn jemand {{gestohlen}}?",
+    "Sie griff nach dem Funkgerät, doch da hörte sie eine {{Stimme}}.",
+    "„Hände {{hoch}}!“, rief jemand aus dem Dunkeln.",
+    "Selma hob langsam die Hände, und die Taschenlampe fiel auf den {{Boden}}.",
+    "„Bitte nicht {{schießen}}“, flüsterte sie."
+   ],
+   "enS": [
+    "Had somebody stolen him?",
+    "She reached for the radio, but then she heard a voice.",
+    "“Hands up!” called somebody out of the darkness.",
+    "Selma slowly raised her hands, and the torch fell to the floor.",
+    "“Please don’t shoot,” she whispered."
+   ],
+   "f": [
+    {
+     "0": 14,
+     "3": 15
+    },
+    {
+     "1": 16,
+     "7": 17
+    },
+    {
+     "2": 18
+    },
+    {
+     "1": 19,
+     "8": 20
+    },
+    {
+     "2": 21,
+     "3": 22
+    }
+   ],
+   "w": [
+    [
+     83,
+     84,
+     85,
+     86
+    ],
+    [
+     44,
+     87,
+     88,
+     89,
+     37,
+     90,
+     91,
+     92,
+     44,
+     34,
+     93
+    ],
+    [
+     94,
+     95,
+     96,
+     85,
+     97,
+     89,
+     98
+    ],
+    [
+     4,
+     99,
+     100,
+     12,
+     94,
+     17,
+     56,
+     35,
+     101,
+     102,
+     103,
+     104
+    ],
+    [
+     105,
+     106,
+     -108,
+     -109,
+     44
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Eine Weile passierte {{nichts}}.",
+    "Dann sagte die Stimme: „Guten Appetit. Mahlzeit. {{Feierabend}}!“",
+    "Selma hob die Lampe auf und leuchtete nach {{oben}}.",
+    "Auf dem Rohr unter der Decke saß Rico und sah sehr {{zufrieden}} aus.",
+    "Im Schnabel hatte er einen kleinen {{Schlüssel}}."
+   ],
+   "enS": [
+    "For a while nothing happened.",
+    "Then the voice said: “Enjoy your meal. Lunchtime. Time to go home!”",
+    "Selma picked up the lamp and shone it upwards.",
+    "Rico was sitting on the pipe under the ceiling, looking very pleased.",
+    "In his beak he had a small key."
+   ],
+   "f": [
+    {
+     "2": 23
+    },
+    {
+     "1": 24
+    },
+    {
+     "1": 25,
+     "4": 26,
+     "6": 27
+    },
+    {
+     "6": 28,
+     "9": 29,
+     "12": 30
+    },
+    {
+     "2": 14
+    }
+   ],
+   "w": [
+    [
+     34,
+     109,
+     110,
+     111
+    ],
+    [
+     18,
+     47,
+     56,
+     93,
+     112,
+     112,
+     113,
+     114
+    ],
+    [
+     4,
+     115,
+     56,
+     116,
+     115,
+     17,
+     -118,
+     15,
+     118
+    ],
+    [
+     102,
+     89,
+     -120,
+     120,
+     121,
+     122,
+     123,
+     70,
+     17,
+     124,
+     75,
+     125,
+     124
+    ],
+    [
+     7,
+     -127,
+     127,
+     128,
+     38,
+     129,
+     39
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dass Papageien klug {{sind}}, wusste Selma.",
+    "Dass sie sich selbst die Tür {{aufmachen}}, war ihr neu.",
+    "Sie holte einen Stuhl, Nüsse und einen {{Apfel}}.",
+    "Rico interessierte sich erst für ihre Mütze, dann für ihr {{Ohr}} und am Ende für die Nüsse.",
+    "Um vier saß er wieder in seinem Käfig und {{gähnte}}."
+   ],
+   "enS": [
+    "Selma knew that parrots are clever.",
+    "That they open the door themselves was new to her.",
+    "She fetched a chair, nuts and an apple.",
+    "Rico was interested first in her cap, then in her ear and in the end in the nuts.",
+    "At four he was sitting in his cage again, yawning."
+   ],
+   "f": [
+    {
+     "3": 31,
+     "4": 32
+    },
+    {
+     "6": 33,
+     "7": 34
+    },
+    {
+     "1": 35
+    },
+    {
+     "1": 36
+    },
+    {
+     "2": 28,
+     "9": 37
+    }
+   ],
+   "w": [
+    [
+     130,
+     72,
+     131,
+     132,
+     133,
+     4
+    ],
+    [
+     130,
+     44,
+     134,
+     135,
+     56,
+     42,
+     136,
+     137,
+     21,
+     138
+    ],
+    [
+     44,
+     139,
+     38,
+     140,
+     141,
+     17,
+     38,
+     142
+    ],
+    [
+     70,
+     143,
+     134,
+     144,
+     40,
+     145,
+     146,
+     18,
+     40,
+     21,
+     147,
+     17,
+     148,
+     149,
+     40,
+     12,
+     141
+    ],
+    [
+     9,
+     150,
+     123,
+     128,
+     151,
+     152,
+     153,
+     59,
+     17,
+     -155
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Morgen fragte der Chef, ob die Nacht {{ruhig}} gewesen sei.",
+    "„Völlig ruhig“, sagte Selma und wurde {{rot}}.",
+    "„Hände hoch!“, rief Rico aus dem {{Vogelhaus}}.",
+    "Der Chef sah sie lange an, dann musste er {{grinsen}}.",
+    "„Bei mir hat er damals den {{Hut}} geklaut“, sagte er.",
+    "Seitdem hat Selma vor niemandem mehr {{Angst}}."
+   ],
+   "enS": [
+    "In the morning the boss asked whether the night had been quiet.",
+    "“Completely quiet,” said Selma and went red.",
+    "“Hands up!” called Rico from the bird house.",
+    "The boss looked at her for a long time, then he had to grin.",
+    "“He stole my hat back then,” he said.",
+    "Since then Selma hasn’t been afraid of anybody."
+   ],
+   "f": [
+    {
+     "2": 38,
+     "9": 39,
+     "10": 40
+    },
+    {
+     "2": 24,
+     "5": 41
+    },
+    {
+     "2": 18
+    },
+    {
+     "2": 42,
+     "5": 43,
+     "7": 44,
+     "9": 45
+    },
+    {
+     "2": 6,
+     "7": 46,
+     "8": 24
+    },
+    {
+     "1": 6
+    }
+   ],
+   "w": [
+    [
+     155,
+     156,
+     157,
+     24,
+     50,
+     158,
+     56,
+     159,
+     160,
+     161,
+     162
+    ],
+    [
+     163,
+     160,
+     47,
+     4,
+     17,
+     164,
+     165
+    ],
+    [
+     94,
+     95,
+     96,
+     70,
+     97,
+     89,
+     54
+    ],
+    [
+     24,
+     50,
+     166,
+     44,
+     167,
+     166,
+     18,
+     168,
+     128,
+     -170
+    ],
+    [
+     170,
+     171,
+     33,
+     128,
+     172,
+     103,
+     173,
+     -175,
+     47,
+     128
+    ],
+    [
+     175,
+     33,
+     4,
+     43,
+     176,
+     177,
+     46
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Tiger",
+  "Fisch",
+  "böse",
+  "Kamera",
+  "geschlossen",
+  "Hund"
+ ],
+ "glossary": [
+  [
+   "der Käfig, -e",
+   "cage"
+  ],
+  [
+   "der Papagei, -en",
+   "parrot"
+  ],
+  [
+   "die Feder, -n",
+   "feather"
+  ],
+  [
+   "stehlen",
+   "to steal"
+  ],
+  [
+   "klauen",
+   "to pinch, to nick"
+  ],
+  [
+   "schießen",
+   "to shoot"
+  ],
+  [
+   "die Taschenlampe, -n",
+   "torch"
+  ],
+  [
+   "leuchten",
+   "to shine"
+  ],
+  [
+   "gähnen",
+   "to yawn"
+  ],
+  [
+   "schnarchen",
+   "to snore"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Wovor hat Selma am Anfang Angst?",
+   "o": [
+    "Vor dem Löwen.",
+    "Vor der Dunkelheit.",
+    "Vor den Affen.",
+    "Vor ihrem Chef."
+   ],
+   "a": 3,
+   "e": "„Vor Tieren hat sie keine Angst, nur vor ihrem Chef.“"
+  },
+  {
+   "q": "Was entdeckte sie im Vogelhaus?",
+   "o": [
+    "Einen Dieb.",
+    "Einen offenen Käfig.",
+    "Einen kranken Vogel.",
+    "Einen Stuhl."
+   ],
+   "a": 1,
+   "e": "Drinnen lagen nur Federn und eine halbe Banane."
+  },
+  {
+   "q": "Wer rief „Hände hoch“?",
+   "o": [
+    "Der Papagei.",
+    "Der Chef.",
+    "Ein Polizist.",
+    "Ein Dieb."
+   ],
+   "a": 0,
+   "e": "Rico saß auf dem Rohr unter der Decke."
+  },
+  {
+   "q": "Wie war Rico aus dem Käfig gekommen?",
+   "o": [
+    "Selma hatte die Tür vergessen.",
+    "Ein Besucher hatte sie geöffnet.",
+    "Er hatte selbst einen Schlüssel.",
+    "Das Schloss war kaputt."
+   ],
+   "a": 2,
+   "e": "Er hatte den Schlüssel im Schnabel."
+  },
+  {
+   "q": "Warum grinste der Chef am Ende?",
+   "o": [
+    "Er hatte Selma nicht verstanden.",
+    "Er freute sich über den ruhigen Zoo.",
+    "Er kannte Ricos Tricks schon.",
+    "Er hatte alles auf der Kamera gesehen."
+   ],
+   "a": 2,
+   "e": "Rico hatte ihm selbst einmal den Hut geklaut."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erzählen Sie in 1–2 Sätzen, was Selma in der Nacht erlebt hat.",
+   "model": "Selma hat gedacht, dass jemand den Papagei gestohlen hat. In Wirklichkeit saß er unter der Decke und hat sie erschreckt.",
+   "kw": [
+    "gedacht",
+    "gestohlen",
+    "Wirklichkeit",
+    "Decke"
+   ]
+  },
+  {
+   "q": "Würden Sie gern nachts arbeiten? Schreiben Sie zwei Sätze.",
+   "model": "Ich würde nicht gern nachts arbeiten, weil ich früh müde werde. Aber die Ruhe würde mir gefallen.",
+   "kw": [
+    "würde",
+    "weil",
+    "müde",
+    "gefallen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 1,
+   "si": 3,
+   "chunks": [
+    "Hier wohnte Rico,",
+    "ein grauer Papagei,",
+    "zweiunddreißig Jahre alt",
+    "und sehr wertvoll."
+   ],
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Hier“ und nicht das Subjekt. Das Verb „wohnte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Hier” stands first, not the subject. The verb “wohnte” stays in second position and the subject comes after it."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "chunks": [
+    "Hatte",
+    "ihn",
+    "jemand",
+    "gestohlen?"
+   ],
+   "notes": [
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „gestohlen“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “gestohlen”: this had already happened before the other events."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 3,
+   "chunks": [
+    "Selma hob",
+    "langsam die Hände,",
+    "und die Taschenlampe",
+    "fiel",
+    "auf den Boden."
+   ],
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „und die Taschenlampe“ und nicht das Subjekt. Das Verb „fiel“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“und die Taschenlampe” stands first, not the subject. The verb “fiel” stays in second position and the subject comes after it."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "chunks": [
+    "Dass",
+    "Papageien",
+    "klug sind,",
+    "wusste Selma."
+   ],
+   "notes": [
+    {
+     "t": "Der Nebensatz steht vorn",
+     "d": "Der ganze Teil mit „Dass“ füllt die erste Position. Deshalb folgt sofort das Verb des Hauptsatzes: „wusste“.",
+     "en": [
+      "The subordinate clause comes first",
+      "The whole part with “Dass” fills position one. So the verb of the main clause follows at once: “wusste”."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 0,
+   "chunks": [
+    "Am Morgen",
+    "fragte der Chef,",
+    "ob die Nacht",
+    "ruhig gewesen",
+    "sei."
+   ],
+   "notes": [
+    {
+     "t": "Nebensatz mit „ob“",
+     "d": "Nach „ob“ wandert das konjugierte Verb ans Ende: „sei“.",
+     "en": [
+      "Subordinate clause with “ob”",
+      "After “ob” the conjugated verb moves to the end: “sei”."
+     ]
+    },
+    {
+     "t": "Indirekte Rede: „sei“",
+     "d": "Der Konjunktiv I zeigt: Das sagt oder denkt jemand anderes. Der Text gibt es nur wieder.",
+     "en": [
+      "Reported speech: “sei”",
+      "The Konjunktiv I shows that somebody else says or thinks this. The text only reports it."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "chunks": [
+    "Der Chef",
+    "sah sie lange an,",
+    "dann",
+    "musste er",
+    "grinsen."
+   ],
+   "notes": [
+    {
+     "t": "Satzklammer mit „musste“",
+     "d": "Das Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende: „musste“ und „grinsen“.",
+     "en": [
+      "Sentence frame with “musste”",
+      "The modal verb is in second position, the infinitive right at the end: “musste” and “grinsen”."
+     ]
+    }
+   ]
+  }
+ ],
+ "core": [
+  [
+   "das Tier, -e",
+   "animal",
+   "Tieren"
+  ],
+  [
+   "der Affe, -n",
+   "monkey",
+   "Affen"
+  ],
+  [
+   "das Herz, -en",
+   "heart",
+   "Herz"
+  ],
+  [
+   "der Vogel, ¨-",
+   "bird",
+   "Vogelhaus"
+  ],
+  [
+   "streiten",
+   "to quarrel",
+   "streiten"
+  ],
+  [
+   "zufrieden",
+   "satisfied, pleased",
+   "zufrieden"
+  ],
+  [
+   "das Ohr, -en",
+   "ear",
+   "Ohr"
+  ],
+  [
+   "plötzlich",
+   "suddenly",
+   "plötzlich"
+  ]
+ ],
+ "words": [
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "Selma",
+   "a first name"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "die Nachtwächterin, -nen",
+   "night guard (f.)"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Zoo, -s",
+   "zoo"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "acht",
+   "eight"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "der Besucher, -",
+   "visitor"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "nach Hause",
+   "(to go) home"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "gehören",
+   "to belong to"
+  ],
+  [
+   "der Weg, -e",
+   "way, path"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "das Tier, -e",
+   "animal"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "der Löwe, -n",
+   "lion"
+  ],
+  [
+   "schnarchen",
+   "to snore"
+  ],
+  [
+   "der Affe, -n",
+   "monkey"
+  ],
+  [
+   "streiten",
+   "to quarrel"
+  ],
+  [
+   "der Elefant, -en",
+   "elephant"
+  ],
+  [
+   "schlafen",
+   "to sleep"
+  ],
+  [
+   "das Stehen",
+   "standing"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Taschenlampe, -n",
+   "torch"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Funkgerät, -e",
+   "radio, walkie-talkie"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Schlüssel, -",
+   "key"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "Angst vor",
+   "of · Angst vor: fear of"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Angst, ¨-e",
+   "fear"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "gestern",
+   "yesterday"
+  ],
+  [
+   "halb drei",
+   "half past two"
+  ],
+  [
+   "stehen bleiben",
+   "to stop"
+  ],
+  [
+   "das Vogelhaus, ¨-er",
+   "bird house"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Käfig, -e",
+   "cage"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "weit",
+   "wide"
+  ],
+  [
+   "offen",
+   "open, openly"
+  ],
+  [
+   "drinnen",
+   "inside"
+  ],
+  [
+   "liegen",
+   "to lie, to be"
+  ],
+  [
+   "die Feder, -n",
+   "feather"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "die Banane, -n",
+   "banana"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "wohnen",
+   "to live"
+  ],
+  [
+   "Rico",
+   "a parrot’s name"
+  ],
+  [
+   "grau",
+   "grey"
+  ],
+  [
+   "der Papagei, -en",
+   "parrot"
+  ],
+  [
+   "zweiunddreißig",
+   "thirty-two"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "sehr",
+   "very"
+  ],
+  [
+   "wertvoll",
+   "valuable"
+  ],
+  [
+   "Selma",
+   "Selma’s · genitive"
+  ],
+  [
+   "das Herz, -en",
+   "heart"
+  ],
+  [
+   "schlagen",
+   "to beat, to hit"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "der Hals, ¨-e",
+   "throat, neck"
+  ],
+  [
+   "haben",
+   "had · here: helps to form the past perfect"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "stehlen",
+   "to steal"
+  ],
+  [
+   "greifen (nach)",
+   "to reach for"
+  ],
+  [
+   "greifen nach",
+   "for · greifen nach"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "hoch",
+   "up"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "im Dunkeln",
+   "in the dark"
+  ],
+  [
+   "heben",
+   "to lift, to raise"
+  ],
+  [
+   "langsam",
+   "slow(ly)"
+  ],
+  [
+   "fallen",
+   "to fall"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Boden, ¨-",
+   "floor, ground"
+  ],
+  [
+   "bitte",
+   "please"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "schießen",
+   "to shoot"
+  ],
+  [
+   "flüstern",
+   "to whisper"
+  ],
+  [
+   "die Weile",
+   "while"
+  ],
+  [
+   "passieren",
+   "to happen"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "guten Appetit",
+   "enjoy your meal"
+  ],
+  [
+   "die Mahlzeit, -en",
+   "meal"
+  ],
+  [
+   "der Feierabend, -e",
+   "end of the working day"
+  ],
+  [
+   "aufheben",
+   "to pick up"
+  ],
+  [
+   "die Lampe, -n",
+   "lamp"
+  ],
+  [
+   "leuchten",
+   "to shine a light"
+  ],
+  [
+   "oben",
+   "up, above"
+  ],
+  [
+   "das Rohr, -e",
+   "pipe"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Decke, -n",
+   "ceiling"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "aussehen",
+   "to look"
+  ],
+  [
+   "zufrieden",
+   "satisfied, content"
+  ],
+  [
+   "der Schnabel, ¨-",
+   "beak"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "klug",
+   "clever"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "aufmachen",
+   "to open"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "holen",
+   "to fetch"
+  ],
+  [
+   "der Stuhl, ¨-e",
+   "chair"
+  ],
+  [
+   "die Nuss, ¨-e",
+   "nut"
+  ],
+  [
+   "der Apfel, ¨-",
+   "apple"
+  ],
+  [
+   "sich interessieren für",
+   "to be interested in"
+  ],
+  [
+   "erst",
+   "first"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Mütze, -n",
+   "cap, woolly hat"
+  ],
+  [
+   "das Ohr, -en",
+   "ear"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "gähnen",
+   "to yawn"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "ruhig",
+   "quiet, calm"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "völlig",
+   "completely"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "grinsen",
+   "to grin"
+  ],
+  [
+   "bei",
+   "with, at"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "damals",
+   "back then, at the time"
+  ],
+  [
+   "der Hut, ¨-e",
+   "hat"
+  ],
+  [
+   "klauen",
+   "to pinch, to nick"
+  ],
+  [
+   "seitdem",
+   "since then"
+  ],
+  [
+   "niemand",
+   "nobody · dative"
+  ],
+  [
+   "niemand mehr",
+   "no one any more"
+  ]
+ ],
+ "forms": [
+  [
+   "arbeiten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "gehören",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "schnarchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "streiten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "schlafen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "wohnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schlagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehlen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "greifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "heben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fallen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schießen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "flüstern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "passieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufheben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufheben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "leuchten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aussehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aussehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wissen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufmachen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "holen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "interessieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gähnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "grinsen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "klauen",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

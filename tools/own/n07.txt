@@ -1,0 +1,50 @@
+# n07 | Der Dieb mit den roten Schuhen | A2+ | Stadt & Polizei | Eine Handtasche verschwindet, und Frau Yıldız rennt los.
+==
+Es war Samstag, die Straßenbahn war voll, und Frau Yıldız stand direkt an der {{Tür}}. = It was Saturday, the tram was full, and Mrs Yıldız was standing right by the door.
+In der einen Hand hielt sie Blumen, in der anderen eine Tüte mit {{Eiern}}. = In one hand she held flowers, in the other a bag of eggs.
+An der Haltestelle spürte sie plötzlich einen {{Stoß}}. = At the stop she suddenly felt a push.
+Ein junger Mann sprang hinaus, und ihre {{Handtasche}} war weg. = A young man jumped out, and her handbag was gone.
+„{{Halt}}!“, rief sie, „Dieb!“ = “Stop!” she shouted, “thief!”
+==
+Alle guckten, aber niemand {{bewegte}} sich. = Everybody stared, but nobody moved.
+Also sprang Frau Yıldız selbst aus der Bahn, mit ihren {{achtundsechzig}} Jahren. = So Mrs Yıldız jumped off the tram herself, at the age of sixty-eight.
+Der Mann hatte lange Beine, aber sie kannte jede {{Ecke}} in diesem Viertel. = The man had long legs, but she knew every corner of this neighbourhood.
+Außerdem trug er rote Schuhe, die man nicht {{übersehen}} konnte. = Besides, he was wearing red shoes that you couldn’t miss.
+Er rannte über die {{Brücke}}, durch den Park und an der Kirche vorbei. = He ran over the bridge, through the park and past the church.
+Frau Yıldız nahm die {{Abkürzung}}. = Mrs Yıldız took the short cut.
+==
+Hinter dem Bäcker stand sie ihm plötzlich {{gegenüber}}. = Behind the baker’s she suddenly stood facing him.
+„Das ist meine {{Tasche}}“, sagte sie und schnappte nach Luft. = “That’s my bag,” she said, gasping for breath.
+„Hauen Sie ab!“, rief er, aber seine Stimme {{zitterte}}. = “Get lost!” he shouted, but his voice was trembling.
+Er war höchstens {{neunzehn}}, dünn und hatte eine Narbe am Kinn. = He was nineteen at most, thin, and had a scar on his chin.
+Da warf Frau Yıldız das erste {{Ei}}. = Then Mrs Yıldız threw the first egg.
+==
+Beim fünften Ei gab er {{auf}}. = At the fifth egg he gave up.
+Er setzte sich auf den Boden, Eigelb im {{Haar}}, und fing an zu weinen. = He sat down on the ground, egg yolk in his hair, and started to cry.
+Der Bäcker hatte inzwischen die Polizei {{gerufen}}. = Meanwhile the baker had called the police.
+„Ich habe meinen {{Job}} verloren“, sagte der Junge, „und seit gestern nichts gegessen.“ = “I’ve lost my job,” said the boy, “and I haven’t eaten since yesterday.”
+Frau Yıldız sah erst ihn an und dann das letzte {{Ei}}. = Mrs Yıldız looked first at him and then at the last egg.
+==
+Zwei Polizisten kamen um die {{Ecke}}. = Two police officers came round the corner.
+„Hat dieser Mann Sie {{bestohlen}}?“, fragte die Polizistin. = “Did this man rob you?” asked the policewoman.
+„Ja“, sagte Frau Yıldız, „das hat er, und dafür soll er auch die {{Verantwortung}} tragen.“ = “Yes,” said Mrs Yıldız, “he did, and he should take responsibility for it.”
+Der Junge {{nickte}}. = The boy nodded.
+„Aber vorher bekommt er ein {{Brötchen}}.“ = “But first he gets a bread roll.”
+Der Bäcker holte zwei, mit {{Käse}}. = The baker fetched two, with cheese.
+==
+Ein Gefängnis hat der Junge nie von innen {{gesehen}}. = The boy never saw a prison from the inside.
+Er musste eine {{Strafe}} zahlen und hundert Stunden in einer Suppenküche arbeiten. = He had to pay a fine and work a hundred hours in a soup kitchen.
+Nach den hundert Stunden ist er dort {{geblieben}}. = After the hundred hours he stayed there.
+Jeden Samstag bringt er Frau Yıldız die Einkäufe nach {{Hause}}. = Every Saturday he brings Mrs Yıldız her shopping home.
+„Haben Sie an die Eier {{gedacht}}?“, fragt sie dann. = “Did you remember the eggs?” she asks then.
+Und beide müssen {{lachen}}. = And both of them have to laugh.
+X Bahnhof, schnell, Geld, Fenster, Schwester, schlafen
+G der Dieb, -e=thief ; die Handtasche, -n=handbag ; die Brücke, -n=bridge ; die Abkürzung, -en=short cut ; zittern=to tremble ; die Narbe, -n=scar ; das Kinn, -e=chin ; aufgeben=to give up ; das Gefängnis, -se=prison ; die Strafe, -n=punishment, fine
+Q Was taten die Leute in der Straßenbahn? | Sie hielten den Dieb fest. ; Sie riefen die Polizei. ; Sie rannten mit. ; Sie guckten nur. | 4 | Niemand bewegte sich.
+Q Wie konnte Frau Yıldız den Dieb einholen? | Sie nahm ein Taxi. ; Sie kannte eine Abkürzung. ; Er war hingefallen. ; Ein Polizist half ihr. | 2 | Sie kannte jede Ecke in dem Viertel.
+Q Womit wehrte sie sich? | Mit Eiern. ; Mit Blumen. ; Mit ihrer Tasche. ; Mit einem Brötchen. | 1 | Beim fünften Ei gab er auf.
+Q Warum hatte der Junge gestohlen? | Er brauchte neue Schuhe. ; Er hatte eine Wette verloren. ; Er hatte keine Arbeit und Hunger. ; Er wollte Frau Yıldız ärgern. | 3 | Er hatte seit gestern nichts gegessen.
+Q Was macht der Junge heute? | Er sitzt im Gefängnis. ; Er arbeitet beim Bäcker. ; Er ist weggezogen. ; Er arbeitet in der Suppenküche. | 4 | Nach den hundert Stunden ist er dort geblieben.
+W Erzählen Sie in 1–2 Sätzen, wie Frau Yıldız den Dieb gefangen hat. | Frau Yıldız ist aus der Bahn gesprungen und hat eine Abkürzung genommen. Hinter dem Bäcker hat sie ihn mit Eiern beworfen. | gesprungen ; Abkürzung ; Bäcker ; Eiern
+W Finden Sie, dass Frau Yıldız richtig gehandelt hat? Schreiben Sie zwei Sätze. | Ich finde es mutig, aber auch gefährlich. Ich hätte die Polizei gerufen und wäre nicht allein hinterhergelaufen. | mutig ; gefährlich ; hätte ; wäre
+C der Polizist, -en=police officer=Polizisten ; rennen=to run=rannte ; springen=to jump=sprang ; die Kirche, -n=church=Kirche ; dünn=thin=dünn ; werfen=to throw=warf ; das Brötchen, -=bread roll=Brötchen ; der Job, -s=job=Job

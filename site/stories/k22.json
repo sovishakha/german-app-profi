@@ -1,0 +1,1227 @@
+{
+ "id": "k22",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "„Kannst du ein Geheimnis für dich behalten?“, hab ich Gerlinde am Freitag in der Pause gefragt.",
+    "Sie hat ihr Brötchen hingelegt und mich angesehen wie eine Katze die Maus.",
+    "„Tarek, ich schweige wie ein Grab.“"
+   ],
+   "enS": [
+    "“Can you keep a secret?” I asked Gerlinde on Friday during the break.",
+    "She put her roll down and looked at me the way a cat looks at a mouse.",
+    "“Tarek, my lips are sealed.”"
+   ],
+   "en": "“Can you keep a secret?” I asked Gerlinde on Friday during the break. She put her roll down and looked at me the way a cat looks at a mouse. “Tarek, my lips are sealed.”",
+   "f": [
+    {
+     "6": 0,
+     "15": 1
+    },
+    {
+     "1": 2,
+     "4": 3,
+     "7": 4
+    },
+    {
+     "2": 5
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    [
+     29,
+     8,
+     -31,
+     24,
+     2,
+     30
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Die Jule und der neue Chef, die haben was miteinander“, hab ich geflüstert.",
+    "„Ach was!“, hat Gerlinde gerufen, und zwar so, dass sich der halbe Raum umgedreht hat.",
+    "„Aber von mir hast du das nicht“, hab ich schnell gesagt."
+   ],
+   "enS": [
+    "“Jule and the new boss, they’ve got something going on,” I whispered.",
+    "“You don’t say!” cried Gerlinde, so loudly that half the room turned round.",
+    "“But you didn’t hear it from me,” I said quickly."
+   ],
+   "en": "“Jule and the new boss, they’ve got something going on,” I whispered. “You don’t say!” cried Gerlinde, so loudly that half the room turned round. “But you didn’t hear it from me,” I said quickly.",
+   "f": [
+    {
+     "7": 6,
+     "12": 7
+    },
+    {
+     "2": 2,
+     "4": 8,
+     "13": 9,
+     "14": 2
+    },
+    {
+     "10": 10
+    }
+   ],
+   "w": [
+    [
+     31,
+     32,
+     21,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     7,
+     8,
+     40
+    ],
+    [
+     41,
+     42,
+     17,
+     9,
+     43,
+     21,
+     44,
+     45,
+     46,
+     47,
+     33,
+     48,
+     49,
+     50,
+     17
+    ],
+    [
+     51,
+     52,
+     53,
+     37,
+     1,
+     54,
+     55,
+     7,
+     8,
+     56,
+     57
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Montag hat es der Fahrer gewusst, am Dienstag die Kasse und am Mittwoch der Mann, der die Pflanzen gießt.",
+    "Und mit jedem Mal ist die Geschichte ein bisschen gewachsen.",
+    "Erst war es ein Kuss, dann ein Wochenende in Paris, am Ende ein Ring."
+   ],
+   "enS": [
+    "By Monday the driver knew, by Tuesday the checkout, and by Wednesday the man who waters the plants.",
+    "And each time the story grew a little.",
+    "First it was a kiss, then a weekend in Paris, in the end a ring."
+   ],
+   "en": "By Monday the driver knew, by Tuesday the checkout, and by Wednesday the man who waters the plants. And each time the story grew a little. First it was a kiss, then a weekend in Paris, in the end a ring.",
+   "f": [
+    {
+     "2": 2,
+     "6": 11,
+     "19": 12
+    },
+    {
+     "4": 13,
+     "9": 14
+    },
+    {
+     "1": 15
+    }
+   ],
+   "w": [
+    [
+     58,
+     59,
+     17,
+     60,
+     33,
+     61,
+     62,
+     10,
+     63,
+     27,
+     64,
+     21,
+     10,
+     65,
+     33,
+     66,
+     67,
+     31,
+     68,
+     69
+    ],
+    [
+     21,
+     70,
+     71,
+     72,
+     73,
+     27,
+     74,
+     2,
+     75,
+     76
+    ],
+    [
+     77,
+     78,
+     60,
+     2,
+     79,
+     80,
+     2,
+     81,
+     12,
+     82,
+     10,
+     83,
+     2,
+     84
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das Komische war: Über ihn hat keiner schlecht geredet.",
+    "„Der Philipp, der lässt nichts anbrennen“, haben die Jungs aus dem Lager gesagt und gegrinst.",
+    "Über Jule haben sie gesagt: „Jetzt wissen wir ja, wie man hier Karriere macht.“",
+    "Dieselbe Geschichte, zwei Maßstäbe."
+   ],
+   "enS": [
+    "The funny thing was: nobody spoke badly of him.",
+    "“That Philipp doesn’t miss a chance,” said the boys from the warehouse, grinning.",
+    "About Jule they said: “Well, now we know how you get on around here.”",
+    "The same story, two standards."
+   ],
+   "en": "The funny thing was: nobody spoke badly of him. “That Philipp doesn’t miss a chance,” said the boys from the warehouse, grinning. About Jule they said: “Well, now we know how you get on around here.” The same story, two standards.",
+   "f": [
+    {
+     "2": 15,
+     "5": 2,
+     "8": 16
+    },
+    {
+     "3": 17,
+     "5": 18,
+     "6": 6,
+     "12": 10,
+     "14": 19
+    },
+    {
+     "2": 6,
+     "4": 10,
+     "6": 20,
+     "13": 21
+    },
+    {}
+   ],
+   "w": [
+    [
+     85,
+     86,
+     78,
+     87,
+     88,
+     17,
+     89,
+     90,
+     91
+    ],
+    [
+     33,
+     92,
+     33,
+     93,
+     94,
+     -96,
+     37,
+     27,
+     96,
+     97,
+     98,
+     99,
+     57,
+     21,
+     100
+    ],
+    [
+     87,
+     32,
+     37,
+     101,
+     57,
+     102,
+     62,
+     103,
+     104,
+     24,
+     105,
+     106,
+     107,
+     108
+    ],
+    [
+     109,
+     74,
+     110,
+     -112
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Donnerstag stand Jule vor meinem Regal, ganz blass.",
+    "„Irgendjemand hat uns gesehen“, hat sie gesagt.",
+    "„Gerlinde schwört, sie hätte es von keinem Geringeren als dir.“",
+    "Und ich Feigling?",
+    "„Von mir? Quatsch! Du kennst doch Gerlinde.“"
+   ],
+   "enS": [
+    "On Thursday Jule was standing in front of my shelf, very pale.",
+    "“Somebody saw us,” she said.",
+    "“Gerlinde swears she got it from none other than you.”",
+    "And me, the coward?",
+    "“From me? Nonsense! You know Gerlinde.”"
+   ],
+   "en": "On Thursday Jule was standing in front of my shelf, very pale. “Somebody saw us,” she said. “Gerlinde swears she got it from none other than you.” And me, the coward? “From me? Nonsense! You know Gerlinde.”",
+   "f": [
+    {
+     "2": 22
+    },
+    {
+     "1": 2,
+     "3": 23,
+     "4": 2,
+     "6": 10
+    },
+    {
+     "1": 24,
+     "3": 25
+    },
+    {},
+    {
+     "4": 26
+    }
+   ],
+   "w": [
+    [
+     58,
+     112,
+     113,
+     32,
+     114,
+     115,
+     116,
+     117,
+     118
+    ],
+    [
+     119,
+     17,
+     120,
+     121,
+     17,
+     101,
+     57
+    ],
+    [
+     9,
+     122,
+     101,
+     123,
+     60,
+     52,
+     124,
+     -126,
+     126,
+     127
+    ],
+    [
+     21,
+     8,
+     -129
+    ],
+    [
+     129,
+     53,
+     130,
+     1,
+     131,
+     132,
+     9
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie hat mir geglaubt, das war das Schlimmste.",
+    "Sie hat sich sogar entschuldigt und mir einen Keks hingelegt.",
+    "Ich hab ihn nicht runtergekriegt."
+   ],
+   "enS": [
+    "She believed me, that was the worst thing.",
+    "She even apologised and left me a biscuit.",
+    "I couldn’t get it down."
+   ],
+   "en": "She believed me, that was the worst thing. She even apologised and left me a biscuit. I couldn’t get it down.",
+   "f": [
+    {
+     "1": 2,
+     "3": 27,
+     "5": 15
+    },
+    {
+     "1": 2,
+     "4": 28,
+     "9": 3
+    },
+    {
+     "4": 29
+    }
+   ],
+   "w": [
+    [
+     16,
+     17,
+     53,
+     133,
+     54,
+     78,
+     54,
+     134
+    ],
+    [
+     16,
+     17,
+     47,
+     135,
+     136,
+     21,
+     53,
+     137,
+     138,
+     20
+    ],
+    [
+     8,
+     7,
+     88,
+     55,
+     -140
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Von mir hast du das nicht",
+ "level": "B2",
+ "blurb": "Ein Geheimnis, drei Mittagspausen und eine Kollegin, die nichts gesagt hat.",
+ "clue": {
+  "at": [
+   4,
+   2
+  ],
+  "q": "Was sagt Gerlinde wirklich über Tarek?",
+  "o": [
+   "Dass Tarek ihr alles erzählt hat.",
+   "Dass Tarek weniger wert ist als sie.",
+   "Dass sie Tarek nie gefragt hat."
+  ],
+  "x": "„Von keinem Geringeren als dir“ heißt: genau von dir. Mit „sie hätte“ gibt Jule wieder, was Gerlinde behauptet."
+ },
+ "words": [
+  [
+   "können",
+   "can · present, du"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Geheimnis, -se",
+   "secret"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "du",
+   "you · accusative of du"
+  ],
+  [
+   "behalten",
+   "to keep"
+  ],
+  [
+   "haben",
+   "have · spoken for: habe"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "Gerlinde",
+   "a first name"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Freitag, -e",
+   "Friday"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Pause, -n",
+   "break"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "das Brötchen, -",
+   "bread roll"
+  ],
+  [
+   "hinlegen",
+   "to put down"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Katze, -n",
+   "cat"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Maus, ¨-e",
+   "mouse"
+  ],
+  [
+   "Tarek",
+   "a first name"
+  ],
+  [
+   "schweigen wie ein Grab",
+   "to keep a secret (literally: be silent as a grave)"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "was",
+   "something · spoken for: etwas"
+  ],
+  [
+   "miteinander",
+   "with each other"
+  ],
+  [
+   "flüstern",
+   "to whisper"
+  ],
+  [
+   "ach",
+   "oh"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "rufen",
+   "to call"
+  ],
+  [
+   "und zwar",
+   "in such a way, to be precise"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "halb",
+   "half"
+  ],
+  [
+   "der Raum, ¨-e",
+   "room"
+  ],
+  [
+   "sich umdrehen",
+   "to turn round"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "der Fahrer, -",
+   "driver"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "der Dienstag, -e",
+   "Tuesday"
+  ],
+  [
+   "die Kasse, -n",
+   "till, checkout"
+  ],
+  [
+   "der Mittwoch, -e",
+   "Wednesday"
+  ],
+  [
+   "der Mann, ¨-er",
+   "man"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "die Pflanze, -n",
+   "plant"
+  ],
+  [
+   "gießen",
+   "to water (plants)"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "jeder",
+   "every, each · dative"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "die Geschichte, -n",
+   "story"
+  ],
+  [
+   "ein bisschen",
+   "a little bit"
+  ],
+  [
+   "wachsen",
+   "to grow"
+  ],
+  [
+   "erst",
+   "at first"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "der Kuss, ¨-e",
+   "kiss"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "das Wochenende, -n",
+   "weekend"
+  ],
+  [
+   "Paris",
+   "Paris"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "der Ring, -e",
+   "ring"
+  ],
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "komisch",
+   "funny, strange · das Komische: the funny thing"
+  ],
+  [
+   "über",
+   "about"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "kein",
+   "none, not any"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "Philipp",
+   "a first name"
+  ],
+  [
+   "lassen",
+   "to let; with sich: can be"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "nichts anbrennen lassen",
+   "to not miss a chance (literally: let nothing burn)"
+  ],
+  [
+   "die Jungs",
+   "boys, lads (spoken German)"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Lager, -",
+   "warehouse"
+  ],
+  [
+   "grinsen",
+   "to grin"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "ja",
+   "(as you know)"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "die Karriere, -n",
+   "career"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Maßstab, ¨-e",
+   "standard, yardstick"
+  ],
+  [
+   "der Donnerstag, -e",
+   "Thursday"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "mein",
+   "my · dative"
+  ],
+  [
+   "das Regal, -e",
+   "shelf"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "blass",
+   "pale"
+  ],
+  [
+   "irgendjemand",
+   "somebody"
+  ],
+  [
+   "wir",
+   "us · dative of wir"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "schwören",
+   "to swear"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "kein",
+   "no, not a · dative"
+  ],
+  [
+   "kein Geringerer als",
+   "none other than"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "du",
+   "you, to you · dative of du"
+  ],
+  [
+   "der Feigling, -e",
+   "coward"
+  ],
+  [
+   "von",
+   "from"
+  ],
+  [
+   "der Quatsch",
+   "nonsense (spoken German)"
+  ],
+  [
+   "kennen",
+   "to know · present, du"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "glauben",
+   "to believe"
+  ],
+  [
+   "schlimm",
+   "bad · das Schlimmste: the worst thing"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "sich entschuldigen",
+   "to apologise"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Keks, -e",
+   "biscuit"
+  ],
+  [
+   "runterkriegen",
+   "to get down, to swallow (spoken German)"
+  ]
+ ],
+ "forms": [
+  [
+   "behalten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hinlegen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "ansehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schweigen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "flüstern",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "rufen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "umdrehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "wissen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "gießen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wachsen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "reden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anbrennen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "grinsen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "wissen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schwören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   0
+  ],
+  [
+   "kennen",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "glauben",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "entschuldigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "runterkriegen",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

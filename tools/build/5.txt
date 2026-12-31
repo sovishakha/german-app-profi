@@ -1,0 +1,60 @@
+n01 1.2 Am nächsten Morgen / lag / ein Ei / im Gras, / braun und / noch warm. | V Am nächsten Morgen=lag
+n01 1.5 „So gut / hat mir / seit Jahren / kein Ei mehr / geschmeckt“, / erzählte sie / am Telefon. | H hat=geschmeckt
+n01 2.3 Jeden Abend / trug sie / einen Eimer Wasser / durch den Hof. | V Jeden Abend=trug
+n01 3.2 Mein Bruder und ich / fuhren / sofort / los. | X fuhren … los=losfahren
+n01 4.4 Am Anfang / waren die Nachbarn / nur gekommen, / um Eier / zu kaufen. | Q waren=gekommen ; U um Eier zu kaufen
+n01 5.2 Oma / gab ihm / ein großes Stück Kuchen / und dachte / kurz nach. | X dachte … nach=nachdenken
+n02 0.2 Der Anzug / war neu gewesen, / als ich ihn / vor vier Jahren / gekauft hatte. | N als=hatte ; Q hatte=gekauft
+n02 1.4 Meine kleine Cousine / lachte so sehr, / dass sie sich / auf den Teppich / legen musste. | SO - ; KE legen musste
+n02 2.1 Er holte / einen dunkelblauen Anzug / heraus, / den ich / noch nie / gesehen hatte. | R den=Anzug=A ; X holte … heraus=herausholen
+n02 3.1 Während sie nähte, / putzte ich / meine Schuhe, / und mein Onkel / band mir / die Krawatte. | E Während=putzte
+n02 4.1 Als / sie mich sah, / blieb sie / stehen. | E Als=blieb
+n02 5.3 Den alten Anzug / habe ich / nicht / zurückgegeben. | V Den alten Anzug=habe ; H habe=zurückgegeben
+n03 0.4 Danach / schlief er / sofort wieder / ein. | X schlief … ein=einschlafen
+n03 1.4 Ein Kollege fragte, / ob Männer / eigentlich / an einer Erkältung / sterben können. | N ob=können ; KE sterben können
+n03 2.2 Dort setzte er sich / auf den Rand / der Badewanne / und sah / in den Spiegel. | S sich setzen ; G der Badewanne
+n03 3.4 Milan / war so überrascht, / dass er / kein Wort / herausbrachte. | SO -
+n03 5.3 „Man hört Sie / durch die Wand“, / rief Milan / freundlich. | V „Man hört Sie durch die Wand“=rief
+n03 5.4 Dann ging er / hinunter, / um eine Suppe / zu kochen. | U um eine Suppe zu kochen
+n04 1.3 Hier wohnte Rico, / ein grauer Papagei, / zweiunddreißig Jahre alt / und sehr wertvoll. | V Hier=wohnte
+n04 2.0 Hatte / ihn / jemand / gestohlen? | Q hatte=gestohlen
+n04 2.3 Selma hob / langsam die Hände, / und die Taschenlampe / fiel / auf den Boden. | V und die Taschenlampe=fiel
+n04 4.0 Dass / Papageien / klug sind, / wusste Selma. | E Dass=wusste
+n04 5.0 Am Morgen / fragte der Chef, / ob die Nacht / ruhig gewesen / sei. | N ob=sei ; I sei
+n04 5.3 Der Chef / sah sie lange an, / dann / musste er / grinsen. | K musste=grinsen
+n05 1.4 Ein kleines Mädchen / setzte sich davor / und spielte / mit einem Finger / ein Lied. | S sich setzen
+n05 3.0 Eine alte Dame / wollte / mit ihrem Hund / nach draußen. | V Eine alte Dame=wollte
+n05 3.2 Der Pizzabote / wartete im ersten Stock / und rief, / dass die Pizza / kalt werde. | N dass=werde ; L werde
+n05 4.0 So entstand / die verrückteste Party, / die das Haus / je erlebt / hatte. | R die=Party=A ; Q hatte=erlebt
+n05 4.3 Sie war fünfundsiebzig / und spielte so schnell, / dass der Hund / zu bellen / anfing. | SO - ; Z zu bellen
+n05 5.4 Aber jeden Donnerstag / kommt / die alte Dame / aus dem dritten Stock / und gibt ihm / Unterricht. | V jeden Donnerstag=kommt
+n06 1.0 Das Zelt / hatte er / seit zwanzig Jahren / nicht mehr / benutzt. | V Das Zelt=hatte ; Q hatte=benutzt
+n06 1.4 Es gab Würstchen, / die außen schwarz / und innen roh / waren. | R die=Würstchen=N
+n06 2.3 „Das geht / gleich vorbei“, / rief / Rainer. | X geht … vorbei=vorbeigehen
+n06 3.2 Also / legten wir uns / hinter einen großen Stein / in den Sand. | V Also=legten ; S sich legen
+n06 4.1 Sie setzte sich / neben uns, / als / wären wir / alte Freunde. | AO als wären wir alte Freunde
+n06 5.1 Meine Mutter / fragte am Abend, / wie / es gewesen / sei. | W wie=sei ; I sei
+n07 0.2 An der Haltestelle / spürte sie / plötzlich / einen Stoß. | V An der Haltestelle=spürte
+n07 1.3 Außerdem / trug er / rote Schuhe, / die man / nicht übersehen / konnte. | R die=Schuhe=A ; KE übersehen konnte
+n07 3.0 Beim / fünften Ei / gab er / auf. | X gab … auf=aufgeben
+n07 3.2 Der Bäcker / hatte inzwischen / die Polizei / gerufen. | Q hatte=gerufen
+n07 5.1 Er musste / eine Strafe zahlen / und hundert Stunden / in einer Suppenküche / arbeiten. | K musste=arbeiten
+n07 5.3 Jeden Samstag / bringt er / Frau Yıldız / die Einkäufe / nach Hause. | V Jeden Samstag=bringt
+n08 1.0 Das Geheimnis / zu behalten / war schwer, / denn Opa / merkt alles. | Z zu behalten
+n08 1.4 Danach / kaufte er sich / plötzlich / ein neues Hemd. | V Danach=kaufte
+n08 2.1 Meine Mutter / sollte Opa / unter einem Vorwand / herbringen. | K sollte=herbringen
+n08 3.0 Wir machten / das Licht an, / und alle / redeten / durcheinander. | X machten … an=anmachen
+n08 5.0 Danach / wurde gegessen, / gesungen und getanzt, / bis / der Hausmeister / kam. | PU wurde=gegessen ; N bis=kam
+n08 5.3 „Woher / hast du es / gewusst?“, / fragte ich ihn / beim Aufräumen. | H hast=gewusst
+n09 0.3 Ich bin / die Lehrerin / und war so nervös / wie / noch nie. | V Ich=bin
+n09 1.3 „Wer ihn besiegt, / bekommt / die Hälfte / meines Reiches.“ | F Wer=bekommt ; G meines Reiches
+n09 2.0 Dann kam / der Prinz / auf einem Besen, / denn ein Pferd / hatten wir / nicht. | V Dann=kam
+n09 2.2 Leon / hatte / seinen Text / vergessen. | Q hatte=vergessen
+n09 4.1 Die Hexen zauberten / keinen Fluch, / sondern / eine Suppe. | B kein … sondern
+n09 4.3 Der Drache / gab den Schatz zurück, / weil man / Gold / nicht essen kann. | X gab … zurück=zurückgeben ; KE essen kann
+n10 0.3 Am nächsten Tag / hat er sich / Schuhe gekauft, / die teuersten / im Laden. | H hat=gekauft
+n10 1.2 Eine alte Frau / hat gefragt, / ob er / einen Arzt / braucht. | N ob=braucht
+n10 1.4 Seine Knie / taten weh, / seine Muskeln brannten, / und der Hund vom Nachbarn / hat ihn / überholt. | X taten … weh=wehtun
+n10 3.0 „Zum ersten Mal?“, / fragte die Kartoffel, / als Paul sie / nach vier Kilometern / eingeholt hatte. | N als=hatte ; Q hatte=eingeholt
+n10 3.5 Paul / hätte / einfach / weiterlaufen / können. | C hätte weiterlaufen können
+n10 5.2 Aber den größten Applaus / bekamen / eine Kartoffel / und ein Mann / im Pullover. | V den größten Applaus=bekamen

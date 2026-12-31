@@ -1,0 +1,13 @@
+schwer=schwer|heavy
+sahen=ansehen|to look at
+an@0.1=ansehen|to look at
+hinauf=hinauf|up
+hoch=hoch|up
+Hause=nach Hause|(to go) home
+gleich=gleich|straight away
+immer=immer noch|still
+noch@5.3=immer noch|still
+über@5.0=über|over
+stecken=stecken bleiben|to get stuck*
+blieb=stecken bleiben|to get stuck
+leicht=leicht|easily

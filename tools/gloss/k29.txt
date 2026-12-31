@@ -1,0 +1,11 @@
+Chefin=die Chefin, -nen|boss (f.)
+persönlichen=persönlich|personal
+nun=nun mal|simply (that’s how it is)
+mal@1.2=nun mal|simply (that’s how it is)
+mal@3.3=nicht mal|not even
+getroffen=treffen|to hit, to hurt
+einmal=auf einmal|all of a sudden
+auf@4.0=auf einmal|all of a sudden
+zu@4.2=zu|shut
+Von@5.2=von wegen|yeah, right! (spoken German)*
+wegen=von wegen|yeah, right! (spoken German)*

@@ -1018,5 +1018,105 @@
   "words": 307,
   "color": "#cbb0ee",
   "cover": 6
+ },
+ {
+  "id": "n01",
+  "title": "Drei Hühner für Oma",
+  "level": "A2+",
+  "theme": "Familie & Garten",
+  "blurb": "Oma will keine Hilfe. Die Hühner brauchen welche.",
+  "words": 325,
+  "color": "#a9d86e",
+  "cover": 2
+ },
+ {
+  "id": "n02",
+  "title": "Der Anzug meines Vaters",
+  "level": "A2+",
+  "theme": "Kleidung & Familie",
+  "blurb": "In zwei Stunden heiratet Emres Schwester. Seine Hose passt nicht.",
+  "words": 302,
+  "color": "#8fb0f5",
+  "cover": 2
+ },
+ {
+  "id": "n03",
+  "title": "Fieber am Freitag",
+  "level": "A2+",
+  "theme": "Gesundheit & Freundschaft",
+  "blurb": "Ein kranker Mann, eine Suppe und sehr viele gute Ratschläge.",
+  "words": 297,
+  "color": "#ff9d8a",
+  "cover": 1
+ },
+ {
+  "id": "n04",
+  "title": "Nachts im Zoo",
+  "level": "A2+",
+  "theme": "Tiere & Arbeit",
+  "blurb": "Ein Schlüssel fehlt, und ein Käfig ist leer.",
+  "words": 290,
+  "color": "#7fd0c0",
+  "cover": 4
+ },
+ {
+  "id": "n05",
+  "title": "Das Klavier im vierten Stock",
+  "level": "A2+",
+  "theme": "Wohnen & Freunde",
+  "blurb": "Vier Kumpel, achtzig Stufen, ein Klavier und eine Kiste Bier.",
+  "words": 319,
+  "color": "#ffc75f",
+  "cover": 3
+ },
+ {
+  "id": "n06",
+  "title": "Drei Männer und ein Zelt",
+  "level": "A2+",
+  "theme": "Natur & Abenteuer",
+  "blurb": "Kein Hotel, kein Handy, kein Plan. Was soll da schiefgehen?",
+  "words": 303,
+  "color": "#8cc4e8",
+  "cover": 3
+ },
+ {
+  "id": "n07",
+  "title": "Der Dieb mit den roten Schuhen",
+  "level": "A2+",
+  "theme": "Stadt & Polizei",
+  "blurb": "Eine Handtasche verschwindet, und Frau Yıldız rennt los.",
+  "words": 302,
+  "color": "#ffd84d",
+  "cover": 2
+ },
+ {
+  "id": "n08",
+  "title": "Die Überraschung",
+  "level": "A2+",
+  "theme": "Feste & Familie",
+  "blurb": "Vierzig Gäste sitzen im Dunkeln. Nur Opa fehlt.",
+  "words": 301,
+  "color": "#f2a0cf",
+  "cover": 5
+ },
+ {
+  "id": "n09",
+  "title": "Der Drache hat Hunger",
+  "level": "A2+",
+  "theme": "Theater & Schule",
+  "blurb": "Ein Schultheater, zwei Hexen und ein Prinz, der seinen Text vergisst.",
+  "words": 303,
+  "color": "#b5a4f2",
+  "cover": 2
+ },
+ {
+  "id": "n10",
+  "title": "Der langsamste Läufer der Stadt",
+  "level": "A2+",
+  "theme": "Sport & Freundschaft",
+  "blurb": "Paul will nur ins Ziel. Das dauert.",
+  "words": 315,
+  "color": "#ffb36b",
+  "cover": 5
  }
 ]

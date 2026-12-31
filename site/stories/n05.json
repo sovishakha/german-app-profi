@@ -1,0 +1,2035 @@
+{
+ "id": "n05",
+ "title": "Das Klavier im vierten Stock",
+ "level": "A2+",
+ "theme": "Wohnen & Freunde",
+ "blurb": "Vier Kumpel, achtzig Stufen, ein Klavier und eine Kiste Bier.",
+ "paragraphs": [
+  {
+   "de": [
+    "„Es ist nur ein kleines {{Klavier}}“, hatte Tobi am Telefon gesagt.",
+    "Jetzt standen wir zu viert auf dem {{Bürgersteig}} und sahen es an.",
+    "Es war schwarz, breit und so schwer wie ein {{Pferd}}.",
+    "Der Aufzug war kaputt, und Tobis neue Wohnung lag im {{vierten}} Stock.",
+    "„Danach gibt es Pizza und {{Bier}}“, versprach er."
+   ],
+   "enS": [
+    "“It’s only a small piano,” Tobi had said on the phone.",
+    "Now the four of us were standing on the pavement looking at it.",
+    "It was black, wide and as heavy as a horse.",
+    "The lift was broken, and Tobi’s new flat was on the fourth floor.",
+    "“Afterwards there’ll be pizza and beer,” he promised."
+   ],
+   "f": [
+    {
+     "1": 0,
+     "6": 1,
+     "10": 2
+    },
+    {
+     "1": 3,
+     "9": 4,
+     "11": 5
+    },
+    {
+     "1": 6
+    },
+    {
+     "2": 6,
+     "8": 7
+    },
+    {
+     "1": 8,
+     "6": 9
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     -19,
+     19,
+     20,
+     0,
+     20
+    ],
+    [
+     0,
+     21,
+     22,
+     23,
+     19,
+     24,
+     25,
+     26,
+     3,
+     27
+    ],
+    [
+     28,
+     29,
+     21,
+     30,
+     19,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    [
+     38,
+     39,
+     0,
+     40,
+     19,
+     41,
+     42,
+     43
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zuerst schleppten wir die leichten {{Sachen}} hinauf: Kissen, Decken, Lampen und drei Teppiche.",
+    "Dann kamen das Sofa, die Matratze und eine Kiste mit {{Geschirr}}.",
+    "Nach einer Stunde waren unsere Hemden {{nass}}, und keiner machte mehr Witze.",
+    "Nur das Klavier stand noch {{unten}}.",
+    "Ein kleines Mädchen setzte sich davor und spielte mit einem {{Finger}} ein Lied."
+   ],
+   "enS": [
+    "First we carried the light things up: cushions, blankets, lamps and three rugs.",
+    "Then came the sofa, the mattress and a box of crockery.",
+    "After an hour our shirts were wet, and nobody was making jokes any more.",
+    "Only the piano was still downstairs.",
+    "A little girl sat down in front of it and played a song with one finger."
+   ],
+   "f": [
+    {
+     "1": 10
+    },
+    {
+     "1": 11
+    },
+    {
+     "3": 12,
+     "9": 13
+    },
+    {
+     "3": 14
+    },
+    {
+     "3": 15,
+     "7": 16
+    }
+   ],
+   "w": [
+    [
+     44,
+     -46,
+     13,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     19,
+     53,
+     54
+    ],
+    [
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     19,
+     61,
+     62,
+     63,
+     -65
+    ],
+    [
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     19,
+     72,
+     73,
+     74,
+     75
+    ],
+    [
+     2,
+     57,
+     5,
+     12,
+     76,
+     77
+    ],
+    [
+     3,
+     4,
+     78,
+     79,
+     80,
+     81,
+     19,
+     82,
+     63,
+     83,
+     84,
+     3,
+     85
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Eins, zwei, drei, {{hoch}}!“",
+    "Wir schoben, zogen und {{fluchten}}.",
+    "Im ersten Stock bekam Ben einen {{Krampf}} im Bein.",
+    "Im zweiten Stock blieb das Klavier an der {{Kurve}} stecken, und nichts ging mehr.",
+    "Oben konnte niemand hinunter, unten konnte niemand {{hinauf}}."
+   ],
+   "enS": [
+    "“One, two, three, up!”",
+    "We pushed, pulled and swore.",
+    "On the first floor Ben got a cramp in his leg.",
+    "On the second floor the piano got stuck at the bend, and nothing moved any more.",
+    "Nobody could get down from above, nobody could get up from below."
+   ],
+   "f": [
+    {},
+    {
+     "1": 17,
+     "2": 18,
+     "4": 19
+    },
+    {
+     "3": 20
+    },
+    {
+     "3": 21,
+     "9": 22,
+     "12": 23
+    },
+    {
+     "1": 24,
+     "5": 24
+    }
+   ],
+   "w": [
+    [
+     86,
+     87,
+     53,
+     88
+    ],
+    [
+     13,
+     89,
+     90,
+     19,
+     -92
+    ],
+    [
+     35,
+     92,
+     37,
+     93,
+     94,
+     95,
+     -97,
+     35,
+     97
+    ],
+    [
+     35,
+     98,
+     37,
+     99,
+     57,
+     5,
+     100,
+     101,
+     102,
+     -100,
+     19,
+     103,
+     104,
+     74
+    ],
+    [
+     105,
+     106,
+     107,
+     108,
+     77,
+     106,
+     107,
+     49
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Eine alte Dame wollte mit ihrem Hund nach {{draußen}}.",
+    "Ein Student kam mit seinem {{Fahrrad}} nach Hause.",
+    "Der Pizzabote wartete im ersten Stock und rief, dass die Pizza kalt {{werde}}.",
+    "Bald war das ganze {{Treppenhaus}} voll.",
+    "„Dann essen wir eben {{hier}}“, sagte Tobi und setzte sich auf eine Stufe."
+   ],
+   "enS": [
+    "An old lady wanted to go outside with her dog.",
+    "A student came home with his bike.",
+    "The pizza man was waiting on the first floor and shouted that the pizza was getting cold.",
+    "Soon the whole staircase was full.",
+    "“Then we’ll just eat here,” said Tobi and sat down on a step."
+   ],
+   "f": [
+    {
+     "3": 25
+    },
+    {
+     "2": 26
+    },
+    {
+     "2": 27,
+     "7": 28,
+     "12": 29
+    },
+    {
+     "1": 6
+    },
+    {
+     "1": 30,
+     "5": 31,
+     "8": 15
+    }
+   ],
+   "w": [
+    [
+     61,
+     109,
+     110,
+     111,
+     63,
+     112,
+     113,
+     65,
+     114
+    ],
+    [
+     3,
+     115,
+     56,
+     63,
+     116,
+     117,
+     65,
+     118
+    ],
+    [
+     28,
+     119,
+     120,
+     35,
+     92,
+     37,
+     19,
+     121,
+     122,
+     59,
+     40,
+     123,
+     124
+    ],
+    [
+     125,
+     21,
+     57,
+     126,
+     127,
+     128
+    ],
+    [
+     55,
+     129,
+     13,
+     130,
+     131,
+     10,
+     7,
+     19,
+     79,
+     80,
+     16,
+     61,
+     -133
+    ]
+   ]
+  },
+  {
+   "de": [
+    "So entstand die verrückteste {{Party}}, die das Haus je erlebt hatte.",
+    "Die Pizza ging von Hand zu {{Hand}}, und jemand holte Gläser und Kerzen.",
+    "Die alte Dame setzte sich ans {{Klavier}}, mitten auf der Treppe.",
+    "Sie war fünfundsiebzig und spielte so schnell, dass der Hund zu {{bellen}} anfing.",
+    "Alle klatschten, und oben {{tanzten}} zwei Nachbarn, die sich vorher nie gegrüßt hatten."
+   ],
+   "enS": [
+    "That’s how the craziest party the house had ever seen came about.",
+    "The pizza went from hand to hand, and somebody fetched glasses and candles.",
+    "The old lady sat down at the piano, in the middle of the stairs.",
+    "She was seventy-five and played so fast that the dog started to bark.",
+    "Everybody clapped, and upstairs two neighbours danced who had never said hello to each other before."
+   ],
+   "f": [
+    {
+     "1": 32,
+     "9": 33,
+     "10": 1
+    },
+    {
+     "2": 23,
+     "9": 34
+    },
+    {
+     "3": 15
+    },
+    {
+     "1": 6,
+     "4": 16,
+     "11": 35,
+     "12": 36
+    },
+    {
+     "1": 37,
+     "4": 38,
+     "11": 39,
+     "12": 40
+    }
+   ],
+   "w": [
+    [
+     24,
+     133,
+     59,
+     134,
+     135,
+     46,
+     57,
+     136,
+     137,
+     138,
+     6
+    ],
+    [
+     59,
+     40,
+     104,
+     139,
+     140,
+     14,
+     140,
+     19,
+     141,
+     142,
+     143,
+     19,
+     144
+    ],
+    [
+     59,
+     109,
+     110,
+     79,
+     80,
+     145,
+     5,
+     146,
+     16,
+     101,
+     147
+    ],
+    [
+     148,
+     21,
+     149,
+     19,
+     82,
+     24,
+     150,
+     122,
+     28,
+     113,
+     14,
+     -152,
+     152
+    ],
+    [
+     153,
+     154,
+     19,
+     155,
+     156,
+     87,
+     157,
+     158,
+     80,
+     159,
+     160,
+     161,
+     6
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um Mitternacht hoben zehn Leute das Klavier über das {{Geländer}}, ganz leicht.",
+    "„Warum haben wir nicht gleich alle {{gefragt}}?“, sagte Ben und rieb sich den Rücken.",
+    "Heute steht es in Tobis {{Wohnzimmer}} unter dem Fenster.",
+    "Spielen kann er immer noch {{nicht}}.",
+    "Aber jeden Donnerstag kommt die alte Dame aus dem {{dritten}} Stock und gibt ihm Unterricht.",
+    "Der Hund kommt auch {{mit}}."
+   ],
+   "enS": [
+    "At midnight ten people lifted the piano over the banister, quite easily.",
+    "“Why didn’t we ask everybody straight away?” said Ben, rubbing his back.",
+    "Today it stands in Tobi’s living room under the window.",
+    "He still can’t play.",
+    "But every Thursday the old lady from the third floor comes and gives him lessons.",
+    "The dog comes along too."
+   ],
+   "f": [
+    {
+     "2": 41
+    },
+    {
+     "1": 42,
+     "6": 43,
+     "7": 31,
+     "10": 44
+    },
+    {
+     "1": 45
+    },
+    {
+     "0": 46,
+     "1": 47
+    },
+    {
+     "3": 48,
+     "12": 8
+    },
+    {
+     "2": 48
+    }
+   ],
+   "w": [
+    [
+     162,
+     163,
+     164,
+     165,
+     166,
+     57,
+     5,
+     167,
+     57,
+     -169,
+     169,
+     170
+    ],
+    [
+     171,
+     172,
+     13,
+     173,
+     174,
+     175,
+     176,
+     10,
+     94,
+     19,
+     -178,
+     80,
+     178,
+     179
+    ],
+    [
+     180,
+     12,
+     0,
+     181,
+     31,
+     182,
+     183,
+     17,
+     184
+    ],
+    [
+     82,
+     185,
+     43,
+     186,
+     186,
+     173
+    ],
+    [
+     187,
+     188,
+     189,
+     56,
+     59,
+     109,
+     110,
+     190,
+     17,
+     191,
+     37,
+     19,
+     39,
+     192,
+     193
+    ],
+    [
+     28,
+     113,
+     56,
+     194,
+     63
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Gitarre",
+  "Keller",
+  "leicht",
+  "Stuhl",
+  "Kaffee",
+  "gestern"
+ ],
+ "glossary": [
+  [
+   "das Klavier, -e",
+   "piano"
+  ],
+  [
+   "der Kumpel, -",
+   "mate"
+  ],
+  [
+   "schleppen",
+   "to lug, to drag"
+  ],
+  [
+   "das Sofa, -s",
+   "sofa"
+  ],
+  [
+   "das Kissen, -",
+   "cushion, pillow"
+  ],
+  [
+   "der Teppich, -e",
+   "rug, carpet"
+  ],
+  [
+   "fluchen",
+   "to swear, to curse"
+  ],
+  [
+   "die Stufe, -n",
+   "step"
+  ],
+  [
+   "die Kerze, -n",
+   "candle"
+  ],
+  [
+   "stecken bleiben",
+   "to get stuck"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum war der Umzug so schwer?",
+   "o": [
+    "Der Aufzug funktionierte nicht.",
+    "Es regnete.",
+    "Sie hatten keine Kisten.",
+    "Es war mitten in der Nacht."
+   ],
+   "a": 0,
+   "e": "Und die Wohnung lag im vierten Stock."
+  },
+  {
+   "q": "Wo blieb das Klavier stecken?",
+   "o": [
+    "Im ersten Stock.",
+    "In der Wohnung.",
+    "Im zweiten Stock.",
+    "Auf dem Bürgersteig."
+   ],
+   "a": 2,
+   "e": "Es blieb an der Kurve hängen."
+  },
+  {
+   "q": "Warum aßen alle auf der Treppe?",
+   "o": [
+    "Tobi hatte keinen Tisch.",
+    "Niemand kam am Klavier vorbei.",
+    "Die Küche war schmutzig.",
+    "Der Pizzabote wollte es so."
+   ],
+   "a": 1,
+   "e": "Oben konnte niemand hinunter, unten niemand hinauf."
+  },
+  {
+   "q": "Wer spielte auf der Party Klavier?",
+   "o": [
+    "Tobi.",
+    "Ein Student.",
+    "Der Pizzabote.",
+    "Die alte Dame."
+   ],
+   "a": 3,
+   "e": "Sie war fünfundsiebzig und spielte sehr schnell."
+  },
+  {
+   "q": "Was hat Ben gelernt?",
+   "o": [
+    "Man soll kein Klavier kaufen.",
+    "Pizza schmeckt kalt besser.",
+    "Man soll nie umziehen.",
+    "Man soll früher um Hilfe bitten."
+   ],
+   "a": 3,
+   "e": "Mit zehn Leuten war es plötzlich ganz leicht."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Erklären Sie in 1–2 Sätzen, wie die Party entstanden ist.",
+   "model": "Das Klavier ist im Treppenhaus stecken geblieben, und niemand kam mehr vorbei. Deshalb haben alle zusammen auf der Treppe gegessen.",
+   "kw": [
+    "stecken geblieben",
+    "niemand",
+    "deshalb",
+    "Treppe"
+   ]
+  },
+  {
+   "q": "Wer hilft Ihnen bei einem Umzug? Schreiben Sie zwei Sätze.",
+   "model": "Bei meinem letzten Umzug haben mir zwei Freunde und mein Bruder geholfen. Danach habe ich für alle gekocht.",
+   "kw": [
+    "Umzug",
+    "geholfen",
+    "danach",
+    "gekocht"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 1,
+   "si": 4,
+   "chunks": [
+    "Ein kleines Mädchen",
+    "setzte sich davor",
+    "und spielte",
+    "mit einem Finger",
+    "ein Lied."
+   ],
+   "notes": [
+    {
+     "t": "Verb mit „sich“: sich setzen",
+     "d": "Das „sich“ gehört hier fest dazu. Lernen Sie solche Verben immer mit „sich“.",
+     "en": [
+      "Verb with “sich”: sich setzen",
+      "The “sich” belongs to the verb here. Always learn such verbs together with “sich”."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "chunks": [
+    "Eine alte Dame",
+    "wollte",
+    "mit ihrem Hund",
+    "nach draußen."
+   ],
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „Eine alte Dame“ und nicht das Subjekt. Das Verb „wollte“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“Eine alte Dame” stands first, not the subject. The verb “wollte” stays in second position and the subject comes after it."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "chunks": [
+    "Der Pizzabote",
+    "wartete im ersten Stock",
+    "und rief,",
+    "dass die Pizza",
+    "kalt werde."
+   ],
+   "notes": [
+    {
+     "t": "Nebensatz mit „dass“",
+     "d": "Nach „dass“ wandert das konjugierte Verb ans Ende: „werde“.",
+     "en": [
+      "Subordinate clause with “dass”",
+      "After “dass” the conjugated verb moves to the end: “werde”."
+     ]
+    },
+    {
+     "t": "werden als Vollverb",
+     "d": "„werde“: Hier heißt „werden“, dass sich etwas verändert. Es ist kein Passiv, denn es gibt kein Partizip.",
+     "en": [
+      "werden as a full verb",
+      "“werde”: here “werden” means that something changes (to become). It is not a passive, because there is no participle."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "chunks": [
+    "So entstand",
+    "die verrückteste Party,",
+    "die das Haus",
+    "je erlebt",
+    "hatte."
+   ],
+   "notes": [
+    {
+     "t": "Relativsatz mit „die“",
+     "d": "„die“ gehört zu „Party“. Im Relativsatz ist es das Objekt, also Akkusativ. Das Verb steht am Ende.",
+     "en": [
+      "Relative clause with “die”",
+      "“die” refers to “Party”. In the relative clause it is the object, so accusative. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Plusquamperfekt",
+     "d": "„hatte“ und „erlebt“: Das war schon vorher passiert, vor den anderen Ereignissen.",
+     "en": [
+      "Past perfect (Plusquamperfekt)",
+      "“hatte” and “erlebt”: this had already happened before the other events."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 3,
+   "chunks": [
+    "Sie war fünfundsiebzig",
+    "und spielte so schnell,",
+    "dass der Hund",
+    "zu bellen",
+    "anfing."
+   ],
+   "notes": [
+    {
+     "t": "so …, dass",
+     "d": "„so“ steht vor dem Adjektiv, der dass-Satz nennt die Folge. Das Verb steht am Ende.",
+     "en": [
+      "so …, dass (so … that)",
+      "“so” comes before the adjective and the dass-clause gives the result. The verb goes to the end."
+     ]
+    },
+    {
+     "t": "Infinitiv mit „zu“",
+     "d": "„zu bellen“ hängt von einem Wort im anderen Satzteil ab. „zu“ steht direkt vor dem Infinitiv, bei trennbaren Verben in der Mitte.",
+     "en": [
+      "Infinitive with “zu”",
+      "“zu bellen” depends on a word in the other part of the sentence. “zu” comes right before the infinitive; with separable verbs it goes in the middle."
+     ]
+    }
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 4,
+   "chunks": [
+    "Aber jeden Donnerstag",
+    "kommt",
+    "die alte Dame",
+    "aus dem dritten Stock",
+    "und gibt ihm",
+    "Unterricht."
+   ],
+   "notes": [
+    {
+     "t": "Verb an Position zwei",
+     "d": "Vorn steht „jeden Donnerstag“ und nicht das Subjekt. Das Verb „kommt“ bleibt an zweiter Stelle, das Subjekt kommt danach.",
+     "en": [
+      "Verb in position two",
+      "“jeden Donnerstag” stands first, not the subject. The verb “kommt” stays in second position and the subject comes after it."
+     ]
+    }
+   ]
+  }
+ ],
+ "core": [
+  [
+   "schieben",
+   "to push",
+   "schoben"
+  ],
+  [
+   "ziehen",
+   "to pull",
+   "zogen"
+  ],
+  [
+   "der Witz, -e",
+   "joke",
+   "Witze"
+  ],
+  [
+   "bellen",
+   "to bark",
+   "bellen"
+  ],
+  [
+   "tanzen",
+   "to dance",
+   "tanzten"
+  ],
+  [
+   "klatschen",
+   "to clap",
+   "klatschten"
+  ],
+  [
+   "das Glas, ¨-er",
+   "glass",
+   "Gläser"
+  ],
+  [
+   "verrückt",
+   "crazy",
+   "verrückteste"
+  ]
+ ],
+ "words": [
+  [
+   "es",
+   "it"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "das Klavier, -e",
+   "piano"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "Tobi",
+   "a first name · short for Tobias"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "zu viert",
+   "the four of us"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Bürgersteig, -e",
+   "pavement"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "schwarz",
+   "black"
+  ],
+  [
+   "breit",
+   "broad, wide"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "schwer",
+   "heavy"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "das Pferd, -e",
+   "horse"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Aufzug, ¨-e",
+   "lift"
+  ],
+  [
+   "kaputt",
+   "broken"
+  ],
+  [
+   "Tobi",
+   "Tobi’s · genitive"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "die Wohnung, -en",
+   "flat"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "vierte",
+   "fourth"
+  ],
+  [
+   "der Stock, Stockwerke",
+   "floor, storey"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "die Pizza, -s",
+   "pizza"
+  ],
+  [
+   "das Bier, -e",
+   "beer"
+  ],
+  [
+   "versprechen",
+   "to promise"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "schleppen",
+   "to lug, to drag"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "leicht",
+   "light, easy"
+  ],
+  [
+   "die Sache, -n",
+   "thing"
+  ],
+  [
+   "hinauf",
+   "up"
+  ],
+  [
+   "das Kissen, -",
+   "cushion, pillow"
+  ],
+  [
+   "die Decke, -n",
+   "blanket"
+  ],
+  [
+   "die Lampe, -n",
+   "lamp"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "der Teppich, -e",
+   "rug, carpet"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Sofa, -s",
+   "sofa"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Matratze, -n",
+   "mattress"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Kiste, -n",
+   "crate, box"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "das Geschirr",
+   "crockery"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "unser",
+   "our"
+  ],
+  [
+   "das Hemd, -en",
+   "shirt"
+  ],
+  [
+   "nass",
+   "wet"
+  ],
+  [
+   "kein",
+   "none, not any"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "der Witz, -e",
+   "joke"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "unten",
+   "down, at the bottom"
+  ],
+  [
+   "das Mädchen, -",
+   "girl"
+  ],
+  [
+   "sich setzen",
+   "to sit down"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "davor",
+   "in front of it"
+  ],
+  [
+   "spielen",
+   "to play"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Finger, -",
+   "finger"
+  ],
+  [
+   "das Lied, -er",
+   "song"
+  ],
+  [
+   "eins",
+   "one"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "hoch",
+   "up"
+  ],
+  [
+   "schieben",
+   "to push"
+  ],
+  [
+   "ziehen",
+   "to pull"
+  ],
+  [
+   "fluchen",
+   "to swear, to curse"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "Ben",
+   "a first name"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Krampf, ¨-e",
+   "cramp"
+  ],
+  [
+   "das Bein, -e",
+   "leg"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "stecken bleiben",
+   "to get stuck"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Kurve, -n",
+   "curve"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "oben",
+   "upstairs, at the top"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "hinunter",
+   "down"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "die Dame, -n",
+   "lady"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Hund, -e",
+   "dog"
+  ],
+  [
+   "draußen",
+   "outside"
+  ],
+  [
+   "der Student, -en",
+   "student"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "das Fahrrad, ¨-er",
+   "bicycle"
+  ],
+  [
+   "nach Hause",
+   "(to go) home"
+  ],
+  [
+   "der Pizzabote, -n",
+   "pizza delivery man"
+  ],
+  [
+   "warten",
+   "to wait"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "kalt",
+   "cold"
+  ],
+  [
+   "werden",
+   "to become (here: passive)"
+  ],
+  [
+   "bald",
+   "soon"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "das Treppenhaus, ¨-er",
+   "stairwell"
+  ],
+  [
+   "voll",
+   "full"
+  ],
+  [
+   "essen",
+   "to eat"
+  ],
+  [
+   "eben",
+   "just, then (there is no other way)"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "die Stufe, -n",
+   "step (of a staircase)"
+  ],
+  [
+   "entstehen",
+   "to come about, to arise"
+  ],
+  [
+   "verrückt",
+   "crazy"
+  ],
+  [
+   "die Party, -s",
+   "party"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "je",
+   "ever"
+  ],
+  [
+   "erleben",
+   "to experience"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "holen",
+   "to fetch"
+  ],
+  [
+   "das Glas, ¨-er",
+   "glass"
+  ],
+  [
+   "die Kerze, -n",
+   "candle"
+  ],
+  [
+   "ans",
+   "up to the · an + das"
+  ],
+  [
+   "mitten in",
+   "in the middle of"
+  ],
+  [
+   "die Treppe, -n",
+   "stairs"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "fünfundsiebzig",
+   "seventy-five"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "bellen",
+   "to bark"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "alle",
+   "all, everybody"
+  ],
+  [
+   "klatschen",
+   "to clap"
+  ],
+  [
+   "oben",
+   "up, above"
+  ],
+  [
+   "tanzen",
+   "to dance"
+  ],
+  [
+   "der Nachbar, -n",
+   "neighbour"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "grüßen",
+   "to greet, to say hello to"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "die Mitternacht",
+   "midnight"
+  ],
+  [
+   "heben",
+   "to lift"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "über",
+   "over"
+  ],
+  [
+   "das Geländer, -",
+   "banister"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "leicht",
+   "easily"
+  ],
+  [
+   "warum",
+   "why"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "gleich",
+   "straight away"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "reiben",
+   "to rub"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Rücken, -",
+   "back, spine"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "das Wohnzimmer, -",
+   "living room"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "das Fenster, -",
+   "window"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "immer noch",
+   "still"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Donnerstag, -e",
+   "Thursday"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "der Unterricht",
+   "lessons, class"
+  ],
+  [
+   "auch",
+   "also, too"
+  ]
+ ],
+ "forms": [
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "ansehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "ansehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "versprechen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schleppen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "setzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "spielen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schieben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "ziehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "fluchen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stecken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "warten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "essen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "entstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erleben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "holen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bellen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "anfangen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "klatschen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "tanzen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "grüßen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "heben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "reiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "spielen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

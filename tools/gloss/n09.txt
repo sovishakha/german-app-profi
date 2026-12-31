@@ -1,0 +1,8 @@
+ging=aufgehen|to open
+auf@1.1=aufgehen|to open
+aus@1.4=aus|(made) of
+als@4.0=als|than
+zu@5.4=zuzwinkern|to wink at*
+Decke=die Decke, -n|blanket
+aus@3.2=bestehen aus|to consist of
+bestand=bestehen aus|to consist of

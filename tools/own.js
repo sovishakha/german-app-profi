@@ -1,7 +1,7 @@
 // Reads our own stories (own/<id>.txt) into the shape of the original ones. Format: see any file there.
-const EN=require('./build.js').ownEn;
+const BD=require('./build.js').map,EN=require('./build.js').ownEn;
 const fs=require('fs'),path=require('path'),dir=path.join(__dirname,'own');
-module.exports=fs.readdirSync(dir).filter(f=>/^w\d+\.txt$/.test(f)).sort().map(f=>{
+module.exports=fs.readdirSync(dir).filter(f=>/^[nw]\d+\.txt$/.test(f)).sort().map(f=>{
   const id=f.slice(0,-4),bad=m=>{throw Error(id+': '+m)},l={id,paragraphs:[],mcq:[],writing:[],build:[],glossary:[],core:[],distractors:[]};
   const cut=(s,c)=>s.split(c).map(x=>x.trim());let task=null;
   for(const r of fs.readFileSync(path.join(dir,f),'utf8').split('\n')){
@@ -21,5 +21,6 @@ module.exports=fs.readdirSync(dir).filter(f=>/^w\d+\.txt$/.test(f)).sort().map(f
     else if(/^T /.test(r)){const p=cut(b,' | ');task={kind:p[0],title:p[1],[p[0]==='call'?'say':'head']:p[2],text:[]};l.task=task}
     else{const p=cut(r,' = ');if(p.length!==2||(r.match(/\{\{/g)||[]).length!==1)bad(r);const q=l.paragraphs.at(-1);q.de.push(p[0]);q.enS.push(p[1])}
   }
+  if(id[0]==='n')for(const k in BD)if(k.startsWith(id+' ')){const[pi,si]=k.slice(4).split('.').map(Number);l.build.push({pi,si})} // n01…: B1 stories around everyday words, pieces in build/5.txt
   if(l.paragraphs.length!==6||l.mcq.length!==5||l.build.length!==6||l.writing.length!==2||l.talk&&(l.talk.ask.length!==2||!l.talk.solve||!l.talk.topic))bad('parts');
   return l});

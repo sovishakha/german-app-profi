@@ -1338,3 +1338,83 @@ klatschen | laut | clap/claps/clapped + loudly
 pfeifen | ein Lied | whistle/whistles/whistled + a tune
 aussprechen | den Namen richtig | pronounce/pronounces/pronounced + the name correctly
 anrechnen | ihr die Hilfe hoch | think/thinks/thought + highly of her for the help
+abhauen | aus der Schule | run/runs/ran + away from school
+anhaben | einen roten Pullover | wear/wears/wore + a red jumper
+anbrennen | in der Pfanne | burn/burns/burned + in the pan | Das Essen=The food
+angucken | den Film | watch/watches/watched + the film
+anlügen | den Chef | lie/lies/lied + to the boss
+anschieben | das Auto | push/pushes/pushed + the car
+aufschlagen | das Buch | open/opens/opened + the book
+ausatmen | langsam | breathe/breathes/breathed + out slowly
+beschützen | den kleinen Bruder | protect/protects/protected + his little brother
+besiegen | den Drachen | defeat/defeats/defeated + the dragon
+bluten | an der Hand | bleed/bleeds/bled + from the hand
+dabeisitzen | ohne ein Wort | sit/sits/sat + there without a word
+danebenstehen | ohne zu helfen | stand/stands/stood + there without helping
+einschlagen | in den Baum | strike/strikes/struck + the tree | Der Blitz=The lightning
+einholen | den Bus mit dem Rad | catch/catches/caught + up with the bus by bike
+einschenken | den Gästen Kaffee | pour/pours/poured + the guests some coffee
+einsteigen | in den Zug | get/gets/got + on the train
+fliegen | nach Spanien | fly/flies/flew + to Spain
+fluchen | über den Stau | curse/curses/cursed + about the traffic jam
+freihaben | am Montag | have/has/had + Monday off
+umfallen | im Wind | fall/falls/fell + over in the wind | Das Fahrrad=The bicycle
+füttern | die Katze | feed/feeds/fed + the cat
+brummen | etwas in den Bart | grumble/grumbles/grumbled + something under his breath
+gegenüberstehen | dem neuen Chef | be/is/was + face to face with the new boss
+grinsen | über den Witz | grin/grins/grinned + at the joke
+gucken | aus dem Fenster | look/looks/looked + out of the window
+klauen | ein Fahrrad | steal/steals/stole + a bicycle
+küssen | das Baby auf die Stirn | kiss/kisses/kissed + the baby on the forehead
+meiden | laute Orte | avoid/avoids/avoided + noisy places
+pellen | das Ei | peel/peels/peeled + the egg
+schrumpfen | in der Wäsche | shrink/shrinks/shrank + in the wash | Der Pullover=The jumper
+schwören | die Wahrheit zu sagen | swear/swears/swore + to tell the truth
+tanzen | bis Mitternacht | dance/dances/danced + until midnight
+wackeln | bei jedem Schritt | wobble/wobbles/wobbled + with every step | Der Tisch=The table
+gähnen | vor Langeweile | yawn/yawns/yawned + with boredom
+heiraten | im Sommer | get/gets/got + married in the summer
+herausbringen | kein Wort | not get/doesn’t get/didn’t get + a word out
+herbringen | den Schlüssel | bring/brings/brought + the key here
+herumlaufen | im Garten | run/runs/ran + around in the garden
+hinterherlaufen | dem Ball | run/runs/ran + after the ball
+keuchen | nach dem Lauf | pant/pants/panted + after the run
+kichern | hinter der Tür | giggle/giggles/giggled + behind the door
+klappern | im Wind | rattle/rattles/rattled + in the wind | Das Fenster=The window
+knallen | in der Nacht | bang/bangs/banged + in the night | Die Tür=The door
+kriegen | ein neues Handy | get/gets/got + a new phone
+mitkriegen | jeden Streit | hear/hears/heard + every quarrel
+kämpfen | für seine Idee | fight/fights/fought + for his idea
+leuchten | am Himmel | shine/shines/shone + in the sky | Der Stern=The star
+losrennen | ohne die Schuhe | run/runs/ran + off without his shoes
+losfahren | um acht Uhr | set/sets/set + off at eight o’clock
+mieten | ein Zimmer | rent/rents/rented + a room
+nachlaufen | dem Bus | run/runs/ran + after the bus
+niesen | dreimal laut | sneeze/sneezes/sneezed + loudly three times
+quatschen | mit den Kollegen | chat/chats/chatted + with his colleagues
+rennen | zum Bahnhof | run/runs/ran + to the station
+rausholen | das Handy | take/takes/took + out his phone
+reinlegen | den Kollegen | trick/tricks/tricked + his colleague
+runterkriegen | keinen Bissen | can’t get/can’t get/couldn’t get + a bite down
+reiben | den Käse | grate/grates/grated + the cheese
+schleppen | die Koffer zum Zug | lug/lugs/lugged + the suitcases to the train
+schnarchen | die ganze Nacht | snore/snores/snored + all night
+schwitzen | beim Sport | sweat/sweats/sweated + doing sport
+siezen | den Nachbarn | address/addresses/addressed + the neighbour as “Sie”
+springen | ins Wasser | jump/jumps/jumped + into the water
+stolpern | über den Teppich | trip/trips/tripped + over the rug
+trampeln | mit den Füßen | stamp/stamps/stamped + his feet
+verderben | den Gästen den Abend | spoil/spoils/spoiled + the evening for the guests
+verraten | das Geheimnis | give/gives/gave + away the secret
+vorbeilaufen | am Kino | walk/walks/walked + past the cinema
+weggucken | bei der Spritze | look/looks/looked + away during the injection
+weiterlaufen | trotz der Schmerzen | keep/keeps/kept + running despite the pain
+waschen | die Hände | wash/washes/washed + his hands
+zaubern | ein Tier aus dem Hut | conjure/conjures/conjured + an animal out of a hat
+zuzwinkern | dem Kind | wink/winks/winked + at the child
+überholen | einen Lkw | overtake/overtakes/overtook + a lorry
+lehnen | sich an die Wand | lean/leans/leaned + against the wall
+leidtun | mir | make/makes/made + me feel sorry | Der Hund=The dog
+raushalten | sich aus dem Streit | stay/stays/stayed + out of the quarrel
+verbeugen | sich vor dem Publikum | bow/bows/bowed + to the audience
+verlieben | sich in die Nachbarin | fall/falls/fell + in love with the neighbour

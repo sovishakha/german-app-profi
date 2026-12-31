@@ -53,7 +53,7 @@ const taught=new Set(); // underlined at a lower level, so not new at C1
 for(const {id} of ['index','krimi'].flatMap(f=>JSON.parse(fs.readFileSync(dir+'/'+f+'.json')))){
  const f=dir+'/'+id+'.json',l=JSON.parse(fs.readFileSync(f)),own=parse(id+'.txt'),used=new Set(),marked=new Set(),count=[];
  const list=[],ix=new Map(),forms=[],fx=new Map(),vb={};
- l.paragraphs.forEach((p,i)=>{let n=0;p.f=[];p.w=p.de.map((s,j)=>{const seen={},fs_=p.f[j]={};let pos=0;const ws=s.replace(/\{\{|\}\}/g,'').split(/\s+/).map(trim).filter(Boolean),base=w=>own[`${w}@${i}.${j}`]||own[w]||(id[0]==='k'?kri[w]:0)||(['s21','s46'].includes(l.id)?0:l.level==='B2'||l.level==='C1'?b2[w]||b1p[w]||b1[w]:l.level==='B1+'?b1p[w]||b1[w]:l.level==='B1'&&id!=='s01'?b1[w]:0)||common[w];return ws.map((w,wi)=>{
+ l.paragraphs.forEach((p,i)=>{let n=0;p.f=[];p.w=p.de.map((s,j)=>{const seen={},fs_=p.f[j]={};let pos=0;const ws=s.replace(/\{\{|\}\}/g,'').split(/\s+/).map(trim).filter(Boolean),base=w=>own[`${w}@${i}.${j}`]||own[w]||(id[0]==='k'?kri[w]:0)||(['s21','s46'].includes(l.id)?0:l.level==='B2'||l.level==='C1'?b2[w]||b1p[w]||b1[w]:l.level==='B1+'?b1p[w]||b1[w]:(l.level==='B1'||l.level==='A2+')&&id!=='s01'?b1[w]:0)||common[w];return ws.map((w,wi)=>{
   const k=seen[w]=(seen[w]||0)+1,c=[`${w}@${i}.${j}#${k}`,`${w}@${i}.${j}`,w].find(x=>own[x]),g0=own[c]||base(w);let g=g0;if(id[0]==='k'&&!own[c]&&kri[w])krUsed.add(w);if(c)used.add(c);else if(g){const a=article(w,ws,wi,x=>base(ws[x]));if(a){g={h:a[0],m:a[1]};if(process.argv[2]==='art')console.log(id,i+'.'+j,ws.slice(wi,wi+4).join(' '),'=',a.join('|'))}}
   if(!g){console.log('MISSING',id,i+'.'+j,w);bad++;return 0}
   // a verb whose forms are not listed yet
@@ -64,7 +64,7 @@ for(const {id} of ['index','krimi'].flatMap(f=>JSON.parse(fs.readFileSync(dir+'/
   else if(process.argv[2]&&/^to |^had|^was|^is$|^could/.test(g.m))console.log('   --',id,i+'.'+j,w,'|',g.h);
   pos++;const e=[g.h,g.m],key=e.join('|');if(!ix.has(key)){ix.set(key,list.length);list.push(e)}
   const nw=g.n&&!marked.has(g.h)&&!(l.level==='C1'&&taught.has(g.h))&&!(id[0]==='k'&&told.has(g.h));if(nw){if(id[0]==='k')told.add(g.h);else if(l.level!=='C1')taught.add(g.h);marked.add(g.h);n++}return nw?-ix.get(key)-1:ix.get(key)})});count.push(n)});
- if(id==='k20')for(const k in kri)if(!krUsed.has(k)){console.log('UNUSED k',k);bad++}
+ if(id==='k30')for(const k in kri)if(!krUsed.has(k)){console.log('UNUSED k',k);bad++}
  for(const k in own)if(!used.has(k)){console.log('UNUSED',id,k);bad++}
  l.words=list;l.forms=forms;delete l.verbs;fs.writeFileSync(f,JSON.stringify(l,null,1));console.log(id,list.length,'entries, underlined per scene',count.join(' '));
 }

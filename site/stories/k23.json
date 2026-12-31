@@ -1,0 +1,1210 @@
+{
+ "id": "k23",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Das Sommerfest war im Juli, im Hof hinter dem Lager, mit Grill, Bier und einer Band, die nur drei Lieder kannte.",
+    "Philipp hat am Eingang jeden begrüßt: „Schön, dass du da bist! Zieh dir was Bequemes an und genieß den Abend!“"
+   ],
+   "enS": [
+    "The summer party was in July, in the yard behind the warehouse, with a barbecue, beer and a band that only knew three songs.",
+    "Philipp greeted everybody at the entrance: “Great that you’re here! Put on something comfortable and enjoy the evening!”"
+   ],
+   "en": "The summer party was in July, in the yard behind the warehouse, with a barbecue, beer and a band that only knew three songs. Philipp greeted everybody at the entrance: “Great that you’re here! Put on something comfortable and enjoy the evening!”",
+   "f": [
+    {
+     "2": 0,
+     "20": 1
+    },
+    {
+     "1": 2,
+     "11": 3
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     12,
+     36,
+     37,
+     38
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jule trug ein grünes Kleid und hat Abstand gehalten, drei Tische mindestens.",
+    "Alle haben geguckt, ob die beiden sich angucken.",
+    "Das ist anstrengender als jede Inventur, glauben Sie mir."
+   ],
+   "enS": [
+    "Jule was wearing a green dress and kept her distance, at least three tables.",
+    "Everybody was watching to see whether the two of them were looking at each other.",
+    "That’s more exhausting than any stocktaking, believe me."
+   ],
+   "en": "Jule was wearing a green dress and kept her distance, at least three tables. Everybody was watching to see whether the two of them were looking at each other. That’s more exhausting than any stocktaking, believe me.",
+   "f": [
+    {
+     "1": 4,
+     "6": 2,
+     "8": 5
+    },
+    {
+     "1": 6,
+     "2": 7,
+     "7": 8
+    },
+    {
+     "1": 9,
+     "6": 10
+    }
+   ],
+   "w": [
+    [
+     39,
+     40,
+     41,
+     42,
+     43,
+     12,
+     21,
+     44,
+     45,
+     17,
+     46,
+     47
+    ],
+    [
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    [
+     0,
+     56,
+     57,
+     58,
+     59,
+     -61,
+     61,
+     62,
+     63
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Gegen zehn kam Ralf aus dem Lager an unseren Tisch, das vierte Bier in der Hand.",
+    "„Mensch, Jule, in dem Kleid verkaufst du ja alles, sogar dich selbst!“",
+    "Zwei Leute haben gelacht, ich leider auch, aus Reflex."
+   ],
+   "enS": [
+    "Around ten Ralf from the warehouse came to our table, his fourth beer in his hand.",
+    "“Wow, Jule, in that dress you could sell anything, even yourself!”",
+    "Two people laughed, me too, unfortunately, out of reflex."
+   ],
+   "en": "Around ten Ralf from the warehouse came to our table, his fourth beer in his hand. “Wow, Jule, in that dress you could sell anything, even yourself!” Two people laughed, me too, unfortunately, out of reflex.",
+   "f": [
+    {
+     "2": 11
+    },
+    {
+     "5": 12
+    },
+    {
+     "2": 6,
+     "3": 13
+    }
+   ],
+   "w": [
+    [
+     64,
+     65,
+     66,
+     67,
+     68,
+     7,
+     8,
+     35,
+     69,
+     46,
+     70,
+     71,
+     11,
+     72,
+     73,
+     74
+    ],
+    [
+     75,
+     39,
+     72,
+     7,
+     43,
+     76,
+     28,
+     77,
+     78,
+     79,
+     80,
+     81
+    ],
+    [
+     82,
+     83,
+     49,
+     84,
+     85,
+     86,
+     87,
+     68,
+     88
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jule hat nicht gelacht.",
+    "„Ralf, das ist kein Kompliment, das ist eine Frechheit“, hat sie gesagt, laut und deutlich.",
+    "„Ach komm, war doch bloß Spaß. Das wird man doch wohl noch sagen dürfen!“",
+    "„Darf man“, hat Gerlinde gesagt, „und dann darf man sich auch entschuldigen.“"
+   ],
+   "enS": [
+    "Jule didn’t laugh.",
+    "“Ralf, that’s not a compliment, that’s an impertinence,” she said, loud and clear.",
+    "“Oh come on, it was only a joke. Surely one is still allowed to say that!”",
+    "“One is,” said Gerlinde, “and then one is also allowed to apologise.”"
+   ],
+   "en": "Jule didn’t laugh. “Ralf, that’s not a compliment, that’s an impertinence,” she said, loud and clear. “Oh come on, it was only a joke. Surely one is still allowed to say that!” “One is,” said Gerlinde, “and then one is also allowed to apologise.”",
+   "f": [
+    {
+     "1": 2,
+     "3": 13
+    },
+    {
+     "2": 9,
+     "6": 9,
+     "9": 2,
+     "11": 14
+    },
+    {
+     "1": 15,
+     "2": 0,
+     "7": 16,
+     "12": 17,
+     "13": 18
+    },
+    {
+     "0": 19,
+     "2": 2,
+     "4": 14,
+     "7": 19,
+     "11": 20
+    }
+   ],
+   "w": [
+    [
+     39,
+     21,
+     89,
+     84
+    ],
+    [
+     67,
+     70,
+     56,
+     90,
+     -92,
+     70,
+     56,
+     92,
+     -94,
+     21,
+     94,
+     95,
+     96,
+     12,
+     97
+    ],
+    [
+     98,
+     99,
+     2,
+     100,
+     101,
+     102,
+     0,
+     103,
+     104,
+     100,
+     105,
+     106,
+     95,
+     107
+    ],
+    [
+     107,
+     104,
+     21,
+     108,
+     95,
+     12,
+     109,
+     107,
+     104,
+     54,
+     87,
+     110
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Philipp hat danebengestanden und jedes Wort gehört.",
+    "Als Chef hätte er etwas sagen müssen.",
+    "Er hat in sein Glas geguckt und das Thema gewechselt: „Wer will noch eine Wurst?“"
+   ],
+   "enS": [
+    "Philipp was standing right there and heard every word.",
+    "As the boss he should have said something.",
+    "He looked into his glass and changed the subject: “Who wants another sausage?”"
+   ],
+   "en": "Philipp was standing right there and heard every word. As the boss he should have said something. He looked into his glass and changed the subject: “Who wants another sausage?”",
+   "f": [
+    {
+     "1": 2,
+     "2": 21,
+     "6": 22
+    },
+    {
+     "2": 23,
+     "5": 17,
+     "6": 24
+    },
+    {
+     "1": 2,
+     "3": 25,
+     "5": 7,
+     "9": 26,
+     "11": 27
+    }
+   ],
+   "w": [
+    [
+     20,
+     21,
+     111,
+     12,
+     112,
+     113,
+     114
+    ],
+    [
+     115,
+     116,
+     117,
+     118,
+     119,
+     95,
+     120
+    ],
+    [
+     118,
+     21,
+     72,
+     121,
+     122,
+     50,
+     12,
+     70,
+     123,
+     124,
+     125,
+     126,
+     106,
+     92,
+     127
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jule hat ihre Jacke genommen und sich ein Taxi gerufen.",
+    "Beim Einsteigen hat sie nur einen Satz gesagt.",
+    "„Nicht der Ralf hat mir den Abend verdorben, Tarek.“"
+   ],
+   "enS": [
+    "Jule took her jacket and called a taxi.",
+    "Getting in, she only said one sentence.",
+    "“It wasn’t Ralf who spoiled my evening, Tarek.”"
+   ],
+   "en": "Jule took her jacket and called a taxi. Getting in, she only said one sentence. “It wasn’t Ralf who spoiled my evening, Tarek.”",
+   "f": [
+    {
+     "1": 2,
+     "4": 28,
+     "9": 29
+    },
+    {
+     "2": 2,
+     "7": 14
+    },
+    {
+     "3": 2,
+     "7": 30
+    }
+   ],
+   "w": [
+    [
+     39,
+     21,
+     128,
+     129,
+     130,
+     12,
+     54,
+     41,
+     131,
+     132
+    ],
+    [
+     133,
+     134,
+     21,
+     94,
+     16,
+     135,
+     136,
+     95
+    ],
+    [
+     89,
+     137,
+     67,
+     21,
+     63,
+     37,
+     38,
+     -139,
+     139
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Das wird man doch wohl noch sagen dürfen",
+ "level": "B2",
+ "blurb": "Beim Sommerfest wird getanzt, getrunken und zu viel gesagt.",
+ "clue": {
+  "at": [
+   4,
+   1
+  ],
+  "q": "Hat Philipp etwas gegen Ralfs Spruch gesagt?",
+  "o": [
+   "Nein, obwohl es seine Aufgabe gewesen wäre.",
+   "Ja, aber erst später und unter vier Augen.",
+   "Nein, weil er nichts gehört hat."
+  ],
+  "x": "„Er hätte etwas sagen müssen“ bedeutet: Es wäre richtig gewesen, aber er hat es nicht getan."
+ },
+ "words": [
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "das Sommerfest, -e",
+   "summer party"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Juli",
+   "July"
+  ],
+  [
+   "der Hof, ¨-e",
+   "courtyard; farm"
+  ],
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Lager, -",
+   "warehouse"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Grill, -s",
+   "barbecue"
+  ],
+  [
+   "das Bier, -e",
+   "beer"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Band, -s",
+   "band"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Lied, -er",
+   "song"
+  ],
+  [
+   "kennen",
+   "to know (a person, a place)"
+  ],
+  [
+   "Philipp",
+   "a first name"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Eingang, ¨-e",
+   "entrance"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "begrüßen",
+   "to greet, to welcome"
+  ],
+  [
+   "schön",
+   "nice, great"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "sein",
+   "are · present, du"
+  ],
+  [
+   "anziehen",
+   "to put on"
+  ],
+  [
+   "du",
+   "you, to you · dative of du"
+  ],
+  [
+   "was",
+   "something · spoken for: etwas"
+  ],
+  [
+   "bequem",
+   "comfortable · etwas Bequemes: something comfortable"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "genießen",
+   "to enjoy"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "tragen",
+   "to carry, to wear"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "grün",
+   "green"
+  ],
+  [
+   "das Kleid, -er",
+   "dress"
+  ],
+  [
+   "der Abstand, ¨-e",
+   "distance, gap"
+  ],
+  [
+   "halten",
+   "to keep"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "mindestens",
+   "at least"
+  ],
+  [
+   "alle",
+   "all, everybody"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "gucken",
+   "to look (spoken German)"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "sich angucken",
+   "to look at each other"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "anstrengend",
+   "exhausting"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Inventur, -en",
+   "stocktaking"
+  ],
+  [
+   "glauben",
+   "to believe, to think"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "gegen",
+   "around (a time)"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "Ralf",
+   "a first name"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "unser",
+   "our · accusative masculine"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "vierte",
+   "fourth"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being"
+  ],
+  [
+   "verkaufen",
+   "to sell · present, du"
+  ],
+  [
+   "ja",
+   "(as you know)"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "du",
+   "you · accusative of du"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "leider",
+   "unfortunately"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "der Reflex, -e",
+   "reflex"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Kompliment, -e",
+   "compliment"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Frechheit, -en",
+   "impertinence, cheek"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "deutlich",
+   "clearly, noticeably"
+  ],
+  [
+   "ach",
+   "oh"
+  ],
+  [
+   "kommen",
+   "to come · imperative"
+  ],
+  [
+   "doch",
+   "but, however"
+  ],
+  [
+   "bloß",
+   "merely, only"
+  ],
+  [
+   "der Spaß, ¨-e",
+   "joke, fun"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "wohl",
+   "surely"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "Gerlinde",
+   "a first name"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sich entschuldigen",
+   "to apologise"
+  ],
+  [
+   "danebenstehen",
+   "to stand right there"
+  ],
+  [
+   "jeder",
+   "every, each · neuter"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "der Chef, -s",
+   "boss"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "müssen",
+   "to have to, must"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "das Glas, ¨-er",
+   "glass"
+  ],
+  [
+   "das Thema, Themen",
+   "topic, subject"
+  ],
+  [
+   "wechseln",
+   "to change"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "die Wurst, ¨-e",
+   "sausage"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Jacke, -n",
+   "jacket"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "das Taxi, -s",
+   "taxi"
+  ],
+  [
+   "rufen",
+   "to call"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "das Einsteigen",
+   "getting in"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "verderben",
+   "to spoil"
+  ],
+  [
+   "Tarek",
+   "a first name"
+  ]
+ ],
+ "forms": [
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anziehen",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "tragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "halten",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "gucken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "angucken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "glauben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verkaufen",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "lachen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "kommen",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "dürfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "entschuldigen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "danebenstehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "hören",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   0
+  ],
+  [
+   "müssen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wechseln",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "nehmen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "rufen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "verderben",
+   "Partizip II",
+   "past participle",
+   0
+  ]
+ ]
+}

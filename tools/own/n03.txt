@@ -1,0 +1,48 @@
+# n03 | Fieber am Freitag | A2+ | Gesundheit & Freundschaft | Ein kranker Mann, eine Suppe und sehr viele gute Ratschläge.
+==
+Am Freitagmorgen wachte Milan auf, und alles tat ihm {{weh}}. = On Friday morning Milan woke up and everything hurt.
+Sein Hals brannte, sein {{Kopf}} war schwer, und seine Beine fühlten sich an wie Pudding. = His throat burned, his head was heavy, and his legs felt like jelly.
+Er hatte neununddreißig Grad {{Fieber}}. = He had a temperature of thirty-nine degrees.
+„Ich glaube, ich {{sterbe}}“, schrieb er in die Gruppe seiner Freunde. = “I think I’m dying,” he wrote to his group of friends.
+Danach schlief er sofort wieder {{ein}}. = Then he fell asleep again straight away.
+==
+Als er aufwachte, hatte er siebenundvierzig {{Nachrichten}}. = When he woke up, he had forty-seven messages.
+„Du musst viel {{schwitzen}}“, schrieb Karim. = “You have to sweat a lot,” wrote Karim.
+„Bloß nicht schwitzen!“, schrieb Anja, „trink heißen {{Tee}} mit Honig.“ = “Whatever you do, don’t sweat!” wrote Anja, “drink hot tea with honey.”
+Seine Mutter empfahl eine {{Zwiebel}} in der Socke. = His mother recommended an onion in his sock.
+Ein Kollege fragte, ob Männer eigentlich an einer Erkältung sterben {{können}}. = A colleague asked whether men can actually die of a cold.
+==
+Milan wollte aufstehen und in die {{Apotheke}} gehen. = Milan wanted to get up and go to the pharmacy.
+Er kam bis zum {{Badezimmer}}. = He got as far as the bathroom.
+Dort setzte er sich auf den {{Rand}} der Badewanne und sah in den Spiegel. = There he sat down on the edge of the bath and looked in the mirror.
+Seine Nase war rot, seine Lippen waren trocken, und seine {{Haare}} standen in alle Richtungen. = His nose was red, his lips were dry, and his hair stood up in all directions.
+„Du siehst {{furchtbar}} aus“, sagte er zu sich selbst. = “You look terrible,” he said to himself.
+==
+Um eins klingelte es an der {{Tür}}. = At one the doorbell rang.
+Draußen stand Frau Novak aus dem dritten Stock, die er kaum {{kannte}}. = Outside stood Ms Novak from the third floor, whom he hardly knew.
+Sie hielt einen {{Topf}} in den Händen, und es roch nach Huhn. = She was holding a pot in her hands, and it smelled of chicken.
+„Man hört Sie durch die {{Wand}}“, sagte sie, „das ist kein schöner Husten.“ = “One can hear you through the wall,” she said, “that is not a nice cough.”
+Milan war so {{überrascht}}, dass er kein Wort herausbrachte. = Milan was so surprised that he couldn’t get a word out.
+==
+Sie stellte die Suppe auf den {{Herd}} und legte eine Packung Tabletten daneben. = She put the soup on the cooker and laid a packet of tablets next to it.
+„Höchstens drei am Tag, und nicht auf leeren {{Magen}}.“ = “Three a day at most, and not on an empty stomach.”
+Früher war sie nämlich {{Krankenschwester}} gewesen. = She used to be a nurse, you see.
+Sie fühlte seinen Puls, sah ihm in den Mund und {{nickte}}. = She felt his pulse, looked into his mouth and nodded.
+„Keine Angst, Sie werden {{überleben}}.“ = “Don’t worry, you’ll survive.”
+==
+Am Sonntag war das Fieber {{weg}}, und Milan hatte wieder Hunger. = On Sunday the temperature was gone, and Milan was hungry again.
+Er wusch den Topf, füllte ihn mit {{Schokolade}} und stieg in den dritten Stock. = He washed the pot, filled it with chocolate and climbed to the third floor.
+Niemand {{öffnete}}, aber hinter der Tür hörte er ein lautes Niesen. = Nobody opened, but behind the door he heard a loud sneeze.
+„Man hört Sie durch die Wand“, rief Milan {{freundlich}}. = “One can hear you through the wall,” called Milan kindly.
+Dann ging er hinunter, um eine Suppe zu {{kochen}}. = Then he went downstairs to make a soup.
+Zum ersten Mal in seinem {{Leben}}. = For the first time in his life.
+X Rücken, gesund, Arzt, Saft, traurig, Bett
+G das Fieber=fever, temperature ; der Hals, ¨-e=throat, neck ; schwitzen=to sweat ; die Apotheke, -n=pharmacy ; der Husten=cough ; die Tablette, -n=tablet, pill ; der Magen, ¨-=stomach ; niesen=to sneeze ; überleben=to survive ; die Krankenschwester, -n=nurse
+Q Was schrieb Milan seinen Freunden? | Dass er zum Arzt geht. ; Dass er Suppe braucht. ; Dass er glaubt zu sterben. ; Dass er wieder gesund ist. | 3 | Das war natürlich übertrieben: Er hatte Fieber.
+Q Was ist das Problem mit den Ratschlägen? | Sie sind zu teuer. ; Sie widersprechen sich. ; Niemand hat geantwortet. ; Sie kommen zu spät. | 2 | Karim sagt: schwitzen. Anja sagt: bloß nicht schwitzen.
+Q Warum kam Frau Novak? | Sie hatte seinen Husten gehört. ; Seine Mutter hatte sie angerufen. ; Sie wollte ihren Topf zurück. ; Sie war seine Ärztin. | 1 | „Man hört Sie durch die Wand.“
+Q Was weiß man über Frau Novak? | Sie ist Ärztin. ; Sie wohnt neben ihm im Erdgeschoss. ; Sie kennt Milan sehr gut. ; Sie hat als Krankenschwester gearbeitet. | 4 | Deshalb kann sie Puls und Hals prüfen.
+Q Warum kochte Milan am Ende eine Suppe? | Weil er Hunger hatte. ; Weil seine Freunde kamen. ; Weil er die Schokolade nicht mochte. ; Weil jetzt Frau Novak krank war. | 4 | Hinter ihrer Tür hörte er ein lautes Niesen.
+W Erklären Sie in 1–2 Sätzen, wie Frau Novak Milan geholfen hat. | Frau Novak hat ihm eine Suppe und Tabletten gebracht. Sie hat auch seinen Puls gefühlt und ihn beruhigt. | Suppe ; Tabletten ; gebracht ; beruhigt
+W Was machen Sie, wenn Sie erkältet sind? Schreiben Sie zwei Sätze. | Wenn ich erkältet bin, trinke ich viel Tee und bleibe im Bett. Nach zwei Tagen geht es mir meistens besser. | wenn ; trinke ; bleibe ; besser
+C die Nase, -n=nose=Nase ; trocken=dry=trocken ; der Topf, ¨-e=pot=Topf ; der Herd, -e=cooker, stove=Herd ; riechen (nach)=to smell (of)=roch ; die Schokolade=chocolate=Schokolade ; der Hunger=hunger=Hunger ; der Rand, ¨-er=edge=Rand

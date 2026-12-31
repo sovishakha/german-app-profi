@@ -1,0 +1,1213 @@
+{
+ "id": "k24",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Montag danach hat Jule Schluss gemacht, in der Mittagspause, auf einer Bank am Fluss.",
+    "Sie hat es mir abends am Telefon erzählt, zwischen zwei Taschentüchern.",
+    "„Ich hab gesagt, ich will keinen Mann, der wegguckt.“"
+   ],
+   "enS": [
+    "The Monday after, Jule broke up with him, during the lunch break, on a bench by the river.",
+    "She told me about it on the phone in the evening, between two tissues.",
+    "“I said I don’t want a man who looks away.”"
+   ],
+   "en": "The Monday after, Jule broke up with him, during the lunch break, on a bench by the river. She told me about it on the phone in the evening, between two tissues. “I said I don’t want a man who looks away.”",
+   "f": [
+    {
+     "3": 0,
+     "6": 1
+    },
+    {
+     "1": 0,
+     "7": 2
+    },
+    {
+     "2": 3,
+     "4": 4,
+     "8": 5
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     -6,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     14,
+     3,
+     15,
+     16,
+     17,
+     12,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    [
+     23,
+     24,
+     25,
+     23,
+     26,
+     27,
+     28,
+     29,
+     -31
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Und er?“, hab ich gefragt.",
+    "„Er hat gelacht.",
+    "Er meinte, ich würde mich schon wieder beruhigen.“",
+    "Dann hat er sie wohl auf die Stirn geküsst wie ein kleines Kind und ist ins Büro gegangen."
+   ],
+   "enS": [
+    "“And him?” I asked.",
+    "“He laughed.",
+    "He said I’d calm down again.”",
+    "Then he apparently kissed her on the forehead like a small child and went to the office."
+   ],
+   "en": "“And him?” I asked. “He laughed. He said I’d calm down again.” Then he apparently kissed her on the forehead like a small child and went to the office.",
+   "f": [
+    {
+     "4": 6
+    },
+    {
+     "1": 0,
+     "2": 7
+    },
+    {
+     "1": 8,
+     "7": 9
+    },
+    {
+     "1": 0,
+     "8": 10,
+     "14": 11,
+     "17": 12
+    }
+   ],
+   "w": [
+    [
+     31,
+     32,
+     24,
+     23,
+     33
+    ],
+    [
+     32,
+     3,
+     34
+    ],
+    [
+     32,
+     35,
+     23,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    [
+     41,
+     3,
+     32,
+     42,
+     43,
+     9,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     31,
+     51,
+     52,
+     53,
+     54
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am nächsten Morgen stand ein riesiger Strauß Rosen auf ihrem Schreibtisch, mitten im Verkaufsraum.",
+    "„Von wem sind die denn?“, hat die ganze Etage gefragt, obwohl es die ganze Etage wusste.",
+    "Jule hat die Blumen Gerlinde geschenkt, für den Hasen, hat sie gesagt."
+   ],
+   "enS": [
+    "The next morning there was a huge bunch of roses on her desk, in the middle of the salesroom.",
+    "“Who are those from, then?” asked the whole floor, although the whole floor knew.",
+    "Jule gave the flowers to Gerlinde, for her rabbit, she said."
+   ],
+   "en": "The next morning there was a huge bunch of roses on her desk, in the middle of the salesroom. “Who are those from, then?” asked the whole floor, although the whole floor knew. Jule gave the flowers to Gerlinde, for her rabbit, she said.",
+   "f": [
+    {
+     "3": 13
+    },
+    {
+     "2": 14,
+     "5": 0,
+     "9": 6,
+     "15": 15
+    },
+    {
+     "1": 0,
+     "5": 16,
+     "9": 0,
+     "11": 3
+    }
+   ],
+   "w": [
+    [
+     0,
+     55,
+     56,
+     57,
+     48,
+     58,
+     59,
+     60,
+     9,
+     61,
+     62,
+     63,
+     64,
+     65
+    ],
+    [
+     66,
+     67,
+     68,
+     44,
+     69,
+     3,
+     44,
+     70,
+     71,
+     33,
+     72,
+     15,
+     44,
+     70,
+     71,
+     73
+    ],
+    [
+     4,
+     3,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     3,
+     42,
+     25
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann kamen die Nachrichten.",
+    "Erst süß: „Ich vermiss dich.“",
+    "Dann beleidigt: „Du könntest wenigstens antworten.“",
+    "Dann mitten in der Nacht: „Ich steh vor deinem Haus. Ist noch Licht bei dir.“"
+   ],
+   "enS": [
+    "Then came the messages.",
+    "First sweet: “I miss you.”",
+    "Then offended: “You could at least answer.”",
+    "Then in the middle of the night: “I’m standing in front of your house. Your light’s still on.”"
+   ],
+   "en": "Then came the messages. First sweet: “I miss you.” Then offended: “You could at least answer.” Then in the middle of the night: “I’m standing in front of your house. Your light’s still on.”",
+   "f": [
+    {
+     "1": 17
+    },
+    {
+     "3": 18
+    },
+    {
+     "3": 19,
+     "5": 20
+    },
+    {
+     "6": 21,
+     "10": 11
+    }
+   ],
+   "w": [
+    [
+     41,
+     81,
+     74,
+     82
+    ],
+    [
+     83,
+     84,
+     23,
+     85,
+     86
+    ],
+    [
+     41,
+     -88,
+     88,
+     89,
+     90,
+     91
+    ],
+    [
+     41,
+     63,
+     6,
+     7,
+     92,
+     23,
+     93,
+     94,
+     95,
+     96,
+     51,
+     97,
+     98,
+     99,
+     100
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Jule hat genau einmal geantwortet, ganz ruhig.",
+    "„Philipp, es ist aus. Bitte schreib mir nur noch, wenn es um die Arbeit geht.“",
+    "Klarer kann man es eigentlich nicht sagen.",
+    "Zehn Minuten später kam ein Herz."
+   ],
+   "enS": [
+    "Jule answered exactly once, very calmly.",
+    "“Philipp, it’s over. Please only write to me when it’s about work.”",
+    "You can’t really put it more clearly.",
+    "Ten minutes later came a heart."
+   ],
+   "en": "Jule answered exactly once, very calmly. “Philipp, it’s over. Please only write to me when it’s about work.” You can’t really put it more clearly. Ten minutes later came a heart.",
+   "f": [
+    {
+     "1": 0,
+     "4": 22
+    },
+    {
+     "2": 11,
+     "5": 23
+    },
+    {
+     "1": 24,
+     "6": 25
+    },
+    {
+     "3": 26
+    }
+   ],
+   "w": [
+    [
+     4,
+     3,
+     101,
+     102,
+     91,
+     103,
+     104
+    ],
+    [
+     105,
+     15,
+     51,
+     106,
+     107,
+     108,
+     16,
+     109,
+     97,
+     110,
+     15,
+     111,
+     44,
+     112,
+     111
+    ],
+    [
+     113,
+     114,
+     115,
+     15,
+     116,
+     117,
+     25
+    ],
+    [
+     118,
+     119,
+     120,
+     81,
+     48,
+     121
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Freitag hing der neue Dienstplan an der Tür.",
+    "Alle hatten wie immer jeden zweiten Samstag frei.",
+    "Nur bei Jule stand viermal hintereinander: Spätschicht, mit P. Sander."
+   ],
+   "enS": [
+    "On Friday the new rota was hanging on the door.",
+    "Everybody had every other Saturday off, as always.",
+    "Only next to Jule’s name it said, four times in a row: late shift, with P. Sander."
+   ],
+   "en": "On Friday the new rota was hanging on the door. Everybody had every other Saturday off, as always. Only next to Jule’s name it said, four times in a row: late shift, with P. Sander.",
+   "f": [
+    {
+     "2": 27
+    },
+    {
+     "1": 28,
+     "7": 29
+    },
+    {
+     "3": 13
+    }
+   ],
+   "w": [
+    [
+     0,
+     122,
+     123,
+     29,
+     124,
+     -126,
+     126,
+     7,
+     127
+    ],
+    [
+     128,
+     129,
+     47,
+     130,
+     131,
+     132,
+     133,
+     134
+    ],
+    [
+     109,
+     99,
+     4,
+     57,
+     135,
+     136,
+     -138,
+     138,
+     139,
+     140
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Schluss, aus, vorbei",
+ "level": "B2",
+ "blurb": "Jule zieht einen Strich. Philipp tut so, als hätte er ihn nicht gesehen.",
+ "clue": {
+  "at": [
+   4,
+   1
+  ],
+  "q": "Darf Philipp Jule noch schreiben?",
+  "o": [
+   "Ja, aber nur über berufliche Dinge.",
+   "Ja, wenn er sich vorher entschuldigt.",
+   "Nein, sie will gar keine Nachricht mehr."
+  ],
+  "x": "„Nur noch, wenn es um die Arbeit geht“: Das ist eine klare Grenze. Berufliches ja, Privates nein."
+ },
+ "words": [
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "Jule",
+   "a first name"
+  ],
+  [
+   "Schluss machen",
+   "to break up"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Mittagspause, -n",
+   "lunch break"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Bank, ¨-e",
+   "bench"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Fluss, ¨-e",
+   "river"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "das Taschentuch, ¨-er",
+   "tissue"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "haben",
+   "have · spoken for: habe"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Mann, ¨-er",
+   "man"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "weggucken",
+   "to look away"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "meinen",
+   "to mean, to say, to think"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "ich",
+   "me, myself · accusative of ich"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "sich beruhigen",
+   "to calm down"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "wohl",
+   "apparently"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Stirn, -en",
+   "forehead"
+  ],
+  [
+   "küssen",
+   "to kiss"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "in",
+   "into the · in + das"
+  ],
+  [
+   "das Büro, -s",
+   "office"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "riesig",
+   "huge"
+  ],
+  [
+   "der Strauß, ¨-e",
+   "bunch (of flowers)"
+  ],
+  [
+   "die Rose, -n",
+   "rose"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Schreibtisch, -e",
+   "desk"
+  ],
+  [
+   "mitten in",
+   "in the middle of"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Verkaufsraum, ¨-e",
+   "salesroom"
+  ],
+  [
+   "von",
+   "from"
+  ],
+  [
+   "wem",
+   "(to) whom"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "denn",
+   "(makes a question more lively)"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Etage, -n",
+   "floor"
+  ],
+  [
+   "obwohl",
+   "although"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Blume, -n",
+   "flower"
+  ],
+  [
+   "Gerlinde",
+   "a first name"
+  ],
+  [
+   "schenken",
+   "to give (as a present)"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Hase, -n",
+   "hare, here: rabbit"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "die Nachricht, -en",
+   "news, message"
+  ],
+  [
+   "erst",
+   "at first"
+  ],
+  [
+   "süß",
+   "sweet"
+  ],
+  [
+   "vermissen",
+   "to miss · spoken for: vermisse"
+  ],
+  [
+   "du",
+   "you · accusative of du"
+  ],
+  [
+   "beleidigt",
+   "offended"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "können",
+   "could · Konjunktiv II, du"
+  ],
+  [
+   "wenigstens",
+   "at least"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "stehen",
+   "to stand · spoken for: stehe"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "dein",
+   "your"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "das Licht, -er",
+   "light"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "du",
+   "you, to you · dative of du"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "ruhig",
+   "quiet, calm"
+  ],
+  [
+   "Philipp",
+   "a first name"
+  ],
+  [
+   "aus sein",
+   "to be over"
+  ],
+  [
+   "bitte",
+   "please"
+  ],
+  [
+   "schreiben",
+   "to write · imperative"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "es geht um",
+   "it is about"
+  ],
+  [
+   "die Arbeit, -en",
+   "work"
+  ],
+  [
+   "klar",
+   "clear"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "das Herz, -en",
+   "heart"
+  ],
+  [
+   "der Freitag, -e",
+   "Friday"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "der Dienstplan, ¨-e",
+   "rota"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "alle",
+   "all, everybody"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "der Samstag, -e",
+   "Saturday"
+  ],
+  [
+   "freihaben",
+   "to have the day off"
+  ],
+  [
+   "viermal",
+   "four times"
+  ],
+  [
+   "hintereinander",
+   "one after another"
+  ],
+  [
+   "die Spätschicht, -en",
+   "late shift"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "P.",
+   "initial: Philipp"
+  ],
+  [
+   "Sander",
+   "a surname"
+  ]
+ ],
+ "forms": [
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "machen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "erzählen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "weggucken",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "fragen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lachen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beruhigen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "küssen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wissen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schenken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "vermissen",
+   "Präsens",
+   "present, ich · spoken for: vermisse",
+   0
+  ],
+  [
+   "können",
+   "Konjunktiv II",
+   "could, du",
+   0
+  ],
+  [
+   "antworten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stehen",
+   "Präsens",
+   "present, ich · spoken for: stehe",
+   0
+  ],
+  [
+   "antworten",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schreiben",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "freihaben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

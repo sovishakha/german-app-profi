@@ -1,0 +1,11 @@
+gegangen=gehen|to go, to walk
+Schluss=Schluss machen|to break up*
+gemacht=Schluss machen|to break up
+Bank=die Bank, ¨-e|bench
+wohl=wohl|apparently
+denn=denn|(makes a question more lively)
+aus@4.1=aus sein|to be over
+geht=es geht um|it is about
+um@4.1=es geht um|it is about
+Erst=erst|at first
+frei=freihaben|to have the day off

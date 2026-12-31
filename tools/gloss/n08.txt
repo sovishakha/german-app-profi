@@ -1,0 +1,17 @@
+Fall=auf keinen Fall|under no circumstances
+keinen=auf keinen Fall|under no circumstances
+allem=vor allem|above all
+vor@0.1=vor allem|above all
+Natürlich=natürlich|of course
+immer=immer noch|still
+noch@2.3=immer noch|still
+an@3.0=anmachen|to turn on
+machten=anmachen|to turn on
+ging=aufgehen|to open
+auf@3.3=aufgehen|to open
+kam@3.4=herauskommen|to come out
+hatte@4.2=anhaben|to be wearing
+an@4.2=anhaben|to be wearing
+höre=zuhören|to listen to
+zu@4.3=zuhören|to listen to
+ganz@5.5=ganz|really, quite

@@ -1104,3 +1104,87 @@ anrechnen|rechnet an|rechnete an|hat angerechnet
 angleichen|gleicht an|glich an|hat angeglichen
 ausreden|redet aus|redete aus|hat ausgeredet
 auskennen|kennt aus|kannte aus|hat ausgekannt
+abhauen|haut ab|haute ab|ist abgehauen
+aufwachen|wacht auf|wachte auf|ist aufgewacht
+anhaben|hat an|hatte an|hat angehabt
+anbrennen|brennt an|brannte an|ist angebrannt
+angucken|guckt an|guckte an|hat angeguckt
+anlügen|lügt an|log an|hat angelogen
+anschieben|schiebt an|schob an|hat angeschoben
+aufschlagen|schlägt auf|schlug auf|hat aufgeschlagen
+ausatmen|atmet aus|atmete aus|hat ausgeatmet
+beschützen|beschützt|beschützte|hat beschützt
+besiegen|besiegt|besiegte|hat besiegt
+besorgen|besorgt|besorgte|hat besorgt
+bluten|blutet|blutete|hat geblutet
+dabeisitzen|sitzt dabei|saß dabei|hat dabeigesessen
+danebenstehen|steht daneben|stand daneben|hat danebengestanden
+decken|deckt|deckte|hat gedeckt
+einschlagen|schlägt ein|schlug ein|hat eingeschlagen
+einholen|holt ein|holte ein|hat eingeholt
+einschenken|schenkt ein|schenkte ein|hat eingeschenkt
+einsteigen|steigt ein|stieg ein|ist eingestiegen
+fliegen|fliegt|flog|ist geflogen
+fluchen|flucht|fluchte|hat geflucht
+freihaben|hat frei|hatte frei|hat freigehabt
+umfallen|fällt um|fiel um|ist umgefallen
+füttern|füttert|fütterte|hat gefüttert
+brummen|brummt|brummte|hat gebrummt
+gegenüberstehen|steht gegenüber|stand gegenüber|hat gegenübergestanden
+grinsen|grinst|grinste|hat gegrinst
+gucken|guckt|guckte|hat geguckt
+klauen|klaut|klaute|hat geklaut
+küssen|küsst|küsste|hat geküsst
+lehnen|lehnt|lehnte|hat gelehnt
+meiden|meidet|mied|hat gemieden
+pellen|pellt|pellte|hat gepellt
+schrumpfen|schrumpft|schrumpfte|ist geschrumpft
+schwören|schwört|schwor|hat geschworen
+tanzen|tanzt|tanzte|hat getanzt
+wackeln|wackelt|wackelte|hat gewackelt
+gähnen|gähnt|gähnte|hat gegähnt
+heiraten|heiratet|heiratete|hat geheiratet
+herausbringen|bringt heraus|brachte heraus|hat herausgebracht
+herbringen|bringt her|brachte her|hat hergebracht
+herumlaufen|läuft herum|lief herum|ist herumgelaufen
+hinterherlaufen|läuft hinterher|lief hinterher|ist hinterhergelaufen
+keuchen|keucht|keuchte|hat gekeucht
+kichern|kichert|kicherte|hat gekichert
+klappern|klappert|klapperte|hat geklappert
+knallen|knallt|knallte|hat geknallt
+kriegen|kriegt|kriegte|hat gekriegt
+mitkriegen|kriegt mit|kriegte mit|hat mitgekriegt
+kämpfen|kämpft|kämpfte|hat gekämpft
+leidtun|tut leid|tat leid|hat leidgetan
+leuchten|leuchtet|leuchtete|hat geleuchtet
+losrennen|rennt los|rannte los|ist losgerannt
+losfahren|fährt los|fuhr los|ist losgefahren
+mieten|mietet|mietete|hat gemietet
+nachlaufen|läuft nach|lief nach|ist nachgelaufen
+niesen|niest|nieste|hat geniest
+quatschen|quatscht|quatschte|hat gequatscht
+rennen|rennt|rannte|ist gerannt
+rausholen|holt raus|holte raus|hat rausgeholt
+raushalten|hält raus|hielt raus|hat rausgehalten
+reinlegen|legt rein|legte rein|hat reingelegt
+runterkriegen|kriegt runter|kriegte runter|hat runtergekriegt
+reiben|reibt|rieb|hat gerieben
+schleppen|schleppt|schleppte|hat geschleppt
+schnarchen|schnarcht|schnarchte|hat geschnarcht
+schwitzen|schwitzt|schwitzte|hat geschwitzt
+siezen|siezt|siezte|hat gesiezt
+springen|springt|sprang|ist gesprungen
+stolpern|stolpert|stolperte|ist gestolpert
+trampeln|trampelt|trampelte|hat getrampelt
+verbeugen|verbeugt|verbeugte|hat verbeugt
+verderben|verdirbt|verdarb|hat verdorben
+verlieben|verliebt|verliebte|hat verliebt
+verraten|verrät|verriet|hat verraten
+vorbeilaufen|läuft vorbei|lief vorbei|ist vorbeigelaufen
+weggucken|guckt weg|guckte weg|hat weggeguckt
+weiterlaufen|läuft weiter|lief weiter|ist weitergelaufen
+waschen|wäscht|wusch|hat gewaschen
+zaubern|zaubert|zauberte|hat gezaubert
+zuzwinkern|zwinkert zu|zwinkerte zu|hat zugezwinkert
+überholen|überholt|überholte|hat überholt
+verzeihen|verzeiht|verzieh|hat verziehen

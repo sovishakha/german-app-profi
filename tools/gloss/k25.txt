@@ -1,0 +1,8 @@
+würden=werden|would
+dabei=dabeisitzen|to sit there too
+was@2.0=was|something · spoken for: etwas
+was@0.2=was|something · spoken for: etwas
+damit=damit|so that
+aus@5.2=von … aus|from
+machen=Schluss machen|to break up
+einer=einer|one, somebody

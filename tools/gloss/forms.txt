@@ -1661,3 +1661,20 @@ k10 5.1 hat gefragt=Perfekt|perfect|asked
 + k19 4.3 nehmen
 + k20 3.0 überzeugen
 + k20 4.1 verstehen
+! k30 3.1 Bewirb=bewerben|Imperativ|command, to du
+! k23 0.1 Zieh=anziehen|Imperativ|command, to du
+! k23 3.2 komm=kommen|Imperativ|command, to du
+! k24 4.1 schreib=schreiben|Imperativ|command, to du
+! k30 2.1 brauch=brauchen|Präsens|present, ich · spoken for: brauche
+! k26 1.2 schwör=schwören|Präsens|present, ich · spoken for: schwöre
+! k24 3.3 steh=stehen|Präsens|present, ich · spoken for: stehe
+! k24 3.1 vermiss=vermissen|Präsens|present, ich · spoken for: vermisse
+! k26 0.1 hattest=haben|Präteritum|simple past, du
+! k22 4.4 kennst=kennen|Präsens|present, du
+! k24 3.2 könntest=können|Konjunktiv II|could, du
+! k27 5.2 schreibst=aufschreiben|Präsens|present, du
+! k23 2.1 verkaufst=verkaufen|Präsens|present, du
+! n03 1.2 trink=trinken|Imperativ|command, to du
+! n08 5.3 hast=haben|Präsens|present, du
+! n10 0.2 schaffst=schaffen|Präsens|present, du
+! n03 2.4 siehst=aussehen|Präsens|present, du

@@ -1,0 +1,48 @@
+# n04 | Nachts im Zoo | A2+ | Tiere & Arbeit | Ein Schlüssel fehlt, und ein Käfig ist leer.
+==
+Seit drei Wochen arbeitet Selma als {{Nachtwächterin}} im Zoo. = For three weeks Selma has been working as a night guard at the zoo.
+Um acht gehen die letzten Besucher nach {{Hause}}, und dann gehören die Wege ihr und den Tieren. = At eight the last visitors go home, and then the paths belong to her and the animals.
+Der alte Löwe {{schnarcht}}, die Affen streiten, und die Elefanten schlafen im Stehen. = The old lion snores, the monkeys quarrel, and the elephants sleep standing up.
+Selma hat eine Taschenlampe, ein {{Funkgerät}} und einen Schlüssel für jede Tür. = Selma has a torch, a radio and a key for every door.
+Vor Tieren hat sie keine {{Angst}}, sagt sie, nur vor ihrem Chef. = She isn’t afraid of animals, she says, only of her boss.
+==
+Gestern um halb drei blieb sie im Vogelhaus plötzlich {{stehen}}. = Yesterday at half past two she suddenly stopped in the bird house.
+Die Tür von einem Käfig stand weit {{offen}}. = The door of one cage was wide open.
+Drinnen lagen nur Federn und eine halbe {{Banane}}. = Inside lay only feathers and half a banana.
+Hier wohnte Rico, ein grauer {{Papagei}}, zweiunddreißig Jahre alt und sehr wertvoll. = This was the home of Rico, a grey parrot, thirty-two years old and very valuable.
+Selmas Herz schlug bis zum {{Hals}}. = Selma’s heart was in her mouth.
+==
+Hatte ihn jemand {{gestohlen}}? = Had somebody stolen him?
+Sie griff nach dem Funkgerät, doch da hörte sie eine {{Stimme}}. = She reached for the radio, but then she heard a voice.
+„Hände {{hoch}}!“, rief jemand aus dem Dunkeln. = “Hands up!” called somebody out of the darkness.
+Selma hob langsam die Hände, und die Taschenlampe fiel auf den {{Boden}}. = Selma slowly raised her hands, and the torch fell to the floor.
+„Bitte nicht {{schießen}}“, flüsterte sie. = “Please don’t shoot,” she whispered.
+==
+Eine Weile passierte {{nichts}}. = For a while nothing happened.
+Dann sagte die Stimme: „Guten Appetit. Mahlzeit. {{Feierabend}}!“ = Then the voice said: “Enjoy your meal. Lunchtime. Time to go home!”
+Selma hob die Lampe auf und leuchtete nach {{oben}}. = Selma picked up the lamp and shone it upwards.
+Auf dem Rohr unter der Decke saß Rico und sah sehr {{zufrieden}} aus. = Rico was sitting on the pipe under the ceiling, looking very pleased.
+Im Schnabel hatte er einen kleinen {{Schlüssel}}. = In his beak he had a small key.
+==
+Dass Papageien klug {{sind}}, wusste Selma. = Selma knew that parrots are clever.
+Dass sie sich selbst die Tür {{aufmachen}}, war ihr neu. = That they open the door themselves was new to her.
+Sie holte einen Stuhl, Nüsse und einen {{Apfel}}. = She fetched a chair, nuts and an apple.
+Rico interessierte sich erst für ihre Mütze, dann für ihr {{Ohr}} und am Ende für die Nüsse. = Rico was interested first in her cap, then in her ear and in the end in the nuts.
+Um vier saß er wieder in seinem Käfig und {{gähnte}}. = At four he was sitting in his cage again, yawning.
+==
+Am Morgen fragte der Chef, ob die Nacht {{ruhig}} gewesen sei. = In the morning the boss asked whether the night had been quiet.
+„Völlig ruhig“, sagte Selma und wurde {{rot}}. = “Completely quiet,” said Selma and went red.
+„Hände hoch!“, rief Rico aus dem {{Vogelhaus}}. = “Hands up!” called Rico from the bird house.
+Der Chef sah sie lange an, dann musste er {{grinsen}}. = The boss looked at her for a long time, then he had to grin.
+„Bei mir hat er damals den {{Hut}} geklaut“, sagte er. = “He stole my hat back then,” he said.
+Seitdem hat Selma vor niemandem mehr {{Angst}}. = Since then Selma hasn’t been afraid of anybody.
+X Tiger, Fisch, böse, Kamera, geschlossen, Hund
+G der Käfig, -e=cage ; der Papagei, -en=parrot ; die Feder, -n=feather ; stehlen=to steal ; klauen=to pinch, to nick ; schießen=to shoot ; die Taschenlampe, -n=torch ; leuchten=to shine ; gähnen=to yawn ; schnarchen=to snore
+Q Wovor hat Selma am Anfang Angst? | Vor dem Löwen. ; Vor der Dunkelheit. ; Vor ihrem Chef. ; Vor den Affen. | 3 | „Vor Tieren hat sie keine Angst, nur vor ihrem Chef.“
+Q Was entdeckte sie im Vogelhaus? | Einen offenen Käfig. ; Einen Dieb. ; Einen kranken Vogel. ; Einen Stuhl. | 1 | Drinnen lagen nur Federn und eine halbe Banane.
+Q Wer rief „Hände hoch“? | Der Chef. ; Der Papagei. ; Ein Polizist. ; Ein Dieb. | 2 | Rico saß auf dem Rohr unter der Decke.
+Q Wie war Rico aus dem Käfig gekommen? | Selma hatte die Tür vergessen. ; Ein Besucher hatte sie geöffnet. ; Das Schloss war kaputt. ; Er hatte selbst einen Schlüssel. | 4 | Er hatte den Schlüssel im Schnabel.
+Q Warum grinste der Chef am Ende? | Er hatte Selma nicht verstanden. ; Er freute sich über den ruhigen Zoo. ; Er kannte Ricos Tricks schon. ; Er hatte alles auf der Kamera gesehen. | 3 | Rico hatte ihm selbst einmal den Hut geklaut.
+W Erzählen Sie in 1–2 Sätzen, was Selma in der Nacht erlebt hat. | Selma hat gedacht, dass jemand den Papagei gestohlen hat. In Wirklichkeit saß er unter der Decke und hat sie erschreckt. | gedacht ; gestohlen ; Wirklichkeit ; Decke
+W Würden Sie gern nachts arbeiten? Schreiben Sie zwei Sätze. | Ich würde nicht gern nachts arbeiten, weil ich früh müde werde. Aber die Ruhe würde mir gefallen. | würde ; weil ; müde ; gefallen
+C das Tier, -e=animal=Tieren ; der Affe, -n=monkey=Affen ; das Herz, -en=heart=Herz ; der Vogel, ¨-=bird=Vogelhaus ; streiten=to quarrel=streiten ; zufrieden=satisfied, pleased=zufrieden ; das Ohr, -en=ear=Ohr ; plötzlich=suddenly=plötzlich
