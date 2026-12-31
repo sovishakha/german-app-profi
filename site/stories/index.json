@@ -360,6 +360,16 @@
   "cover": 3
  },
  {
+  "id": "q01",
+  "title": "Die Rede des Trauzeugen",
+  "level": "B2",
+  "theme": "Liebe & Partnerschaft",
+  "blurb": "Emre soll über die ewige Liebe sprechen. In der Nacht davor will der Bräutigam abhauen.",
+  "words": 384,
+  "color": "#f7a8c4",
+  "cover": 2
+ },
+ {
   "id": "e15",
   "title": "Der Auftrag, den keiner wollte",
   "level": "B2",
@@ -420,6 +430,16 @@
   "cover": 1
  },
  {
+  "id": "q02",
+  "title": "Opa zieht ein",
+  "level": "B2",
+  "theme": "Familie & Generationen",
+  "blurb": "Ein sturer alter Mann, eine wütende Sechzehnjährige und nur ein Badezimmer.",
+  "words": 387,
+  "color": "#a9b8f7",
+  "cover": 3
+ },
+ {
   "id": "e14",
   "title": "Die Zahl, die niemand prüfte",
   "level": "B2",
@@ -457,6 +477,16 @@
   "blurb": "Steuern, Schulden, Investitionen: wie ein Staatshaushalt tatsächlich funktioniert.",
   "words": 313,
   "color": "#9ccf86",
+  "cover": 1
+ },
+ {
+  "id": "q09",
+  "title": "Hallo Mama, neue Nummer",
+  "level": "B2",
+  "theme": "Kommunikation & Betrug",
+  "blurb": "Ein Betrüger schreibt einer pensionierten Lehrerin. Sie antwortet, und zwar mit dem Rotstift.",
+  "words": 393,
+  "color": "#c3a6f3",
   "cover": 1
  },
  {
@@ -520,6 +550,16 @@
   "cover": 3
  },
  {
+  "id": "q05",
+  "title": "Grillen zum Abendessen",
+  "level": "B2",
+  "theme": "Ernährung & Zukunft",
+  "blurb": "Ein Bauernsohn verkauft seine Schweine und züchtet Insekten. Das Dorf hält ihn für verrückt.",
+  "words": 374,
+  "color": "#b5d67a",
+  "cover": 3
+ },
+ {
   "id": "w04",
   "title": "Bitte um Rückruf",
   "level": "B2",
@@ -557,6 +597,16 @@
   "blurb": "Wie eine Imbissbude im zerstörten Berlin ein Nationalgericht hervorbrachte.",
   "words": 316,
   "color": "#ffb14a",
+  "cover": 2
+ },
+ {
+  "id": "q03",
+  "title": "Der Hauptmann von Köpenick",
+  "level": "B2",
+  "theme": "Kleidung & Wirkung",
+  "blurb": "1906 verhaftet ein falscher Offizier einen echten Bürgermeister. Er braucht dafür nur eine Uniform.",
+  "words": 362,
+  "color": "#e9c46a",
   "cover": 2
  },
  {
@@ -600,6 +650,16 @@
   "cover": 1
  },
  {
+  "id": "q06",
+  "title": "Die Nacht, in der der Bach kam",
+  "level": "B2",
+  "theme": "Klima & Wetter",
+  "blurb": "Vierzig Zentimeter tief war der Bach. Um Mitternacht stand er im ersten Stock.",
+  "words": 388,
+  "color": "#86b8d6",
+  "cover": 3
+ },
+ {
   "id": "w05",
   "title": "Die falschen Fliesen",
   "level": "B2",
@@ -637,6 +697,16 @@
   "blurb": "Am Matterhorn sterben jedes Jahr Menschen. Warum trotzdem immer mehr hinaufsteigen.",
   "words": 308,
   "color": "#9cc8f5",
+  "cover": 3
+ },
+ {
+  "id": "q07",
+  "title": "Zu schön für zwölftausend",
+  "level": "B2",
+  "theme": "Tourismus & Orte",
+  "blurb": "Achthundert Einwohner, zwölftausend Besucher am Tag. Eine Insel sucht die Bremse.",
+  "words": 376,
+  "color": "#7fd8c8",
   "cover": 3
  },
  {
@@ -690,6 +760,16 @@
   "cover": 1
  },
  {
+  "id": "q08",
+  "title": "Der leere Platz neben Yannik",
+  "level": "B2",
+  "theme": "Schule & Erziehung",
+  "blurb": "Alle haben etwas gesehen, und keiner hat etwas gesagt. Dann schreibt die 8b einen Brief.",
+  "words": 387,
+  "color": "#ffb067",
+  "cover": 3
+ },
+ {
   "id": "s29",
   "title": "Zwei Schwestern und ein Haus",
   "level": "B2",
@@ -710,6 +790,16 @@
   "cover": 3
  },
  {
+  "id": "q04",
+  "title": "Elf Minuten in der Luft",
+  "level": "B2",
+  "theme": "Gesundheit & Versicherung",
+  "blurb": "Ein Sturz, ein Hubschrauber und eine Rechnung, die mehr wehtut als die Rippen.",
+  "words": 373,
+  "color": "#8fd3f4",
+  "cover": 2
+ },
+ {
   "id": "s35",
   "title": "Der Brief aus dem Jahr 1961",
   "level": "B2",
@@ -728,6 +818,16 @@
   "words": 314,
   "color": "#c9b6f2",
   "cover": 2
+ },
+ {
+  "id": "q10",
+  "title": "Der Mann im Monster",
+  "level": "B2",
+  "theme": "Film & Unterhaltung",
+  "blurb": "Er hat in neunzig Filmen mitgespielt. Seine eigene Nichte hat ihn nie erkannt.",
+  "words": 397,
+  "color": "#ff9a84",
+  "cover": 1
  },
  {
   "id": "s38",

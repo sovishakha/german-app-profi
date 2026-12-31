@@ -13,7 +13,7 @@ Plain HTML/CSS/JS, no framework. `site/` is the whole app and can go on any stat
 - `tools/test.js`, `tools/sync.js`: browser tests. `tools/play.js`: plays every exercise of every story and checks the layout at 320 and 390 px.
 - `tools/fit.js`: checks at eight screen sizes that drawing and text of each scene fit on one screen. `tools/speed.js`: reading aloud.
 - `tools/look.js`: type scale (five sizes, `--t1` to `--t5` in app.css), one-line descriptions, shrinking bar.
-- Last APK: versionCode 22, 0.22. Raise both for the next one.
+- Last APK: versionCode 23, 0.23. Raise both for the next one.
 New version in the repository: `tools/dev/togit.sh` (after `ship.sh`) copies and commits it without key, password or APKs.
 Android: `android/build.sh <code> <name> <out.apk>` wraps `site/` in a WebView app (de.wortschatz.geschichten) with the phone's own German voice. Raise the code each time. Keep `android/wortschatz.keystore` (neither the key nor its password is in the repository; see the top of build.sh): without the same key an update can't be installed over the old app and progress is lost.
 Flow: read and save words, quiz on them after the story, `session('today')` = up to 12 due words + new words + one grammar topic. Five right answers (0, 1, 3, 7, 21 days) move a word to Gelernt; a mistake anywhere puts it back to the start. Settings, today's count and grammar topics sit in `S.text` (`_set`, `_day`, `gr.<id>`).
@@ -68,6 +68,11 @@ A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes 
 - `tools/build/*.txt` + `tools/build.js`: pieces and notes for "Sätze bauen" (the notes in the original file were often wrong); `own-en.txt` holds the English notes of w01 to w16.
 - `plan()` adds no words from beyond the stories while more than 20 reviews are due.
 - Tests: `dev/english.js [dir]` (the switch), `dev/weeks.js <level> <days> <share right>` (follows a learner over weeks and checks streak, reviews, Krimi, reset).
+
+## Added in 0.23
+- **Ten B2 stories** (q01 to q10, `tools/own/`, drawings in `tools/art/z-4.js`) on themes of the Goethe and telc B2 lists that no story covered: partnership, generations, clothes and appearance, medical care and insurance, food of the future, climate, tourism, school, online fraud, cinema. They are placed between the older B2 stories in `pick` (stories.js).
+- **Ten grammar topics** with 90 sentences for them, at the end of `tools/grammar/b2.txt`; English in `en.txt` and `x/5.txt`.
+- The stories and episodes now contain 3,111 of the 5,000 most frequent words (`tools/dev/freq/`). B2 themes still open: town and country, animals, exhibitions and theatre, media habits, language learning.
 
 ## Added in 0.22
 - **Season 3 "Nur Kollegen?"** (k21 to k30): an office romance that goes wrong; gossip, spoken German, what is and isn't appropriate at work. Meanings in `tools/gloss/`, drawings in `tools/art/z-2.js`.

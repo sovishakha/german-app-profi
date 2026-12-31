@@ -1678,3 +1678,149 @@ k10 5.1 hat gefragt=Perfekt|perfect|asked
 ! n08 5.3 hast=haben|Präsens|present, du
 ! n10 0.2 schaffst=schaffen|Präsens|present, du
 ! n03 2.4 siehst=aussehen|Präsens|present, du
+q01 0.0 verlobt hatten=Plusquamperfekt|past perfect|had got engaged
+q01 1.4 habe betrogen=Perfekt im Konjunktiv I|reported speech, past|had cheated on
+q01 2.0 hätte angebrüllt=Konjunktiv II der Vergangenheit|would have + verb|would have yelled at
+q01 2.2 haben geschworen=Perfekt|present perfect|swore
+q01 2.3 haben angeschrien=Perfekt|present perfect|screamed at
+q01 2.3 verschwunden ist=Perfekt|present perfect|disappeared
+q01 3.2 anrufen=Konjunktiv II mit „würde“|would + verb|would phone
+q01 3.4 musste grinsen=Modalverb + Infinitiv|modal verb|had to grin
+q01 3.5 anrufen erzählen=Konjunktiv II mit „würde“|would + verb|would phone and tell
+q01 4.2 gesegnet hatte=Plusquamperfekt|past perfect|had blessed
+q01 4.3 hat gebeichtet=Perfekt|present perfect|confessed
+q01 5.3 sind geblieben=Perfekt|present perfect|stayed
+q02 0.1 benutzen wollte=Modalverb + Infinitiv|modal verb|wanted to use
+q02 0.2 wird aufgestanden=Vorgangspassiv|passive, an action|it is time to get up
+q02 1.0 hat gehorcht=Perfekt|present perfect|obeyed
+q02 1.1 hat geschlagen=Perfekt|present perfect|hit
+q02 2.1 hatte#1 geschlichtet=Plusquamperfekt|past perfect|had settled
+q02 2.1 hatte#2 zugeschlagen=Plusquamperfekt|past perfect|had hit out
+q02 3.1 war gewesen=Plusquamperfekt|past perfect|had been
+q02 3.1 hatte gewonnen=Plusquamperfekt|past perfect|had won
+q02 3.2 hatte erzählt=Plusquamperfekt|past perfect|had told
+q02 3.3 habe#1 verabscheut=Perfekt im Konjunktiv I|reported speech, past|had loathed
+q02 3.3 habe#2 aufgehört=Perfekt im Konjunktiv I|reported speech, past|had stopped
+q02 4.0 wurde trainiert=Vorgangspassiv|passive, an action|training took place
+q02 5.3 könne vertragen=Modalverb + Infinitiv|modal verb|could take
+q02 5.4 vertragen hätten=Perfekt im Konjunktiv I|reported speech, past|had made up
+q03 0.1 hatte verbracht=Plusquamperfekt|past perfect|had spent
+q03 0.2 hatte gefunden=Plusquamperfekt|past perfect|had found
+q03 2.1 sind verhaftet=Zustandspassiv|passive, a state|are under arrest
+q03 2.2 hatte gedient=Plusquamperfekt|past perfect|had served
+q03 4.2 wurde geschnappt=Vorgangspassiv|passive, an action|was caught
+q03 4.2 verraten hatte=Plusquamperfekt|past perfect|had betrayed
+q03 4.3 habe gewollt=Perfekt im Konjunktiv I|reported speech, past|had wanted
+q04 0.0 kann erinnern=Modalverb + Infinitiv|modal verb|can remember
+q04 0.1 machen wollte=Modalverb + Infinitiv|modal verb|wanted to take
+q04 1.0 konnte befahren=Modalverb + Infinitiv|modal verb|could drive on
+q04 1.3 wurde heruntergelassen=Vorgangspassiv|passive, an action|was lowered
+q04 2.0 wurde operiert=Vorgangspassiv|passive, an action|was operated on
+q04 2.1 waren gebrochen=Zustandspassiv|passive, a state|were broken
+q04 2.1 hatte verletzt=Plusquamperfekt|past perfect|had injured
+q04 2.4 unterhalten=Konjunktiv II mit „würde“|would + verb|would talk
+q04 3.0 konnte lachen=Modalverb + Infinitiv|modal verb|could laugh
+q04 3.2 war versichert=Zustandspassiv|passive, a state|was insured
+q04 4.4 wollte verneinen=Modalverb + Infinitiv|modal verb|was about to say no
+q04 5.5 kaufen konnte=Modalverb + Infinitiv|modal verb|could buy
+q05 1.0 hatte gerechnet=Plusquamperfekt|past perfect|had done his sums
+q05 4.2 verheimlichen wollte=Modalverb + Infinitiv|modal verb|wanted to conceal
+q05 4.5 ist geworden=Perfekt|present perfect|became
+q05 4.5 sind bezahlt=Zustandspassiv|passive, a state|are paid
+q05 5.1 war gebacken=Zustandspassiv|passive, a state|was baked
+q06 0.0 hatte geregnet=Plusquamperfekt|past perfect|had rained
+q06 1.1 hatte mitgerissen=Plusquamperfekt|past perfect|had swept along
+q06 2.4 konnten tun=Modalverb + Infinitiv|modal verb|could do
+q06 3.2 gewesen war=Plusquamperfekt|past perfect|had been
+q06 3.3 waren ertrunken=Plusquamperfekt|past perfect|had drowned
+q06 3.4 hatte retten wollen=Plusquamperfekt|past perfect|had wanted to rescue
+q06 4.0 gerechnet hatte=Plusquamperfekt|past perfect|had expected
+q06 5.0 wurde gefragt=Vorgangspassiv|passive, an action|was asked
+q06 5.3 hat gegeben aufgestellt=Perfekt|present perfect|has given and put up
+q07 1.0 darf machen=Modalverb + Infinitiv|modal verb|may make
+q07 2.2 Verletzt wurde=Vorgangspassiv|passive, an action|was injured
+q07 3.2 wurde gebrüllt gepfiffen geworfen=Vorgangspassiv|passive, an action|was yelled, whistled and thrown
+q07 4.0 hatte gesammelt=Plusquamperfekt|past perfect|had collected
+q07 4.4 wird repariert=Vorgangspassiv|passive, an action|is being repaired
+q07 4.5 schlafen können=Modalverb + Infinitiv|modal verb|can sleep
+q07 5.1 mussten schließen=Modalverb + Infinitiv|modal verb|had to close
+q07 5.3 hat geöffnet=Perfekt|present perfect|has opened
+q07 5.5 gegeben hat=Perfekt|present perfect|there have been
+q08 0.0 wollte sitzen=Modalverb + Infinitiv|modal verb|wanted to sit
+q08 0.1 Angefangen hatte=Plusquamperfekt|past perfect|had started
+q08 2.2 habe verlaufen=Perfekt im Konjunktiv I|reported speech, past|had got lost
+q08 3.4 habe#1 gesehen=Perfekt|present perfect|have seen
+q08 3.4 habe#2 getan=Perfekt|present perfect|have done
+q08 4.2 wurde gelöscht=Vorgangspassiv|passive, an action|was deleted
+q08 4.2 mussten wechseln=Modalverb + Infinitiv|modal verb|had to change
+q08 5.1 bezahlt=Perfekt|present perfect|have paid
+q09 0.2 hätte gesetzt=Konjunktiv II der Vergangenheit|would have + verb|would have put
+q09 1.4 hatte verloren=Plusquamperfekt|past perfect|had lost
+q09 1.5 hatte erzählt=Plusquamperfekt|past perfect|had told
+q09 2.2 solle riskieren abbrechen=Modalverb + Infinitiv|modal verb|should risk and break off
+q09 2.3 habe erwischt=Perfekt|present perfect|have caught
+q09 3.1 war explodiert=Plusquamperfekt|past perfect|had exploded
+q09 4.5 abgebrochen habe=Perfekt im Konjunktiv I|reported speech, past|had dropped out
+q09 5.1 wurden gefasst=Vorgangspassiv|passive, an action|were caught
+q10 0.0 erschossen ist=Vorgangspassiv im Perfekt|passive, present perfect|has been shot dead
+q10 0.1 ertrunken verbrannt gefallen ist=Perfekt|present perfect|has drowned, burned, fallen
+q10 0.4 hat mitgespielt=Perfekt|present perfect|has acted in
+q10 0.5 hat gebeten=Perfekt|present perfect|has asked
+q10 3.0 sollte fliegen=Modalverb + Infinitiv|modal verb|was supposed to blow up
+q10 3.1 war geplant=Zustandspassiv|passive, a state|was planned
+q10 3.2 erstarrt war=Plusquamperfekt|past perfect|had frozen
+q10 4.2 ließ umschreiben=lassen + Infinitiv|have something done|had … rewritten
+q10 4.5 musste schauen=Modalverb + Infinitiv|modal verb|had to look
+q10 5.1 hatte gefürchtet gejubelt umgeworfen=Plusquamperfekt|past perfect|had been afraid, cheered and knocked over
+! q01 1.4 habe=haben|Konjunktiv I|reported speech
+! q01 1.4 liebe=lieben|Konjunktiv I|reported speech
+! q01 1.5 habe=haben|Konjunktiv I|reported speech
+! q01 3.2 wegliefe=weglaufen|Konjunktiv II|if … ran away
+! q01 5.1 zitternder=zittern|Partizip I|present participle, used as an adjective
+! q01 5.3 hätten=haben|Konjunktiv II|could have … (hätten gehen können)
+! q02 3.3 habe=haben|Konjunktiv I|reported speech
+! q02 5.3 rede=reden|Konjunktiv I|reported speech
+! q02 5.4 hätten=haben|Konjunktiv II|reported speech
+! q03 4.3 habe=haben|Konjunktiv I|reported speech
+! q04 3.4 gehöre=gehören|Konjunktiv I|reported speech
+! q05 1.4 könnten=können|Konjunktiv II|could
+! q05 1.5 verschlinge=verschlingen|Konjunktiv I|reported speech
+! q05 1.5 reiche=ausreichen|Konjunktiv I|reported speech
+! q06 4.5 verwandle=verwandeln|Konjunktiv I|reported speech
+! q06 4.5 zeige=zeigen|Konjunktiv I|reported speech
+! q06 5.1 beweise=beweisen|Konjunktiv I|reported speech
+! q07 1.4 schimpfst=schimpfen|Präsens|present, du
+! q07 3.4 zitternd=zittern|Partizip I|present participle
+! q08 1.4 Misch=einmischen|Imperativ|command, to du
+! q08 2.2 habe=haben|Konjunktiv I|reported speech
+! q08 2.4 habe=haben|Konjunktiv I|reported speech
+! q08 3.1 habe=haben|Konjunktiv I|reported speech
+! q08 5.6 Rutsch=rüberrutschen|Imperativ|command, to du
+! q09 0.4 blockier=blockieren|Imperativ|command, to du
+! q09 0.5 brauchst=brauchen|Präsens|present, du
+! q09 1.3 liebende=lieben|Partizip I|present participle, used as an adjective
+! q09 4.0 traue=trauen|Konjunktiv I|reported speech
+! q09 4.0 habe=haben|Konjunktiv I|reported speech
+! q09 4.4 habe=haben|Konjunktiv I|reported speech
+! q09 4.5 habe=haben|Konjunktiv I|reported speech
+! q10 1.4 duftend=duften|Partizip I|present participle
+! q10 3.2 brennende=brennen|Partizip I|present participle, used as an adjective
++ q02 5.2 streiten
++ q02 5.4 antworten
++ q09 5.1 sitzen
++ q01 5.2 sitzen
++ q05 0.4 sterben
++ q05 1.2 genügen
++ q05 2.5 ekeln
++ q05 3.2 schlucken streicheln
++ q05 3.3 gelten
++ q05 3.4 haben
++ q06 2.5 duzen
++ q06 5.1 erklären
++ q06 5.6 duzen
++ q07 0.2 strömen wollen
++ q07 1.4 ernähren
++ q07 5.3 grüßen
++ q04 0.2 fehlen
++ q10 1.1 kleben
+! q04 5.1 enthalten=enthalten|Partizip II|past participle

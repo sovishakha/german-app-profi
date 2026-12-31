@@ -1,0 +1,2576 @@
+{
+ "id": "q08",
+ "title": "Der leere Platz neben Yannik",
+ "level": "B2",
+ "theme": "Schule & Erziehung",
+ "blurb": "Alle haben etwas gesehen, und keiner hat etwas gesagt. Dann schreibt die 8b einen Brief.",
+ "paragraphs": [
+  {
+   "de": [
+    "Niemand in der 8b {{wollte}} neben Yannik sitzen.",
+    "Angefangen hatte es {{harmlos}}, mit einem Spitznamen, über den er selbst noch lachte.",
+    "Dann {{verschwanden}} seine Turnschuhe, und später schwammen sie im Klo.",
+    "In der Gruppe kursierte ein {{Foto}}, das ihn beim Umziehen zeigte.",
+    "Der Anführer hieß Moritz, war {{charmant}}, sportlich und bei allen Lehrern beliebt.",
+    "Die anderen lachten mit, zum Teil aus {{Feigheit}}."
+   ],
+   "enS": [
+    "Nobody in 8b wanted to sit next to Yannik.",
+    "It had started harmlessly, with a nickname he himself still laughed about.",
+    "Then his trainers disappeared, and later they were floating in the toilet.",
+    "In the group chat a photo was going round that showed him getting changed.",
+    "The ringleader was called Moritz; he was charming, sporty and popular with all the teachers.",
+    "The others laughed along, partly out of cowardice."
+   ],
+   "f": [
+    {
+     "4": 0,
+     "7": 1
+    },
+    {
+     "0": 2,
+     "1": 3,
+     "12": 4
+    },
+    {
+     "1": 5,
+     "6": 6
+    },
+    {
+     "3": 7,
+     "10": 8
+    },
+    {
+     "2": 9,
+     "4": 10
+    },
+    {
+     "2": 11,
+     "3": 12
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     8,
+     9,
+     10,
+     -12,
+     12,
+     13,
+     -15,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     -31
+    ],
+    [
+     1,
+     31,
+     32,
+     -34,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    [
+     2,
+     -42,
+     42,
+     43,
+     44,
+     -46,
+     46,
+     25,
+     47,
+     48,
+     49,
+     50
+    ],
+    [
+     51,
+     52,
+     53,
+     53,
+     54,
+     55,
+     56,
+     -58
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Wer lacht, wird nicht selbst zum {{Opfer}}, so lautete die Regel, die keiner aussprach.",
+    "Auch Leyla kannte diese {{Regel}}.",
+    "Sie fand das Foto gemein und {{widerlich}}, und sie schrieb nichts dazu.",
+    "Nachts lag sie wach und {{schämte}} sich.",
+    "„Misch dich bloß nicht {{ein}}“, riet ihr Bruder, „sonst bist du als Nächste dran.“",
+    "Es klang {{vernünftig}}, und genau das machte sie wütend."
+   ],
+   "enS": [
+    "Whoever laughs doesn’t become a victim themselves; that was the rule that nobody said out loud.",
+    "Leyla knew this rule too.",
+    "She found the photo mean and disgusting, and she wrote nothing about it.",
+    "At night she lay awake and was ashamed.",
+    "“Just don’t get involved,” her brother advised, “or else you’ll be next.”",
+    "It sounded sensible, and that was exactly what made her angry."
+   ],
+   "f": [
+    {
+     "1": 13,
+     "2": 14,
+     "8": 15,
+     "13": 16
+    },
+    {
+     "2": 17
+    },
+    {
+     "1": 18,
+     "9": 19
+    },
+    {
+     "1": 20,
+     "5": 21
+    },
+    {
+     "0": 22,
+     "4": 23,
+     "5": 24
+    },
+    {
+     "1": 25,
+     "6": 26
+    }
+   ],
+   "w": [
+    [
+     58,
+     20,
+     59,
+     60,
+     18,
+     54,
+     61,
+     62,
+     -64,
+     64,
+     65,
+     66,
+     67,
+     68
+    ],
+    [
+     69,
+     70,
+     71,
+     72,
+     65
+    ],
+    [
+     28,
+     73,
+     36,
+     35,
+     -75,
+     25,
+     -76,
+     25,
+     28,
+     76,
+     77,
+     78
+    ],
+    [
+     79,
+     80,
+     28,
+     81,
+     25,
+     -83,
+     83
+    ],
+    [
+     -85,
+     85,
+     86,
+     60,
+     84,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     94
+    ],
+    [
+     10,
+     95,
+     96,
+     25,
+     97,
+     36,
+     98,
+     28,
+     99
+    ]
+   ]
+  },
+  {
+   "de": [
+    "An einem Dienstag im November {{sperrten}} zwei Jungen Yannik in der Sporthalle ein.",
+    "Er blieb dort drei Stunden, im Dunkeln, zwischen Matten und {{Bällen}}.",
+    "Als der {{Hausmeister}} ihn fand, sagte er, er habe sich verlaufen.",
+    "Am nächsten Tag blieb sein {{Stuhl}} leer und am übernächsten auch.",
+    "Seine Mutter schrieb, er habe {{Bauchschmerzen}}.",
+    "Leyla sah den leeren Platz an und ertrug die {{Stille}} nicht mehr."
+   ],
+   "enS": [
+    "One Tuesday in November two boys locked Yannik in the sports hall.",
+    "He stayed there for three hours, in the dark, between mats and balls.",
+    "When the caretaker found him, he said he had got lost.",
+    "The next day his chair stayed empty, and the day after that too.",
+    "His mother wrote that he had a stomach ache.",
+    "Leyla looked at the empty seat and couldn’t bear the silence any more."
+   ],
+   "f": [
+    {
+     "5": 27,
+     "12": 28
+    },
+    {
+     "1": 29
+    },
+    {
+     "4": 18,
+     "5": 30,
+     "8": 31,
+     "10": 32
+    },
+    {
+     "3": 29
+    },
+    {
+     "2": 19,
+     "4": 33
+    },
+    {
+     "1": 34,
+     "5": 35,
+     "7": 36
+    }
+   ],
+   "w": [
+    [
+     100,
+     13,
+     101,
+     29,
+     102,
+     -104,
+     104,
+     105,
+     6,
+     1,
+     31,
+     106,
+     103
+    ],
+    [
+     17,
+     107,
+     108,
+     109,
+     110,
+     29,
+     111,
+     112,
+     113,
+     25,
+     114
+    ],
+    [
+     115,
+     2,
+     116,
+     37,
+     73,
+     117,
+     17,
+     17,
+     118,
+     83,
+     -120
+    ],
+    [
+     120,
+     121,
+     122,
+     107,
+     23,
+     123,
+     124,
+     25,
+     125,
+     126,
+     69
+    ],
+    [
+     23,
+     127,
+     76,
+     17,
+     118,
+     128
+    ],
+    [
+     70,
+     129,
+     16,
+     124,
+     130,
+     129,
+     25,
+     -132,
+     64,
+     132,
+     60,
+     133
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie ging zu Frau Osterkamp, der {{Klassenlehrerin}}, und erzählte alles, auch von sich selbst.",
+    "Sie habe Angst, als {{Verräterin}} zu gelten, sagte sie.",
+    "Frau Osterkamp bestrafte zunächst {{niemanden}}.",
+    "Sie stellte einen leeren Stuhl in die {{Mitte}} und bat jeden, einen Satz zu schreiben.",
+    "„Was habe ich {{gesehen}}, und was habe ich getan?“",
+    "Die Zettel waren {{anonym}}, und siebenundzwanzig Mal stand dort beinahe dasselbe.",
+    "Gesehen: alles, {{getan}}: nichts."
+   ],
+   "enS": [
+    "She went to Ms Osterkamp, the class teacher, and told her everything, about herself too.",
+    "She was afraid of being seen as a traitor, she said.",
+    "At first Ms Osterkamp didn’t punish anybody.",
+    "She put an empty chair in the middle and asked everyone to write one sentence.",
+    "“What did I see, and what did I do?”",
+    "The slips of paper were anonymous, and twenty-seven times they said almost the same thing.",
+    "Seen: everything, done: nothing."
+   ],
+   "f": [
+    {
+     "1": 37,
+     "8": 38
+    },
+    {
+     "1": 33,
+     "6": 39,
+     "7": 30
+    },
+    {
+     "2": 40
+    },
+    {
+     "1": 41,
+     "9": 42,
+     "14": 43
+    },
+    {
+     "1": 44,
+     "3": 45,
+     "6": 46,
+     "8": 47
+    },
+    {
+     "2": 48,
+     "7": 49
+    },
+    {
+     "0": 50,
+     "2": 51
+    }
+   ],
+   "w": [
+    [
+     28,
+     134,
+     135,
+     136,
+     137,
+     31,
+     138,
+     25,
+     139,
+     140,
+     69,
+     141,
+     83,
+     18
+    ],
+    [
+     28,
+     118,
+     142,
+     93,
+     -144,
+     135,
+     144,
+     117,
+     28
+    ],
+    [
+     136,
+     137,
+     -146,
+     146,
+     147
+    ],
+    [
+     28,
+     148,
+     149,
+     124,
+     123,
+     1,
+     64,
+     150,
+     25,
+     151,
+     152,
+     149,
+     153,
+     135,
+     76
+    ],
+    [
+     154,
+     118,
+     155,
+     156,
+     25,
+     154,
+     118,
+     155,
+     157
+    ],
+    [
+     51,
+     -159,
+     159,
+     160,
+     25,
+     161,
+     162,
+     163,
+     108,
+     164,
+     165
+    ],
+    [
+     156,
+     140,
+     157,
+     77
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Danach war es so still, dass man die {{Heizung}} knacken hörte.",
+    "Moritz {{starrte}} auf den Boden, und zum ersten Mal wirkte er nicht charmant, sondern klein.",
+    "Der {{Schulleiter}} lud die Eltern vor, das Foto wurde gelöscht, und zwei Schüler mussten die Klasse wechseln.",
+    "Moritz’ Vater drohte mit einem {{Anwalt}} und nannte es einen Streich.",
+    "Das Schwierigste kam jedoch {{danach}}, denn eine Strafe allein bringt niemanden zurück."
+   ],
+   "enS": [
+    "After that it was so quiet that you could hear the radiator clicking.",
+    "Moritz stared at the floor, and for the first time he seemed not charming but small.",
+    "The headmaster summoned the parents, the photo was deleted, and two pupils had to change class.",
+    "Moritz’s father threatened to bring in a lawyer and called it a prank.",
+    "But the hardest part came afterwards, because a punishment alone doesn’t bring anybody back."
+   ],
+   "f": [
+    {
+     "1": 10,
+     "9": 52,
+     "10": 53
+    },
+    {
+     "1": 54,
+     "9": 55
+    },
+    {
+     "2": 56,
+     "5": 57,
+     "8": 58,
+     "9": 59,
+     "13": 60,
+     "16": 61
+    },
+    {
+     "2": 62,
+     "7": 63
+    },
+    {
+     "2": 64,
+     "9": 65,
+     "11": 66
+    }
+   ],
+   "w": [
+    [
+     166,
+     44,
+     10,
+     62,
+     167,
+     168,
+     169,
+     64,
+     170,
+     -172,
+     172
+    ],
+    [
+     43,
+     -174,
+     174,
+     16,
+     175,
+     25,
+     54,
+     176,
+     162,
+     177,
+     17,
+     60,
+     45,
+     178,
+     179
+    ],
+    [
+     2,
+     180,
+     -182,
+     51,
+     182,
+     181,
+     36,
+     35,
+     183,
+     184,
+     25,
+     104,
+     185,
+     186,
+     64,
+     187,
+     188
+    ],
+    [
+     43,
+     189,
+     -191,
+     12,
+     13,
+     191,
+     25,
+     192,
+     10,
+     149,
+     -194
+    ],
+    [
+     36,
+     194,
+     195,
+     196,
+     166,
+     197,
+     198,
+     199,
+     200,
+     201,
+     147,
+     201
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Klasse schrieb einen {{Brief}}, ohne Ausreden und ohne Smileys.",
+    "„Wir waren {{feige}}“, begann er, „und du hast dafür bezahlt.“",
+    "Sie erwarteten keine {{Vergebung}}, stand am Ende, aber sein Platz sei frei.",
+    "Eine Woche lang kam keine {{Antwort}}.",
+    "Am Montag darauf {{öffnete}} sich die Tür, und Yannik kam herein, die Kapuze tief im Gesicht.",
+    "Neben seinem Stuhl saß schon {{jemand}}.",
+    "„Rutsch rüber“, {{murmelte}} er, und Leyla rutschte."
+   ],
+   "enS": [
+    "The class wrote a letter, without excuses and without smileys.",
+    "“We were cowards,” it began, “and you paid for it.”",
+    "They didn’t expect forgiveness, it said at the end, but his seat was free.",
+    "For a week there was no answer.",
+    "The Monday after that the door opened and Yannik came in, his hood pulled down over his face.",
+    "Somebody was already sitting next to his chair.",
+    "“Move over,” he mumbled, and Leyla moved over."
+   ],
+   "f": [
+    {
+     "2": 19
+    },
+    {
+     "1": 48,
+     "3": 67,
+     "9": 68
+    },
+    {
+     "1": 69,
+     "4": 49,
+     "10": 70
+    },
+    {
+     "3": 64
+    },
+    {
+     "3": 71,
+     "9": 72,
+     "10": 73
+    },
+    {
+     "3": 74
+    },
+    {
+     "0": 75,
+     "1": 76,
+     "2": 77,
+     "6": 78
+    }
+   ],
+   "w": [
+    [
+     64,
+     202,
+     76,
+     149,
+     203,
+     204,
+     -206,
+     25,
+     204,
+     206
+    ],
+    [
+     207,
+     159,
+     -209,
+     209,
+     17,
+     25,
+     92,
+     118,
+     210,
+     211
+    ],
+    [
+     28,
+     212,
+     213,
+     -215,
+     163,
+     125,
+     215,
+     216,
+     23,
+     130,
+     217,
+     218
+    ],
+    [
+     198,
+     219,
+     220,
+     195,
+     213,
+     221
+    ],
+    [
+     120,
+     222,
+     222,
+     223,
+     83,
+     64,
+     224,
+     25,
+     6,
+     225,
+     225,
+     64,
+     -227,
+     227,
+     29,
+     228
+    ],
+    [
+     5,
+     229,
+     123,
+     7,
+     230,
+     231
+    ],
+    [
+     -233,
+     232,
+     -234,
+     17,
+     25,
+     70,
+     234
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Zeugnis",
+  "Nachhilfe",
+  "Mitleid",
+  "Freundschaft",
+  "Pausenhof",
+  "mutig"
+ ],
+ "glossary": [
+  [
+   "der Spitzname, -n",
+   "nickname"
+  ],
+  [
+   "der Anführer, -",
+   "leader, ringleader"
+  ],
+  [
+   "die Feigheit",
+   "cowardice"
+  ],
+  [
+   "sich einmischen",
+   "to interfere, to get involved"
+  ],
+  [
+   "einsperren",
+   "to lock up"
+  ],
+  [
+   "der Verräter, -",
+   "traitor"
+  ],
+  [
+   "bestrafen",
+   "to punish"
+  ],
+  [
+   "der Streich, -e",
+   "prank"
+  ],
+  [
+   "die Ausrede, -n",
+   "excuse"
+  ],
+  [
+   "die Vergebung",
+   "forgiveness"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum lachten die anderen mit?",
+   "o": [
+    "Sie fanden Moritz langweilig.",
+    "Die Lehrer hatten es erlaubt.",
+    "Sie wollten nicht selbst zum Opfer werden.",
+    "Yannik hatte sie beleidigt."
+   ],
+   "a": 2,
+   "e": "Das war die Regel, die keiner aussprach."
+  },
+  {
+   "q": "Was erzählte Yannik dem Hausmeister?",
+   "o": [
+    "Er habe sich verlaufen.",
+    "Die Wahrheit.",
+    "Er habe geschlafen.",
+    "Er habe trainiert."
+   ],
+   "a": 0,
+   "e": "Er verriet nicht, dass ihn zwei Jungen eingesperrt hatten."
+  },
+  {
+   "q": "Was machte Frau Osterkamp zuerst?",
+   "o": [
+    "Sie rief die Polizei.",
+    "Sie bestrafte Moritz.",
+    "Sie schickte alle nach Hause.",
+    "Sie ließ jeden anonym einen Satz schreiben."
+   ],
+   "a": 3,
+   "e": "Alle hatten alles gesehen und nichts getan."
+  },
+  {
+   "q": "Was hielt Moritz’ Vater davon?",
+   "o": [
+    "Er entschuldigte sich.",
+    "Er nannte die Sache einen Streich.",
+    "Er nahm Moritz von der Schule.",
+    "Er wusste längst davon."
+   ],
+   "a": 1,
+   "e": "Außerdem drohte er mit einem Anwalt."
+  },
+  {
+   "q": "Was bedeutet der letzte Satz?",
+   "o": [
+    "Leyla geht weg.",
+    "Leyla sitzt jetzt neben Yannik, und er nimmt es an.",
+    "Yannik und Leyla streiten.",
+    "Yannik sucht einen anderen Platz."
+   ],
+   "a": 1,
+   "e": "Der Platz neben Yannik ist nicht mehr leer."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Warum hat Leyla so lange geschwiegen? Antworten Sie in 1–2 Sätzen.",
+   "model": "Leyla hatte Angst, selbst zum Opfer zu werden. Außerdem wollte sie nicht als Verräterin gelten, obwohl sie sich schämte.",
+   "kw": [
+    "Angst",
+    "Opfer",
+    "Verräterin",
+    "obwohl",
+    "sich schämen"
+   ]
+  },
+  {
+   "q": "Was sollte eine Schule gegen Mobbing tun? Machen Sie zwei Vorschläge.",
+   "model": "Die Schule sollte mit der ganzen Klasse sprechen und nicht nur mit den Tätern. Außerdem braucht jeder Schüler eine Person, der er vertrauen kann.",
+   "kw": [
+    "sollte",
+    "nicht nur",
+    "außerdem",
+    "vertrauen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Relativsatz mit „das“",
+     "d": "„das“ steht für „Foto“ und ist das Subjekt.",
+     "en": [
+      "Relative clause with “das”",
+      "“das” stands for “Foto” and is the subject."
+     ]
+    }
+   ],
+   "chunks": [
+    "In der Gruppe",
+    "kursierte",
+    "ein Foto,",
+    "das",
+    "ihn",
+    "beim Umziehen",
+    "zeigte."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Satz mit „wer“",
+     "d": "„Wer lacht“ ist das Subjekt, danach folgt sofort „wird“.",
+     "en": [
+      "Clause with “wer”",
+      "“Wer lacht” is the subject, and “wird” follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer",
+    "lacht,",
+    "wird",
+    "nicht selbst",
+    "zum Opfer,",
+    "so lautete",
+    "die Regel,",
+    "die",
+    "keiner",
+    "aussprach."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Indirekte Rede ohne „dass“",
+     "d": "„habe“ ist Konjunktiv I. Das Verb steht dann an zweiter Stelle.",
+     "en": [
+      "Reported speech without “dass”",
+      "“habe” is Konjunktiv I. The verb is then in second position."
+     ]
+    }
+   ],
+   "chunks": [
+    "Als",
+    "der Hausmeister",
+    "ihn fand,",
+    "sagte er,",
+    "er habe",
+    "sich",
+    "verlaufen."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 3,
+   "notes": [
+    {
+     "t": "bitten + zu",
+     "d": "Nach „bitten“ steht der Infinitiv mit „zu“ am Ende.",
+     "en": [
+      "bitten + zu",
+      "“bitten” is followed by an infinitive with “zu” at the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie stellte",
+    "einen leeren Stuhl",
+    "in die Mitte",
+    "und bat jeden,",
+    "einen Satz",
+    "zu schreiben."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 0,
+   "notes": [
+    {
+     "t": "so …, dass",
+     "d": "Der dass-Satz nennt die Folge. „hören“ steht mit Infinitiv ohne „zu“.",
+     "en": [
+      "so …, dass",
+      "The dass clause gives the result. “hören” takes an infinitive without “zu”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Danach",
+    "war es",
+    "so still,",
+    "dass",
+    "man",
+    "die Heizung",
+    "knacken",
+    "hörte."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 2,
+   "notes": [
+    {
+     "t": "„sei“",
+     "d": "Der Text gibt den Brief wieder, deshalb Konjunktiv I.",
+     "en": [
+      "“sei”",
+      "The text reports the letter, so it uses Konjunktiv I."
+     ]
+    }
+   ],
+   "chunks": [
+    "Sie erwarteten",
+    "keine Vergebung,",
+    "stand",
+    "am Ende,",
+    "aber",
+    "sein Platz",
+    "sei",
+    "frei."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "das Opfer, -",
+   "victim",
+   "Opfer"
+  ],
+  [
+   "gemein",
+   "mean, nasty",
+   "gemein"
+  ],
+  [
+   "sich schämen",
+   "to be ashamed",
+   "schämte"
+  ],
+  [
+   "ertragen",
+   "to bear",
+   "ertrug"
+  ],
+  [
+   "löschen",
+   "to delete",
+   "gelöscht"
+  ],
+  [
+   "feige",
+   "cowardly",
+   "feige"
+  ],
+  [
+   "starren",
+   "to stare",
+   "starrte"
+  ],
+  [
+   "murmeln",
+   "to mumble",
+   "murmelte"
+  ]
+ ],
+ "words": [
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "die 8b",
+   "class 8b (eighth year)"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "Yannik",
+   "a first name"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "anfangen",
+   "to start"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "harmlos",
+   "harmless"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Spitzname, -n",
+   "nickname"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "der Turnschuh, -e",
+   "trainer"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "schwimmen",
+   "to swim, to float"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Klo, -s",
+   "loo, toilet"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Gruppe, -n",
+   "group"
+  ],
+  [
+   "kursieren",
+   "to go round, to circulate"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Umziehen",
+   "getting changed"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "der Anführer, -",
+   "leader, ringleader"
+  ],
+  [
+   "heißen",
+   "to be called"
+  ],
+  [
+   "Moritz",
+   "a first name"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "charmant",
+   "charming"
+  ],
+  [
+   "sportlich",
+   "sporty"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "alle",
+   "everyone"
+  ],
+  [
+   "der Lehrer, -",
+   "teacher"
+  ],
+  [
+   "beliebt",
+   "popular"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "mitlachen",
+   "to laugh along"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die Feigheit",
+   "cowardice"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "das Opfer, -",
+   "victim"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "lauten",
+   "to read, to say (of a text)"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Regel, -n",
+   "rule"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "keiner",
+   "nobody, none"
+  ],
+  [
+   "aussprechen",
+   "to say out loud"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "Leyla",
+   "a first name"
+  ],
+  [
+   "kennen",
+   "to know (a person, a place)"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "gemein",
+   "mean, nasty"
+  ],
+  [
+   "widerlich",
+   "revolting, disgusting"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "dazu",
+   "to it, for it · da + zu"
+  ],
+  [
+   "nachts",
+   "at night"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "wach",
+   "awake"
+  ],
+  [
+   "sich schämen",
+   "to be ashamed"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "sich einmischen",
+   "to get involved, to interfere"
+  ],
+  [
+   "du",
+   "you · accusative of du"
+  ],
+  [
+   "bloß",
+   "merely, only"
+  ],
+  [
+   "raten",
+   "to advise · with dative"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "der Bruder, ¨-",
+   "brother"
+  ],
+  [
+   "sonst",
+   "otherwise"
+  ],
+  [
+   "sein",
+   "are · present, du"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "als Nächste dran sein",
+   "to be next"
+  ],
+  [
+   "klingen",
+   "to sound"
+  ],
+  [
+   "vernünftig",
+   "reasonable"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ],
+  [
+   "wütend",
+   "furious, angry"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "der Dienstag, -e",
+   "Tuesday"
+  ],
+  [
+   "der November",
+   "November"
+  ],
+  [
+   "einsperren",
+   "to lock up"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Junge, -n",
+   "boy"
+  ],
+  [
+   "die Sporthalle, -n",
+   "sports hall"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "im Dunkeln",
+   "in the dark"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "die Matte, -n",
+   "mat"
+  ],
+  [
+   "der Ball, ¨-e",
+   "ball"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "der Hausmeister, -",
+   "caretaker"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "sich verlaufen",
+   "to get lost"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "der Stuhl, ¨-e",
+   "chair"
+  ],
+  [
+   "leer",
+   "empty"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "übernächst",
+   "the one after next"
+  ],
+  [
+   "die Mutter, ¨-",
+   "mother"
+  ],
+  [
+   "die Bauchschmerzen (Plural)",
+   "stomach ache, plural"
+  ],
+  [
+   "ansehen",
+   "to look at"
+  ],
+  [
+   "der Platz, ¨-e",
+   "square, open space; place"
+  ],
+  [
+   "ertragen",
+   "to bear"
+  ],
+  [
+   "die Stille",
+   "silence"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "Osterkamp",
+   "a surname"
+  ],
+  [
+   "die Klassenlehrerin, -nen",
+   "class teacher (f.)"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "die Angst, ¨-e",
+   "fear"
+  ],
+  [
+   "die Verräterin, -nen",
+   "traitor (f.)"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "bestrafen",
+   "to punish"
+  ],
+  [
+   "zunächst",
+   "at first"
+  ],
+  [
+   "niemand",
+   "nobody · accusative"
+  ],
+  [
+   "stellen",
+   "to put"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "die Mitte",
+   "middle"
+  ],
+  [
+   "bitten",
+   "to ask (somebody to do something)"
+  ],
+  [
+   "jeder",
+   "every, each · accusative"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "tun",
+   "to do"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "anonym",
+   "anonymous"
+  ],
+  [
+   "siebenundzwanzig",
+   "twenty-seven"
+  ],
+  [
+   "das Mal, -e",
+   "time (occasion)"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "beinahe",
+   "almost"
+  ],
+  [
+   "derselbe",
+   "the same (neuter)"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "still",
+   "quiet"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "die Heizung, -en",
+   "heating"
+  ],
+  [
+   "knacken",
+   "to click, to crack"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "starren",
+   "to stare"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der Boden, ¨-",
+   "floor"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "wirken",
+   "to seem, to come across"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "der Schulleiter, -",
+   "headmaster"
+  ],
+  [
+   "vorladen",
+   "to summon"
+  ],
+  [
+   "die Eltern",
+   "parents · plural"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "löschen",
+   "to delete"
+  ],
+  [
+   "der Schüler, -",
+   "pupil (m.)"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "die Klasse, -n",
+   "class"
+  ],
+  [
+   "wechseln",
+   "to change"
+  ],
+  [
+   "der Vater, ¨-",
+   "father"
+  ],
+  [
+   "drohen mit",
+   "to threaten with"
+  ],
+  [
+   "der Anwalt, ¨-e",
+   "lawyer"
+  ],
+  [
+   "nennen",
+   "to name, to mention, to give"
+  ],
+  [
+   "der Streich, -e",
+   "prank"
+  ],
+  [
+   "das Schwierigste",
+   "the most difficult part"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "jedoch",
+   "however"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Strafe, -n",
+   "punishment, sentence"
+  ],
+  [
+   "allein",
+   "alone"
+  ],
+  [
+   "zurückbringen",
+   "to bring back"
+  ],
+  [
+   "die Klasse, -n",
+   "class, school year"
+  ],
+  [
+   "der Brief, -e",
+   "letter"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "die Ausrede, -n",
+   "excuse"
+  ],
+  [
+   "das Smiley, -s",
+   "smiley"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "feige",
+   "cowardly"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "dafür",
+   "for it"
+  ],
+  [
+   "bezahlen",
+   "to pay (for)"
+  ],
+  [
+   "erwarten",
+   "to expect"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Vergebung",
+   "forgiveness"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "frei",
+   "free"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "die Antwort, -en",
+   "answer, reply"
+  ],
+  [
+   "am Montag darauf",
+   "on the following Monday"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "die Tür, -en",
+   "door"
+  ],
+  [
+   "hereinkommen",
+   "to come in"
+  ],
+  [
+   "die Kapuze, -n",
+   "hood"
+  ],
+  [
+   "tief",
+   "deep, deeply"
+  ],
+  [
+   "das Gesicht, -er",
+   "face"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "rüberrutschen",
+   "to move over (informal)"
+  ],
+  [
+   "murmeln",
+   "to mutter, to murmur"
+  ],
+  [
+   "rutschen",
+   "to slide, to move over"
+  ]
+ ],
+ "forms": [
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte sitzen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to sit"
+   ]
+  ],
+  [
+   "sitzen",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte sitzen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to sit"
+   ]
+  ],
+  [
+   "anfangen",
+   "Partizip II",
+   "past participle",
+   [
+    "Angefangen hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had started"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "Angefangen hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had started"
+   ]
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verschwinden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "schwimmen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "kursieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "heißen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mitlachen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "mitlachen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lachen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lauten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aussprechen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "kennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schämen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einmischen",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "einmischen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "raten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klingen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einsperren",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "einsperren",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe verlaufen",
+    "Perfekt im Konjunktiv I",
+    "reported speech, past",
+    "had got lost"
+   ]
+  ],
+  [
+   "verlaufen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe verlaufen",
+    "Perfekt im Konjunktiv I",
+    "reported speech, past",
+    "had got lost"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "ansehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ansehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "ertragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gelten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "bestrafen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bitten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schreiben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe gesehen",
+    "Perfekt",
+    "present perfect",
+    "have seen"
+   ]
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gesehen",
+    "Perfekt",
+    "present perfect",
+    "have seen"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe getan",
+    "Perfekt",
+    "present perfect",
+    "have done"
+   ]
+  ],
+  [
+   "tun",
+   "Partizip II",
+   "past participle",
+   [
+    "habe getan",
+    "Perfekt",
+    "present perfect",
+    "have done"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sehen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "tun",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "knacken",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "hören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "starren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wirken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorladen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorladen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde gelöscht",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was deleted"
+   ]
+  ],
+  [
+   "löschen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde gelöscht",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was deleted"
+   ]
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "mussten wechseln",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to change"
+   ]
+  ],
+  [
+   "wechseln",
+   "Infinitiv",
+   "base form",
+   [
+    "mussten wechseln",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to change"
+   ]
+  ],
+  [
+   "drohen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nennen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückbringen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zurückbringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bezahlen",
+   "Partizip II",
+   "past participle",
+   [
+    "bezahlt",
+    "Perfekt",
+    "present perfect",
+    "have paid"
+   ]
+  ],
+  [
+   "erwarten",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "öffnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hereinkommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hereinkommen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rüberrutschen",
+   "Imperativ",
+   "command, to du",
+   0
+  ],
+  [
+   "rüberrutschen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "murmeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rutschen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

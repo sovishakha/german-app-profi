@@ -1,0 +1,16 @@
+stieß@1.2=hervorstoßen|to blurt out*
+hervor@1.2=hervorstoßen|to blurt out*
+liebe@1.4=lieben|to love
+strich@3.3=streichen über|to stroke, to run (a finger) over
+Paar@4.2=das Paar, -e|couple
+verstehe@5.2=verstehen von|to know about
+fest@5.5=sich festhalten|to hold on
+fürchtete@0.1 sich@0.1=sich fürchten (vor)|to be afraid (of)*
+zog@2.1=ziehen|to pull
+fing@2.4 an@2.4=anfangen|to begin
+um@2.4=um|around
+flüsterte@4.2 zu@4.2=zuflüstern|to whisper to*
+starrte@4.4 an@4.4=anstarren|to stare at*
+klopfte@5.0=klopfen|to tap, to knock
+hielt@5.5=sich festhalten|to hold on
+sein@5.0=sein|his

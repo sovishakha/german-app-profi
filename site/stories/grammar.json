@@ -11698,6 +11698,1116 @@
   ]
  },
  {
+  "id": "wunschirr",
+  "stories": [
+   "q01",
+   "q04",
+   "q06"
+  ],
+  "title": "Wäre ich doch …! Unmögliche Wünsche",
+  "what": "So sagt man, dass man sich etwas anders wünscht, als es ist oder war.",
+  "how": "Konjunktiv II + doch, nur oder bloß: Wäre ich nur geblieben! Hätte ich doch angerufen! Das Verb steht am Anfang, mit „wenn“ am Ende: Wenn ich doch mehr Zeit hätte!",
+  "why": "Ohne doch, nur oder bloß klingt der Satz wie eine Bedingung, die nicht zu Ende ist.",
+  "en": "Konjunktiv II + doch, nur or bloß: Wäre ich nur geblieben! (If only I had stayed!) The verb comes first; with wenn it goes to the end: Wenn ich doch mehr Zeit hätte! Without doch, nur or bloß the sentence sounds like an unfinished condition.",
+  "items": [
+   {
+    "s": "{{Hätte}} ich doch bloß früher mit dir geredet!",
+    "wrong": [
+     "Habe",
+     "Hatte"
+    ],
+    "en": "If only I had talked to you earlier!",
+    "x": "Vorbei und nicht geschehen: Konjunktiv II der Vergangenheit.",
+    "xe": "Over and it did not happen: Konjunktiv II of the past."
+   },
+   {
+    "s": "Wenn diese Rede doch schon vorbei {{wäre}}!",
+    "wrong": [
+     "ist",
+     "hätte"
+    ],
+    "en": "If only this speech were over already!",
+    "x": "sein im Konjunktiv II: wäre, am Ende.",
+    "xe": "sein in Konjunktiv II: wäre, at the end."
+   },
+   {
+    "s": "{{Wäre}} er nur nicht so nervös!",
+    "wrong": [
+     "Hätte",
+     "Würde"
+    ],
+    "en": "If only he weren’t so nervous!",
+    "x": "nervös sein: wäre.",
+    "xe": "nervös sein: wäre."
+   },
+   {
+    "s": "{{Wäre}} ich doch nicht so nah an den Abgrund gegangen!",
+    "wrong": [
+     "Hätte",
+     "Würde"
+    ],
+    "en": "If only I hadn’t gone so close to the edge!",
+    "x": "gehen hat Perfekt mit sein: wäre gegangen.",
+    "xe": "gehen forms its perfect with sein: wäre gegangen."
+   },
+   {
+    "s": "Hätte ich {{nur}} das Kleingedruckte gelesen!",
+    "wrong": [
+     "denn",
+     "ja"
+    ],
+    "en": "If only I had read the small print!",
+    "x": "nur, doch oder bloß macht daraus einen Wunsch.",
+    "xe": "nur, doch or bloß turns it into a wish."
+   },
+   {
+    "s": "Wenn mich die Kasse doch endlich {{zurückrufen würde}}!",
+    "wrong": [
+     "zurückruft",
+     "würde zurückrufen"
+    ],
+    "en": "If only the insurer would call me back at last!",
+    "x": "Mit wenn steht würde ganz am Ende.",
+    "xe": "With wenn, würde goes to the very end."
+   },
+   {
+    "s": "{{Hätte}} ich die Warnung bloß ernst genommen!",
+    "wrong": [
+     "Wäre",
+     "Habe"
+    ],
+    "en": "If only I had taken the warning seriously!",
+    "x": "nehmen hat Perfekt mit haben: hätte genommen.",
+    "xe": "nehmen forms its perfect with haben: hätte genommen."
+   },
+   {
+    "s": "Wenn es doch endlich aufhören {{würde}} zu regnen!",
+    "wrong": [
+     "wird",
+     "hätte"
+    ],
+    "en": "If only it would stop raining at last!",
+    "x": "Wunsch für jetzt: würde + Infinitiv.",
+    "xe": "A wish for now: würde + infinitive."
+   },
+   {
+    "s": "{{Wären}} wir nur sofort nach oben gelaufen!",
+    "wrong": [
+     "Hätten",
+     "Würden"
+    ],
+    "en": "If only we had run upstairs at once!",
+    "x": "laufen: wären gelaufen.",
+    "xe": "laufen: wären gelaufen."
+   }
+  ],
+  "e": [
+   "If only I were …! Impossible wishes",
+   "This is how you wish that something were different from how it is or was.",
+   "Konjunktiv II + doch, nur or bloß: Wäre ich nur geblieben! (If only I had stayed!) The verb comes first; with wenn it goes to the end: Wenn ich doch mehr Zeit hätte!",
+   "Without doch, nur or bloß the sentence sounds like an unfinished condition."
+  ]
+ },
+ {
+  "id": "soein",
+  "stories": [
+   "q01",
+   "q03",
+   "q10"
+  ],
+  "title": "So ein Pech! was für ein, solch ein",
+  "what": "So drückt man Staunen, Ärger oder Lob über eine Sache aus.",
+  "how": "so ein + Einzahl, solche + Mehrzahl: so ein Tag, solche Tage. Was für ein Glück! In der Frage fragt „was für ein“ nach der Art, „welcher“ nach einer bestimmten Sache.",
+  "why": "„Für“ verlangt hier keinen Akkusativ: Mit was für einem Auto kommst du?",
+  "en": "so ein + singular, solche + plural: so ein Tag, solche Tage. Was für ein Glück! (What luck!) In a question, was für ein asks about the kind, welcher about one particular thing. für does not force the accusative here: Mit was für einem Auto kommst du?",
+  "items": [
+   {
+    "s": "{{Was für eine}} Rede! Alle haben geweint.",
+    "wrong": [
+     "Welcher",
+     "Was für ein"
+    ],
+    "en": "What a speech! Everybody cried.",
+    "x": "die Rede: was für eine.",
+    "xe": "die Rede: was für eine."
+   },
+   {
+    "s": "{{So einen}} Freund wünscht sich jeder.",
+    "wrong": [
+     "So ein",
+     "Solche"
+    ],
+    "en": "Everybody wishes for a friend like that.",
+    "x": "Akkusativ maskulin: so einen.",
+    "xe": "Accusative masculine: so einen."
+   },
+   {
+    "s": "Vor {{solchen}} Auftritten schlafe ich schlecht.",
+    "wrong": [
+     "so einem",
+     "solche"
+    ],
+    "en": "I sleep badly before appearances like that.",
+    "x": "Mehrzahl im Dativ: solchen.",
+    "xe": "Plural in the dative: solchen."
+   },
+   {
+    "s": "Mit {{was für einem}} Trick kam er ins Rathaus?",
+    "wrong": [
+     "was für einen",
+     "was für ein"
+    ],
+    "en": "What kind of trick did he use to get into the town hall?",
+    "x": "Der Fall kommt von mit: Dativ.",
+    "xe": "The case comes from mit: dative."
+   },
+   {
+    "s": "In {{so einer}} Uniform sieht jeder wichtig aus.",
+    "wrong": [
+     "so eine",
+     "solcher eine"
+    ],
+    "en": "Anyone looks important in a uniform like that.",
+    "x": "in + Dativ, die Uniform: so einer.",
+    "xe": "in + dative, die Uniform: so einer."
+   },
+   {
+    "s": "{{Welchen}} Namen schrieb er auf die Quittung?",
+    "wrong": [
+     "Was für einen",
+     "Welcher"
+    ],
+    "en": "Which name did he write on the receipt?",
+    "x": "Gefragt ist ein bestimmter Name: welchen.",
+    "xe": "It asks for one particular name: welchen."
+   },
+   {
+    "s": "{{Solche}} Kostüme wiegen dreißig Kilo.",
+    "wrong": [
+     "So ein",
+     "Solch"
+    ],
+    "en": "Costumes like that weigh thirty kilos.",
+    "x": "Mehrzahl: solche.",
+    "xe": "Plural: solche."
+   },
+   {
+    "s": "{{Was für ein}} Glück, dass er so schnell war!",
+    "wrong": [
+     "Was für einen",
+     "Welche"
+    ],
+    "en": "How lucky that he was so fast!",
+    "x": "das Glück: was für ein.",
+    "xe": "das Glück: was für ein."
+   },
+   {
+    "s": "{{So etwas}} habe ich im Kino noch nie gesehen.",
+    "wrong": [
+     "So eins",
+     "Solches was"
+    ],
+    "en": "I have never seen anything like that at the cinema.",
+    "x": "Ohne Nomen: so etwas.",
+    "xe": "Without a noun: so etwas."
+   }
+  ],
+  "e": [
+   "So ein Pech! what a …, such a …",
+   "This is how you show surprise, anger or praise about something.",
+   "so ein + singular, solche + plural: so ein Tag, solche Tage. Was für ein Glück! (What luck!) In a question, was für ein asks about the kind, welcher about one particular thing.",
+   "für does not force the accusative here: Mit was für einem Auto kommst du?"
+  ]
+ },
+ {
+  "id": "gefuehle",
+  "stories": [
+   "q01",
+   "q02",
+   "q08"
+  ],
+  "title": "Angst vor, wütend auf: über Gefühle reden",
+  "what": "Jedes Gefühl hat seine eigene Präposition. Am besten lernt man beides zusammen.",
+  "how": "vor + Dativ: Angst vor, sich fürchten vor. auf + Akkusativ: wütend auf, stolz auf. für + Akkusativ: sich schämen für, sich interessieren für. über + Akkusativ: traurig über, sich freuen über.",
+  "why": "Bei „enttäuscht von“ und „begeistert von“ steht der Dativ.",
+  "en": "vor + dative: Angst vor, sich fürchten vor. auf + accusative: wütend auf, stolz auf. für + accusative: sich schämen für, sich interessieren für. über + accusative: traurig über, sich freuen über. enttäuscht von and begeistert von take the dative.",
+  "items": [
+   {
+    "s": "Der Trauzeuge hatte Angst {{vor}} seiner eigenen Rede.",
+    "wrong": [
+     "für",
+     "über"
+    ],
+    "en": "The best man was afraid of his own speech.",
+    "x": "Angst vor + Dativ.",
+    "xe": "Angst vor + dative."
+   },
+   {
+    "s": "Klara war nicht böse, sie war gerührt {{von}} seiner Ehrlichkeit.",
+    "wrong": [
+     "auf",
+     "für"
+    ],
+    "en": "Klara wasn’t angry, she was moved by his honesty.",
+    "x": "gerührt von + Dativ.",
+    "xe": "gerührt von + dative."
+   },
+   {
+    "s": "Die Eltern freuten sich {{über}} die schöne Feier.",
+    "wrong": [
+     "auf",
+     "an"
+    ],
+    "en": "The parents were happy about the lovely party.",
+    "x": "Die Feier ist schon da: sich freuen über.",
+    "xe": "The party is already there: sich freuen über."
+   },
+   {
+    "s": "Sie schämte sich {{für}} ihren lauten Vater.",
+    "wrong": [
+     "auf",
+     "an"
+    ],
+    "en": "She was ashamed of her loud father.",
+    "x": "sich schämen für + Akkusativ.",
+    "xe": "sich schämen für + accusative."
+   },
+   {
+    "s": "Heimlich ist der Großvater stolz {{auf}} seine Enkelin.",
+    "wrong": [
+     "über",
+     "für"
+    ],
+    "en": "Secretly the grandfather is proud of his granddaughter.",
+    "x": "stolz auf + Akkusativ.",
+    "xe": "stolz auf + accusative."
+   },
+   {
+    "s": "Neli war wütend {{auf ihn}}, weil er ihre Musik Krach nannte.",
+    "wrong": [
+     "auf ihm",
+     "vor ihm"
+    ],
+    "en": "Neli was furious with him because he called her music a racket.",
+    "x": "wütend auf + Akkusativ.",
+    "xe": "wütend auf + accusative."
+   },
+   {
+    "s": "Leyla fürchtete sich {{vor den}} Blicken der anderen.",
+    "wrong": [
+     "für die",
+     "vor die"
+    ],
+    "en": "Leyla was afraid of the others’ looks.",
+    "x": "sich fürchten vor + Dativ.",
+    "xe": "sich fürchten vor + dative."
+   },
+   {
+    "s": "Die Lehrerin war enttäuscht {{von}} der ganzen Klasse.",
+    "wrong": [
+     "auf",
+     "für"
+    ],
+    "en": "The teacher was disappointed in the whole class.",
+    "x": "enttäuscht von + Dativ.",
+    "xe": "enttäuscht von + dative."
+   },
+   {
+    "s": "Yannik war erleichtert {{über}} den Brief.",
+    "wrong": [
+     "auf",
+     "vor"
+    ],
+    "en": "Yannik was relieved about the letter.",
+    "x": "erleichtert über + Akkusativ.",
+    "xe": "erleichtert über + accusative."
+   }
+  ],
+  "e": [
+   "Angst vor, wütend auf: talking about feelings",
+   "Every feeling has its own preposition. It is best to learn both together.",
+   "vor + dative: Angst vor, sich fürchten vor. auf + accusative: wütend auf, stolz auf. für + accusative: sich schämen für, sich interessieren für. über + accusative: traurig über, sich freuen über.",
+   "enttäuscht von and begeistert von take the dative."
+  ]
+ },
+ {
+  "id": "seinhaben",
+  "stories": [
+   "q04",
+   "q06",
+   "q10"
+  ],
+  "title": "Ist oder hat? Perfekt mit sein und haben",
+  "what": "Bei manchen Verben entscheidet der Sinn des Satzes.",
+  "how": "sein: Bewegung von A nach B und neuer Zustand: ist geflogen, ist ertrunken. haben: alle Verben mit Akkusativ und mit „sich“: hat den Wagen gefahren, hat sich gefürchtet.",
+  "why": "Dasselbe Verb kann beides: Er ist nach Rom geflogen. Er hat den Hubschrauber geflogen. Immer mit sein: bleiben, passieren, geschehen.",
+  "en": "sein: movement from A to B and a new state: ist geflogen, ist ertrunken. haben: all verbs with an accusative object and with sich: hat den Wagen gefahren, hat sich gefürchtet. The same verb can take both: Er ist nach Rom geflogen. Er hat den Hubschrauber geflogen. Always with sein: bleiben, passieren, geschehen.",
+  "items": [
+   {
+    "s": "Der Hubschrauber {{ist}} elf Minuten zur Klinik geflogen.",
+    "wrong": [
+     "hat",
+     "wurde"
+    ],
+    "en": "The helicopter flew to the clinic for eleven minutes.",
+    "x": "Von A nach B, ohne Objekt: sein.",
+    "xe": "From A to B, no object: sein."
+   },
+   {
+    "s": "Der Pilot {{hat}} den Hubschrauber ganz ruhig geflogen.",
+    "wrong": [
+     "ist",
+     "war"
+    ],
+    "en": "The pilot flew the helicopter very calmly.",
+    "x": "Mit Akkusativobjekt: haben.",
+    "xe": "With an accusative object: haben."
+   },
+   {
+    "s": "Der Helm {{hat}} einen tiefen Riss bekommen.",
+    "wrong": [
+     "ist",
+     "wird"
+    ],
+    "en": "The helmet got a deep crack.",
+    "x": "bekommen hat ein Akkusativobjekt: haben.",
+    "xe": "bekommen has an accusative object: haben."
+   },
+   {
+    "s": "Was {{ist}} in dieser Nacht geschehen?",
+    "wrong": [
+     "hat",
+     "wird"
+    ],
+    "en": "What happened that night?",
+    "x": "geschehen und passieren: immer sein.",
+    "xe": "geschehen and passieren: always sein."
+   },
+   {
+    "s": "Die Lichter {{sind}} auf einmal ausgegangen.",
+    "wrong": [
+     "haben",
+     "wurden"
+    ],
+    "en": "The lights went out all at once.",
+    "x": "Neuer Zustand: sein.",
+    "xe": "A new state: sein."
+   },
+   {
+    "s": "Der Bach {{hat}} mehrere Bäume mitgerissen.",
+    "wrong": [
+     "ist",
+     "war"
+    ],
+    "en": "The stream swept away several trees.",
+    "x": "Akkusativobjekt Bäume: haben.",
+    "xe": "Accusative object Bäume: haben."
+   },
+   {
+    "s": "Rudi {{ist}} durch den Rauch gesprungen.",
+    "wrong": [
+     "hat",
+     "wurde"
+    ],
+    "en": "Rudi jumped through the smoke.",
+    "x": "Bewegung von A nach B: sein.",
+    "xe": "Movement from A to B: sein."
+   },
+   {
+    "s": "Die Kamera {{ist}} einfach weitergelaufen.",
+    "wrong": [
+     "hat",
+     "wurde"
+    ],
+    "en": "The camera simply kept running.",
+    "x": "laufen bildet das Perfekt mit sein.",
+    "xe": "laufen forms the perfect with sein."
+   },
+   {
+    "s": "Das Kind {{hat}} sich im Kino kurz gefürchtet.",
+    "wrong": [
+     "ist",
+     "war"
+    ],
+    "en": "The child was briefly afraid at the cinema.",
+    "x": "Verben mit sich: haben.",
+    "xe": "Verbs with sich: haben."
+   }
+  ],
+  "e": [
+   "Ist or hat? The perfect with sein and haben",
+   "With some verbs the meaning of the sentence decides.",
+   "sein: movement from A to B and a new state: ist geflogen, ist ertrunken. haben: all verbs with an accusative object and with sich: hat den Wagen gefahren, hat sich gefürchtet.",
+   "The same verb can take both: Er ist nach Rom geflogen. Er hat den Hubschrauber geflogen. Always with sein: bleiben, passieren, geschehen."
+  ]
+ },
+ {
+  "id": "adjkompos",
+  "stories": [
+   "q02",
+   "q05",
+   "q10"
+  ],
+  "title": "totenstill, steinhart: Adjektive mit Bild",
+  "what": "Ein Nomen vor dem Adjektiv macht es stärker oder genauer.",
+  "how": "Das Bild erklärt den Sinn: hart wie Stein: steinhart. Weiß wie Schnee: schneeweiß. Andere verstärken nur: todmüde, bettelarm, knallrot, uralt.",
+  "why": "Solche Adjektive haben keine Steigerung und kein „sehr“: nicht „sehr todmüde“.",
+  "en": "The picture explains the meaning: hard as stone: steinhart. White as snow: schneeweiß. Others only make it stronger: todmüde, bettelarm, knallrot, uralt. Such adjectives have no comparative and no sehr: not “sehr todmüde”.",
+  "items": [
+   {
+    "s": "Nach dem Training fiel Neli {{todmüde}} ins Bett.",
+    "wrong": [
+     "sehr todmüde",
+     "todmüder"
+    ],
+    "en": "After training Neli fell into bed dead tired.",
+    "x": "todmüde ist schon die stärkste Form.",
+    "xe": "todmüde is already the strongest form."
+   },
+   {
+    "s": "Das Brot vom Montag war {{steinhart}}.",
+    "wrong": [
+     "steinhärter",
+     "eishart"
+    ],
+    "en": "The bread from Monday was rock-hard.",
+    "x": "Hart wie Stein.",
+    "xe": "Hard as stone."
+   },
+   {
+    "s": "Der Großvater ist {{stur wie}} ein Esel.",
+    "wrong": [
+     "stursten als",
+     "sturer wie"
+    ],
+    "en": "The grandfather is as stubborn as a mule.",
+    "x": "Der ganze Vergleich: Adjektiv + wie.",
+    "xe": "The full comparison: adjective + wie."
+   },
+   {
+    "s": "Der Metzger wurde vor Scham {{knallrot}}.",
+    "wrong": [
+     "rotknall",
+     "am knallrotesten"
+    ],
+    "en": "The butcher went bright red with embarrassment.",
+    "x": "Die Verstärkung steht vorn.",
+    "xe": "The strengthening part comes first."
+   },
+   {
+    "s": "Die Grillen brauchen es warm, {{eiskalte}} Räume vertragen sie nicht.",
+    "wrong": [
+     "eiskaltere",
+     "kalteisige"
+    ],
+    "en": "The crickets need it warm, they can’t stand ice-cold rooms.",
+    "x": "Kalt wie Eis, mit normaler Adjektivendung.",
+    "xe": "Cold as ice, with a normal adjective ending."
+   },
+   {
+    "s": "Ekel ist ein {{uralter}} Schutz des Körpers.",
+    "wrong": [
+     "urälterer",
+     "altuer"
+    ],
+    "en": "Disgust is an ancient protection of the body.",
+    "x": "ur- verstärkt alt: uralt.",
+    "xe": "ur- makes alt stronger: uralt."
+   },
+   {
+    "s": "Im Saal wurde es {{totenstill}}.",
+    "wrong": [
+     "totenstiller",
+     "tötestill"
+    ],
+    "en": "The hall went dead silent.",
+    "x": "Still wie bei den Toten.",
+    "xe": "Silent as among the dead."
+   },
+   {
+    "s": "Der Star war nach dem Unfall {{kreidebleich}}.",
+    "wrong": [
+     "sehr kreidebleich",
+     "bleichkreide"
+    ],
+    "en": "After the accident the star was as white as chalk.",
+    "x": "Bleich wie Kreide, ohne sehr.",
+    "xe": "Pale as chalk, without sehr."
+   },
+   {
+    "s": "Neben dem Monster wirkte der Held {{winzig klein}}.",
+    "wrong": [
+     "winzigst klein",
+     "winzigklein als"
+    ],
+    "en": "Beside the monster the hero looked tiny.",
+    "x": "Ein Adjektiv verstärkt das andere: winzig klein.",
+    "xe": "One adjective strengthens the other: winzig klein."
+   }
+  ],
+  "e": [
+   "totenstill, steinhart: adjectives with a picture",
+   "A noun in front of the adjective makes it stronger or more exact.",
+   "The picture explains the meaning: hard as stone: steinhart. White as snow: schneeweiß. Others only make it stronger: todmüde, bettelarm, knallrot, uralt.",
+   "Such adjectives have no comparative and no sehr: not “sehr todmüde”."
+  ]
+ },
+ {
+  "id": "mengen",
+  "stories": [
+   "q05",
+   "q07",
+   "q09"
+  ],
+  "title": "immer mehr, doppelt so viel: Mengen vergleichen",
+  "what": "So beschreibt man, wie viel es ist und wohin es geht.",
+  "how": "immer + Komparativ: immer mehr, immer teurer. Zahl + so viel wie: doppelt so viel wie, halb so groß wie. Knapp darunter: fast, knapp. Fast nichts: kaum noch.",
+  "why": "„Doppelt so viel“ verlangt „wie“, der Komparativ verlangt „als“.",
+  "en": "immer + comparative: immer mehr (more and more), immer teurer. Number + so viel wie: doppelt so viel wie (twice as much as), halb so groß wie. Just under: fast, knapp. Almost nothing: kaum noch. doppelt so viel needs wie, the comparative needs als.",
+  "items": [
+   {
+    "s": "{{Immer mehr}} Menschen essen kein Fleisch.",
+    "wrong": [
+     "Mehr immer",
+     "Immer viele"
+    ],
+    "en": "More and more people don’t eat meat.",
+    "x": "immer + Komparativ.",
+    "xe": "immer + comparative."
+   },
+   {
+    "s": "Eine Grille braucht viel weniger Futter {{als}} ein Schwein.",
+    "wrong": [
+     "wie",
+     "so"
+    ],
+    "en": "A cricket needs much less feed than a pig.",
+    "x": "Komparativ + als.",
+    "xe": "Comparative + als."
+   },
+   {
+    "s": "Vom ersten Kuchen war {{kaum noch}} etwas übrig.",
+    "wrong": [
+     "noch kaum mehr",
+     "fast noch"
+    ],
+    "en": "There was hardly anything left of the first cake.",
+    "x": "kaum noch: fast nichts mehr.",
+    "xe": "kaum noch: almost nothing left."
+   },
+   {
+    "s": "Im Sommer kommen {{doppelt so viele}} Gäste wie im Frühling.",
+    "wrong": [
+     "doppelt mehr",
+     "zweimal viele"
+    ],
+    "en": "Twice as many guests come in summer as in spring.",
+    "x": "doppelt so viele … wie.",
+    "xe": "doppelt so viele … wie."
+   },
+   {
+    "s": "Auf der Insel wird es {{immer enger}}.",
+    "wrong": [
+     "immer eng",
+     "enger immer"
+    ],
+    "en": "It is getting more and more crowded on the island.",
+    "x": "immer + Komparativ.",
+    "xe": "immer + comparative."
+   },
+   {
+    "s": "Die Treppe ist nur halb so breit {{wie}} die Straße.",
+    "wrong": [
+     "als",
+     "denn"
+    ],
+    "en": "The stairs are only half as wide as the street.",
+    "x": "halb so … wie.",
+    "xe": "halb so … wie."
+   },
+   {
+    "s": "Die Zahl der Betrugsfälle ist {{um}} ein Drittel gestiegen.",
+    "wrong": [
+     "für",
+     "von"
+    ],
+    "en": "The number of fraud cases has risen by a third.",
+    "x": "um nennt den Unterschied.",
+    "xe": "um gives the difference."
+   },
+   {
+    "s": "{{Knapp}} die Hälfte des Geldes war weg.",
+    "wrong": [
+     "Kaum noch",
+     "Immer"
+    ],
+    "en": "Just under half of the money was gone.",
+    "x": "knapp: etwas weniger als.",
+    "xe": "knapp: a little less than."
+   },
+   {
+    "s": "Je freundlicher sie schrieb, {{desto nervöser}} wurde er.",
+    "wrong": [
+     "immer nervös",
+     "desto nervös"
+    ],
+    "en": "The friendlier she wrote, the more nervous he became.",
+    "x": "je + Komparativ, desto + Komparativ.",
+    "xe": "je + comparative, desto + comparative."
+   }
+  ],
+  "e": [
+   "immer mehr, doppelt so viel: comparing amounts",
+   "This is how you say how much there is and where it is heading.",
+   "immer + comparative: immer mehr (more and more), immer teurer. Number + so viel wie: doppelt so viel wie (twice as much as), halb so groß wie. Just under: fast, knapp. Almost nothing: kaum noch.",
+   "doppelt so viel needs wie, the comparative needs als."
+  ]
+ },
+ {
+  "id": "zualsdass",
+  "stories": [
+   "q02",
+   "q03",
+   "q07"
+  ],
+  "title": "zu stolz, um zu fragen: Was nicht geht",
+  "what": "Etwas ist zu viel, deshalb passiert das andere nicht.",
+  "how": "zu + Adjektiv, um … zu: Er ist zu stolz, um zu fragen. Bei zwei Personen: zu …, als dass + Konjunktiv II: Er sprach zu leise, als dass man ihn verstanden hätte.",
+  "why": "Genug ist das Gegenteil und steht hinter dem Adjektiv: alt genug, um zu …",
+  "en": "zu + adjective, um … zu: Er ist zu stolz, um zu fragen. With two people: zu …, als dass + Konjunktiv II: Er sprach zu leise, als dass man ihn verstanden hätte. genug is the opposite and stands after the adjective: alt genug, um zu …",
+  "items": [
+   {
+    "s": "Der Großvater war zu stolz, {{um}} den Rollstuhl zu benutzen.",
+    "wrong": [
+     "für",
+     "damit"
+    ],
+    "en": "The grandfather was too proud to use the wheelchair.",
+    "x": "zu + Adjektiv, um … zu.",
+    "xe": "zu + adjective, um … zu."
+   },
+   {
+    "s": "Neli ist {{alt genug}}, um ihre Meinung zu sagen.",
+    "wrong": [
+     "genug alt",
+     "zu alt genug"
+    ],
+    "en": "Neli is old enough to say what she thinks.",
+    "x": "genug steht hinter dem Adjektiv.",
+    "xe": "genug stands after the adjective."
+   },
+   {
+    "s": "Die beiden sind sich zu ähnlich, {{als dass}} sie friedlich leben könnten.",
+    "wrong": [
+     "damit",
+     "so dass"
+    ],
+    "en": "The two are too similar to be able to live in peace.",
+    "x": "als dass + Konjunktiv II.",
+    "xe": "als dass + Konjunktiv II."
+   },
+   {
+    "s": "Der Bürgermeister war zu erschrocken, {{um klar zu denken}}.",
+    "wrong": [
+     "klar zu denken",
+     "dass er klar denkt"
+    ],
+    "en": "The mayor was too shocked to think clearly.",
+    "x": "Derselbe Mensch: um … zu.",
+    "xe": "The same person: um … zu."
+   },
+   {
+    "s": "Die Uniform war zu echt, als dass jemand gefragt {{hätte}}.",
+    "wrong": [
+     "hat",
+     "haben würde"
+    ],
+    "en": "The uniform was too real for anyone to have asked.",
+    "x": "als dass verlangt den Konjunktiv II.",
+    "xe": "als dass needs Konjunktiv II."
+   },
+   {
+    "s": "Niemand war mutig {{genug}}, um zu widersprechen.",
+    "wrong": [
+     "zu",
+     "sehr"
+    ],
+    "en": "Nobody was brave enough to contradict.",
+    "x": "Adjektiv + genug.",
+    "xe": "Adjective + genug."
+   },
+   {
+    "s": "Die Insel ist {{zu}} klein, um alle Gäste aufzunehmen.",
+    "wrong": [
+     "so",
+     "sehr"
+    ],
+    "en": "The island is too small to take in all the guests.",
+    "x": "zu nennt das Problem.",
+    "xe": "zu names the problem."
+   },
+   {
+    "s": "Der Lärm war zu groß, als dass man das Meer {{gehört hätte}}.",
+    "wrong": [
+     "hörte",
+     "gehört hat"
+    ],
+    "en": "The noise was too loud for anyone to hear the sea.",
+    "x": "Vergangenheit: Partizip + hätte.",
+    "xe": "Past: participle + hätte."
+   },
+   {
+    "s": "Nikos war zu wütend, um {{sitzen zu bleiben}}.",
+    "wrong": [
+     "sitzen bleiben",
+     "zu sitzen bleiben"
+    ],
+    "en": "Nikos was too angry to stay seated.",
+    "x": "Bei zwei Verben steht zu vor dem letzten.",
+    "xe": "With two verbs, zu stands before the last one."
+   }
+  ],
+  "e": [
+   "zu stolz, um zu fragen: what is not possible",
+   "Something is too much, so the other thing does not happen.",
+   "zu + adjective, um … zu: Er ist zu stolz, um zu fragen. With two people: zu …, als dass + Konjunktiv II: Er sprach zu leise, als dass man ihn verstanden hätte.",
+   "genug is the opposite and stands after the adjective: alt genug, um zu …"
+  ]
+ },
+ {
+  "id": "sonst",
+  "stories": [
+   "q04",
+   "q08",
+   "q09"
+  ],
+  "title": "sonst, außer, statt: die andere Möglichkeit",
+  "what": "Diese Wörter zeigen, was sonst passiert, was fehlt oder was ersetzt wird.",
+  "how": "sonst + Hauptsatz: Beeil dich, sonst ist es zu spät. außer + Dativ: alle außer mir. statt + Genitiv, statt … zu + Infinitiv: statt zu warten.",
+  "why": "„Außer wenn“ nennt die eine Bedingung, bei der es anders ist.",
+  "en": "sonst + main clause (otherwise): Beeil dich, sonst ist es zu spät. außer + dative (except): alle außer mir. statt + genitive, statt … zu + infinitive (instead of): statt zu warten. außer wenn names the one condition under which things are different.",
+  "items": [
+   {
+    "s": "Setz den Helm auf, {{sonst}} nehme ich dich nicht mit.",
+    "wrong": [
+     "außer",
+     "statt"
+    ],
+    "en": "Put your helmet on, otherwise I won’t take you along.",
+    "x": "sonst + Hauptsatz: Folge, wenn es nicht geschieht.",
+    "xe": "sonst + main clause: the result if it is not done."
+   },
+   {
+    "s": "Alles tat ihr weh {{außer}} dem linken Arm.",
+    "wrong": [
+     "statt",
+     "sonst"
+    ],
+    "en": "Everything hurt except her left arm.",
+    "x": "außer + Dativ: eine Ausnahme.",
+    "xe": "außer + dative: an exception."
+   },
+   {
+    "s": "{{Statt}} zu weinen, schrieb sie einen Widerspruch.",
+    "wrong": [
+     "Außer",
+     "Sonst"
+    ],
+    "en": "Instead of crying she wrote an objection.",
+    "x": "statt … zu: ersetzt eine Handlung.",
+    "xe": "statt … zu replaces an action."
+   },
+   {
+    "s": "Niemand {{außer ihr}} sagte etwas.",
+    "wrong": [
+     "statt sie",
+     "sonst ihr"
+    ],
+    "en": "Nobody except her said anything.",
+    "x": "außer + Dativ: ihr.",
+    "xe": "außer + dative: ihr."
+   },
+   {
+    "s": "{{Statt einer}} Strafe bekam die Klasse eine Aufgabe.",
+    "wrong": [
+     "Statt eine",
+     "Außer eine"
+    ],
+    "en": "Instead of a punishment the class got a task.",
+    "x": "statt + Genitiv.",
+    "xe": "statt + genitive."
+   },
+   {
+    "s": "Jemand muss reden, {{sonst}} ändert sich nie etwas.",
+    "wrong": [
+     "sondern",
+     "außer"
+    ],
+    "en": "Somebody has to speak, otherwise nothing will ever change.",
+    "x": "sonst nennt die Folge.",
+    "xe": "sonst names the result."
+   },
+   {
+    "s": "Überweisen Sie nie sofort, {{außer wenn}} Sie die Stimme erkennen.",
+    "wrong": [
+     "statt dass",
+     "sonst wenn"
+    ],
+    "en": "Never transfer money at once, except when you recognise the voice.",
+    "x": "außer wenn: die eine Ausnahme.",
+    "xe": "außer wenn: the one exception."
+   },
+   {
+    "s": "Sie fragte nach dem Namen der Katze, {{statt Geld zu schicken}}.",
+    "wrong": [
+     "statt schickte Geld",
+     "außer Geld schicken"
+    ],
+    "en": "She asked for the name of the cat instead of sending money.",
+    "x": "statt + Objekt + zu + Infinitiv.",
+    "xe": "statt + object + zu + infinitive."
+   },
+   {
+    "s": "Alle {{außer dem}} Sohn hielten sie für verwirrt.",
+    "wrong": [
+     "außer den",
+     "statt der"
+    ],
+    "en": "Everybody except her son thought she was confused.",
+    "x": "außer + Dativ: dem Sohn.",
+    "xe": "außer + dative: dem Sohn."
+   }
+  ],
+  "e": [
+   "sonst, außer, statt: the other possibility",
+   "These words show what happens otherwise, what is left out or what is replaced.",
+   "sonst + main clause (otherwise): Beeil dich, sonst ist es zu spät. außer + dative (except): alle außer mir. statt + genitive, statt … zu + infinitive (instead of): statt zu warten.",
+   "außer wenn names the one condition under which things are different."
+  ]
+ },
+ {
+  "id": "reaktion",
+  "stories": [
+   "q05",
+   "q08",
+   "q09"
+  ],
+  "title": "Das darf doch nicht wahr sein! Spontan reagieren",
+  "what": "Mit festen Sätzen zeigt man sofort, was man denkt.",
+  "how": "Staunen: Das gibt’s doch nicht! Ärger: Das darf doch nicht wahr sein! Zweifel: Das glaubst du doch selbst nicht! Trost: Das kann jedem passieren.",
+  "why": "„doch“ und „ja“ sind unbetont. Ohne sie klingt der Satz hart oder wie eine sachliche Meldung.",
+  "en": "Surprise: Das gibt’s doch nicht! Anger: Das darf doch nicht wahr sein! Doubt: Das glaubst du doch selbst nicht! Comfort: Das kann jedem passieren. doch and ja are not stressed. Without them the sentence sounds harsh or like a plain report.",
+  "items": [
+   {
+    "s": "Zwei Millionen Grillen? Das {{gibt’s doch nicht}}!",
+    "wrong": [
+     "geht doch nicht an",
+     "hat doch kein"
+    ],
+    "en": "Two million crickets? I don’t believe it!",
+    "x": "Fester Satz für Staunen.",
+    "xe": "Fixed sentence for surprise."
+   },
+   {
+    "s": "Du hast mir Insekten serviert? Das darf doch nicht {{wahr sein}}!",
+    "wrong": [
+     "richtig werden",
+     "echt haben"
+    ],
+    "en": "You served me insects? I can’t believe this!",
+    "x": "Fester Satz für Ärger.",
+    "xe": "Fixed sentence for anger."
+   },
+   {
+    "s": "Na ja, {{Geschmackssache}}. Ich finde es ganz lecker.",
+    "wrong": [
+     "Geschmacksding",
+     "Schmecksache"
+    ],
+    "en": "Well, it’s a matter of taste. I find it quite tasty.",
+    "x": "Höflich anderer Meinung sein.",
+    "xe": "Disagreeing politely."
+   },
+   {
+    "s": "Zum ersten Mal zu spät? Mach dir nichts draus, das kann {{jedem}} passieren.",
+    "wrong": [
+     "jeden",
+     "jeder"
+    ],
+    "en": "Late for the first time? Don’t worry, that can happen to anybody.",
+    "x": "passieren + Dativ: Trost.",
+    "xe": "passieren + dative: comfort."
+   },
+   {
+    "s": "Nur ein Spaß? Das {{ist nicht dein Ernst}}!",
+    "wrong": [
+     "hat keinen Ernst",
+     "macht dich ernst"
+    ],
+    "en": "Just a joke? You can’t be serious!",
+    "x": "Fester Satz für Empörung.",
+    "xe": "Fixed sentence for outrage."
+   },
+   {
+    "s": "Jetzt {{reicht’s}} aber! Hört sofort damit auf.",
+    "wrong": [
+     "genug’s",
+     "hat’s satt"
+    ],
+    "en": "That’s enough now! Stop it at once.",
+    "x": "Es reicht: Die Grenze ist erreicht.",
+    "xe": "Es reicht: the limit has been reached."
+   },
+   {
+    "s": "Du brauchst schon wieder ein neues Handy? Das glaubst du doch {{selbst}} nicht!",
+    "wrong": [
+     "allein",
+     "einzeln"
+    ],
+    "en": "You need a new phone yet again? You don’t believe that yourself!",
+    "x": "Fester Satz für Zweifel.",
+    "xe": "Fixed sentence for doubt."
+   },
+   {
+    "s": "{{Gott sei Dank}} hast du nichts überwiesen!",
+    "wrong": [
+     "Gott hat Dank",
+     "Dank sei es"
+    ],
+    "en": "Thank God you didn’t transfer anything!",
+    "x": "Erleichterung.",
+    "xe": "Relief."
+   },
+   {
+    "s": "Sie wollten mein ganzes Geld. So eine {{Frechheit}}!",
+    "wrong": [
+     "Frechsein",
+     "Frecheit"
+    ],
+    "en": "They wanted all my money. What a cheek!",
+    "x": "Empörung: So eine Frechheit!",
+    "xe": "Outrage: So eine Frechheit!"
+   }
+  ],
+  "e": [
+   "Das darf doch nicht wahr sein! Reacting on the spot",
+   "Fixed sentences show at once what you think.",
+   "Surprise: Das gibt’s doch nicht! Anger: Das darf doch nicht wahr sein! Doubt: Das glaubst du doch selbst nicht! Comfort: Das kann jedem passieren.",
+   "doch and ja are not stressed. Without them the sentence sounds harsh or like a plain report."
+  ]
+ },
+ {
+  "id": "scheinenzu",
+  "stories": [
+   "q03",
+   "q06",
+   "q07"
+  ],
+  "title": "Er scheint zu wissen …: scheinen, drohen, pflegen",
+  "what": "Mit „zu“ und Infinitiv bekommen diese Verben einen besonderen Sinn.",
+  "how": "scheinen zu: Es sieht so aus. drohen zu: Etwas Schlechtes passiert vielleicht bald. pflegen zu: Jemand tut es gewöhnlich.",
+  "why": "Kein Komma und kein „dass“. „Pflegen zu“ klingt gehoben.",
+  "en": "scheinen zu: it looks that way (seem to). drohen zu: something bad may happen soon (threaten to). pflegen zu: somebody usually does it. No comma and no dass. pflegen zu sounds elevated.",
+  "items": [
+   {
+    "s": "Der Hauptmann schien genau {{zu wissen}}, was er wollte.",
+    "wrong": [
+     "wissen",
+     "dass er wusste"
+    ],
+    "en": "The captain seemed to know exactly what he wanted.",
+    "x": "scheinen + zu + Infinitiv.",
+    "xe": "scheinen + zu + infinitive."
+   },
+   {
+    "s": "Er {{pflegte}} abends ein Bier zu trinken.",
+    "wrong": [
+     "gewöhnte",
+     "schien es"
+    ],
+    "en": "He used to drink a beer in the evening.",
+    "x": "pflegen zu: Gewohnheit.",
+    "xe": "pflegen zu: a habit."
+   },
+   {
+    "s": "Niemand {{schien}} sich über den Befehl zu wundern.",
+    "wrong": [
+     "drohte",
+     "pflegt"
+    ],
+    "en": "Nobody seemed to be surprised at the order.",
+    "x": "Es sah so aus: schien.",
+    "xe": "It looked that way: schien."
+   },
+   {
+    "s": "Der Damm {{drohte}} zu brechen.",
+    "wrong": [
+     "wagte",
+     "pflegte"
+    ],
+    "en": "The dam threatened to break.",
+    "x": "Bald passiert etwas Schlechtes: drohte.",
+    "xe": "Something bad is about to happen: drohte."
+   },
+   {
+    "s": "Das Wasser scheint langsam {{zu sinken}}.",
+    "wrong": [
+     "sinken",
+     "dass es sinkt"
+    ],
+    "en": "The water seems to be going down slowly.",
+    "x": "scheinen + zu.",
+    "xe": "scheinen + zu."
+   },
+   {
+    "s": "Nach so einem Regen {{pflegt}} der Bach zu steigen.",
+    "wrong": [
+     "schien dass",
+     "will"
+    ],
+    "en": "After rain like that the stream usually rises.",
+    "x": "pflegen zu: Es ist gewöhnlich so.",
+    "xe": "pflegen zu: it is usually like that."
+   },
+   {
+    "s": "Der Streit {{drohte}} zu eskalieren.",
+    "wrong": [
+     "versprach es",
+     "pflegt"
+    ],
+    "en": "The quarrel threatened to escalate.",
+    "x": "Gefahr: drohen zu.",
+    "xe": "Danger: drohen zu."
+   },
+   {
+    "s": "Die Gäste scheinen die Schilder {{nicht zu sehen}}.",
+    "wrong": [
+     "zu nicht sehen",
+     "nicht sehen"
+    ],
+    "en": "The guests don’t seem to see the signs.",
+    "x": "nicht steht vor zu.",
+    "xe": "nicht stands before zu."
+   },
+   {
+    "s": "Die kleinen Läden drohen {{zu verschwinden}}.",
+    "wrong": [
+     "verschwinden",
+     "damit verschwinden"
+    ],
+    "en": "The small shops are in danger of disappearing.",
+    "x": "drohen zu: bald vielleicht.",
+    "xe": "drohen zu: perhaps soon."
+   }
+  ],
+  "e": [
+   "Er scheint zu wissen …: scheinen, drohen, pflegen",
+   "With zu and an infinitive these verbs get a special meaning.",
+   "scheinen zu: it looks that way (seem to). drohen zu: something bad may happen soon (threaten to). pflegen zu: somebody usually does it.",
+   "No comma and no dass. pflegen zu sounds elevated."
+  ]
+ },
+ {
   "id": "nomstil",
   "stories": [
    "s44",

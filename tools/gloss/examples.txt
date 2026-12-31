@@ -1418,3 +1418,116 @@ leidtun | mir | make/makes/made + me feel sorry | Der Hund=The dog
 raushalten | sich aus dem Streit | stay/stays/stayed + out of the quarrel
 verbeugen | sich vor dem Publikum | bow/bows/bowed + to the audience
 verlieben | sich in die Nachbarin | fall/falls/fell + in love with the neighbour
+verloben | sich an Silvester | get/gets/got + engaged on New Year’s Eve
+hervorstoßen | ein einziges Wort | blurt/blurts/blurted + out a single word
+packen | den Koffer | pack/packs/packed + the suitcase
+lieben | diese alte Stadt | love/loves/loved + this old town
+anbrüllen | den Schiedsrichter | yell/yells/yelled + at the referee
+anschreien | den Kollegen | scream/screams/screamed + at the colleague
+heulen | bei jedem Liebesfilm | bawl/bawls/bawled + at every romantic film
+weglaufen | vor dem Hund | run/runs/ran + away from the dog
+läuten | um zwölf Uhr | ring/rings/rang + at twelve o’clock | Die Glocke=The bell
+segnen | das Kind | bless/blesses/blessed + the child
+zuflüstern | dem Nachbarn die Lösung | whisper/whispers/whispered + the answer to the neighbour
+beichten | der Mutter den Unfall | confess/confesses/confessed + the accident to the mother
+anstarren | den leeren Bildschirm | stare/stares/stared + at the empty screen
+gehorchen | aufs Wort | obey/obeys/obeyed + every word | Der Hund=The dog
+verkriechen | sich unter dem Bett | hide/hides/hid + under the bed | Die Katze=The cat
+schämen | sich für diese Lüge | be/is/was + ashamed of this lie
+bemitleiden | den Verlierer | feel/feels/felt + sorry for the loser
+schlichten | den Streit der Nachbarn | settle/settles/settled + the neighbours’ quarrel
+zuschlagen | mit der Faust | hit/hits/hit + out with a fist
+verabscheuen | jede Form von Gewalt | loathe/loathes/loathed + every form of violence
+mitpfeifen | bei jedem Lied | whistle/whistles/whistled + along to every song
+runzeln | die Stirn | wrinkle/wrinkles/wrinkled + the forehead
+hereinfallen | auf den Trick | fall/falls/fell + for the trick
+erwischen | den letzten Bus | catch/catches/caught + the last bus
+mitlesen | über die Schulter | read/reads/read + along over somebody’s shoulder
+prusten | vor Lachen | splutter/splutters/spluttered + with laughter
+anbeißen | nach einer Stunde | take/takes/took + the bait after an hour | Ein Fisch=A fish
+klicken | auf den Link | click/clicks/clicked + on the link
+zirpen | die ganze Nacht | chirp/chirps/chirped + all night | Eine Grille=A cricket
+verhungern | im Winter | starve/starves/starved + to death in winter | Der Vogel=The bird
+spotten | über den neuen Hut | mock/mocks/mocked + the new hat
+fressen | einen Apfel | eat/eats/ate + an apple | Das Pferd=The horse
+heranwachsen | auf dem Land | grow/grows/grew + up in the country
+verschlingen | drei Teller Nudeln | devour/devours/devoured + three plates of pasta
+rösten | die Nüsse in der Pfanne | roast/roasts/roasted + the nuts in the pan
+verziehen | keine Miene | keep/keeps/kept + a straight face
+zurückweichen | vor dem Feuer | back/backs/backed + away from the fire
+kreischen | vor Freude | shriek/shrieks/shrieked + with joy
+filmen | die ganze Feier | film/films/filmed + the whole party
+zugreifen | beim Buffet | help/helps/helped + oneself at the buffet
+kauen | auf einem Stift | chew/chews/chewed + on a pen
+ekeln | sich vor Spinnen | be/is/was + disgusted by spiders
+vergiften | den Fluss | poison/poisons/poisoned + the river | Die Fabrik=The factory
+streicheln | die Katze | stroke/strokes/stroked + the cat
+mahlen | den Kaffee selbst | grind/grinds/ground + the coffee personally
+verheimlichen | dem Chef einen Fehler | conceal/conceals/concealed + a mistake from the boss
+nachnehmen | zweimal | take/takes/took + second helpings twice
+verbannen | das Handy aus dem Schlafzimmer | banish/banishes/banished + the phone from the bedroom
+zusammentragen | alle Unterlagen | gather/gathers/gathered + all the documents
+anhalten | vor der Schule | stop/stops/stopped + in front of the school | Der Bus=The bus
+losmarschieren | ohne Karte | march/marches/marched + off without a map
+spendieren | allen ein Eis | treat/treats/treated + everybody to an ice cream
+verhaften | den Dieb | arrest/arrests/arrested + the thief | Die Polizistin=The police officer
+vorzählen | die Scheine | count/counts/counted + out the notes
+befehlen | den Rückzug | order/orders/ordered + the retreat | Der Offizier=The officer
+amüsieren | sich auf der Party | enjoy/enjoys/enjoyed + the party
+schnappen | den Einbrecher | catch/catches/caught + the burglar | Die Polizei=The police
+beteuern | seine Unschuld | protest/protests/protested + his innocence | Der Angeklagte=The defendant
+verurteilen | den Betrüger zu zwei Jahren Haft | sentence/sentences/sentenced + the swindler to two years in prison | Das Gericht=The court
+begnadigen | den Gefangenen | pardon/pardons/pardoned + the prisoner | Der Präsident=The president
+wegwischen | die Nachricht | swipe/swipes/swiped + the message away
+mitreißen | die Brücke | sweep/sweeps/swept + the bridge along | Der Fluss=The river
+stauen | sich auf der Autobahn | build/builds/built + up on the motorway | Der Verkehr=The traffic
+zerschlagen | eine Fensterscheibe | smash/smashes/smashed + a window pane
+klammern | sich an die letzte Hoffnung | cling/clings/clung + to the last hope
+aufheulen | in der Nacht | start/starts/started + to wail in the night | Eine Sirene=A siren
+verstummen | nach Mitternacht | fall/falls/fell + silent after midnight | Die Musik=The music
+ertrinken | im See | drown/drowns/drowned + in the lake | Der Hund=The dog
+schrubben | die Pfanne | scrub/scrubs/scrubbed + the pan
+verwandeln | den Keller in ein Büro | transform/transforms/transformed + the cellar into an office
+ankern | in einer ruhigen Bucht | anchor/anchors/anchored + in a quiet bay | Das Schiff=The ship
+ertönen | zur Pause | sound/sounds/sounded + for the break | Die Glocke=The bell
+strömen | ins Stadion | stream/streams/streamed + into the stadium | Das Publikum=The audience
+ernähren | eine große Familie | feed/feeds/fed + a large family
+vorhalten | dem Sohn die schlechten Noten | reproach/reproaches/reproached + the son with the bad marks
+eskalieren | innerhalb einer Stunde | escalate/escalates/escalated + within an hour | Der Streit=The quarrel
+klettern | auf den Baum | climb/climbs/climbed + the tree
+einstürzen | nach dem Erdbeben | collapse/collapses/collapsed + after the earthquake | Die Brücke=The bridge
+einberufen | eine Sitzung | call/calls/called + a meeting
+brüllen | vor Schmerz | yell/yells/yelled + with pain
+übernachten | bei Freunden | stay/stays/stayed + the night with friends
+versinken | im Schnee | sink/sinks/sank + into the snow | Das Auto=The car
+anknurren | den Briefträger | growl/growls/growled + at the postman | Der Hund=The dog
+kursieren | im Büro | go/goes/went + round the office | Ein Gerücht=A rumour
+mitlachen | aus Höflichkeit | laugh/laughs/laughed + along out of politeness
+einmischen | sich in fremde Angelegenheiten | interfere/interferes/interfered + in other people’s business
+einsperren | den Hund im Bad | lock/locks/locked + the dog up in the bathroom
+knacken | unter den Füßen | crack/cracks/cracked + under the feet | Das Eis=The ice
+vorladen | den Zeugen | summon/summons/summoned + the witness | Das Gericht=The court
+rüberrutschen | auf der Bank | move/moves/moved + over on the bench
+knien | auf dem Boden | kneel/kneels/knelt + on the floor
+befahren | die gesperrte Straße | drive/drives/drove + on the closed road
+schweben | über dem Dorf | float/floats/floated + above the village | Der Ballon=The balloon
+herunterlassen | die Rollläden | lower/lowers/lowered + the shutters
+befestigen | das Regal an der Wand | fasten/fastens/fastened + the shelf to the wall
+hinaufziehen | den Eimer an einem Seil | pull/pulls/pulled + the bucket up on a rope
+operieren | das Knie | operate/operates/operated + on the knee | Die Ärztin=The doctor
+durchtelefonieren | sich bis zum Direktor | phone/phones/phoned + all the way through to the director
+verneinen | die Frage | say/says/said + no to the question
+erschießen | den Wolf | shoot/shoots/shot + the wolf dead | Der Jäger=The hunter
+verschlucken | einen Kern | swallow/swallows/swallowed + a pip
+mitspielen | im Schultheater | take/takes/took + part in the school play
+stinken | nach Fisch | stink/stinks/stank + of fish | Die Tonne=The bin
+duften | nach Zimt | smell/smells/smelled + of cinnamon | Der Kuchen=The cake
+befreien | den Vogel aus dem Netz | free/frees/freed + the bird from the net
+umstürzen | bei dem Sturm | fall/falls/fell + over in the storm | Der Baum=The tree
+erstarren | vor Angst | freeze/freezes/froze + with fear
+rollen | über die Straße | roll/rolls/rolled + across the street | Der Ball=The ball
+umschreiben | den letzten Absatz | rewrite/rewrites/rewrote + the last paragraph
+jubeln | nach dem Tor | cheer/cheers/cheered + after the goal | Der Saal=The hall
+umwerfen | die Vase | knock/knocks/knocked + over the vase
+hauchen | einen Gruß ins Telefon | breathe/breathes/breathed + a greeting into the phone
+blitzen | über den Bergen | flash/flashes/flashed + over the mountains | Es=It

@@ -1,0 +1,2543 @@
+{
+ "id": "q05",
+ "title": "Grillen zum Abendessen",
+ "level": "B2",
+ "theme": "Ernährung & Zukunft",
+ "blurb": "Ein Bauernsohn verkauft seine Schweine und züchtet Insekten. Das Dorf hält ihn für verrückt.",
+ "paragraphs": [
+  {
+   "de": [
+    "Als Henning den {{Hof}} seines Vaters übernahm, standen dort vierhundert Schweine.",
+    "Drei Jahre später gab es kein einziges {{Schwein}} mehr, dafür zwei Millionen Grillen.",
+    "Sie zirpten in {{Plastikkisten}} bei dreißig Grad, Tag und Nacht.",
+    "Im Dorf hielt man ihn für {{übergeschnappt}}.",
+    "„Erst sterben die Schweine, dann {{verhungern}} wir“, spottete der Metzger.",
+    "Sein Vater sprach vier Monate lang kein {{Wort}} mit ihm."
+   ],
+   "enS": [
+    "When Henning took over his father’s farm, there were four hundred pigs there.",
+    "Three years later there wasn’t a single pig left, but two million crickets.",
+    "They chirped in plastic crates at thirty degrees, day and night.",
+    "In the village people thought he had gone mad.",
+    "“First the pigs die, then we starve,” mocked the butcher.",
+    "His father didn’t speak a word to him for four months."
+   ],
+   "f": [
+    {
+     "6": 0,
+     "7": 1
+    },
+    {
+     "3": 2
+    },
+    {
+     "1": 3
+    },
+    {
+     "2": 4
+    },
+    {
+     "1": 5,
+     "5": 6,
+     "7": 7
+    },
+    {
+     "2": 8
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     10,
+     18,
+     19,
+     20,
+     21,
+     -23
+    ],
+    [
+     23,
+     -25,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     -40
+    ],
+    [
+     40,
+     41,
+     42,
+     10,
+     43,
+     -45,
+     45,
+     -47,
+     47,
+     48
+    ],
+    [
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     16,
+     55,
+     56,
+     57
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dabei hatte Henning nur {{gerechnet}}.",
+    "Ein Schwein frisst rund drei Kilo {{Futter}}, bis es ein Kilo schwerer ist.",
+    "Einer Grille {{genügen}} etwa zwei.",
+    "Sie braucht kaum Wasser, wenig Platz, und sie wächst in sechs {{Wochen}} heran.",
+    "Um 2050 könnten fast zehn Milliarden {{Menschen}} auf der Erde leben.",
+    "Wenn die gesamte Menschheit so viel Fleisch {{verschlinge}} wie wir, sagt er, reiche ein Planet nicht aus."
+   ],
+   "enS": [
+    "Yet Henning had simply done his sums.",
+    "A pig eats around three kilos of feed before it is one kilo heavier.",
+    "About two are enough for a cricket.",
+    "It needs hardly any water, little space, and it grows up in six weeks.",
+    "Around 2050 almost ten billion people could be living on earth.",
+    "If the whole of humanity devoured as much meat as we do, he says, one planet would not be enough."
+   ],
+   "f": [
+    {
+     "1": 9,
+     "4": 10
+    },
+    {
+     "2": 11,
+     "12": 12
+    },
+    {
+     "2": 13
+    },
+    {
+     "1": 14,
+     "8": 15,
+     "12": 16
+    },
+    {
+     "2": 17,
+     "10": 18
+    },
+    {
+     "7": 19,
+     "10": 20,
+     "12": 21,
+     "16": 22
+    }
+   ],
+   "w": [
+    [
+     58,
+     59,
+     1,
+     60,
+     61
+    ],
+    [
+     62,
+     10,
+     -64,
+     64,
+     11,
+     65,
+     -67,
+     67,
+     15,
+     62,
+     65,
+     68,
+     69
+    ],
+    [
+     70,
+     22,
+     71,
+     72,
+     20
+    ],
+    [
+     23,
+     73,
+     74,
+     75,
+     76,
+     77,
+     31,
+     23,
+     -79,
+     25,
+     79,
+     80,
+     78
+    ],
+    [
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91
+    ],
+    [
+     92,
+     93,
+     94,
+     -96,
+     96,
+     97,
+     98,
+     -100,
+     100,
+     45,
+     101,
+     102,
+     103,
+     62,
+     104,
+     105,
+     103
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Das {{Gehirn}} lässt sich davon überzeugen, der Magen nicht.",
+    "Auf dem Wochenmarkt bot Henning geröstete Grillen mit Salz und {{Knoblauch}} an.",
+    "Die meisten verzogen das {{Gesicht}} und wichen zurück.",
+    "„{{Igitt}}, das ist ja ekelhaft!“, kreischte ein Teenager und filmte es sofort.",
+    "Nur ein kleiner Junge griff {{neugierig}} zu, kaute und verlangte Nachschub.",
+    "Kinder {{ekeln}} sich eben erst, wenn man es ihnen beibringt."
+   ],
+   "enS": [
+    "The brain can be convinced of that, the stomach can’t.",
+    "At the weekly market Henning offered roasted crickets with salt and garlic.",
+    "Most people pulled a face and backed away.",
+    "“Yuck, that’s disgusting!” shrieked a teenager and filmed it straight away.",
+    "Only a little boy helped himself curiously, chewed and demanded more.",
+    "Children, after all, only feel disgust once they are taught to."
+   ],
+   "f": [
+    {
+     "2": 23,
+     "5": 24
+    },
+    {
+     "3": 25,
+     "5": 26,
+     "11": 27
+    },
+    {
+     "2": 28,
+     "6": 29,
+     "7": 30
+    },
+    {
+     "2": 12,
+     "5": 31,
+     "9": 32
+    },
+    {
+     "4": 33,
+     "6": 34,
+     "7": 35,
+     "9": 36
+    },
+    {
+     "1": 37,
+     "9": 38
+    }
+   ],
+   "w": [
+    [
+     106,
+     107,
+     108,
+     109,
+     110,
+     108,
+     47,
+     111,
+     105
+    ],
+    [
+     88,
+     112,
+     113,
+     114,
+     1,
+     115,
+     22,
+     56,
+     116,
+     31,
+     117,
+     114
+    ],
+    [
+     42,
+     118,
+     -120,
+     106,
+     119,
+     31,
+     -121,
+     120
+    ],
+    [
+     -122,
+     106,
+     69,
+     122,
+     -124,
+     -125,
+     62,
+     125,
+     31,
+     126,
+     15,
+     127
+    ],
+    [
+     60,
+     62,
+     128,
+     129,
+     130,
+     131,
+     130,
+     -133,
+     31,
+     133,
+     -135
+    ],
+    [
+     135,
+     -137,
+     109,
+     137,
+     40,
+     92,
+     36,
+     15,
+     138,
+     139
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ekel ist keine {{Dummheit}}, sondern ein uralter Schutz.",
+    "Wer {{verdorbenes}} Fleisch widerlich fand, vergiftete sich seltener.",
+    "Welche Tiere wir jedoch {{schlucken}} und welche wir streicheln, bestimmt die Kultur.",
+    "In Teilen Afrikas, Asiens und {{Lateinamerikas}} gelten Raupen und Käfer als Leckerbissen.",
+    "Garnelen haben auch sechs, nein, sogar zehn {{Beine}}, und niemand kreischt.",
+    "Vor Jahrhunderten galt Hummer mancherorts als {{Armenessen}}."
+   ],
+   "enS": [
+    "Disgust is not stupidity but an ancient form of protection.",
+    "Those who found spoiled meat revolting poisoned themselves less often.",
+    "But which animals we swallow and which we stroke is decided by culture.",
+    "In parts of Africa, Asia and Latin America, caterpillars and beetles are considered delicacies.",
+    "Prawns also have six, no, even ten legs, and nobody shrieks.",
+    "Centuries ago lobster was considered poor people’s food in some places."
+   ],
+   "f": [
+    {
+     "1": 12
+    },
+    {
+     "4": 39,
+     "5": 40
+    },
+    {
+     "4": 41,
+     "8": 42,
+     "9": 43
+    },
+    {
+     "6": 44
+    },
+    {
+     "1": 45,
+     "10": 46
+    },
+    {
+     "2": 47
+    }
+   ],
+   "w": [
+    [
+     -141,
+     69,
+     141,
+     -143,
+     143,
+     62,
+     -145,
+     145
+    ],
+    [
+     146,
+     -148,
+     98,
+     -149,
+     149,
+     -151,
+     109,
+     151
+    ],
+    [
+     152,
+     153,
+     45,
+     154,
+     -156,
+     31,
+     152,
+     45,
+     -157,
+     157,
+     93,
+     158
+    ],
+    [
+     25,
+     159,
+     160,
+     161,
+     31,
+     162,
+     163,
+     -165,
+     31,
+     -166,
+     166,
+     -168
+    ],
+    [
+     168,
+     169,
+     170,
+     79,
+     171,
+     172,
+     85,
+     173,
+     31,
+     174,
+     124
+    ],
+    [
+     175,
+     176,
+     163,
+     177,
+     -179,
+     166,
+     179
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Henning änderte daraufhin seine {{Taktik}}.",
+    "Er {{mahlte}} die Tiere zu Mehl und backte daraus Brot, Kekse und Nudeln.",
+    "Auf der {{Verpackung}} stand es groß und ehrlich, denn verheimlichen wollte er nichts.",
+    "Plötzlich kauften {{Sportler}} bei ihm, dann ein Restaurant, dann eine Kantine.",
+    "Wer {{allergisch}} gegen Garnelen ist, sollte allerdings die Finger davon lassen.",
+    "Reich ist er damit nicht geworden, aber die {{Schulden}} sind bezahlt."
+   ],
+   "enS": [
+    "Henning then changed his tactics.",
+    "He ground the insects into flour and used it to make bread, biscuits and pasta.",
+    "It said so on the packaging, large and honest, because he didn’t want to conceal anything.",
+    "Suddenly athletes were buying from him, then a restaurant, then a canteen.",
+    "Anyone who is allergic to prawns should keep their hands off it, though.",
+    "It hasn’t made him rich, but the debts are paid."
+   ],
+   "f": [
+    {
+     "1": 48
+    },
+    {
+     "1": 49,
+     "7": 50
+    },
+    {
+     "3": 51,
+     "9": 52,
+     "10": 53
+    },
+    {
+     "1": 54
+    },
+    {
+     "4": 12,
+     "5": 55,
+     "10": 56
+    },
+    {
+     "1": 57,
+     "5": 58,
+     "9": 59,
+     "10": 60
+    }
+   ],
+   "w": [
+    [
+     1,
+     180,
+     -182,
+     49,
+     -183
+    ],
+    [
+     102,
+     -184,
+     42,
+     153,
+     184,
+     -186,
+     31,
+     186,
+     187,
+     188,
+     189,
+     31,
+     190
+    ],
+    [
+     88,
+     89,
+     191,
+     7,
+     15,
+     192,
+     31,
+     193,
+     194,
+     -196,
+     196,
+     102,
+     197
+    ],
+    [
+     198,
+     199,
+     200,
+     27,
+     57,
+     43,
+     62,
+     201,
+     43,
+     202,
+     203
+    ],
+    [
+     146,
+     204,
+     205,
+     168,
+     69,
+     206,
+     207,
+     93,
+     -209,
+     208,
+     208
+    ],
+    [
+     209,
+     69,
+     102,
+     210,
+     105,
+     211,
+     212,
+     93,
+     213,
+     214,
+     215
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Beim letzten {{Dorffest}} stellte er heimlich zwei Kuchen auf den Tisch.",
+    "Der eine war mit normalem {{Mehl}} gebacken, der andere nicht.",
+    "Vor beiden lag ein {{Zettel}}, aber den las natürlich keiner.",
+    "Der Metzger nahm vom {{zweiten}} dreimal nach und lobte die nussige Note.",
+    "Als er die Wahrheit erfuhr, wurde er {{knallrot}}.",
+    "Dann {{wischte}} er sich die Krümel vom Bart und sagte: „Verrückt bist du trotzdem.“"
+   ],
+   "enS": [
+    "At the last village festival he secretly put two cakes on the table.",
+    "One was baked with ordinary flour, the other wasn’t.",
+    "There was a note in front of both of them, but of course nobody read it.",
+    "The butcher had three helpings of the second one and praised its nutty taste.",
+    "When he learned the truth, he went bright red.",
+    "Then he wiped the crumbs from his beard and said: “You’re still crazy.”"
+   ],
+   "f": [
+    {
+     "3": 61
+    },
+    {
+     "2": 62,
+     "6": 63
+    },
+    {
+     "2": 64,
+     "7": 65
+    },
+    {
+     "2": 66,
+     "6": 67,
+     "8": 68
+    },
+    {
+     "4": 69,
+     "5": 70
+    },
+    {
+     "1": 71,
+     "9": 72
+    }
+   ],
+   "w": [
+    [
+     216,
+     217,
+     218,
+     219,
+     102,
+     -221,
+     20,
+     221,
+     88,
+     2,
+     222
+    ],
+    [
+     223,
+     202,
+     224,
+     56,
+     225,
+     185,
+     186,
+     47,
+     226,
+     105
+    ],
+    [
+     175,
+     227,
+     228,
+     62,
+     -230,
+     212,
+     2,
+     230,
+     231,
+     232
+    ],
+    [
+     47,
+     48,
+     233,
+     234,
+     235,
+     236,
+     233,
+     31,
+     237,
+     93,
+     238,
+     239
+    ],
+    [
+     0,
+     102,
+     93,
+     240,
+     241,
+     242,
+     102,
+     -244
+    ],
+    [
+     43,
+     244,
+     102,
+     109,
+     42,
+     -246,
+     234,
+     246,
+     31,
+     101,
+     247,
+     248,
+     249,
+     250
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Rind",
+  "vegetarisch",
+  "Hunger",
+  "Landwirt",
+  "Rezept",
+  "satt"
+ ],
+ "glossary": [
+  [
+   "die Grille, -n",
+   "cricket (insect)"
+  ],
+  [
+   "züchten",
+   "to breed"
+  ],
+  [
+   "verhungern",
+   "to starve to death"
+  ],
+  [
+   "das Futter",
+   "feed, animal food"
+  ],
+  [
+   "die Menschheit",
+   "humanity, mankind"
+  ],
+  [
+   "verschlingen",
+   "to devour"
+  ],
+  [
+   "ekelhaft",
+   "disgusting"
+  ],
+  [
+   "sich ekeln",
+   "to feel disgust"
+  ],
+  [
+   "der Leckerbissen, -",
+   "delicacy"
+  ],
+  [
+   "verheimlichen",
+   "to conceal"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum hat Henning die Schweine abgeschafft?",
+   "o": [
+    "Er mochte keine Tiere.",
+    "Der Metzger wollte sie nicht mehr.",
+    "Die Schweine waren krank.",
+    "Grillen brauchen viel weniger Futter und Platz."
+   ],
+   "a": 3,
+   "e": "Er hatte nur gerechnet: Futter, Wasser, Platz und Zeit."
+  },
+  {
+   "q": "Was sagt der Text über den Ekel?",
+   "o": [
+    "Er ist angeboren und gilt allen Insekten.",
+    "Er schützt uns, aber die Kultur bestimmt, wovor wir uns ekeln.",
+    "Er ist reine Dummheit.",
+    "Kinder ekeln sich am stärksten."
+   ],
+   "a": 1,
+   "e": "Welche Tiere wir essen und welche wir streicheln, ist gelernt."
+  },
+  {
+   "q": "Warum erwähnt der Text Garnelen?",
+   "o": [
+    "Sie sehen Insekten ähnlich, und trotzdem essen wir sie.",
+    "Sie sind billiger als Grillen.",
+    "Henning züchtet auch Garnelen.",
+    "Sie sind ungesund."
+   ],
+   "a": 0,
+   "e": "Zehn Beine, und niemand kreischt."
+  },
+  {
+   "q": "Wie wurde Henning erfolgreicher?",
+   "o": [
+    "Er senkte die Preise.",
+    "Er verkaufte wieder Fleisch.",
+    "Er machte aus den Grillen Mehl.",
+    "Er machte Werbung im Fernsehen."
+   ],
+   "a": 2,
+   "e": "Aus dem Mehl wurden Brot, Kekse und Nudeln."
+  },
+  {
+   "q": "Was geschah auf dem Dorffest?",
+   "o": [
+    "Niemand wollte den Kuchen probieren.",
+    "Der Vater hielt eine Rede.",
+    "Der Metzger lobte den Kuchen mit Grillenmehl.",
+    "Henning belog die Gäste."
+   ],
+   "a": 2,
+   "e": "Den Zettel vor dem Kuchen hatte er nicht gelesen."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Welche Vorteile haben Insekten als Nahrung? Antworten Sie in 1–2 Sätzen.",
+   "model": "Insekten brauchen weniger Futter, Wasser und Platz als Schweine. Außerdem wachsen sie sehr schnell.",
+   "kw": [
+    "weniger … als",
+    "Futter",
+    "Platz",
+    "außerdem"
+   ]
+  },
+  {
+   "q": "Würden Sie Insekten essen? Begründen Sie Ihre Antwort.",
+   "model": "Ganze Insekten würde ich wahrscheinlich nicht essen, weil ich mich davor ekle. Brot mit Insektenmehl würde ich aber gern probieren.",
+   "kw": [
+    "würde",
+    "sich ekeln vor",
+    "aber",
+    "probieren"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "Nebensatz mit „als“",
+     "d": "Der Nebensatz steht vorn, danach kommt sofort das Verb „standen“.",
+     "en": [
+      "Subordinate clause with “als”",
+      "The subordinate clause comes first, and the verb “standen” follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Als",
+    "Henning",
+    "den Hof",
+    "seines Vaters",
+    "übernahm,",
+    "standen dort",
+    "vierhundert Schweine."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 5,
+   "notes": [
+    {
+     "t": "„verschlinge“ und „reiche“",
+     "d": "Konjunktiv I, denn Henning wird zitiert. „ausreichen“ ist trennbar.",
+     "en": [
+      "“verschlinge” and “reiche”",
+      "Konjunktiv I, because Henning is being quoted. “ausreichen” is separable."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wenn",
+    "die gesamte Menschheit",
+    "so viel Fleisch",
+    "verschlinge",
+    "wie wir,",
+    "sagt er,",
+    "reiche",
+    "ein Planet",
+    "nicht aus."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 5,
+   "notes": [
+    {
+     "t": "erst, wenn …",
+     "d": "„erst, wenn“ heißt: nicht vorher. Das Verb steht am Ende.",
+     "en": [
+      "erst, wenn …",
+      "“erst, wenn” means: not before that. The verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Kinder",
+    "ekeln sich",
+    "eben erst,",
+    "wenn",
+    "man",
+    "es ihnen",
+    "beibringt."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 1,
+   "notes": [
+    {
+     "t": "Satz mit „wer“",
+     "d": "„Wer“ heißt hier: jeder, der. Danach folgt sofort das Verb.",
+     "en": [
+      "Clause with “wer”",
+      "Here “Wer” means: anyone who. The verb follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wer",
+    "verdorbenes Fleisch",
+    "widerlich fand,",
+    "vergiftete",
+    "sich",
+    "seltener."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Infinitiv vorn",
+     "d": "„verheimlichen“ ist betont und steht vorn. Das Modalverb bleibt an zweiter Stelle.",
+     "en": [
+      "Infinitive in first position",
+      "“verheimlichen” is stressed and comes first. The modal verb stays in second position."
+     ]
+    }
+   ],
+   "chunks": [
+    "Auf der Verpackung",
+    "stand es",
+    "groß und ehrlich,",
+    "denn",
+    "verheimlichen",
+    "wollte er",
+    "nichts."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 4,
+   "notes": [
+    {
+     "t": "als + Präteritum",
+     "d": "Einmal in der Vergangenheit: als. Danach kommt sofort das Verb.",
+     "en": [
+      "als + simple past",
+      "Once in the past: als. The verb follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Als",
+    "er",
+    "die Wahrheit",
+    "erfuhr,",
+    "wurde",
+    "er",
+    "knallrot."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Käfer, -",
+   "beetle",
+   "Käfer"
+  ],
+  [
+   "kauen",
+   "to chew",
+   "kaute"
+  ],
+  [
+   "widerlich",
+   "revolting",
+   "widerlich"
+  ],
+  [
+   "vergiften",
+   "to poison",
+   "vergiftete"
+  ],
+  [
+   "streicheln",
+   "to stroke",
+   "streicheln"
+  ],
+  [
+   "schlucken",
+   "to swallow",
+   "schlucken"
+  ],
+  [
+   "uralt",
+   "ancient, very old",
+   "uralter"
+  ],
+  [
+   "spotten",
+   "to mock",
+   "spottete"
+  ]
+ ],
+ "words": [
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "Henning",
+   "a first name"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Hof, ¨-e",
+   "farm"
+  ],
+  [
+   "sein",
+   "his · genitive"
+  ],
+  [
+   "der Vater, ¨-",
+   "father · genitive"
+  ],
+  [
+   "übernehmen",
+   "to take over"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "dort",
+   "there"
+  ],
+  [
+   "vierhundert",
+   "four hundred"
+  ],
+  [
+   "das Schwein, -e",
+   "pig"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "einzig",
+   "single, only"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "dafür",
+   "instead"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Million, -en",
+   "million"
+  ],
+  [
+   "die Grille, -n",
+   "cricket (insect)"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "zirpen",
+   "to chirp"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Plastikkiste, -n",
+   "plastic crate"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "der Grad, -",
+   "degree"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Dorf, ¨-er",
+   "village"
+  ],
+  [
+   "sich halten",
+   "to last, to persist"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "übergeschnappt",
+   "crazy, gone mad (informal)"
+  ],
+  [
+   "erst",
+   "only, not until"
+  ],
+  [
+   "sterben",
+   "to die"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "verhungern",
+   "to starve to death"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "spotten",
+   "to mock"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Metzger, -",
+   "butcher"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "der Vater, ¨-",
+   "father"
+  ],
+  [
+   "sprechen",
+   "to speak"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "dabei",
+   "yet, and all the time"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "rechnen",
+   "to calculate, to do one’s sums"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "fressen",
+   "to eat (animals)"
+  ],
+  [
+   "rund",
+   "around, about"
+  ],
+  [
+   "das Kilo, -s",
+   "kilo"
+  ],
+  [
+   "das Futter",
+   "feed, animal food"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "schwer",
+   "heavy"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "einer",
+   "one (man)"
+  ],
+  [
+   "genügen",
+   "to be enough"
+  ],
+  [
+   "etwa",
+   "about, roughly"
+  ],
+  [
+   "brauchen",
+   "to need"
+  ],
+  [
+   "kaum",
+   "hardly"
+  ],
+  [
+   "das Wasser",
+   "water"
+  ],
+  [
+   "wenig",
+   "little, not much"
+  ],
+  [
+   "der Platz, ¨-e",
+   "square, open space; place"
+  ],
+  [
+   "heranwachsen",
+   "to grow up"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "2050",
+   "2050"
+  ],
+  [
+   "können",
+   "could"
+  ],
+  [
+   "fast",
+   "almost"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "die Milliarde, -n",
+   "billion"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Erde",
+   "the earth"
+  ],
+  [
+   "leben",
+   "to live"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "gesamt",
+   "whole, entire"
+  ],
+  [
+   "die Menschheit",
+   "humanity, mankind"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "das Fleisch",
+   "meat"
+  ],
+  [
+   "verschlingen",
+   "to devour"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "ausreichen",
+   "to be enough"
+  ],
+  [
+   "der Planet, -en",
+   "planet"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Gehirn, -e",
+   "brain"
+  ],
+  [
+   "sich überzeugen lassen",
+   "to let oneself be convinced"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "der Magen, ¨-",
+   "stomach"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Wochenmarkt, ¨-e",
+   "weekly market"
+  ],
+  [
+   "anbieten",
+   "to offer"
+  ],
+  [
+   "rösten",
+   "to roast"
+  ],
+  [
+   "das Salz",
+   "salt"
+  ],
+  [
+   "der Knoblauch",
+   "garlic"
+  ],
+  [
+   "die meisten",
+   "most"
+  ],
+  [
+   "das Gesicht verziehen",
+   "to pull a face"
+  ],
+  [
+   "zurückweichen",
+   "to back away"
+  ],
+  [
+   "igitt",
+   "yuck!"
+  ],
+  [
+   "ja",
+   "really · shows surprise"
+  ],
+  [
+   "ekelhaft",
+   "disgusting"
+  ],
+  [
+   "kreischen",
+   "to shriek"
+  ],
+  [
+   "der Teenager, -",
+   "teenager"
+  ],
+  [
+   "filmen",
+   "to film"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "klein",
+   "small (comparative: smaller)"
+  ],
+  [
+   "der Junge, -n",
+   "boy"
+  ],
+  [
+   "zugreifen",
+   "to help oneself, to grab"
+  ],
+  [
+   "neugierig",
+   "curious"
+  ],
+  [
+   "kauen",
+   "to chew"
+  ],
+  [
+   "verlangen",
+   "to demand, to require"
+  ],
+  [
+   "der Nachschub",
+   "fresh supplies, more"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "sich ekeln",
+   "to feel disgust"
+  ],
+  [
+   "eben",
+   "simply, just"
+  ],
+  [
+   "sie",
+   "them · dative of sie (plural)"
+  ],
+  [
+   "beibringen",
+   "to teach"
+  ],
+  [
+   "der Ekel",
+   "disgust"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Dummheit, -en",
+   "stupidity"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "uralt",
+   "ancient, very old"
+  ],
+  [
+   "der Schutz",
+   "protection"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "verdorben",
+   "spoiled, gone off"
+  ],
+  [
+   "widerlich",
+   "revolting, disgusting"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "vergiften",
+   "to poison"
+  ],
+  [
+   "selten",
+   "rare, rarely · seltener: less often"
+  ],
+  [
+   "welcher",
+   "which"
+  ],
+  [
+   "das Tier, -e",
+   "animal"
+  ],
+  [
+   "jedoch",
+   "however"
+  ],
+  [
+   "schlucken",
+   "to swallow"
+  ],
+  [
+   "streicheln",
+   "to stroke, to pet"
+  ],
+  [
+   "bestimmen",
+   "to determine"
+  ],
+  [
+   "die Kultur, -en",
+   "culture"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "Afrika",
+   "Africa, genitive"
+  ],
+  [
+   "Asien",
+   "Asia, genitive"
+  ],
+  [
+   "Lateinamerika",
+   "Latin America, genitive"
+  ],
+  [
+   "gelten als",
+   "to be regarded as"
+  ],
+  [
+   "die Raupe, -n",
+   "caterpillar"
+  ],
+  [
+   "der Käfer, -",
+   "beetle, plural"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "der Leckerbissen, -",
+   "delicacy, plural"
+  ],
+  [
+   "die Garnele, -n",
+   "prawn"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "nein",
+   "no"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "das Bein, -e",
+   "leg"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "das Jahrhundert, -e",
+   "century"
+  ],
+  [
+   "der Hummer, -",
+   "lobster"
+  ],
+  [
+   "mancherorts",
+   "in some places"
+  ],
+  [
+   "das Armenessen",
+   "poor people’s food"
+  ],
+  [
+   "ändern",
+   "to change"
+  ],
+  [
+   "daraufhin",
+   "thereupon, as a result"
+  ],
+  [
+   "die Taktik, -en",
+   "tactics"
+  ],
+  [
+   "mahlen",
+   "to grind"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "das Mehl",
+   "flour"
+  ],
+  [
+   "backen",
+   "to bake"
+  ],
+  [
+   "daraus",
+   "out of it, from this"
+  ],
+  [
+   "das Brot, -e",
+   "bread, loaf"
+  ],
+  [
+   "der Keks, -e",
+   "biscuit"
+  ],
+  [
+   "die Nudel, -n",
+   "pasta, noodle"
+  ],
+  [
+   "die Verpackung, -en",
+   "packaging"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "ehrlich",
+   "honest, honestly"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "verheimlichen",
+   "to conceal, to keep secret"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "kaufen",
+   "to buy"
+  ],
+  [
+   "der Sportler, -",
+   "athlete, plural"
+  ],
+  [
+   "das Restaurant, -s",
+   "restaurant"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Kantine, -n",
+   "canteen"
+  ],
+  [
+   "allergisch",
+   "allergic"
+  ],
+  [
+   "gegen",
+   "against"
+  ],
+  [
+   "sollen",
+   "should"
+  ],
+  [
+   "allerdings",
+   "however, though"
+  ],
+  [
+   "die Finger von etwas lassen",
+   "to keep one’s hands off something"
+  ],
+  [
+   "reich",
+   "rich"
+  ],
+  [
+   "damit",
+   "with it, with that"
+  ],
+  [
+   "werden",
+   "to become"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "die Schulden",
+   "debts"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "bezahlen",
+   "to pay (for)"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "das Dorffest, -e",
+   "village festival"
+  ],
+  [
+   "stellen",
+   "to put"
+  ],
+  [
+   "heimlich",
+   "secretly"
+  ],
+  [
+   "der Kuchen, -",
+   "cake"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "normal",
+   "ordinary, normal"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "natürlich",
+   "of course"
+  ],
+  [
+   "keiner",
+   "nobody, none"
+  ],
+  [
+   "nachnehmen",
+   "to take a second helping"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "zweite",
+   "second"
+  ],
+  [
+   "dreimal",
+   "three times"
+  ],
+  [
+   "loben",
+   "to praise"
+  ],
+  [
+   "nussig",
+   "nutty"
+  ],
+  [
+   "die Note, -n",
+   "note (taste)"
+  ],
+  [
+   "die Wahrheit, -en",
+   "truth"
+  ],
+  [
+   "erfahren",
+   "to find out, to learn"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "knallrot",
+   "bright red"
+  ],
+  [
+   "wischen",
+   "to wipe"
+  ],
+  [
+   "der Krümel, -",
+   "crumb, plural"
+  ],
+  [
+   "der Bart, ¨-e",
+   "beard"
+  ],
+  [
+   "verrückt",
+   "crazy"
+  ],
+  [
+   "sein",
+   "are · present, du"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "trotzdem",
+   "nevertheless, all the same"
+  ]
+ ],
+ "forms": [
+  [
+   "übernehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "geben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zirpen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sterben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "verhungern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "spotten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sprechen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gerechnet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had done his sums"
+   ]
+  ],
+  [
+   "rechnen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gerechnet",
+    "Plusquamperfekt",
+    "past perfect",
+    "had done his sums"
+   ]
+  ],
+  [
+   "fressen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "genügen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "brauchen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "heranwachsen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "heranwachsen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "können",
+   "Konjunktiv II",
+   "could",
+   0
+  ],
+  [
+   "leben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verschlingen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sagen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausreichen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "ausreichen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lassen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "überzeugen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "anbieten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rösten",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "anbieten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "verziehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "zurückweichen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "zurückweichen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "kreischen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "filmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zugreifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zugreifen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "kauen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verlangen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ekeln",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "beibringen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vergiften",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schlucken",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "streicheln",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "bestimmen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "kreischen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gelten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ändern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "mahlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "backen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verheimlichen",
+   "Infinitiv",
+   "base form",
+   [
+    "verheimlichen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to conceal"
+   ]
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "verheimlichen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to conceal"
+   ]
+  ],
+  [
+   "kaufen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "ist geworden",
+    "Perfekt",
+    "present perfect",
+    "became"
+   ]
+  ],
+  [
+   "werden",
+   "Partizip II",
+   "past participle",
+   [
+    "ist geworden",
+    "Perfekt",
+    "present perfect",
+    "became"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind bezahlt",
+    "Zustandspassiv",
+    "passive, a state",
+    "are paid"
+   ]
+  ],
+  [
+   "bezahlen",
+   "Partizip II",
+   "past participle",
+   [
+    "sind bezahlt",
+    "Zustandspassiv",
+    "passive, a state",
+    "are paid"
+   ]
+  ],
+  [
+   "stellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gebacken",
+    "Zustandspassiv",
+    "passive, a state",
+    "was baked"
+   ]
+  ],
+  [
+   "backen",
+   "Partizip II",
+   "past participle",
+   [
+    "war gebacken",
+    "Zustandspassiv",
+    "passive, a state",
+    "was baked"
+   ]
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachnehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachnehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "loben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "erfahren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wischen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

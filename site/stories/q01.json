@@ -1,0 +1,2529 @@
+{
+ "id": "q01",
+ "title": "Die Rede des Trauzeugen",
+ "level": "B2",
+ "theme": "Liebe & Partnerschaft",
+ "blurb": "Emre soll über die ewige Liebe sprechen. In der Nacht davor will der Bräutigam abhauen.",
+ "paragraphs": [
+  {
+   "de": [
+    "Seit Jost und Klara sich {{verlobt}} hatten, schrieb Emre an seiner Rede.",
+    "Er war der Trauzeuge und fürchtete sich vor nichts so sehr wie vor diesem {{Auftritt}}.",
+    "Also sammelte er Zitate über Leidenschaft, Treue und die {{Ewigkeit}}.",
+    "Am Ende hatte er sieben Seiten voller {{Weisheiten}}, und keine einzige davon stammte von ihm.",
+    "„Romantischer {{Blödsinn}}“, sagte seine Freundin, als er ihr die Rede vorlas, „aber hübsch.“"
+   ],
+   "enS": [
+    "Ever since Jost and Klara had got engaged, Emre had been writing his speech.",
+    "He was the best man and feared nothing as much as this appearance.",
+    "So he collected quotations about passion, faithfulness and eternity.",
+    "In the end he had seven pages full of wise sayings, and not a single one of them was his own.",
+    "“Romantic nonsense,” said his girlfriend when he read her the speech, “but pretty.”"
+   ],
+   "f": [
+    {
+     "5": 0,
+     "6": 1,
+     "7": 2
+    },
+    {
+     "1": 3,
+     "5": 4
+    },
+    {
+     "1": 5
+    },
+    {
+     "2": 6,
+     "12": 7
+    },
+    {
+     "2": 8,
+     "10": 9
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     -6,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     12,
+     13,
+     14,
+     -16,
+     2,
+     -17,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     17,
+     22,
+     -24
+    ],
+    [
+     24,
+     25,
+     12,
+     -27,
+     27,
+     -29,
+     -30,
+     2,
+     30,
+     -32
+    ],
+    [
+     32,
+     33,
+     6,
+     12,
+     34,
+     35,
+     36,
+     -38,
+     2,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    [
+     44,
+     -46,
+     46,
+     47,
+     48,
+     49,
+     12,
+     50,
+     30,
+     11,
+     51,
+     52,
+     53
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Nacht vor der {{Hochzeit}} klopfte es an seiner Hotelzimmertür.",
+    "Draußen stand der Bräutigam in Unterwäsche und Mantel, blass wie ein {{Gespenst}}.",
+    "„Ich kann das nicht“, stieß Jost {{hervor}}.",
+    "Unten auf dem Parkplatz lief der Motor, und auf dem Beifahrersitz lag eine gepackte {{Tasche}}.",
+    "Er habe Klara nicht {{betrogen}}, schwor er, und er liebe auch keine andere.",
+    "Er habe nur plötzlich eine wahnsinnige {{Angst}}."
+   ],
+   "enS": [
+    "The night before the wedding there was a knock at his hotel room door.",
+    "Outside stood the groom in underwear and a coat, pale as a ghost.",
+    "“I can’t do it,” Jost blurted out.",
+    "Down in the car park the engine was running, and on the passenger seat lay a packed bag.",
+    "He hadn’t cheated on Klara, he swore, and he didn’t love anyone else either.",
+    "It was just that he was suddenly terribly afraid."
+   ],
+   "f": [
+    {
+     "6": 10
+    },
+    {
+     "1": 11
+    },
+    {
+     "1": 12,
+     "4": 13,
+     "6": 14
+    },
+    {
+     "4": 15,
+     "11": 16,
+     "13": 17
+    },
+    {
+     "1": 18,
+     "4": 19,
+     "5": 20,
+     "9": 21
+    },
+    {
+     "1": 22
+    }
+   ],
+   "w": [
+    [
+     54,
+     55,
+     56,
+     17,
+     55,
+     57,
+     58,
+     59,
+     9,
+     10,
+     60
+    ],
+    [
+     61,
+     62,
+     14,
+     -64,
+     54,
+     -65,
+     2,
+     65,
+     -67,
+     21,
+     67,
+     -69
+    ],
+    [
+     69,
+     70,
+     71,
+     72,
+     -74,
+     1,
+     73
+    ],
+    [
+     74,
+     75,
+     76,
+     77,
+     78,
+     14,
+     79,
+     2,
+     75,
+     76,
+     80,
+     81,
+     82,
+     83,
+     84
+    ],
+    [
+     12,
+     85,
+     3,
+     72,
+     -87,
+     -88,
+     12,
+     2,
+     12,
+     88,
+     89,
+     38,
+     90
+    ],
+    [
+     12,
+     85,
+     91,
+     92,
+     82,
+     -94,
+     94
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Emre hätte ihn am liebsten {{angebrüllt}}.",
+    "Stattdessen zog er ihn auf den {{Balkon}} und drückte ihm einen Schnaps in die Hand.",
+    "„Meine Eltern haben sich auch ewige Treue {{geschworen}}“, sagte Jost nach dem dritten Schluck.",
+    "„Und dann haben sie sich zehn Jahre lang {{angeschrien}}, bis er mit seiner Assistentin verschwunden ist.“",
+    "Dann fing der große, laute Jost an zu {{heulen}}, und Emre legte den Arm um ihn."
+   ],
+   "enS": [
+    "Emre would have liked to yell at him.",
+    "Instead he pulled him out onto the balcony and pressed a schnapps into his hand.",
+    "“My parents also swore eternal faithfulness to each other,” said Jost after the third sip.",
+    "“And then they screamed at each other for ten years, until he disappeared with his assistant.”",
+    "Then big, loud Jost began to bawl, and Emre put his arm round him."
+   ],
+   "f": [
+    {
+     "1": 23,
+     "5": 24
+    },
+    {
+     "1": 25,
+     "8": 26
+    },
+    {
+     "2": 27,
+     "7": 28,
+     "8": 8
+    },
+    {
+     "2": 29,
+     "8": 30,
+     "14": 31,
+     "15": 32
+    },
+    {
+     "1": 33,
+     "6": 34,
+     "8": 35,
+     "11": 36
+    }
+   ],
+   "w": [
+    [
+     8,
+     95,
+     96,
+     97,
+     98,
+     -100
+    ],
+    [
+     100,
+     101,
+     12,
+     96,
+     75,
+     102,
+     103,
+     2,
+     104,
+     43,
+     105,
+     106,
+     54,
+     30,
+     107
+    ],
+    [
+     108,
+     109,
+     85,
+     4,
+     89,
+     -111,
+     29,
+     87,
+     46,
+     1,
+     111,
+     76,
+     112,
+     -114
+    ],
+    [
+     2,
+     114,
+     85,
+     115,
+     4,
+     116,
+     117,
+     118,
+     -120,
+     120,
+     12,
+     121,
+     10,
+     122,
+     123,
+     124
+    ],
+    [
+     114,
+     125,
+     14,
+     126,
+     127,
+     1,
+     125,
+     128,
+     -130,
+     2,
+     8,
+     130,
+     102,
+     131,
+     132,
+     96
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie redeten, bis hinter dem {{Kirchturm}} die Sonne aufging.",
+    "Emre versuchte nicht, seinen Freund zu {{überreden}}.",
+    "Er fragte nur, wen Jost {{anrufen}} würde, wenn er jetzt wirklich wegliefe.",
+    "Jost schwieg lange und strich mit dem Daumen über seinen {{Verlobungsring}}.",
+    "„Klara“, sagte er schließlich und musste {{grinsen}}.",
+    "„Verdammt, ich würde Klara anrufen und ihr {{alles}} erzählen.“"
+   ],
+   "enS": [
+    "They talked until the sun rose behind the church tower.",
+    "Emre didn’t try to persuade his friend.",
+    "He only asked who Jost would call if he really ran away now.",
+    "Jost was silent for a long time and ran his thumb over his engagement ring.",
+    "“Klara,” he said at last, and couldn’t help grinning.",
+    "“Damn, I’d call Klara and tell her everything.”"
+   ],
+   "f": [
+    {
+     "1": 37,
+     "8": 38
+    },
+    {
+     "1": 39,
+     "6": 40
+    },
+    {
+     "1": 41,
+     "5": 42,
+     "11": 43
+    },
+    {
+     "1": 44,
+     "4": 45
+    },
+    {
+     "1": 8,
+     "5": 46,
+     "6": 47
+    },
+    {
+     "4": 48,
+     "8": 49
+    }
+   ],
+   "w": [
+    [
+     115,
+     133,
+     120,
+     134,
+     76,
+     135,
+     30,
+     136,
+     137
+    ],
+    [
+     8,
+     138,
+     72,
+     139,
+     140,
+     128,
+     -142
+    ],
+    [
+     12,
+     142,
+     91,
+     143,
+     1,
+     144,
+     145,
+     146,
+     12,
+     147,
+     148,
+     149
+    ],
+    [
+     1,
+     -151,
+     151,
+     2,
+     152,
+     121,
+     76,
+     153,
+     27,
+     139,
+     154
+    ],
+    [
+     3,
+     46,
+     12,
+     155,
+     2,
+     156,
+     -158
+    ],
+    [
+     -159,
+     69,
+     145,
+     3,
+     144,
+     2,
+     50,
+     159,
+     160
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sechs Stunden später läuteten die {{Glocken}}.",
+    "Vor dem {{Altar}} hatten beide rote Augen, und die Gäste hielten das für Rührung.",
+    "Als der Pfarrer das Paar gesegnet hatte, {{flüsterte}} Klara Emre etwas zu.",
+    "„Er hat mir heute früh alles {{gebeichtet}}“, sagte sie, „und ich hatte um vier selbst den Autoschlüssel in der Hand.“",
+    "Emre starrte sie {{sprachlos}} an."
+   ],
+   "enS": [
+    "Six hours later the bells were ringing.",
+    "At the altar both of them had red eyes, and the guests took it for emotion.",
+    "When the pastor had blessed the couple, Klara whispered something to Emre.",
+    "“He confessed everything to me this morning,” she said, “and at four I had the car key in my own hand.”",
+    "Emre stared at her, speechless."
+   ],
+   "f": [
+    {
+     "3": 50
+    },
+    {
+     "3": 51,
+     "10": 52
+    },
+    {
+     "5": 53,
+     "6": 54,
+     "7": 55,
+     "11": 56
+    },
+    {
+     "1": 57,
+     "6": 58,
+     "7": 8,
+     "11": 6
+    },
+    {
+     "1": 59,
+     "4": 60
+    }
+   ],
+   "w": [
+    [
+     161,
+     162,
+     163,
+     -165,
+     165,
+     -167
+    ],
+    [
+     167,
+     76,
+     168,
+     6,
+     169,
+     170,
+     171,
+     2,
+     165,
+     172,
+     173,
+     71,
+     174,
+     -176
+    ],
+    [
+     176,
+     14,
+     -178,
+     71,
+     178,
+     -180,
+     6,
+     -181,
+     3,
+     8,
+     181,
+     180
+    ],
+    [
+     12,
+     182,
+     183,
+     184,
+     185,
+     159,
+     -187,
+     46,
+     115,
+     2,
+     69,
+     6,
+     187,
+     188,
+     189,
+     102,
+     190,
+     54,
+     55,
+     107
+    ],
+    [
+     8,
+     -192,
+     115,
+     -193,
+     191
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Beim Essen klopfte er an sein {{Champagnerglas}} und ließ die sieben Seiten in der Jacke.",
+    "„Ewigkeit ist ein gewaltiges {{Wort}}“, begann er mit zitternder Stimme.",
+    "„Ich verstehe davon nichts, aber ich kenne zwei Menschen, die nicht aus {{Bequemlichkeit}} hier sitzen.“",
+    "„Sie hätten beide {{gehen}} können, und sie sind geblieben.“",
+    "Die Gäste lachten herzlich, denn sie hielten es für einen {{Witz}}.",
+    "Nur das Brautpaar lachte nicht, sondern hielt sich unter dem Tisch an den {{Händen}} fest."
+   ],
+   "enS": [
+    "At dinner he tapped his champagne glass and left the seven pages in his jacket.",
+    "“Eternity is an enormous word,” he began with a trembling voice.",
+    "“I know nothing about it, but I know two people who are not sitting here out of convenience.”",
+    "“They could both have left, and they stayed.”",
+    "The guests laughed heartily, because they took it for a joke.",
+    "Only the bride and groom didn’t laugh; they held each other’s hands tightly under the table."
+   ],
+   "f": [
+    {
+     "2": 10,
+     "8": 61
+    },
+    {
+     "1": 62,
+     "5": 63,
+     "8": 64
+    },
+    {
+     "1": 65,
+     "6": 66,
+     "14": 67
+    },
+    {
+     "1": 68,
+     "3": 69,
+     "4": 70,
+     "7": 71,
+     "8": 72
+    },
+    {
+     "2": 73,
+     "6": 52
+    },
+    {
+     "3": 74,
+     "6": 75,
+     "14": 76
+    }
+   ],
+   "w": [
+    [
+     193,
+     194,
+     195,
+     12,
+     9,
+     47,
+     196,
+     2,
+     197,
+     165,
+     34,
+     35,
+     54,
+     55,
+     198
+    ],
+    [
+     31,
+     124,
+     67,
+     -200,
+     200,
+     201,
+     12,
+     121,
+     -203,
+     203
+    ],
+    [
+     69,
+     204,
+     40,
+     18,
+     52,
+     69,
+     205,
+     206,
+     207,
+     30,
+     72,
+     208,
+     -210,
+     210,
+     211
+    ],
+    [
+     115,
+     212,
+     169,
+     213,
+     70,
+     2,
+     115,
+     214,
+     215
+    ],
+    [
+     165,
+     172,
+     216,
+     217,
+     218,
+     115,
+     173,
+     59,
+     174,
+     105,
+     219
+    ],
+    [
+     91,
+     71,
+     -221,
+     216,
+     72,
+     221,
+     222,
+     4,
+     223,
+     76,
+     224,
+     9,
+     225,
+     107,
+     222
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Kuss",
+  "Blumenstrauß",
+  "Scheidung",
+  "Brautkleid",
+  "Eifersucht",
+  "Tanzfläche"
+ ],
+ "glossary": [
+  [
+   "der Trauzeuge, -n",
+   "best man, witness at a wedding"
+  ],
+  [
+   "sich verloben",
+   "to get engaged"
+  ],
+  [
+   "die Treue",
+   "faithfulness, loyalty"
+  ],
+  [
+   "die Ewigkeit",
+   "eternity"
+  ],
+  [
+   "abhauen",
+   "to clear off, to run away"
+  ],
+  [
+   "schwören",
+   "to swear, to vow"
+  ],
+  [
+   "heulen",
+   "to bawl, to cry"
+  ],
+  [
+   "segnen",
+   "to bless"
+  ],
+  [
+   "beichten",
+   "to confess"
+  ],
+  [
+   "die Bequemlichkeit",
+   "convenience, comfort"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was war das Problem an Emres erster Rede?",
+   "o": [
+    "Sie war zu kurz.",
+    "Seine Freundin fand sie beleidigend.",
+    "Er hatte sie verloren.",
+    "Sie bestand nur aus fremden Sätzen."
+   ],
+   "a": 3,
+   "e": "Sieben Seiten voller Weisheiten, und keine einzige stammte von ihm."
+  },
+  {
+   "q": "Warum wollte Jost weglaufen?",
+   "o": [
+    "Er liebte eine andere Frau.",
+    "Er hatte Angst, dass es ihm geht wie seinen Eltern.",
+    "Er hatte Klara betrogen.",
+    "Er hatte mit Emre gestritten."
+   ],
+   "a": 1,
+   "e": "Seine Eltern hatten sich zehn Jahre lang angeschrien."
+  },
+  {
+   "q": "Womit half Emre seinem Freund am meisten?",
+   "o": [
+    "Mit einer einfachen Frage.",
+    "Mit einem Zitat.",
+    "Er überredete ihn.",
+    "Er rief Klara an."
+   ],
+   "a": 0,
+   "e": "Er fragte, wen Jost anrufen würde, wenn er wegliefe."
+  },
+  {
+   "q": "Was erfuhr Emre in der Kirche?",
+   "o": [
+    "Dass Klara nichts ahnte.",
+    "Dass der Pfarrer alles wusste.",
+    "Dass Klara selbst fast gegangen wäre.",
+    "Dass die Feier ausfiel."
+   ],
+   "a": 2,
+   "e": "Sie hatte um vier den Autoschlüssel in der Hand."
+  },
+  {
+   "q": "Warum lachte das Brautpaar nicht?",
+   "o": [
+    "Es fand die Rede peinlich.",
+    "Es hatte nicht zugehört.",
+    "Es wusste, dass Emre die Wahrheit sagte.",
+    "Es war zu müde."
+   ],
+   "a": 2,
+   "e": "Die Gäste hielten den Satz für einen Witz, die beiden nicht."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Was meint Emre mit seiner Rede? Erklären Sie es in 1–2 Sätzen.",
+   "model": "Emre meint, dass Liebe keine Selbstverständlichkeit ist. Beide hatten Angst und hätten gehen können, aber sie haben sich füreinander entschieden.",
+   "kw": [
+    "Angst",
+    "gehen können",
+    "geblieben",
+    "sich entscheiden"
+   ]
+  },
+  {
+   "q": "Was ist in einer Beziehung für Sie am wichtigsten? Begründen Sie Ihre Meinung.",
+   "model": "Für mich ist Ehrlichkeit am wichtigsten. Wenn man über seine Ängste sprechen kann, hält eine Beziehung auch schwierige Zeiten aus.",
+   "kw": [
+    "Für mich",
+    "Ehrlichkeit",
+    "wenn",
+    "schwierige Zeiten"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 0,
+   "notes": [
+    {
+     "t": "„seit“ + Plusquamperfekt",
+     "d": "Der Nebensatz steht vorn, danach kommt sofort das Verb „schrieb“.",
+     "en": [
+      "“seit” + past perfect",
+      "The subordinate clause comes first, and the verb “schrieb” follows at once."
+     ]
+    }
+   ],
+   "chunks": [
+    "Seit",
+    "Jost und Klara",
+    "sich verlobt",
+    "hatten,",
+    "schrieb",
+    "Emre",
+    "an seiner Rede."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Indirekte Rede",
+     "d": "„habe“ und „liebe“ sind Konjunktiv I. So gibt der Text wieder, was Jost sagt.",
+     "en": [
+      "Reported speech",
+      "“habe” and “liebe” are Konjunktiv I. This is how the text reports what Jost says."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er habe",
+    "Klara",
+    "nicht betrogen,",
+    "schwor er,",
+    "und er liebe",
+    "auch",
+    "keine andere."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 0,
+   "notes": [
+    {
+     "t": "hätte am liebsten + Partizip",
+     "d": "Das wollte er tun, aber er hat es nicht getan.",
+     "en": [
+      "hätte am liebsten + participle",
+      "He wanted to do it, but he didn’t."
+     ]
+    }
+   ],
+   "chunks": [
+    "Emre",
+    "hätte",
+    "ihn",
+    "am liebsten",
+    "angebrüllt."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Frage und Bedingung",
+     "d": "Zwei Nebensätze: In beiden steht das Verb am Ende.",
+     "en": [
+      "Question and condition",
+      "Two subordinate clauses: in both of them the verb goes to the end."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er fragte nur,",
+    "wen",
+    "Jost",
+    "anrufen würde,",
+    "wenn",
+    "er jetzt",
+    "wirklich",
+    "wegliefe."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Nebensatz mit „als“",
+     "d": "Zuerst passierte der Segen, deshalb Plusquamperfekt. „zuflüstern“ ist trennbar.",
+     "en": [
+      "Subordinate clause with “als”",
+      "The blessing happened first, so it is in the past perfect. “zuflüstern” is separable."
+     ]
+    }
+   ],
+   "chunks": [
+    "Als",
+    "der Pfarrer",
+    "das Paar",
+    "gesegnet hatte,",
+    "flüsterte",
+    "Klara",
+    "Emre",
+    "etwas zu."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 3,
+   "notes": [
+    {
+     "t": "hätten + Infinitiv + können",
+     "d": "Das war möglich, ist aber nicht passiert.",
+     "en": [
+      "hätten + infinitive + können",
+      "It was possible, but it didn’t happen."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Sie hätten",
+    "beide",
+    "gehen",
+    "können,",
+    "und sie sind",
+    "geblieben.“"
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Bräutigam, -e",
+   "groom",
+   "Bräutigam"
+  ],
+  [
+   "das Gespenst, -er",
+   "ghost",
+   "Gespenst"
+  ],
+  [
+   "betrügen",
+   "to cheat, to deceive",
+   "betrogen"
+  ],
+  [
+   "anbrüllen",
+   "to yell at",
+   "angebrüllt"
+  ],
+  [
+   "der Schluck, -e",
+   "sip",
+   "Schluck"
+  ],
+  [
+   "überreden",
+   "to persuade",
+   "überreden"
+  ],
+  [
+   "grinsen",
+   "to grin",
+   "grinsen"
+  ],
+  [
+   "gewaltig",
+   "enormous",
+   "gewaltiges"
+  ]
+ ],
+ "words": [
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "Jost",
+   "a first name"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "Klara",
+   "a first name"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "sich verloben",
+   "to get engaged"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "Emre",
+   "a first name"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "sein",
+   "his · dative feminine, genitive"
+  ],
+  [
+   "die Rede, -n",
+   "speech"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Trauzeuge, -n",
+   "best man, witness at a wedding"
+  ],
+  [
+   "sich fürchten (vor)",
+   "to be afraid (of)"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "sehr",
+   "very"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Auftritt, -e",
+   "appearance, performance"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "sammeln",
+   "to collect"
+  ],
+  [
+   "das Zitat, -e",
+   "quotation"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "die Leidenschaft, -en",
+   "passion"
+  ],
+  [
+   "die Treue",
+   "faithfulness, loyalty"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Ewigkeit",
+   "eternity"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "sieben",
+   "seven"
+  ],
+  [
+   "die Seite, -n",
+   "page"
+  ],
+  [
+   "voller",
+   "full of"
+  ],
+  [
+   "die Weisheit, -en",
+   "wisdom, wise saying"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "einzig",
+   "only"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "stammen aus",
+   "to come from"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "romantisch",
+   "romantic"
+  ],
+  [
+   "der Blödsinn",
+   "nonsense"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "die Freundin, -nen",
+   "friend (f.)"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "vorlesen",
+   "to read out"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "hübsch",
+   "pretty"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "die Hochzeit, -en",
+   "wedding"
+  ],
+  [
+   "klopfen",
+   "to knock"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "die Hotelzimmertür, -en",
+   "hotel room door"
+  ],
+  [
+   "draußen",
+   "outside"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "der Bräutigam, -e",
+   "groom"
+  ],
+  [
+   "die Unterwäsche",
+   "underwear"
+  ],
+  [
+   "der Mantel, ¨-",
+   "coat"
+  ],
+  [
+   "blass",
+   "pale"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Gespenst, -er",
+   "ghost"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "hervorstoßen",
+   "to blurt out"
+  ],
+  [
+   "unten",
+   "down below"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Parkplatz, ¨-e",
+   "car park; parking space"
+  ],
+  [
+   "laufen",
+   "to go, to run"
+  ],
+  [
+   "der Motor, -en",
+   "engine"
+  ],
+  [
+   "der Beifahrersitz, -e",
+   "passenger seat"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "packen",
+   "to pack"
+  ],
+  [
+   "die Tasche, -n",
+   "pocket, bag"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "betrügen",
+   "to cheat, to deceive"
+  ],
+  [
+   "schwören",
+   "to swear, to vow"
+  ],
+  [
+   "lieben",
+   "to love"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "plötzlich",
+   "suddenly"
+  ],
+  [
+   "wahnsinnig",
+   "mad, terrible"
+  ],
+  [
+   "die Angst, ¨-e",
+   "fear"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "am liebsten",
+   "most of all, best of all"
+  ],
+  [
+   "anbrüllen",
+   "to yell at"
+  ],
+  [
+   "stattdessen",
+   "instead"
+  ],
+  [
+   "ziehen",
+   "to pull"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Balkon, -e",
+   "balcony"
+  ],
+  [
+   "drücken",
+   "to press"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Schnaps, ¨-e",
+   "schnapps, spirit"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "die Eltern",
+   "parents · plural"
+  ],
+  [
+   "ewig",
+   "eternal"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "dritte",
+   "third"
+  ],
+  [
+   "der Schluck, -e",
+   "sip, gulp"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "anschreien",
+   "to scream at"
+  ],
+  [
+   "bis",
+   "until, up to"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "die Assistentin, -nen",
+   "assistant (f.)"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "laut",
+   "loud"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "heulen",
+   "to bawl, to cry"
+  ],
+  [
+   "legen",
+   "to put, to lay"
+  ],
+  [
+   "der Arm, -e",
+   "arm"
+  ],
+  [
+   "um",
+   "around"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "der Kirchturm, ¨-e",
+   "church tower"
+  ],
+  [
+   "die Sonne, -n",
+   "sun"
+  ],
+  [
+   "aufgehen",
+   "to rise (sun)"
+  ],
+  [
+   "versuchen",
+   "to try"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "der Freund, -e",
+   "friend (m.)"
+  ],
+  [
+   "überreden",
+   "to persuade"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "wer",
+   "who, whom · accusative of wer"
+  ],
+  [
+   "anrufen",
+   "to phone"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "wirklich",
+   "really"
+  ],
+  [
+   "weglaufen",
+   "to run away"
+  ],
+  [
+   "schweigen",
+   "to say nothing, to be silent"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "streichen über",
+   "to stroke, to run (a finger) over"
+  ],
+  [
+   "der Daumen, -",
+   "thumb"
+  ],
+  [
+   "der Verlobungsring, -e",
+   "engagement ring"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "grinsen",
+   "to grin"
+  ],
+  [
+   "verdammt",
+   "damn"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "läuten",
+   "to ring (bells)"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Glocke, -n",
+   "bell"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "der Altar, ¨-e",
+   "altar"
+  ],
+  [
+   "beide",
+   "both"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "das Auge, -n",
+   "eye"
+  ],
+  [
+   "der Gast, ¨-e",
+   "guest"
+  ],
+  [
+   "halten für",
+   "to consider to be"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Rührung",
+   "emotion, being moved"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "der Pfarrer, -",
+   "priest, pastor"
+  ],
+  [
+   "das Paar, -e",
+   "couple"
+  ],
+  [
+   "segnen",
+   "to bless"
+  ],
+  [
+   "zuflüstern",
+   "to whisper to"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "ich",
+   "me, to me · dative of ich"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "früh",
+   "early"
+  ],
+  [
+   "beichten",
+   "to confess"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "der Autoschlüssel, -",
+   "car key"
+  ],
+  [
+   "anstarren",
+   "to stare at"
+  ],
+  [
+   "sprachlos",
+   "speechless"
+  ],
+  [
+   "bei",
+   "at the, during the · bei + dem"
+  ],
+  [
+   "das Essen",
+   "food, meal"
+  ],
+  [
+   "klopfen",
+   "to tap, to knock"
+  ],
+  [
+   "das Champagnerglas, ¨-er",
+   "champagne glass"
+  ],
+  [
+   "lassen",
+   "to let, to leave"
+  ],
+  [
+   "die Jacke, -n",
+   "jacket"
+  ],
+  [
+   "gewaltig",
+   "enormous, mighty"
+  ],
+  [
+   "das Wort, ¨-er",
+   "word"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "zittern",
+   "to tremble"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "verstehen von",
+   "to know about"
+  ],
+  [
+   "kennen",
+   "to know"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die Bequemlichkeit, -en",
+   "convenience, comfort"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "haben",
+   "had · reported speech"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "herzlich",
+   "hearty, warm"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "der Witz, -e",
+   "joke"
+  ],
+  [
+   "das Brautpaar, -e",
+   "bride and groom"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "sich festhalten",
+   "to hold on"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "der Tisch, -e",
+   "table"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ]
+ ],
+ "forms": [
+  [
+   "verloben",
+   "Partizip II",
+   "past participle",
+   [
+    "verlobt hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had got engaged"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "verlobt hatten",
+    "Plusquamperfekt",
+    "past perfect",
+    "had got engaged"
+   ]
+  ],
+  [
+   "schreiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fürchten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sammeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stammen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "klopfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hervorstoßen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hervorstoßen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "laufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "packen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe betrogen",
+    "Perfekt im Konjunktiv I",
+    "reported speech, past",
+    "had cheated on"
+   ]
+  ],
+  [
+   "betrügen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe betrogen",
+    "Perfekt im Konjunktiv I",
+    "reported speech, past",
+    "had cheated on"
+   ]
+  ],
+  [
+   "schwören",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lieben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte angebrüllt",
+    "Konjunktiv II der Vergangenheit",
+    "would have + verb",
+    "would have yelled at"
+   ]
+  ],
+  [
+   "anbrüllen",
+   "Partizip II",
+   "past participle",
+   [
+    "hätte angebrüllt",
+    "Konjunktiv II der Vergangenheit",
+    "would have + verb",
+    "would have yelled at"
+   ]
+  ],
+  [
+   "ziehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "drücken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "haben geschworen",
+    "Perfekt",
+    "present perfect",
+    "swore"
+   ]
+  ],
+  [
+   "schwören",
+   "Partizip II",
+   "past participle",
+   [
+    "haben geschworen",
+    "Perfekt",
+    "present perfect",
+    "swore"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "haben angeschrien",
+    "Perfekt",
+    "present perfect",
+    "screamed at"
+   ]
+  ],
+  [
+   "anschreien",
+   "Partizip II",
+   "past participle",
+   [
+    "haben angeschrien",
+    "Perfekt",
+    "present perfect",
+    "screamed at"
+   ]
+  ],
+  [
+   "verschwinden",
+   "Partizip II",
+   "past participle",
+   [
+    "verschwunden ist",
+    "Perfekt",
+    "present perfect",
+    "disappeared"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   [
+    "verschwunden ist",
+    "Perfekt",
+    "present perfect",
+    "disappeared"
+   ]
+  ],
+  [
+   "anfangen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anfangen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "heulen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "legen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "reden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "aufgehen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "versuchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "überreden",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrufen",
+   "Infinitiv",
+   "base form",
+   [
+    "anrufen",
+    "Konjunktiv II mit „würde“",
+    "would + verb",
+    "would phone"
+   ]
+  ],
+  [
+   "weglaufen",
+   "Konjunktiv II",
+   "if … ran away",
+   0
+  ],
+  [
+   "schweigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "streichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past",
+   [
+    "musste grinsen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to grin"
+   ]
+  ],
+  [
+   "grinsen",
+   "Infinitiv",
+   "base form",
+   [
+    "musste grinsen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to grin"
+   ]
+  ],
+  [
+   "anrufen",
+   "Infinitiv",
+   "base form",
+   [
+    "anrufen erzählen",
+    "Konjunktiv II mit „würde“",
+    "would + verb",
+    "would phone and tell"
+   ]
+  ],
+  [
+   "erzählen",
+   "Infinitiv",
+   "base form",
+   [
+    "anrufen erzählen",
+    "Konjunktiv II mit „würde“",
+    "would + verb",
+    "would phone and tell"
+   ]
+  ],
+  [
+   "läuten",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "halten",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "segnen",
+   "Partizip II",
+   "past participle",
+   [
+    "gesegnet hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had blessed"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "gesegnet hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had blessed"
+   ]
+  ],
+  [
+   "zuflüstern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zuflüstern",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gebeichtet",
+    "Perfekt",
+    "present perfect",
+    "confessed"
+   ]
+  ],
+  [
+   "beichten",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gebeichtet",
+    "Perfekt",
+    "present perfect",
+    "confessed"
+   ]
+  ],
+  [
+   "anstarren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anstarren",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "lassen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zittern",
+   "Partizip I",
+   "present participle, used as an adjective",
+   0
+  ],
+  [
+   "verstehen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "kennen",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "sitzen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "could have … (hätten gehen können)",
+   0
+  ],
+  [
+   "gehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   [
+    "sind geblieben",
+    "Perfekt",
+    "present perfect",
+    "stayed"
+   ]
+  ],
+  [
+   "bleiben",
+   "Partizip II",
+   "past participle",
+   [
+    "sind geblieben",
+    "Perfekt",
+    "present perfect",
+    "stayed"
+   ]
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "festhalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "festhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

@@ -1,7 +1,7 @@
 // Reads our own stories (own/<id>.txt) into the shape of the original ones. Format: see any file there.
 const BD=require('./build.js').map,EN=require('./build.js').ownEn;
 const fs=require('fs'),path=require('path'),dir=path.join(__dirname,'own');
-module.exports=fs.readdirSync(dir).filter(f=>/^[nw]\d+\.txt$/.test(f)).sort().map(f=>{
+module.exports=fs.readdirSync(dir).filter(f=>/^[nqw]\d+\.txt$/.test(f)).sort().map(f=>{
   const id=f.slice(0,-4),bad=m=>{throw Error(id+': '+m)},l={id,paragraphs:[],mcq:[],writing:[],build:[],glossary:[],core:[],distractors:[]};
   const cut=(s,c)=>s.split(c).map(x=>x.trim());let task=null;
   for(const r of fs.readFileSync(path.join(dir,f),'utf8').split('\n')){

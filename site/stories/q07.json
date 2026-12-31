@@ -1,0 +1,2668 @@
+{
+ "id": "q07",
+ "title": "Zu schön für zwölftausend",
+ "level": "B2",
+ "theme": "Tourismus & Orte",
+ "blurb": "Achthundert Einwohner, zwölftausend Besucher am Tag. Eine Insel sucht die Bremse.",
+ "paragraphs": [
+  {
+   "de": [
+    "Früher {{ankerten}} in der Bucht Fischerboote, heute sind es Kreuzfahrtschiffe.",
+    "Wenn morgens um neun das {{Horn}} ertönt, weiß die ganze Insel, was kommt.",
+    "Zwölftausend Menschen {{strömen}} an Land, und alle wollen dieselbe Treppe fotografieren.",
+    "Das {{Paradies}} hat achthundert Einwohner und vier öffentliche Toiletten.",
+    "Nikos, der ehemalige {{Kapitän}}, sitzt dann hinter geschlossenen Fensterläden und schreibt Leserbriefe."
+   ],
+   "enS": [
+    "In the past fishing boats anchored in the bay; today it is cruise ships.",
+    "When the horn sounds at nine in the morning, the whole island knows what is coming.",
+    "Twelve thousand people pour ashore, and all of them want to photograph the same steps.",
+    "The paradise has eight hundred inhabitants and four public toilets.",
+    "Nikos, the former captain, then sits behind closed shutters and writes letters to the editor."
+   ],
+   "f": [
+    {
+     "1": 0,
+     "7": 1
+    },
+    {
+     "6": 2,
+     "7": 3,
+     "12": 4
+    },
+    {
+     "2": 5,
+     "7": 6,
+     "10": 7
+    },
+    {
+     "2": 8
+    },
+    {
+     "4": 9,
+     "7": 10,
+     "10": 11
+    }
+   ],
+   "w": [
+    [
+     0,
+     -2,
+     2,
+     3,
+     -5,
+     5,
+     6,
+     7,
+     8,
+     -10
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     -16,
+     -17,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    [
+     23,
+     24,
+     -26,
+     26,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    [
+     14,
+     -34,
+     34,
+     35,
+     36,
+     27,
+     37,
+     38,
+     39
+    ],
+    [
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     -49,
+     27,
+     49,
+     50
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Man darf sich die Sache nicht zu {{einfach}} machen.",
+    "Vor vierzig Jahren war die Insel {{bettelarm}}, und die Jungen flohen aufs Festland.",
+    "Der {{Tourismus}} brachte Strom, Ärzte und eine richtige Schule.",
+    "Nikos’ eigene Tochter Eleni {{vermietet}} sechs Zimmer mit Meerblick.",
+    "„Du schimpfst über die Leute, die meine {{Kinder}} ernähren“, hält sie ihm vor.",
+    "Dann {{schweigt}} er, denn sie hat ja recht."
+   ],
+   "enS": [
+    "One shouldn’t make things too easy for oneself.",
+    "Forty years ago the island was desperately poor, and the young fled to the mainland.",
+    "Tourism brought electricity, doctors and a proper school.",
+    "Nikos’s own daughter Eleni rents out six rooms with a sea view.",
+    "“You rant about the people who feed my children,” she reproaches him.",
+    "Then he says nothing, because she is right, after all."
+   ],
+   "f": [
+    {
+     "1": 12,
+     "8": 13
+    },
+    {
+     "3": 14,
+     "10": 15
+    },
+    {
+     "2": 16
+    },
+    {
+     "4": 17
+    },
+    {
+     "1": 18,
+     "8": 19,
+     "9": 20,
+     "12": 21
+    },
+    {
+     "1": 22,
+     "5": 8
+    }
+   ],
+   "w": [
+    [
+     51,
+     52,
+     53,
+     18,
+     54,
+     55,
+     56,
+     57,
+     58
+    ],
+    [
+     59,
+     60,
+     61,
+     62,
+     18,
+     20,
+     -64,
+     27,
+     64,
+     65,
+     -67,
+     67,
+     -69
+    ],
+    [
+     41,
+     69,
+     70,
+     71,
+     72,
+     27,
+     73,
+     74,
+     75
+    ],
+    [
+     40,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83
+    ],
+    [
+     84,
+     -86,
+     86,
+     64,
+     87,
+     64,
+     88,
+     89,
+     90,
+     -92,
+     92,
+     93,
+     91
+    ],
+    [
+     45,
+     94,
+     95,
+     96,
+     92,
+     34,
+     97,
+     98
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Im letzten August {{eskalierte}} es.",
+    "Ein Paar aus Übersee {{kletterte}} für ein Selfie auf das Dach der Kapelle, und ein Teil davon stürzte ein.",
+    "Verletzt wurde {{niemand}}, aber der alte Pfarrer weinte auf offener Straße.",
+    "Am nächsten Morgen {{blockierten}} dreißig Boote die Einfahrt zum Hafen.",
+    "Auf den {{Segeln}} stand mit roter Farbe: „Wir sind keine Kulisse!“",
+    "Ganz vorn, grimmig wie ein {{Pirat}}, stand Nikos am Steuer."
+   ],
+   "enS": [
+    "Last August things escalated.",
+    "A couple from overseas climbed onto the roof of the chapel for a selfie, and part of it collapsed.",
+    "Nobody was injured, but the old priest wept in the open street.",
+    "The next morning thirty boats blocked the entrance to the harbour.",
+    "On the sails it said in red paint: “We are not a backdrop!”",
+    "Right at the front, grim as a pirate, stood Nikos at the helm."
+   ],
+   "f": [
+    {
+     "3": 23
+    },
+    {
+     "4": 24,
+     "14": 25,
+     "17": 26
+    },
+    {
+     "0": 27,
+     "1": 28,
+     "7": 29
+    },
+    {
+     "3": 30
+    },
+    {
+     "3": 31,
+     "8": 1
+    },
+    {
+     "6": 31
+    }
+   ],
+   "w": [
+    [
+     99,
+     100,
+     101,
+     -103,
+     8
+    ],
+    [
+     103,
+     104,
+     105,
+     -107,
+     107,
+     108,
+     103,
+     109,
+     110,
+     14,
+     111,
+     3,
+     -113,
+     27,
+     -114,
+     114,
+     115,
+     113,
+     103
+    ],
+    [
+     116,
+     117,
+     118,
+     119,
+     41,
+     120,
+     -122,
+     122,
+     110,
+     123,
+     124
+    ],
+    [
+     125,
+     126,
+     127,
+     -129,
+     129,
+     130,
+     18,
+     131,
+     132,
+     133
+    ],
+    [
+     110,
+     134,
+     -136,
+     136,
+     82,
+     137,
+     138,
+     139,
+     7,
+     140,
+     -142
+    ],
+    [
+     142,
+     143,
+     -145,
+     145,
+     103,
+     -147,
+     136,
+     40,
+     147,
+     -149
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Bilder gingen um die {{Welt}}, und die Reederei drohte mit einer Klage.",
+    "Der Bürgermeister, ein vorsichtiger Mann, berief eine {{Versammlung}} ein.",
+    "Es wurde gebrüllt, gepfiffen und einmal sogar ein {{Fisch}} geworfen.",
+    "Die Wirte warnten vor dem {{Ruin}}, die Alten vor dem Ende der Insel.",
+    "Schließlich stand Eleni auf, zitternd vor {{Wut}}.",
+    "„Ihr {{verteidigt}} alle dasselbe“, rief sie, „ihr merkt es bloß nicht.“"
+   ],
+   "enS": [
+    "The pictures went round the world, and the shipping company threatened to sue.",
+    "The mayor, a cautious man, called a meeting.",
+    "There was shouting and whistling, and once a fish was even thrown.",
+    "The landlords warned of ruin, the old people of the end of the island.",
+    "Finally Eleni stood up, trembling with rage.",
+    "“You are all defending the same thing,” she shouted, “you just don’t notice it.”"
+   ],
+   "f": [
+    {
+     "2": 32,
+     "9": 33
+    },
+    {
+     "5": 34,
+     "8": 35
+    },
+    {
+     "1": 36,
+     "2": 37,
+     "3": 38,
+     "9": 39
+    },
+    {
+     "2": 40
+    },
+    {
+     "1": 41,
+     "3": 42,
+     "4": 43
+    },
+    {
+     "1": 44,
+     "4": 45,
+     "7": 46
+    }
+   ],
+   "w": [
+    [
+     64,
+     149,
+     150,
+     12,
+     18,
+     151,
+     27,
+     18,
+     -153,
+     -154,
+     82,
+     154,
+     -156
+    ],
+    [
+     41,
+     156,
+     103,
+     157,
+     158,
+     -160,
+     73,
+     160,
+     159
+    ],
+    [
+     8,
+     117,
+     -162,
+     -163,
+     27,
+     163,
+     164,
+     103,
+     165,
+     166
+    ],
+    [
+     64,
+     167,
+     168,
+     169,
+     170,
+     -172,
+     64,
+     172,
+     169,
+     170,
+     173,
+     3,
+     20
+    ],
+    [
+     174,
+     175,
+     78,
+     175,
+     -177,
+     169,
+     177
+    ],
+    [
+     178,
+     -180,
+     28,
+     180,
+     181,
+     92,
+     182,
+     183,
+     8,
+     184,
+     55
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sie hatte an der Hotelbar ein {{Jahr}} lang Zahlen gesammelt.",
+    "Wer vom Schiff kommt, bleibt im {{Durchschnitt}} vier Stunden und gibt neun Euro aus.",
+    "Wer übernachtet, gibt mehr als hundert aus und trägt seinen {{Müll}} selbst zum Container.",
+    "Seitdem gilt eine {{Obergrenze}}: ein Schiff pro Tag, höchstens zweitausend Gäste.",
+    "Jeder zahlt fünf {{Euro}}, und davon wird die Kapelle repariert.",
+    "Die Treppe ist mittags {{gesperrt}}, damit die Katzen und die Bewohner schlafen können."
+   ],
+   "enS": [
+    "At the hotel bar she had been collecting figures for a year.",
+    "Those who come from the ships stay four hours on average and spend nine euros.",
+    "Those who stay the night spend more than a hundred and carry their rubbish to the container themselves.",
+    "Since then there has been an upper limit: one ship a day, two thousand guests at most.",
+    "Everyone pays five euros, and that is being used to repair the chapel.",
+    "The steps are closed at midday, so that the cats and the residents can sleep."
+   ],
+   "f": [
+    {
+     "1": 47,
+     "9": 48
+    },
+    {
+     "3": 4,
+     "4": 49,
+     "10": 50,
+     "13": 51
+    },
+    {
+     "1": 52,
+     "2": 50,
+     "6": 51,
+     "8": 53
+    },
+    {
+     "1": 54
+    },
+    {
+     "1": 55,
+     "6": 56,
+     "9": 57
+    },
+    {
+     "2": 58,
+     "4": 59,
+     "11": 60,
+     "12": 61
+    }
+   ],
+   "w": [
+    [
+     92,
+     185,
+     186,
+     3,
+     187,
+     103,
+     188,
+     189,
+     190,
+     191
+    ],
+    [
+     192,
+     193,
+     194,
+     22,
+     195,
+     99,
+     196,
+     37,
+     197,
+     27,
+     198,
+     13,
+     199,
+     198
+    ],
+    [
+     192,
+     200,
+     198,
+     201,
+     202,
+     203,
+     198,
+     27,
+     204,
+     205,
+     206,
+     207,
+     132,
+     208
+    ],
+    [
+     209,
+     -211,
+     73,
+     -212,
+     103,
+     194,
+     212,
+     213,
+     214,
+     215,
+     216
+    ],
+    [
+     217,
+     218,
+     219,
+     199,
+     27,
+     115,
+     220,
+     18,
+     112,
+     221
+    ],
+    [
+     18,
+     31,
+     222,
+     223,
+     224,
+     225,
+     64,
+     226,
+     27,
+     64,
+     -228,
+     228,
+     229
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Perfekt ist diese {{Lösung}} nicht.",
+    "Zwei Andenkenläden mussten schließen, und die Nachbarinsel {{versinkt}} nun ihrerseits im Trubel.",
+    "Aber abends hört man wieder das {{Meer}}.",
+    "Nikos hat den Fensterladen geöffnet und {{knurrt}} Touristen an, wenn sie freundlich grüßen.",
+    "Manche von ihnen lädt er danach auf ein Glas {{Schnaps}} ein.",
+    "Er erzählt ihnen von {{Haien}}, die es hier nie gegeben hat."
+   ],
+   "enS": [
+    "This solution isn’t perfect.",
+    "Two souvenir shops had to close, and the neighbouring island is now sinking into the bustle in its turn.",
+    "But in the evenings you can hear the sea again.",
+    "Nikos has opened his shutter and growls at tourists when they greet him in a friendly way.",
+    "He then invites some of them for a glass of schnapps.",
+    "He tells them about sharks that have never existed here."
+   ],
+   "f": [
+    {
+     "1": 58
+    },
+    {
+     "2": 62,
+     "3": 63,
+     "7": 64
+    },
+    {
+     "2": 65
+    },
+    {
+     "1": 66,
+     "4": 67,
+     "6": 68,
+     "8": 69,
+     "12": 70
+    },
+    {
+     "3": 71,
+     "7": 72,
+     "10": 72
+    },
+    {
+     "1": 73,
+     "9": 74,
+     "10": 75
+    }
+   ],
+   "w": [
+    [
+     230,
+     222,
+     231,
+     232,
+     55
+    ],
+    [
+     233,
+     234,
+     235,
+     47,
+     27,
+     18,
+     236,
+     -238,
+     238,
+     -240,
+     99,
+     -241
+    ],
+    [
+     119,
+     241,
+     242,
+     51,
+     243,
+     14,
+     244
+    ],
+    [
+     40,
+     34,
+     245,
+     48,
+     246,
+     27,
+     -248,
+     248,
+     247,
+     10,
+     92,
+     249,
+     250
+    ],
+    [
+     251,
+     252,
+     253,
+     254,
+     95,
+     255,
+     110,
+     254,
+     256,
+     257,
+     254
+    ],
+    [
+     95,
+     258,
+     253,
+     252,
+     -260,
+     260,
+     8,
+     261,
+     262,
+     263,
+     34
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Urlaub",
+  "Reiseführer",
+  "Strand",
+  "Hotelgast",
+  "Flughafen",
+  "Umweltschutz"
+ ],
+ "glossary": [
+  [
+   "die Bucht, -en",
+   "bay"
+  ],
+  [
+   "das Kreuzfahrtschiff, -e",
+   "cruise ship"
+  ],
+  [
+   "der Fensterladen, ¨-",
+   "shutter"
+  ],
+  [
+   "bettelarm",
+   "desperately poor"
+  ],
+  [
+   "jemandem etwas vorhalten",
+   "to reproach somebody with something"
+  ],
+  [
+   "die Kulisse, -n",
+   "backdrop, scenery"
+  ],
+  [
+   "die Reederei, -en",
+   "shipping company"
+  ],
+  [
+   "drohen mit",
+   "to threaten with"
+  ],
+  [
+   "die Obergrenze, -n",
+   "upper limit"
+  ],
+  [
+   "das Andenken, -",
+   "souvenir"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Was brachte der Tourismus der Insel Gutes?",
+   "o": [
+    "Mehr Fische.",
+    "Strom, Ärzte und eine Schule.",
+    "Neue Kapellen.",
+    "Ruhe und Schatten."
+   ],
+   "a": 1,
+   "e": "Vor vierzig Jahren war die Insel sehr arm."
+  },
+  {
+   "q": "Warum blockierten die Boote den Hafen?",
+   "o": [
+    "Die Fischer wollten höhere Preise.",
+    "Ein Schiff war gesunken.",
+    "Der Bürgermeister hatte es befohlen.",
+    "Beim Fotografieren hatten Touristen das Dach der Kapelle beschädigt."
+   ],
+   "a": 3,
+   "e": "Danach hatten viele Bewohner genug."
+  },
+  {
+   "q": "Was konnte Eleni zeigen?",
+   "o": [
+    "Kreuzfahrtgäste bleiben am längsten.",
+    "Der Tourismus schadet nur.",
+    "Gäste, die übernachten, bringen viel mehr Geld.",
+    "Die Reederei hatte recht."
+   ],
+   "a": 2,
+   "e": "Neun Euro gegen mehr als hundert."
+  },
+  {
+   "q": "Welche Regel gilt jetzt?",
+   "o": [
+    "Höchstens zweitausend Schiffsgäste am Tag.",
+    "Keine Schiffe mehr.",
+    "Nur noch Gäste aus dem eigenen Land.",
+    "Die Treppe ist immer offen."
+   ],
+   "a": 0,
+   "e": "Ein Schiff pro Tag, und jeder zahlt fünf Euro."
+  },
+  {
+   "q": "Wie endet die Geschichte für Nikos?",
+   "o": [
+    "Er brummt noch, aber er redet mit den Gästen.",
+    "Er zieht aufs Festland.",
+    "Er verkauft sein Haus.",
+    "Er fährt wieder zur See."
+   ],
+   "a": 0,
+   "e": "Manche Touristen lädt er sogar auf einen Schnaps ein."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Warum streiten Nikos und seine Tochter? Erklären Sie beide Seiten.",
+   "model": "Nikos leidet unter den vielen Touristen und will seine Ruhe. Eleni lebt dagegen von den Gästen und kann mit dem Geld ihre Kinder ernähren.",
+   "kw": [
+    "leiden unter",
+    "dagegen",
+    "leben von",
+    "ernähren"
+   ]
+  },
+  {
+   "q": "Sollten beliebte Orte die Zahl der Besucher begrenzen? Schreiben Sie Ihre Meinung.",
+   "model": "Ich bin für eine Grenze, weil zu viele Besucher einen Ort zerstören können. Allerdings darf das Reisen nicht nur für Reiche möglich sein.",
+   "kw": [
+    "Ich bin für",
+    "weil",
+    "allerdings",
+    "Grenze"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 1,
+   "notes": [
+    {
+     "t": "„wenn“ für etwas, das oft passiert",
+     "d": "Jeden Morgen, also „wenn“ und nicht „als“.",
+     "en": [
+      "“wenn” for something that happens often",
+      "Every morning, so “wenn” and not “als”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Wenn",
+    "morgens um neun",
+    "das Horn",
+    "ertönt,",
+    "weiß",
+    "die ganze Insel,",
+    "was",
+    "kommt."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Relativsatz im Nominativ",
+     "d": "„die“ ist das Subjekt: Die Leute ernähren die Kinder.",
+     "en": [
+      "Relative clause in the nominative",
+      "“die” is the subject: the people feed the children."
+     ]
+    }
+   ],
+   "chunks": [
+    "„Du",
+    "schimpfst",
+    "über die Leute,",
+    "die",
+    "meine Kinder",
+    "ernähren“,",
+    "hält sie",
+    "ihm",
+    "vor."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Partizip am Satzanfang",
+     "d": "„Verletzt“ ist betont und steht vorn. „wurde“ bleibt an zweiter Stelle.",
+     "en": [
+      "Participle in first position",
+      "“Verletzt” is stressed and comes first. “wurde” stays in second position."
+     ]
+    }
+   ],
+   "chunks": [
+    "Verletzt",
+    "wurde",
+    "niemand,",
+    "aber",
+    "der alte Pfarrer",
+    "weinte",
+    "auf offener Straße."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 0,
+   "notes": [
+    {
+     "t": "drohen mit + Dativ",
+     "d": "Lernen Sie Verb und Präposition zusammen.",
+     "en": [
+      "drohen mit + dative",
+      "Learn the verb and its preposition together."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Bilder",
+    "gingen",
+    "um die Welt,",
+    "und die Reederei",
+    "drohte",
+    "mit einer Klage."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 5,
+   "notes": [
+    {
+     "t": "Ziel mit „damit“",
+     "d": "Zwei verschiedene Subjekte, deshalb „damit“ und nicht „um … zu“.",
+     "en": [
+      "Purpose with “damit”",
+      "Two different subjects, so “damit” and not “um … zu”."
+     ]
+    }
+   ],
+   "chunks": [
+    "Die Treppe",
+    "ist mittags",
+    "gesperrt,",
+    "damit",
+    "die Katzen",
+    "und die Bewohner",
+    "schlafen können."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 5,
+   "notes": [
+    {
+     "t": "es gibt + Akkusativ",
+     "d": "„die“ ist hier Akkusativ Plural, denn nach „es gibt“ steht der Akkusativ.",
+     "en": [
+      "es gibt + accusative",
+      "“die” is accusative plural here, because “es gibt” takes the accusative."
+     ]
+    }
+   ],
+   "chunks": [
+    "Er erzählt",
+    "ihnen",
+    "von Haien,",
+    "die",
+    "es hier",
+    "nie",
+    "gegeben hat."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Einwohner, -",
+   "inhabitant",
+   "Einwohner"
+  ],
+  [
+   "die Wut",
+   "rage, anger",
+   "Wut"
+  ],
+  [
+   "verteidigen",
+   "to defend",
+   "verteidigt"
+  ],
+  [
+   "der Hafen, ¨-",
+   "harbour",
+   "Hafen"
+  ],
+  [
+   "klettern",
+   "to climb",
+   "kletterte"
+  ],
+  [
+   "der Bewohner, -",
+   "resident",
+   "Bewohner"
+  ],
+  [
+   "einstürzen",
+   "to collapse",
+   "stürzte"
+  ],
+  [
+   "die Klage, -n",
+   "lawsuit",
+   "Klage"
+  ]
+ ],
+ "words": [
+  [
+   "früher",
+   "in the past; used to"
+  ],
+  [
+   "ankern",
+   "to anchor"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Bucht, -en",
+   "bay"
+  ],
+  [
+   "das Fischerboot, -e",
+   "fishing boat"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "sein",
+   "are"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "das Kreuzfahrtschiff, -e",
+   "cruise ship"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "morgens",
+   "in the morning"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Horn, ¨-er",
+   "horn"
+  ],
+  [
+   "ertönen",
+   "to sound"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "ganz",
+   "whole"
+  ],
+  [
+   "die Insel, -n",
+   "island"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "zwölftausend",
+   "twelve thousand"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "strömen",
+   "to stream, to pour"
+  ],
+  [
+   "an Land",
+   "ashore"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Treppe, -n",
+   "stairs"
+  ],
+  [
+   "fotografieren",
+   "to photograph"
+  ],
+  [
+   "das Paradies, -e",
+   "paradise"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "achthundert",
+   "eight hundred"
+  ],
+  [
+   "der Einwohner, -",
+   "inhabitant, plural"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "öffentlich",
+   "public"
+  ],
+  [
+   "die Toilette, -n",
+   "toilet"
+  ],
+  [
+   "Nikos",
+   "a first name"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "ehemalig",
+   "former"
+  ],
+  [
+   "der Kapitän, -e",
+   "captain"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "hinter",
+   "behind"
+  ],
+  [
+   "schließen",
+   "to close"
+  ],
+  [
+   "der Fensterladen, ¨-",
+   "shutter"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "der Leserbrief, -e",
+   "letter to the editor"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "die Sache, -n",
+   "thing, matter"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "einfach",
+   "simple, simply"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "bettelarm",
+   "desperately poor"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Jungen (Plural)",
+   "the young people, plural"
+  ],
+  [
+   "fliehen",
+   "to flee"
+  ],
+  [
+   "auf",
+   "to the"
+  ],
+  [
+   "das Festland",
+   "mainland"
+  ],
+  [
+   "der Tourismus",
+   "tourism"
+  ],
+  [
+   "bringen",
+   "to bring, to take"
+  ],
+  [
+   "der Strom",
+   "electricity"
+  ],
+  [
+   "der Arzt, ¨-e",
+   "doctor"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "richtig",
+   "right, correct"
+  ],
+  [
+   "die Schule, -n",
+   "school"
+  ],
+  [
+   "eigen",
+   "own"
+  ],
+  [
+   "die Tochter, ¨-",
+   "daughter"
+  ],
+  [
+   "Eleni",
+   "a first name"
+  ],
+  [
+   "vermieten",
+   "to let, to rent out"
+  ],
+  [
+   "sechs",
+   "six"
+  ],
+  [
+   "das Zimmer, -",
+   "room"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Meerblick",
+   "sea view"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "schimpfen",
+   "to rant, to scold"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "mein",
+   "my"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "ernähren",
+   "to feed"
+  ],
+  [
+   "vorhalten",
+   "to reproach somebody with something"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "schweigen",
+   "to say nothing"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "denn",
+   "because, as"
+  ],
+  [
+   "ja",
+   "after all · a small word for something known"
+  ],
+  [
+   "recht haben",
+   "to be right"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "der August",
+   "August"
+  ],
+  [
+   "eskalieren",
+   "to escalate"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Paar, -e",
+   "couple"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "Übersee",
+   "overseas"
+  ],
+  [
+   "klettern",
+   "to climb"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "das Selfie, -s",
+   "selfie"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "das Dach, ¨-er",
+   "roof"
+  ],
+  [
+   "die Kapelle, -n",
+   "chapel"
+  ],
+  [
+   "einstürzen",
+   "to collapse"
+  ],
+  [
+   "der Teil, -e",
+   "part"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "verletzen",
+   "to injure"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "der Pfarrer, -",
+   "priest, pastor"
+  ],
+  [
+   "weinen",
+   "to cry"
+  ],
+  [
+   "offen",
+   "open"
+  ],
+  [
+   "die Straße, -n",
+   "street"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "blockieren",
+   "to block"
+  ],
+  [
+   "dreißig",
+   "thirty"
+  ],
+  [
+   "das Boot, -e",
+   "boat"
+  ],
+  [
+   "die Einfahrt, -en",
+   "entrance (for vehicles, boats)"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "der Hafen, ¨-",
+   "harbour, port"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "das Segel, -",
+   "sail"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "die Farbe, -n",
+   "colour"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "die Kulisse, -n",
+   "backdrop, scenery"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "vorn",
+   "in front"
+  ],
+  [
+   "grimmig",
+   "grim"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "der Pirat, -en",
+   "pirate"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "das Steuer, -",
+   "wheel, helm"
+  ],
+  [
+   "das Bild, -er",
+   "picture, image"
+  ],
+  [
+   "gehen",
+   "to go, to walk"
+  ],
+  [
+   "die Welt",
+   "world"
+  ],
+  [
+   "die Reederei, -en",
+   "shipping company"
+  ],
+  [
+   "drohen mit",
+   "to threaten with"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Klage, -n",
+   "lawsuit"
+  ],
+  [
+   "der Bürgermeister, -",
+   "mayor"
+  ],
+  [
+   "vorsichtig",
+   "cautious"
+  ],
+  [
+   "der Mann, ¨-er",
+   "man"
+  ],
+  [
+   "einberufen",
+   "to call (a meeting)"
+  ],
+  [
+   "die Versammlung, -en",
+   "meeting, assembly"
+  ],
+  [
+   "brüllen",
+   "to yell, to roar"
+  ],
+  [
+   "pfeifen",
+   "to whistle"
+  ],
+  [
+   "einmal",
+   "once"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "der Fisch, -e",
+   "fish"
+  ],
+  [
+   "werfen",
+   "to throw"
+  ],
+  [
+   "der Wirt, -e",
+   "landlord, publican"
+  ],
+  [
+   "warnen",
+   "to warn"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Ruin",
+   "ruin"
+  ],
+  [
+   "die Alten (Plural)",
+   "the old people, plural"
+  ],
+  [
+   "das Ende",
+   "end"
+  ],
+  [
+   "schließlich",
+   "finally"
+  ],
+  [
+   "aufstehen",
+   "to stand up"
+  ],
+  [
+   "zittern",
+   "to tremble"
+  ],
+  [
+   "die Wut",
+   "anger"
+  ],
+  [
+   "ihr",
+   "their; her"
+  ],
+  [
+   "verteidigen",
+   "to defend"
+  ],
+  [
+   "derselbe",
+   "the same (neuter)"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "merken",
+   "to notice"
+  ],
+  [
+   "bloß",
+   "merely, only"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die Hotelbar, -s",
+   "hotel bar"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "die Zahl, -en",
+   "number"
+  ],
+  [
+   "sammeln",
+   "to collect"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "das Schiff, -e",
+   "ship"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "der Durchschnitt, -e",
+   "average"
+  ],
+  [
+   "die Stunde, -n",
+   "hour"
+  ],
+  [
+   "ausgeben",
+   "to spend (money)"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "übernachten",
+   "to stay the night"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "hundert",
+   "hundred"
+  ],
+  [
+   "tragen",
+   "to carry"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "der Müll",
+   "rubbish"
+  ],
+  [
+   "selbst",
+   "himself, herself, itself, oneself"
+  ],
+  [
+   "der Container, -",
+   "container, skip"
+  ],
+  [
+   "seitdem",
+   "since then"
+  ],
+  [
+   "gelten",
+   "to apply, to be valid"
+  ],
+  [
+   "die Obergrenze, -n",
+   "upper limit"
+  ],
+  [
+   "pro",
+   "per"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "höchstens",
+   "at most"
+  ],
+  [
+   "zweitausend",
+   "two thousand"
+  ],
+  [
+   "der Gast, ¨-e",
+   "guest"
+  ],
+  [
+   "jeder",
+   "everyone, everybody"
+  ],
+  [
+   "zahlen",
+   "to pay"
+  ],
+  [
+   "fünf",
+   "five"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "reparieren",
+   "to repair"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "mittags",
+   "at midday"
+  ],
+  [
+   "sperren",
+   "to close, to block"
+  ],
+  [
+   "damit",
+   "so that"
+  ],
+  [
+   "die Katze, -n",
+   "cat"
+  ],
+  [
+   "der Bewohner, -",
+   "resident"
+  ],
+  [
+   "schlafen",
+   "to sleep"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "perfekt",
+   "perfectly"
+  ],
+  [
+   "dieser",
+   "this, these"
+  ],
+  [
+   "die Lösung, -en",
+   "solution"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Andenkenladen, ¨-",
+   "souvenir shop"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "die Nachbarinsel, -n",
+   "neighbouring island"
+  ],
+  [
+   "versinken",
+   "to sink"
+  ],
+  [
+   "nun",
+   "now"
+  ],
+  [
+   "ihrerseits",
+   "in its turn"
+  ],
+  [
+   "der Trubel",
+   "hustle and bustle"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "hören",
+   "to hear"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "das Meer, -e",
+   "sea"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "öffnen",
+   "to open"
+  ],
+  [
+   "anknurren",
+   "to growl at"
+  ],
+  [
+   "der Tourist, -en",
+   "tourist"
+  ],
+  [
+   "freundlich",
+   "friendly, in a friendly way"
+  ],
+  [
+   "grüßen",
+   "to greet"
+  ],
+  [
+   "manche",
+   "some"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "sie",
+   "them · dative of sie (plural)"
+  ],
+  [
+   "einladen",
+   "to invite"
+  ],
+  [
+   "danach",
+   "after that"
+  ],
+  [
+   "das Glas, ¨-er",
+   "glass"
+  ],
+  [
+   "der Schnaps, ¨-e",
+   "schnapps, spirit"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "der Hai, -e",
+   "shark"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "es gibt",
+   "there is, there are"
+  ]
+ ],
+ "forms": [
+  [
+   "ankern",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ertönen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "kommen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "strömen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "wollen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "fotografieren",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sitzen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schließen",
+   "Partizip II",
+   "past participle, used as an adjective",
+   0
+  ],
+  [
+   "schreiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   [
+    "darf machen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may make"
+   ]
+  ],
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   [
+    "darf machen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "may make"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fliehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "bringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vermieten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "schimpfen",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "ernähren",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "vorhalten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "vorhalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "schweigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "eskalieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klettern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einstürzen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "einstürzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verletzen",
+   "Partizip II",
+   "past participle",
+   [
+    "Verletzt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was injured"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "Verletzt wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was injured"
+   ]
+  ],
+  [
+   "weinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "blockieren",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "drohen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einberufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einberufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde gebrüllt gepfiffen geworfen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was yelled, whistled and thrown"
+   ]
+  ],
+  [
+   "brüllen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde gebrüllt gepfiffen geworfen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was yelled, whistled and thrown"
+   ]
+  ],
+  [
+   "pfeifen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde gebrüllt gepfiffen geworfen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was yelled, whistled and thrown"
+   ]
+  ],
+  [
+   "werfen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde gebrüllt gepfiffen geworfen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was yelled, whistled and thrown"
+   ]
+  ],
+  [
+   "warnen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "aufstehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufstehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "zittern",
+   "Partizip I",
+   "present participle",
+   0
+  ],
+  [
+   "verteidigen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "merken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte gesammelt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had collected"
+   ]
+  ],
+  [
+   "sammeln",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte gesammelt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had collected"
+   ]
+  ],
+  [
+   "bleiben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausgeben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ausgeben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "übernachten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "tragen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gelten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "zahlen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird repariert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is being repaired"
+   ]
+  ],
+  [
+   "reparieren",
+   "Partizip II",
+   "past participle",
+   [
+    "wird repariert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is being repaired"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sperren",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "schlafen",
+   "Infinitiv",
+   "base form",
+   [
+    "schlafen können",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can sleep"
+   ]
+  ],
+  [
+   "können",
+   "Infinitiv",
+   "base form",
+   [
+    "schlafen können",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can sleep"
+   ]
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "mussten schließen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to close"
+   ]
+  ],
+  [
+   "schließen",
+   "Infinitiv",
+   "base form",
+   [
+    "mussten schließen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "had to close"
+   ]
+  ],
+  [
+   "versinken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat geöffnet",
+    "Perfekt",
+    "present perfect",
+    "has opened"
+   ]
+  ],
+  [
+   "öffnen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat geöffnet",
+    "Perfekt",
+    "present perfect",
+    "has opened"
+   ]
+  ],
+  [
+   "anknurren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "anknurren",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "grüßen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "einladen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "einladen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erzählen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "geben",
+   "Partizip II",
+   "past participle",
+   [
+    "gegeben hat",
+    "Perfekt",
+    "present perfect",
+    "there have been"
+   ]
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "gegeben hat",
+    "Perfekt",
+    "present perfect",
+    "there have been"
+   ]
+  ]
+ ]
+}

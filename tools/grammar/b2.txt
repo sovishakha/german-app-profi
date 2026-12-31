@@ -468,3 +468,103 @@ Einig waren sich alle {{darin}}, dass der Raum zu klein ist. | davon ; dafür | 
 Er hat sich {{für}} die Ausbildung entschieden. | auf ; an | He decided in favour of the apprenticeship. | sich entscheiden für + Akkusativ.
 Die Firma hat {{dem Antrag}} auf Bildungsurlaub zugestimmt. | den Antrag ; des Antrags | The company approved the application for study leave. | zustimmen + Dativ.
 Nach dem Gespräch stand {{fest}}, dass er im August anfängt. | klar ; sicher | After the conversation it was certain that he would start in August. | feststehen: Es ist entschieden.
+@ wunschirr | q01,q04,q06 | Wäre ich doch …! Unmögliche Wünsche | So sagt man, dass man sich etwas anders wünscht, als es ist oder war. | Konjunktiv II + doch, nur oder bloß: Wäre ich nur geblieben! Hätte ich doch angerufen! Das Verb steht am Anfang, mit „wenn“ am Ende: Wenn ich doch mehr Zeit hätte! | Ohne doch, nur oder bloß klingt der Satz wie eine Bedingung, die nicht zu Ende ist. | Konjunktiv II + doch, nur or bloß: Wäre ich nur geblieben! (If only I had stayed!) The verb comes first; with wenn it goes to the end: Wenn ich doch mehr Zeit hätte! Without doch, nur or bloß the sentence sounds like an unfinished condition.
+{{Hätte}} ich doch bloß früher mit dir geredet! | Habe ; Hatte | If only I had talked to you earlier! | Vorbei und nicht geschehen: Konjunktiv II der Vergangenheit.
+Wenn diese Rede doch schon vorbei {{wäre}}! | ist ; hätte | If only this speech were over already! | sein im Konjunktiv II: wäre, am Ende.
+{{Wäre}} er nur nicht so nervös! | Hätte ; Würde | If only he weren’t so nervous! | nervös sein: wäre.
+{{Wäre}} ich doch nicht so nah an den Abgrund gegangen! | Hätte ; Würde | If only I hadn’t gone so close to the edge! | gehen hat Perfekt mit sein: wäre gegangen.
+Hätte ich {{nur}} das Kleingedruckte gelesen! | denn ; ja | If only I had read the small print! | nur, doch oder bloß macht daraus einen Wunsch.
+Wenn mich die Kasse doch endlich {{zurückrufen würde}}! | zurückruft ; würde zurückrufen | If only the insurer would call me back at last! | Mit wenn steht würde ganz am Ende.
+{{Hätte}} ich die Warnung bloß ernst genommen! | Wäre ; Habe | If only I had taken the warning seriously! | nehmen hat Perfekt mit haben: hätte genommen.
+Wenn es doch endlich aufhören {{würde}} zu regnen! | wird ; hätte | If only it would stop raining at last! | Wunsch für jetzt: würde + Infinitiv.
+{{Wären}} wir nur sofort nach oben gelaufen! | Hätten ; Würden | If only we had run upstairs at once! | laufen: wären gelaufen.
+@ soein | q01,q03,q10 | So ein Pech! was für ein, solch ein | So drückt man Staunen, Ärger oder Lob über eine Sache aus. | so ein + Einzahl, solche + Mehrzahl: so ein Tag, solche Tage. Was für ein Glück! In der Frage fragt „was für ein“ nach der Art, „welcher“ nach einer bestimmten Sache. | „Für“ verlangt hier keinen Akkusativ: Mit was für einem Auto kommst du? | so ein + singular, solche + plural: so ein Tag, solche Tage. Was für ein Glück! (What luck!) In a question, was für ein asks about the kind, welcher about one particular thing. für does not force the accusative here: Mit was für einem Auto kommst du?
+{{Was für eine}} Rede! Alle haben geweint. | Welcher ; Was für ein | What a speech! Everybody cried. | die Rede: was für eine.
+{{So einen}} Freund wünscht sich jeder. | So ein ; Solche | Everybody wishes for a friend like that. | Akkusativ maskulin: so einen.
+Vor {{solchen}} Auftritten schlafe ich schlecht. | so einem ; solche | I sleep badly before appearances like that. | Mehrzahl im Dativ: solchen.
+Mit {{was für einem}} Trick kam er ins Rathaus? | was für einen ; was für ein | What kind of trick did he use to get into the town hall? | Der Fall kommt von mit: Dativ.
+In {{so einer}} Uniform sieht jeder wichtig aus. | so eine ; solcher eine | Anyone looks important in a uniform like that. | in + Dativ, die Uniform: so einer.
+{{Welchen}} Namen schrieb er auf die Quittung? | Was für einen ; Welcher | Which name did he write on the receipt? | Gefragt ist ein bestimmter Name: welchen.
+{{Solche}} Kostüme wiegen dreißig Kilo. | So ein ; Solch | Costumes like that weigh thirty kilos. | Mehrzahl: solche.
+{{Was für ein}} Glück, dass er so schnell war! | Was für einen ; Welche | How lucky that he was so fast! | das Glück: was für ein.
+{{So etwas}} habe ich im Kino noch nie gesehen. | So eins ; Solches was | I have never seen anything like that at the cinema. | Ohne Nomen: so etwas.
+@ gefuehle | q01,q02,q08 | Angst vor, wütend auf: über Gefühle reden | Jedes Gefühl hat seine eigene Präposition. Am besten lernt man beides zusammen. | vor + Dativ: Angst vor, sich fürchten vor. auf + Akkusativ: wütend auf, stolz auf. für + Akkusativ: sich schämen für, sich interessieren für. über + Akkusativ: traurig über, sich freuen über. | Bei „enttäuscht von“ und „begeistert von“ steht der Dativ. | vor + dative: Angst vor, sich fürchten vor. auf + accusative: wütend auf, stolz auf. für + accusative: sich schämen für, sich interessieren für. über + accusative: traurig über, sich freuen über. enttäuscht von and begeistert von take the dative.
+Der Trauzeuge hatte Angst {{vor}} seiner eigenen Rede. | für ; über | The best man was afraid of his own speech. | Angst vor + Dativ.
+Klara war nicht böse, sie war gerührt {{von}} seiner Ehrlichkeit. | auf ; für | Klara wasn’t angry, she was moved by his honesty. | gerührt von + Dativ.
+Die Eltern freuten sich {{über}} die schöne Feier. | auf ; an | The parents were happy about the lovely party. | Die Feier ist schon da: sich freuen über.
+Sie schämte sich {{für}} ihren lauten Vater. | auf ; an | She was ashamed of her loud father. | sich schämen für + Akkusativ.
+Heimlich ist der Großvater stolz {{auf}} seine Enkelin. | über ; für | Secretly the grandfather is proud of his granddaughter. | stolz auf + Akkusativ.
+Neli war wütend {{auf ihn}}, weil er ihre Musik Krach nannte. | auf ihm ; vor ihm | Neli was furious with him because he called her music a racket. | wütend auf + Akkusativ.
+Leyla fürchtete sich {{vor den}} Blicken der anderen. | für die ; vor die | Leyla was afraid of the others’ looks. | sich fürchten vor + Dativ.
+Die Lehrerin war enttäuscht {{von}} der ganzen Klasse. | auf ; für | The teacher was disappointed in the whole class. | enttäuscht von + Dativ.
+Yannik war erleichtert {{über}} den Brief. | auf ; vor | Yannik was relieved about the letter. | erleichtert über + Akkusativ.
+@ seinhaben | q04,q06,q10 | Ist oder hat? Perfekt mit sein und haben | Bei manchen Verben entscheidet der Sinn des Satzes. | sein: Bewegung von A nach B und neuer Zustand: ist geflogen, ist ertrunken. haben: alle Verben mit Akkusativ und mit „sich“: hat den Wagen gefahren, hat sich gefürchtet. | Dasselbe Verb kann beides: Er ist nach Rom geflogen. Er hat den Hubschrauber geflogen. Immer mit sein: bleiben, passieren, geschehen. | sein: movement from A to B and a new state: ist geflogen, ist ertrunken. haben: all verbs with an accusative object and with sich: hat den Wagen gefahren, hat sich gefürchtet. The same verb can take both: Er ist nach Rom geflogen. Er hat den Hubschrauber geflogen. Always with sein: bleiben, passieren, geschehen.
+Der Hubschrauber {{ist}} elf Minuten zur Klinik geflogen. | hat ; wurde | The helicopter flew to the clinic for eleven minutes. | Von A nach B, ohne Objekt: sein.
+Der Pilot {{hat}} den Hubschrauber ganz ruhig geflogen. | ist ; war | The pilot flew the helicopter very calmly. | Mit Akkusativobjekt: haben.
+Der Helm {{hat}} einen tiefen Riss bekommen. | ist ; wird | The helmet got a deep crack. | bekommen hat ein Akkusativobjekt: haben.
+Was {{ist}} in dieser Nacht geschehen? | hat ; wird | What happened that night? | geschehen und passieren: immer sein.
+Die Lichter {{sind}} auf einmal ausgegangen. | haben ; wurden | The lights went out all at once. | Neuer Zustand: sein.
+Der Bach {{hat}} mehrere Bäume mitgerissen. | ist ; war | The stream swept away several trees. | Akkusativobjekt Bäume: haben.
+Rudi {{ist}} durch den Rauch gesprungen. | hat ; wurde | Rudi jumped through the smoke. | Bewegung von A nach B: sein.
+Die Kamera {{ist}} einfach weitergelaufen. | hat ; wurde | The camera simply kept running. | laufen bildet das Perfekt mit sein.
+Das Kind {{hat}} sich im Kino kurz gefürchtet. | ist ; war | The child was briefly afraid at the cinema. | Verben mit sich: haben.
+@ adjkompos | q02,q05,q10 | totenstill, steinhart: Adjektive mit Bild | Ein Nomen vor dem Adjektiv macht es stärker oder genauer. | Das Bild erklärt den Sinn: hart wie Stein: steinhart. Weiß wie Schnee: schneeweiß. Andere verstärken nur: todmüde, bettelarm, knallrot, uralt. | Solche Adjektive haben keine Steigerung und kein „sehr“: nicht „sehr todmüde“. | The picture explains the meaning: hard as stone: steinhart. White as snow: schneeweiß. Others only make it stronger: todmüde, bettelarm, knallrot, uralt. Such adjectives have no comparative and no sehr: not “sehr todmüde”.
+Nach dem Training fiel Neli {{todmüde}} ins Bett. | sehr todmüde ; todmüder | After training Neli fell into bed dead tired. | todmüde ist schon die stärkste Form.
+Das Brot vom Montag war {{steinhart}}. | steinhärter ; eishart | The bread from Monday was rock-hard. | Hart wie Stein.
+Der Großvater ist {{stur wie}} ein Esel. | stursten als ; sturer wie | The grandfather is as stubborn as a mule. | Der ganze Vergleich: Adjektiv + wie.
+Der Metzger wurde vor Scham {{knallrot}}. | rotknall ; am knallrotesten | The butcher went bright red with embarrassment. | Die Verstärkung steht vorn.
+Die Grillen brauchen es warm, {{eiskalte}} Räume vertragen sie nicht. | eiskaltere ; kalteisige | The crickets need it warm, they can’t stand ice-cold rooms. | Kalt wie Eis, mit normaler Adjektivendung.
+Ekel ist ein {{uralter}} Schutz des Körpers. | urälterer ; altuer | Disgust is an ancient protection of the body. | ur- verstärkt alt: uralt.
+Im Saal wurde es {{totenstill}}. | totenstiller ; tötestill | The hall went dead silent. | Still wie bei den Toten.
+Der Star war nach dem Unfall {{kreidebleich}}. | sehr kreidebleich ; bleichkreide | After the accident the star was as white as chalk. | Bleich wie Kreide, ohne sehr.
+Neben dem Monster wirkte der Held {{winzig klein}}. | winzigst klein ; winzigklein als | Beside the monster the hero looked tiny. | Ein Adjektiv verstärkt das andere: winzig klein.
+@ mengen | q05,q07,q09 | immer mehr, doppelt so viel: Mengen vergleichen | So beschreibt man, wie viel es ist und wohin es geht. | immer + Komparativ: immer mehr, immer teurer. Zahl + so viel wie: doppelt so viel wie, halb so groß wie. Knapp darunter: fast, knapp. Fast nichts: kaum noch. | „Doppelt so viel“ verlangt „wie“, der Komparativ verlangt „als“. | immer + comparative: immer mehr (more and more), immer teurer. Number + so viel wie: doppelt so viel wie (twice as much as), halb so groß wie. Just under: fast, knapp. Almost nothing: kaum noch. doppelt so viel needs wie, the comparative needs als.
+{{Immer mehr}} Menschen essen kein Fleisch. | Mehr immer ; Immer viele | More and more people don’t eat meat. | immer + Komparativ.
+Eine Grille braucht viel weniger Futter {{als}} ein Schwein. | wie ; so | A cricket needs much less feed than a pig. | Komparativ + als.
+Vom ersten Kuchen war {{kaum noch}} etwas übrig. | noch kaum mehr ; fast noch | There was hardly anything left of the first cake. | kaum noch: fast nichts mehr.
+Im Sommer kommen {{doppelt so viele}} Gäste wie im Frühling. | doppelt mehr ; zweimal viele | Twice as many guests come in summer as in spring. | doppelt so viele … wie.
+Auf der Insel wird es {{immer enger}}. | immer eng ; enger immer | It is getting more and more crowded on the island. | immer + Komparativ.
+Die Treppe ist nur halb so breit {{wie}} die Straße. | als ; denn | The stairs are only half as wide as the street. | halb so … wie.
+Die Zahl der Betrugsfälle ist {{um}} ein Drittel gestiegen. | für ; von | The number of fraud cases has risen by a third. | um nennt den Unterschied.
+{{Knapp}} die Hälfte des Geldes war weg. | Kaum noch ; Immer | Just under half of the money was gone. | knapp: etwas weniger als.
+Je freundlicher sie schrieb, {{desto nervöser}} wurde er. | immer nervös ; desto nervös | The friendlier she wrote, the more nervous he became. | je + Komparativ, desto + Komparativ.
+@ zualsdass | q02,q03,q07 | zu stolz, um zu fragen: Was nicht geht | Etwas ist zu viel, deshalb passiert das andere nicht. | zu + Adjektiv, um … zu: Er ist zu stolz, um zu fragen. Bei zwei Personen: zu …, als dass + Konjunktiv II: Er sprach zu leise, als dass man ihn verstanden hätte. | Genug ist das Gegenteil und steht hinter dem Adjektiv: alt genug, um zu … | zu + adjective, um … zu: Er ist zu stolz, um zu fragen. With two people: zu …, als dass + Konjunktiv II: Er sprach zu leise, als dass man ihn verstanden hätte. genug is the opposite and stands after the adjective: alt genug, um zu …
+Der Großvater war zu stolz, {{um}} den Rollstuhl zu benutzen. | für ; damit | The grandfather was too proud to use the wheelchair. | zu + Adjektiv, um … zu.
+Neli ist {{alt genug}}, um ihre Meinung zu sagen. | genug alt ; zu alt genug | Neli is old enough to say what she thinks. | genug steht hinter dem Adjektiv.
+Die beiden sind sich zu ähnlich, {{als dass}} sie friedlich leben könnten. | damit ; so dass | The two are too similar to be able to live in peace. | als dass + Konjunktiv II.
+Der Bürgermeister war zu erschrocken, {{um klar zu denken}}. | klar zu denken ; dass er klar denkt | The mayor was too shocked to think clearly. | Derselbe Mensch: um … zu.
+Die Uniform war zu echt, als dass jemand gefragt {{hätte}}. | hat ; haben würde | The uniform was too real for anyone to have asked. | als dass verlangt den Konjunktiv II.
+Niemand war mutig {{genug}}, um zu widersprechen. | zu ; sehr | Nobody was brave enough to contradict. | Adjektiv + genug.
+Die Insel ist {{zu}} klein, um alle Gäste aufzunehmen. | so ; sehr | The island is too small to take in all the guests. | zu nennt das Problem.
+Der Lärm war zu groß, als dass man das Meer {{gehört hätte}}. | hörte ; gehört hat | The noise was too loud for anyone to hear the sea. | Vergangenheit: Partizip + hätte.
+Nikos war zu wütend, um {{sitzen zu bleiben}}. | sitzen bleiben ; zu sitzen bleiben | Nikos was too angry to stay seated. | Bei zwei Verben steht zu vor dem letzten.
+@ sonst | q04,q08,q09 | sonst, außer, statt: die andere Möglichkeit | Diese Wörter zeigen, was sonst passiert, was fehlt oder was ersetzt wird. | sonst + Hauptsatz: Beeil dich, sonst ist es zu spät. außer + Dativ: alle außer mir. statt + Genitiv, statt … zu + Infinitiv: statt zu warten. | „Außer wenn“ nennt die eine Bedingung, bei der es anders ist. | sonst + main clause (otherwise): Beeil dich, sonst ist es zu spät. außer + dative (except): alle außer mir. statt + genitive, statt … zu + infinitive (instead of): statt zu warten. außer wenn names the one condition under which things are different.
+Setz den Helm auf, {{sonst}} nehme ich dich nicht mit. | außer ; statt | Put your helmet on, otherwise I won’t take you along. | sonst + Hauptsatz: Folge, wenn es nicht geschieht.
+Alles tat ihr weh {{außer}} dem linken Arm. | statt ; sonst | Everything hurt except her left arm. | außer + Dativ: eine Ausnahme.
+{{Statt}} zu weinen, schrieb sie einen Widerspruch. | Außer ; Sonst | Instead of crying she wrote an objection. | statt … zu: ersetzt eine Handlung.
+Niemand {{außer ihr}} sagte etwas. | statt sie ; sonst ihr | Nobody except her said anything. | außer + Dativ: ihr.
+{{Statt einer}} Strafe bekam die Klasse eine Aufgabe. | Statt eine ; Außer eine | Instead of a punishment the class got a task. | statt + Genitiv.
+Jemand muss reden, {{sonst}} ändert sich nie etwas. | sondern ; außer | Somebody has to speak, otherwise nothing will ever change. | sonst nennt die Folge.
+Überweisen Sie nie sofort, {{außer wenn}} Sie die Stimme erkennen. | statt dass ; sonst wenn | Never transfer money at once, except when you recognise the voice. | außer wenn: die eine Ausnahme.
+Sie fragte nach dem Namen der Katze, {{statt Geld zu schicken}}. | statt schickte Geld ; außer Geld schicken | She asked for the name of the cat instead of sending money. | statt + Objekt + zu + Infinitiv.
+Alle {{außer dem}} Sohn hielten sie für verwirrt. | außer den ; statt der | Everybody except her son thought she was confused. | außer + Dativ: dem Sohn.
+@ reaktion | q05,q08,q09 | Das darf doch nicht wahr sein! Spontan reagieren | Mit festen Sätzen zeigt man sofort, was man denkt. | Staunen: Das gibt’s doch nicht! Ärger: Das darf doch nicht wahr sein! Zweifel: Das glaubst du doch selbst nicht! Trost: Das kann jedem passieren. | „doch“ und „ja“ sind unbetont. Ohne sie klingt der Satz hart oder wie eine sachliche Meldung. | Surprise: Das gibt’s doch nicht! Anger: Das darf doch nicht wahr sein! Doubt: Das glaubst du doch selbst nicht! Comfort: Das kann jedem passieren. doch and ja are not stressed. Without them the sentence sounds harsh or like a plain report.
+Zwei Millionen Grillen? Das {{gibt’s doch nicht}}! | geht doch nicht an ; hat doch kein | Two million crickets? I don’t believe it! | Fester Satz für Staunen.
+Du hast mir Insekten serviert? Das darf doch nicht {{wahr sein}}! | richtig werden ; echt haben | You served me insects? I can’t believe this! | Fester Satz für Ärger.
+Na ja, {{Geschmackssache}}. Ich finde es ganz lecker. | Geschmacksding ; Schmecksache | Well, it’s a matter of taste. I find it quite tasty. | Höflich anderer Meinung sein.
+Zum ersten Mal zu spät? Mach dir nichts draus, das kann {{jedem}} passieren. | jeden ; jeder | Late for the first time? Don’t worry, that can happen to anybody. | passieren + Dativ: Trost.
+Nur ein Spaß? Das {{ist nicht dein Ernst}}! | hat keinen Ernst ; macht dich ernst | Just a joke? You can’t be serious! | Fester Satz für Empörung.
+Jetzt {{reicht’s}} aber! Hört sofort damit auf. | genug’s ; hat’s satt | That’s enough now! Stop it at once. | Es reicht: Die Grenze ist erreicht.
+Du brauchst schon wieder ein neues Handy? Das glaubst du doch {{selbst}} nicht! | allein ; einzeln | You need a new phone yet again? You don’t believe that yourself! | Fester Satz für Zweifel.
+{{Gott sei Dank}} hast du nichts überwiesen! | Gott hat Dank ; Dank sei es | Thank God you didn’t transfer anything! | Erleichterung.
+Sie wollten mein ganzes Geld. So eine {{Frechheit}}! | Frechsein ; Frecheit | They wanted all my money. What a cheek! | Empörung: So eine Frechheit!
+@ scheinenzu | q03,q06,q07 | Er scheint zu wissen …: scheinen, drohen, pflegen | Mit „zu“ und Infinitiv bekommen diese Verben einen besonderen Sinn. | scheinen zu: Es sieht so aus. drohen zu: Etwas Schlechtes passiert vielleicht bald. pflegen zu: Jemand tut es gewöhnlich. | Kein Komma und kein „dass“. „Pflegen zu“ klingt gehoben. | scheinen zu: it looks that way (seem to). drohen zu: something bad may happen soon (threaten to). pflegen zu: somebody usually does it. No comma and no dass. pflegen zu sounds elevated.
+Der Hauptmann schien genau {{zu wissen}}, was er wollte. | wissen ; dass er wusste | The captain seemed to know exactly what he wanted. | scheinen + zu + Infinitiv.
+Er {{pflegte}} abends ein Bier zu trinken. | gewöhnte ; schien es | He used to drink a beer in the evening. | pflegen zu: Gewohnheit.
+Niemand {{schien}} sich über den Befehl zu wundern. | drohte ; pflegt | Nobody seemed to be surprised at the order. | Es sah so aus: schien.
+Der Damm {{drohte}} zu brechen. | wagte ; pflegte | The dam threatened to break. | Bald passiert etwas Schlechtes: drohte.
+Das Wasser scheint langsam {{zu sinken}}. | sinken ; dass es sinkt | The water seems to be going down slowly. | scheinen + zu.
+Nach so einem Regen {{pflegt}} der Bach zu steigen. | schien dass ; will | After rain like that the stream usually rises. | pflegen zu: Es ist gewöhnlich so.
+Der Streit {{drohte}} zu eskalieren. | versprach es ; pflegt | The quarrel threatened to escalate. | Gefahr: drohen zu.
+Die Gäste scheinen die Schilder {{nicht zu sehen}}. | zu nicht sehen ; nicht sehen | The guests don’t seem to see the signs. | nicht steht vor zu.
+Die kleinen Läden drohen {{zu verschwinden}}. | verschwinden ; damit verschwinden | The small shops are in danger of disappearing. | drohen zu: bald vielleicht.

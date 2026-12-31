@@ -1,0 +1,55 @@
+# q03 | Der Hauptmann von Köpenick | B2 | Kleidung & Wirkung | 1906 verhaftet ein falscher Offizier einen echten Bürgermeister. Er braucht dafür nur eine Uniform.
+==
+Im Herbst 1906 kaufte ein arbeitsloser {{Schuster}} bei Berliner Trödlern gebrauchte Kleidung. = In autumn 1906 an unemployed shoemaker bought used clothes from junk dealers in Berlin.
+Wilhelm Voigt war 57 Jahre alt und hatte mehr als die Hälfte seines Lebens im {{Gefängnis}} verbracht. = Wilhelm Voigt was 57 years old and had spent more than half his life in prison.
+Kaum hatte er irgendwo Arbeit gefunden, {{verbannte}} ihn die Polizei wieder aus der Stadt. = No sooner had he found work somewhere than the police banished him from the town again.
+Was er nun Stück für Stück zusammentrug, war die {{Uniform}} eines Hauptmanns. = What he was now collecting piece by piece was the uniform of a captain.
+Den Mantel, die Stiefel, die Mütze und den {{Degen}}. = The coat, the boots, the cap and the sword.
+==
+Am 16. Oktober zog er alles an und trat als {{Offizier}} auf die Straße. = On 16 October he put everything on and stepped into the street as an officer.
+Vor einer Kaserne hielt er eine Gruppe {{Soldaten}} an und übernahm den Befehl. = Outside a barracks he stopped a group of soldiers and took command.
+Die Männer kannten ihn nicht, aber sie kannten den {{Mantel}}. = The men didn’t know him, but they knew the coat.
+Also {{marschierten}} sie los, ohne eine einzige Frage zu stellen. = So they marched off without asking a single question.
+Unterwegs {{spendierte}} er ihnen Bier und Wurst, und mit der Bahn fuhren sie nach Köpenick. = On the way he treated them to beer and sausage, and they took the train to Köpenick.
+==
+Dort ließ er das Rathaus {{umstellen}} und sämtliche Ausgänge bewachen. = There he had the town hall surrounded and every single exit guarded.
+„Im Namen Seiner Majestät, Sie sind {{verhaftet}}!“, erklärte er dem Bürgermeister. = “In the name of His Majesty, you are under arrest!” he declared to the mayor.
+Der arme Mann hatte selbst {{gedient}} und wusste, dass man einem Hauptmann nicht widerspricht. = The poor man had served in the army himself and knew that one doesn’t contradict a captain.
+Schüchtern fragte er nach einem {{Haftbefehl}}. = Timidly he asked for an arrest warrant.
+„Meine {{Legitimation}} sind diese Soldaten“, soll Voigt geantwortet haben. = “These soldiers are my authorisation,” Voigt is said to have replied.
+Das genügte {{vollkommen}}. = That was completely sufficient.
+==
+Danach verlangte der falsche Hauptmann die {{Kasse}}. = After that the false captain demanded the cash box.
+Der Beamte zählte ihm gewissenhaft 3557 Mark und 45 {{Pfennig}} vor. = The official conscientiously counted out 3,557 marks and 45 pfennigs for him.
+Voigt {{unterschrieb}} die Quittung mit dem Namen seines letzten Gefängnisdirektors. = Voigt signed the receipt with the name of his last prison governor.
+Dann ließ er den Bürgermeister in einer {{Kutsche}} nach Berlin bringen und befahl den Soldaten, noch eine halbe Stunde zu warten. = Then he had the mayor taken to Berlin in a carriage and ordered the soldiers to wait another half an hour.
+Er selbst ging zum Bahnhof, trank ein Glas Bier und {{verschwand}}. = He himself went to the station, drank a glass of beer and disappeared.
+==
+Am nächsten Tag lachte ganz {{Europa}}. = The next day the whole of Europe was laughing.
+Zeitungen druckten Witze über den {{Gehorsam}} der Preußen, und angeblich amüsierte sich sogar der Kaiser. = Newspapers printed jokes about the obedience of the Prussians, and supposedly even the emperor was amused.
+Nach zehn Tagen wurde Voigt beim Frühstück {{geschnappt}}, weil ihn ein früherer Mithäftling verraten hatte. = After ten days Voigt was caught at breakfast, because a former fellow prisoner had betrayed him.
+Er habe gar kein Geld gewollt, {{beteuerte}} er vor Gericht, sondern nur einen Pass. = He hadn’t wanted any money at all, he protested in court, only a passport.
+Das Gericht verurteilte ihn zu vier Jahren {{Haft}}. = The court sentenced him to four years’ imprisonment.
+==
+Schon nach zwei Jahren {{begnadigte}} ihn der Kaiser. = After only two years the emperor pardoned him.
+Voigt war jetzt berühmt, trat in {{Lokalen}} auf und verkaufte Postkarten mit seinem Bild. = Voigt was now famous, performed in taverns and sold postcards with his picture.
+Vor dem Rathaus von Köpenick steht heute sein {{Denkmal}}, in Uniform natürlich. = Today his statue stands in front of Köpenick town hall, in uniform of course.
+Man sagt noch immer, Kleider {{machten}} Leute. = People still say that clothes make the man.
+In diesem Fall machten sie aus einem {{Häftling}} eine Autorität. = In this case they turned a prisoner into an authority.
+Unheimlich ist daran weniger der {{Betrüger}} als die Bereitschaft der anderen, nicht zu fragen. = What is uncanny about it is less the swindler than the willingness of the others not to ask.
+X Kostüm, General, Zeuge, Respekt, Verkleidung, fliehen
+G der Schuster, -=shoemaker ; der Trödler, -=junk dealer ; der Hauptmann, die Hauptleute=captain (army) ; der Befehl, -e=order, command ; umstellen=to surround ; verhaften=to arrest ; der Gehorsam=obedience ; beteuern=to assert, to protest ; begnadigen=to pardon ; der Häftling, -e=prisoner
+Q Warum hatte Voigt keine Arbeit? | Er war zu alt. ; Er wollte nicht arbeiten. ; Die Polizei schickte ihn immer wieder fort. ; Er hatte keinen Beruf. | 3 | Kaum hatte er Arbeit, musste er die Stadt verlassen.
+Q Warum folgten ihm die Soldaten? | Sie glaubten der Uniform. ; Sie kannten ihn persönlich. ; Er bezahlte sie. ; Sie wollten den Bürgermeister loswerden. | 1 | Sie kannten nicht den Mann, aber den Mantel.
+Q Womit zeigte er dem Bürgermeister, dass er das Recht dazu hatte? | Mit einem Brief des Kaisers. ; Mit einem Haftbefehl. ; Mit seinem Pass. ; Mit seinen Soldaten. | 4 | „Meine Legitimation sind diese Soldaten“, soll er gesagt haben.
+Q Wie wurde er gefasst? | Er trug noch die Uniform. ; Jemand, der mit ihm im Gefängnis gesessen hatte, verriet ihn. ; Er ging selbst zur Polizei. ; Der Bürgermeister erkannte ihn. | 2 | Nach zehn Tagen wurde er beim Frühstück geschnappt.
+Q Was findet der Text am Ende unheimlich? | Dass Voigt so gut lügen konnte. ; Dass der Kaiser ihn begnadigte. ; Dass niemand nachfragte. ; Dass es ein Denkmal gibt. | 3 | Die Bereitschaft der anderen, nicht zu fragen.
+W Erklären Sie in 1–2 Sätzen, warum Voigts Plan funktionierte. | Der Plan funktionierte, weil alle an Gehorsam gewöhnt waren. Niemand traute sich, einem Mann in Uniform Fragen zu stellen. | weil ; Gehorsam ; sich trauen ; Uniform
+W Wie wichtig ist Kleidung heute noch? Schreiben Sie Ihre Meinung mit einem Beispiel. | Ich finde, dass Kleidung immer noch viel ausmacht. Wer im Anzug zur Bank geht, wird oft freundlicher behandelt als jemand in Jogginghose. | Ich finde ; ausmachen ; zum Beispiel ; behandelt werden
+B 0 2 Kaum / hatte / er / irgendwo Arbeit / gefunden, / verbannte / ihn die Polizei / wieder / aus der Stadt. | neben | kaum …, + Verb | „Kaum“ steht auf Platz eins, danach das Verb. Zwei Dinge passieren schnell nacheinander.
+B 1 3 Also / marschierten / sie los, / ohne / eine einzige Frage / zu stellen. | inf | ohne … zu | Es passiert nicht, was man erwarten könnte. Der Infinitiv steht am Ende.
+B 2 0 Dort / ließ er / das Rathaus / umstellen / und / sämtliche Ausgänge / bewachen. | inf | lassen + Infinitiv | Er tut es nicht selbst, andere tun es für ihn.
+B 3 2 Voigt / unterschrieb / die Quittung / mit dem Namen / seines letzten / Gefängnisdirektors. | frei | Genitiv | „seines letzten Gefängnisdirektors“ sagt, wessen Name es war.
+B 4 2 Nach zehn Tagen / wurde Voigt / beim Frühstück / geschnappt, / weil / ihn / ein früherer Mithäftling / verraten hatte. | passiv | Passiv und „weil“ | „wurde geschnappt“ ist Passiv. Im weil-Satz steht „hatte“ ganz am Ende.
+B 5 5 Unheimlich / ist daran / weniger der Betrüger / als / die Bereitschaft / der anderen, / nicht zu fragen. | vorfeld | Adjektiv auf Platz eins | „Unheimlich“ steht vorn, weil es betont ist. Das Verb bleibt an zweiter Stelle.
+C der Soldat, -en=soldier=Soldaten ; das Gefängnis, -se=prison=Gefängnis ; befehlen=to order=befahl ; bewachen=to guard=bewachen ; der Kaiser, -=emperor=Kaiser ; verraten=to betray, to give away=verraten ; das Denkmal, ¨-er=monument, statue=Denkmal ; unheimlich=uncanny, eerie=Unheimlich

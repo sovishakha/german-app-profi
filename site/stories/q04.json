@@ -1,0 +1,2545 @@
+{
+ "id": "q04",
+ "title": "Elf Minuten in der Luft",
+ "level": "B2",
+ "theme": "Gesundheit & Versicherung",
+ "blurb": "Ein Sturz, ein Hubschrauber und eine Rechnung, die mehr wehtut als die Rippen.",
+ "paragraphs": [
+  {
+   "de": [
+    "An den Sturz kann sich Sina nicht {{erinnern}}.",
+    "Sie weiß noch, dass sie in Tirol an einem {{Abgrund}} stand und ein Foto machen wollte.",
+    "Dann fehlen zwanzig Minuten, in denen sie {{bewusstlos}} zwischen den Felsen lag.",
+    "Als sie zu sich kam, schmeckte sie {{Blut}}.",
+    "Über ihr kniete ihr Freund Matteo und brüllte in sein {{Handy}}.",
+    "Jeder {{Atemzug}} fühlte sich an wie ein Messer."
+   ],
+   "enS": [
+    "Sina can’t remember the fall.",
+    "She still knows that she was standing at a precipice in Tyrol and wanted to take a photo.",
+    "Then there are twenty minutes missing, in which she lay unconscious among the rocks.",
+    "When she came round, she tasted blood.",
+    "Her boyfriend Matteo was kneeling over her, yelling into his phone.",
+    "Every breath felt like a knife."
+   ],
+   "f": [
+    {
+     "3": 0,
+     "7": 1
+    },
+    {
+     "1": 2,
+     "10": 3,
+     "14": 4,
+     "15": 5
+    },
+    {
+     "1": 6,
+     "11": 7
+    },
+    {
+     "4": 8,
+     "5": 9
+    },
+    {
+     "2": 10,
+     "7": 11
+    },
+    {
+     "2": 12,
+     "4": 13
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     -3,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     8,
+     12,
+     13,
+     0,
+     14,
+     -16,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    [
+     22,
+     23,
+     24,
+     25,
+     12,
+     26,
+     8,
+     -28,
+     28,
+     29,
+     -31,
+     31
+    ],
+    [
+     32,
+     8,
+     -34,
+     33,
+     33,
+     34,
+     8,
+     35
+    ],
+    [
+     36,
+     37,
+     -39,
+     37,
+     39,
+     40,
+     17,
+     -42,
+     12,
+     42,
+     43
+    ],
+    [
+     44,
+     -46,
+     46,
+     4,
+     46,
+     47,
+     18,
+     48
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein {{Krankenwagen}} konnte den schmalen Pfad nicht befahren.",
+    "Deshalb schickte die Leitstelle einen {{Hubschrauber}}.",
+    "Der Pilot fand keinen Platz zum Landen und blieb in der Luft {{schweben}}.",
+    "Ein Notarzt wurde an einem {{Seil}} heruntergelassen, befestigte Sina an seinem Gurt und zog sie mit hinauf.",
+    "Unter ihr drehten sich Tannen, Felsen und Matteos winziges, {{entsetztes}} Gesicht.",
+    "Der {{Flug}} dauerte elf Minuten."
+   ],
+   "enS": [
+    "An ambulance couldn’t drive up the narrow path.",
+    "That is why the control centre sent a helicopter.",
+    "The pilot found nowhere to land and stayed hovering in the air.",
+    "An emergency doctor was lowered on a rope, fastened Sina to his harness and pulled her up with him.",
+    "Below her, firs, rocks and Matteo’s tiny, horrified face were spinning.",
+    "The flight lasted eleven minutes."
+   ],
+   "f": [
+    {
+     "2": 14,
+     "7": 15
+    },
+    {
+     "1": 16
+    },
+    {
+     "2": 17,
+     "8": 18,
+     "12": 19
+    },
+    {
+     "2": 20,
+     "6": 21,
+     "7": 22,
+     "13": 23,
+     "16": 24
+    },
+    {
+     "2": 25
+    },
+    {
+     "2": 26
+    }
+   ],
+   "w": [
+    [
+     18,
+     49,
+     50,
+     1,
+     51,
+     -53,
+     6,
+     -54
+    ],
+    [
+     54,
+     55,
+     56,
+     -58,
+     58,
+     -60
+    ],
+    [
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     17,
+     67,
+     12,
+     68,
+     69,
+     -71
+    ],
+    [
+     18,
+     71,
+     72,
+     0,
+     14,
+     73,
+     -75,
+     -76,
+     5,
+     0,
+     76,
+     -78,
+     17,
+     78,
+     8,
+     79,
+     78
+    ],
+    [
+     80,
+     37,
+     81,
+     4,
+     82,
+     30,
+     17,
+     83,
+     -85,
+     -86,
+     86
+    ],
+    [
+     60,
+     87,
+     88,
+     89,
+     25
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Klinik wurde sie noch am selben Abend {{operiert}}.",
+    "Vier Rippen waren gebrochen, und eine davon hatte die {{Lunge}} verletzt.",
+    "„Sie hatten einen {{Schutzengel}}“, meinte die Chirurgin und klopfte auf den Helm, der auf dem Nachttisch lag.",
+    "Ein tiefer Riss lief über das {{Plastik}}.",
+    "Ohne Helm, fügte sie {{trocken}} hinzu, würden sie sich jetzt nicht unterhalten."
+   ],
+   "enS": [
+    "In the clinic she was operated on that very evening.",
+    "Four ribs were broken, and one of them had injured the lung.",
+    "“You had a guardian angel,” said the surgeon and knocked on the helmet lying on the bedside table.",
+    "A deep crack ran across the plastic.",
+    "Without the helmet, she added drily, they wouldn’t be having this conversation now."
+   ],
+   "f": [
+    {
+     "3": 27,
+     "9": 28
+    },
+    {
+     "2": 29,
+     "3": 30,
+     "7": 31,
+     "10": 32
+    },
+    {
+     "1": 33,
+     "4": 34,
+     "8": 35,
+     "16": 7
+    },
+    {
+     "3": 36
+    },
+    {
+     "2": 37,
+     "5": 38,
+     "11": 39
+    }
+   ],
+   "w": [
+    [
+     12,
+     68,
+     90,
+     72,
+     8,
+     10,
+     91,
+     92,
+     93,
+     94
+    ],
+    [
+     95,
+     -97,
+     97,
+     98,
+     17,
+     99,
+     100,
+     101,
+     56,
+     102,
+     103
+    ],
+    [
+     8,
+     101,
+     58,
+     -105,
+     105,
+     56,
+     -107,
+     17,
+     107,
+     108,
+     1,
+     109,
+     60,
+     108,
+     110,
+     111,
+     31
+    ],
+    [
+     18,
+     112,
+     -114,
+     114,
+     36,
+     115,
+     116
+    ],
+    [
+     117,
+     109,
+     -119,
+     8,
+     119,
+     118,
+     120,
+     8,
+     4,
+     121,
+     6,
+     122
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Drei Wochen später, Sina konnte schon wieder lachen, lag ein {{Umschlag}} im Briefkasten.",
+    "Für elf Minuten Flug {{verlangte}} die Bergrettung 5840 Euro.",
+    "Sina schickte die Rechnung {{sorglos}} an ihre Krankenkasse, schließlich war sie ja versichert.",
+    "Die Kasse {{bedauerte}} den Unfall und lehnte ab.",
+    "Eine Rettung aus den Bergen gehöre im Ausland nicht zu den üblichen {{Leistungen}}.",
+    "Matteo {{fluchte}} so laut, dass die Nachbarin klopfte."
+   ],
+   "enS": [
+    "Three weeks later, when Sina could already laugh again, there was an envelope in the letterbox.",
+    "For eleven minutes of flight, the mountain rescue service demanded 5,840 euros.",
+    "Sina sent the bill to her health insurance without a care; after all, she was insured.",
+    "The insurer regretted the accident and refused.",
+    "A mountain rescue abroad was not among the usual benefits.",
+    "Matteo swore so loudly that the neighbour knocked."
+   ],
+   "f": [
+    {
+     "4": 40,
+     "7": 41,
+     "8": 7
+    },
+    {
+     "4": 42
+    },
+    {
+     "1": 16,
+     "9": 43,
+     "12": 44
+    },
+    {
+     "2": 45,
+     "6": 46,
+     "7": 47
+    },
+    {
+     "5": 48
+    },
+    {
+     "1": 49,
+     "7": 35
+    }
+   ],
+   "w": [
+    [
+     123,
+     124,
+     125,
+     5,
+     50,
+     126,
+     127,
+     128,
+     31,
+     18,
+     129,
+     130,
+     131
+    ],
+    [
+     132,
+     89,
+     25,
+     87,
+     133,
+     56,
+     -135,
+     135,
+     136
+    ],
+    [
+     5,
+     55,
+     56,
+     137,
+     -139,
+     0,
+     139,
+     140,
+     141,
+     142,
+     8,
+     143,
+     144
+    ],
+    [
+     56,
+     145,
+     -147,
+     1,
+     147,
+     17,
+     148,
+     148
+    ],
+    [
+     99,
+     -150,
+     150,
+     29,
+     151,
+     152,
+     130,
+     153,
+     6,
+     154,
+     29,
+     155,
+     -157
+    ],
+    [
+     40,
+     -158,
+     158,
+     159,
+     11,
+     56,
+     160,
+     107
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Sina weinte einen Abend lang, und am nächsten Morgen begann sie zu {{kämpfen}}.",
+    "Sie legte fristgerecht {{Widerspruch}} ein, bat die Ärzte um Berichte und telefonierte sich durch elf Abteilungen.",
+    "Irgendwann erwischte sie eine Beraterin, die nicht vom {{Bildschirm}} ablas, sondern zuhörte.",
+    "„Sind Sie zufällig {{Mitglied}} in einem Wanderverein?“, fragte die Frau.",
+    "Sina wollte schon {{verneinen}}, da rief Matteo aus der Küche: „Das Geburtstagsgeschenk von deiner Tante!“"
+   ],
+   "enS": [
+    "Sina cried for one evening, and the next morning she began to fight.",
+    "She lodged an objection in time, asked the doctors for reports and phoned her way through eleven departments.",
+    "At some point she got hold of an adviser who didn’t read from the screen but listened.",
+    "“Do you happen to be a member of a hiking club?” the woman asked.",
+    "Sina was about to say no, when Matteo shouted from the kitchen: “The birthday present from your aunt!”"
+   ],
+   "f": [
+    {
+     "1": 50,
+     "9": 51,
+     "12": 52
+    },
+    {
+     "1": 53,
+     "4": 54,
+     "5": 55,
+     "11": 56,
+     "13": 57
+    },
+    {
+     "1": 58,
+     "9": 59,
+     "11": 60
+    },
+    {
+     "7": 61
+    },
+    {
+     "1": 62,
+     "3": 63,
+     "5": 64
+    }
+   ],
+   "w": [
+    [
+     5,
+     161,
+     58,
+     93,
+     162,
+     17,
+     91,
+     163,
+     164,
+     165,
+     8,
+     154,
+     -167
+    ],
+    [
+     8,
+     167,
+     -169,
+     167,
+     167,
+     169,
+     170,
+     171,
+     169,
+     172,
+     17,
+     173,
+     4,
+     173,
+     89,
+     174
+    ],
+    [
+     175,
+     -177,
+     8,
+     99,
+     177,
+     170,
+     6,
+     178,
+     179,
+     -181,
+     181,
+     182
+    ],
+    [
+     183,
+     8,
+     184,
+     185,
+     12,
+     14,
+     186,
+     187,
+     56,
+     188
+    ],
+    [
+     5,
+     21,
+     126,
+     -190,
+     190,
+     191,
+     40,
+     150,
+     68,
+     192,
+     115,
+     193,
+     194,
+     195,
+     196
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In einer Schublade fanden sie, noch {{ungeöffnet}}, den Ausweis eines Alpenvereins.",
+    "Im Beitrag war eine Versicherung enthalten, und zwar genau für solche {{Notfälle}}.",
+    "Der Verein {{überwies}} den vollen Betrag innerhalb von zehn Tagen.",
+    "Heute wandert Sina wieder, vorsichtiger und mit einem neuen {{Helm}}.",
+    "Im Rucksack steckt immer eine {{Kopie}} ihrer Police.",
+    "Ihre Tante bekam den größten {{Blumenstrauß}}, den man in Augsburg kaufen konnte."
+   ],
+   "enS": [
+    "In a drawer they found, still unopened, the membership card of an Alpine club.",
+    "The fee included insurance, for exactly such emergencies.",
+    "The club transferred the full amount within ten days.",
+    "Today Sina goes hiking again, more carefully and with a new helmet.",
+    "In her rucksack there is always a copy of her insurance policy.",
+    "Her aunt got the biggest bunch of flowers you could buy in Augsburg."
+   ],
+   "f": [
+    {
+     "3": 65
+    },
+    {
+     "2": 66,
+     "5": 67
+    },
+    {
+     "2": 68
+    },
+    {
+     "1": 69
+    },
+    {
+     "2": 70
+    },
+    {
+     "2": 71,
+     "10": 72,
+     "11": 73
+    }
+   ],
+   "w": [
+    [
+     12,
+     197,
+     198,
+     62,
+     8,
+     10,
+     199,
+     1,
+     200,
+     201,
+     202
+    ],
+    [
+     130,
+     203,
+     142,
+     99,
+     204,
+     205,
+     206,
+     206,
+     207,
+     132,
+     208,
+     209
+    ],
+    [
+     60,
+     210,
+     211,
+     1,
+     212,
+     213,
+     214,
+     194,
+     215,
+     216
+    ],
+    [
+     217,
+     218,
+     5,
+     127,
+     219,
+     17,
+     79,
+     14,
+     220,
+     109
+    ],
+    [
+     130,
+     221,
+     222,
+     223,
+     99,
+     224,
+     225,
+     -227
+    ],
+    [
+     139,
+     196,
+     227,
+     1,
+     228,
+     229,
+     1,
+     230,
+     12,
+     231,
+     232,
+     50
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  "Verband",
+  "Diagnose",
+  "Anwalt",
+  "Gletscher",
+  "Spritze",
+  "Beitrag"
+ ],
+ "glossary": [
+  [
+   "der Abgrund, ¨-e",
+   "precipice, abyss"
+  ],
+  [
+   "bewusstlos",
+   "unconscious"
+  ],
+  [
+   "das Seil, -e",
+   "rope"
+  ],
+  [
+   "entsetzt",
+   "horrified"
+  ],
+  [
+   "der Schutzengel, -",
+   "guardian angel"
+  ],
+  [
+   "die Bergrettung",
+   "mountain rescue"
+  ],
+  [
+   "bedauern",
+   "to regret"
+  ],
+  [
+   "Widerspruch einlegen",
+   "to lodge an objection"
+  ],
+  [
+   "der Beitrag, ¨-e",
+   "fee, contribution"
+  ],
+  [
+   "die Police, -n",
+   "insurance policy"
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Warum kam ein Hubschrauber?",
+   "o": [
+    "Es war Nacht.",
+    "Alle Krankenwagen waren unterwegs.",
+    "Der Weg war für einen Krankenwagen zu schmal.",
+    "Matteo hatte es so bestellt."
+   ],
+   "a": 2,
+   "e": "Ein Krankenwagen konnte den Pfad nicht befahren."
+  },
+  {
+   "q": "Was rettete Sina laut der Chirurgin das Leben?",
+   "o": [
+    "Ihr Helm.",
+    "Das Seil.",
+    "Der schnelle Flug.",
+    "Die Operation am Abend."
+   ],
+   "a": 0,
+   "e": "Ein tiefer Riss lief über das Plastik."
+  },
+  {
+   "q": "Warum zahlte die Krankenkasse nicht?",
+   "o": [
+    "Sina hatte die Frist verpasst.",
+    "Der Unfall war ihre Schuld.",
+    "Es fehlte ein Arztbericht.",
+    "Bergrettung im Ausland gehört nicht zu den üblichen Leistungen."
+   ],
+   "a": 3,
+   "e": "So begründete die Kasse ihre Ablehnung."
+  },
+  {
+   "q": "Wer brachte Sina auf die Lösung?",
+   "o": [
+    "Ihre Tante.",
+    "Eine Beraterin am Telefon.",
+    "Die Chirurgin.",
+    "Ein Anwalt."
+   ],
+   "a": 1,
+   "e": "Sie fragte nach einem Wanderverein."
+  },
+  {
+   "q": "Woher kam am Ende das Geld?",
+   "o": [
+    "Von der Krankenkasse.",
+    "Vom Alpenverein.",
+    "Von Matteo.",
+    "Von der Bergrettung."
+   ],
+   "a": 1,
+   "e": "Im Beitrag war eine Versicherung für solche Notfälle enthalten."
+  }
+ ],
+ "writing": [
+  {
+   "q": "Fassen Sie zusammen, warum Sina die Rechnung am Ende nicht selbst bezahlen musste.",
+   "model": "Die Krankenkasse lehnte zuerst ab. Dann stellte sich heraus, dass Sina Mitglied in einem Alpenverein war, dessen Versicherung solche Notfälle bezahlt.",
+   "kw": [
+    "zuerst",
+    "dann stellte sich heraus",
+    "Mitglied",
+    "Versicherung"
+   ]
+  },
+  {
+   "q": "Welche Versicherung halten Sie für wirklich nötig? Begründen Sie.",
+   "model": "Ich halte eine Haftpflichtversicherung für nötig, weil ein Schaden sehr teuer werden kann. Eine Versicherung für mein Handy brauche ich dagegen nicht.",
+   "kw": [
+    "Ich halte … für nötig",
+    "weil",
+    "Schaden",
+    "dagegen"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "pi": 0,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz mit Präposition",
+     "d": "„in denen“ gehört zu „Minuten“: Dativ Plural.",
+     "en": [
+      "Relative clause with a preposition",
+      "“in denen” refers to “Minuten”: dative plural."
+     ]
+    }
+   ],
+   "chunks": [
+    "Dann",
+    "fehlen",
+    "zwanzig Minuten,",
+    "in denen",
+    "sie bewusstlos",
+    "zwischen den Felsen",
+    "lag."
+   ]
+  },
+  {
+   "pi": 1,
+   "si": 3,
+   "notes": [
+    {
+     "t": "Passiv, dann Aktiv",
+     "d": "Zuerst passiert etwas mit dem Arzt, dann tut er selbst etwas.",
+     "en": [
+      "Passive, then active",
+      "First something is done to the doctor, then he does something himself."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ein Notarzt",
+    "wurde",
+    "an einem Seil",
+    "heruntergelassen,",
+    "befestigte Sina",
+    "an seinem Gurt",
+    "und zog sie",
+    "mit hinauf."
+   ]
+  },
+  {
+   "pi": 2,
+   "si": 4,
+   "notes": [
+    {
+     "t": "Bedingung ohne „wenn“",
+     "d": "„Ohne Helm“ heißt: wenn sie keinen Helm getragen hätte.",
+     "en": [
+      "Condition without “wenn”",
+      "“Ohne Helm” means: if she hadn’t been wearing a helmet."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ohne Helm,",
+    "fügte sie",
+    "trocken hinzu,",
+    "würden sie sich",
+    "jetzt",
+    "nicht unterhalten."
+   ]
+  },
+  {
+   "pi": 3,
+   "si": 4,
+   "notes": [
+    {
+     "t": "„gehöre“",
+     "d": "Konjunktiv I: Das schreibt die Krankenkasse.",
+     "en": [
+      "“gehöre”",
+      "Konjunktiv I: this is what the insurer writes."
+     ]
+    }
+   ],
+   "chunks": [
+    "Eine Rettung",
+    "aus den Bergen",
+    "gehöre",
+    "im Ausland",
+    "nicht",
+    "zu den üblichen Leistungen."
+   ]
+  },
+  {
+   "pi": 4,
+   "si": 2,
+   "notes": [
+    {
+     "t": "Relativsatz mit „nicht …, sondern“",
+     "d": "„die“ ist das Subjekt. Beide Verben stehen am Ende ihres Teils.",
+     "en": [
+      "Relative clause with “nicht …, sondern”",
+      "“die” is the subject. Both verbs come at the end of their part."
+     ]
+    }
+   ],
+   "chunks": [
+    "Irgendwann",
+    "erwischte sie",
+    "eine Beraterin,",
+    "die",
+    "nicht vom Bildschirm",
+    "ablas,",
+    "sondern zuhörte."
+   ]
+  },
+  {
+   "pi": 5,
+   "si": 5,
+   "notes": [
+    {
+     "t": "Relativsatz im Akkusativ",
+     "d": "„den“ steht für „Blumenstrauß“ und ist das Objekt.",
+     "en": [
+      "Relative clause in the accusative",
+      "“den” stands for “Blumenstrauß” and is the object."
+     ]
+    }
+   ],
+   "chunks": [
+    "Ihre Tante",
+    "bekam",
+    "den größten Blumenstrauß,",
+    "den",
+    "man",
+    "in Augsburg",
+    "kaufen konnte."
+   ]
+  }
+ ],
+ "core": [
+  [
+   "der Sturz, ¨-e",
+   "fall",
+   "Sturz"
+  ],
+  [
+   "der Fels, -en",
+   "rock",
+   "Felsen"
+  ],
+  [
+   "die Rippe, -n",
+   "rib",
+   "Rippen"
+  ],
+  [
+   "die Lunge, -n",
+   "lung",
+   "Lunge"
+  ],
+  [
+   "verletzen",
+   "to injure",
+   "verletzt"
+  ],
+  [
+   "fluchen",
+   "to swear, to curse",
+   "fluchte"
+  ],
+  [
+   "erwischen",
+   "to get hold of, to catch",
+   "erwischte"
+  ],
+  [
+   "winzig",
+   "tiny",
+   "winziges"
+  ]
+ ],
+ "task": {
+  "kind": "mail",
+  "title": "Brief an die Krankenkasse",
+  "head": "Betreff: Widerspruch gegen Ihren Bescheid vom 4. September",
+  "text": [
+   "Sehr {{geehrte;geehrten;verehrt}} Damen und Herren,",
+   "hiermit {{lege;stelle;setze}} ich Widerspruch gegen Ihren Bescheid ein.",
+   "Sie haben die Kosten für meine Rettung {{abgelehnt;abgesagt;aufgegeben}}.",
+   "Ohne den Hubschrauber wäre ich {{nachweislich;nachträglich;nachlässig}} in Lebensgefahr gewesen.",
+   "Im {{Anhang;Umhang;Aushang}} finden Sie die Berichte der Klinik.",
+   "Ich bitte Sie, den Fall noch einmal zu {{prüfen;proben;versuchen}}.",
+   "Bitte antworten Sie mir {{innerhalb;außerhalb;oberhalb}} von vier Wochen.",
+   "Mit freundlichen Grüßen",
+   "Sina Albrecht"
+  ]
+ },
+ "words": [
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Sturz, ¨-e",
+   "fall"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "Sina",
+   "a first name"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "sich erinnern (an)",
+   "to remember"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "Tirol",
+   "Tyrol, a region of Austria"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Abgrund, ¨-e",
+   "precipice, abyss"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "fehlen",
+   "to be missing, to be lacking"
+  ],
+  [
+   "zwanzig",
+   "twenty"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "die",
+   "which, whom · dative plural, relative pronoun"
+  ],
+  [
+   "bewusstlos",
+   "unconscious"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "der Fels, -en",
+   "rock"
+  ],
+  [
+   "liegen",
+   "to lie, to be (somewhere)"
+  ],
+  [
+   "als",
+   "when · one event in the past"
+  ],
+  [
+   "zu sich kommen",
+   "to come round, to regain consciousness"
+  ],
+  [
+   "schmecken",
+   "to taste"
+  ],
+  [
+   "das Blut",
+   "blood"
+  ],
+  [
+   "über",
+   "over, about"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "knien",
+   "to kneel"
+  ],
+  [
+   "der Freund, -e",
+   "friend (m.)"
+  ],
+  [
+   "Matteo",
+   "a first name"
+  ],
+  [
+   "brüllen",
+   "to yell, to roar"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "jeder",
+   "everyone, everybody"
+  ],
+  [
+   "der Atemzug, ¨-e",
+   "breath"
+  ],
+  [
+   "sich anfühlen",
+   "to feel (like)"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "das Messer, -",
+   "knife"
+  ],
+  [
+   "der Krankenwagen, -",
+   "ambulance"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "schmal",
+   "narrow"
+  ],
+  [
+   "der Pfad, -e",
+   "path"
+  ],
+  [
+   "befahren",
+   "to drive on"
+  ],
+  [
+   "deshalb",
+   "that is why, therefore"
+  ],
+  [
+   "schicken",
+   "to send"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Leitstelle, -n",
+   "control centre"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Hubschrauber, -",
+   "helicopter"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Pilot, -en",
+   "pilot"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Platz, ¨-e",
+   "space, room"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "das Landen",
+   "landing"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Luft",
+   "air"
+  ],
+  [
+   "schweben",
+   "to hover, to float"
+  ],
+  [
+   "der Notarzt, ¨-e",
+   "emergency doctor"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "das Seil, -e",
+   "rope"
+  ],
+  [
+   "herunterlassen",
+   "to lower"
+  ],
+  [
+   "befestigen",
+   "to fasten, to attach"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Gurt, -e",
+   "strap, harness"
+  ],
+  [
+   "hinaufziehen",
+   "to pull up"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "sich drehen",
+   "to turn, to spin"
+  ],
+  [
+   "die Tanne, -n",
+   "fir tree"
+  ],
+  [
+   "Matteo",
+   "a first name, genitive"
+  ],
+  [
+   "winzig",
+   "tiny"
+  ],
+  [
+   "entsetzt",
+   "horrified"
+  ],
+  [
+   "das Gesicht, -er",
+   "face"
+  ],
+  [
+   "der Flug, ¨-e",
+   "flight"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "die Klinik, -en",
+   "hospital, clinic"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "operieren",
+   "to operate on"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Rippe, -n",
+   "rib"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "brechen",
+   "to break"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "die Lunge, -n",
+   "lung"
+  ],
+  [
+   "verletzen",
+   "to injure"
+  ],
+  [
+   "der Schutzengel, -",
+   "guardian angel"
+  ],
+  [
+   "meinen",
+   "to say, to think"
+  ],
+  [
+   "die Chirurgin, -nen",
+   "surgeon (f.)"
+  ],
+  [
+   "klopfen",
+   "to knock"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der Helm, -e",
+   "helmet"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Nachttisch, -e",
+   "bedside table"
+  ],
+  [
+   "tief",
+   "low, deep · tiefer: lower"
+  ],
+  [
+   "der Riss, -e",
+   "crack, tear"
+  ],
+  [
+   "laufen",
+   "to go, to run"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Plastik",
+   "plastic"
+  ],
+  [
+   "ohne",
+   "without"
+  ],
+  [
+   "hinzufügen",
+   "to add"
+  ],
+  [
+   "trocken",
+   "dry, drily"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "sich unterhalten",
+   "to have a conversation"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "schon",
+   "already"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "der Umschlag, ¨-e",
+   "envelope"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Briefkasten, ¨-",
+   "letterbox"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "verlangen",
+   "to demand, to require"
+  ],
+  [
+   "die Bergrettung",
+   "mountain rescue"
+  ],
+  [
+   "5840",
+   "5,840"
+  ],
+  [
+   "der Euro, -s",
+   "euro"
+  ],
+  [
+   "die Rechnung, -en",
+   "bill"
+  ],
+  [
+   "sorglos",
+   "carefree, without worrying"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Krankenkasse, -n",
+   "health insurer"
+  ],
+  [
+   "schließlich",
+   "finally, in the end"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "ja",
+   "after all · a small word for something obvious"
+  ],
+  [
+   "versichern",
+   "to insure"
+  ],
+  [
+   "die Kasse, -n",
+   "till, checkout"
+  ],
+  [
+   "bedauern",
+   "to regret"
+  ],
+  [
+   "der Unfall, ¨-e",
+   "accident"
+  ],
+  [
+   "ablehnen",
+   "to refuse, to reject"
+  ],
+  [
+   "die Rettung, -en",
+   "rescue"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "der Berg, -e",
+   "mountain"
+  ],
+  [
+   "gehören zu",
+   "to be part of"
+  ],
+  [
+   "das Ausland",
+   "foreign countries, abroad"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "üblich",
+   "usual"
+  ],
+  [
+   "die Leistung, -en",
+   "benefit, service"
+  ],
+  [
+   "fluchen",
+   "to swear, to curse"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "laut",
+   "loud, loudly"
+  ],
+  [
+   "die Nachbarin, -nen",
+   "neighbour (f.)"
+  ],
+  [
+   "weinen",
+   "to cry"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "kämpfen",
+   "to fight"
+  ],
+  [
+   "Widerspruch einlegen",
+   "to lodge an objection"
+  ],
+  [
+   "fristgerecht",
+   "in time, within the deadline"
+  ],
+  [
+   "bitten (um)",
+   "to ask for"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "der Arzt, ¨-e",
+   "doctor"
+  ],
+  [
+   "der Bericht, -e",
+   "report"
+  ],
+  [
+   "sich durchtelefonieren",
+   "to phone one’s way through"
+  ],
+  [
+   "die Abteilung, -en",
+   "department"
+  ],
+  [
+   "irgendwann",
+   "at some point"
+  ],
+  [
+   "erwischen",
+   "to catch, to get hold of"
+  ],
+  [
+   "die Beraterin, -nen",
+   "consultant (f.)"
+  ],
+  [
+   "von",
+   "from the, of the · von + dem"
+  ],
+  [
+   "der Bildschirm, -e",
+   "screen"
+  ],
+  [
+   "ablesen",
+   "to read off"
+  ],
+  [
+   "sondern",
+   "but rather, but instead"
+  ],
+  [
+   "zuhören",
+   "to listen"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "zufällig",
+   "by chance"
+  ],
+  [
+   "das Mitglied, -er",
+   "member"
+  ],
+  [
+   "der Wanderverein, -e",
+   "hiking club"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "die Frau, -en",
+   "woman"
+  ],
+  [
+   "verneinen",
+   "to say no, to deny"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "die Küche, -n",
+   "kitchen"
+  ],
+  [
+   "das Geburtstagsgeschenk, -e",
+   "birthday present"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "dein",
+   "your"
+  ],
+  [
+   "die Tante, -n",
+   "aunt"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Schublade, -n",
+   "drawer"
+  ],
+  [
+   "ungeöffnet",
+   "unopened"
+  ],
+  [
+   "der Ausweis, -e",
+   "ID card"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "der Alpenverein, -e",
+   "Alpine club, genitive"
+  ],
+  [
+   "der Beitrag, ¨-e",
+   "contribution"
+  ],
+  [
+   "die Versicherung, -en",
+   "insurance"
+  ],
+  [
+   "enthalten",
+   "contained"
+  ],
+  [
+   "und zwar",
+   "namely, to be precise"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "solche",
+   "such"
+  ],
+  [
+   "der Notfall, ¨-e",
+   "emergency"
+  ],
+  [
+   "der Verein, -e",
+   "club, association"
+  ],
+  [
+   "überweisen",
+   "to transfer (money)"
+  ],
+  [
+   "voll",
+   "full"
+  ],
+  [
+   "der Betrag, ¨-e",
+   "amount (of money)"
+  ],
+  [
+   "innerhalb (von)",
+   "within"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "wandern",
+   "to hike"
+  ],
+  [
+   "vorsichtig",
+   "careful"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "der Rucksack, ¨-e",
+   "rucksack"
+  ],
+  [
+   "stecken",
+   "to be (inside something)"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "die Kopie, -n",
+   "copy"
+  ],
+  [
+   "ihr",
+   "her · dative feminine"
+  ],
+  [
+   "die Police, -n",
+   "insurance policy"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "groß",
+   "big (superlative: biggest)"
+  ],
+  [
+   "der Blumenstrauß, ¨-e",
+   "bunch of flowers"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "Augsburg",
+   "a city in Bavaria"
+  ],
+  [
+   "kaufen",
+   "to buy"
+  ]
+ ],
+ "forms": [
+  [
+   "können",
+   "Präsens",
+   "present",
+   [
+    "kann erinnern",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can remember"
+   ]
+  ],
+  [
+   "erinnern",
+   "Infinitiv",
+   "base form",
+   [
+    "kann erinnern",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "can remember"
+   ]
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   [
+    "machen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to take"
+   ]
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "machen wollte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "wanted to take"
+   ]
+  ],
+  [
+   "fehlen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "liegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schmecken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "knien",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "brüllen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anfühlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anfühlen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "konnte befahren",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could drive on"
+   ]
+  ],
+  [
+   "befahren",
+   "Infinitiv",
+   "base form",
+   [
+    "konnte befahren",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could drive on"
+   ]
+  ],
+  [
+   "schicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bleiben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schweben",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde heruntergelassen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was lowered"
+   ]
+  ],
+  [
+   "herunterlassen",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde heruntergelassen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was lowered"
+   ]
+  ],
+  [
+   "befestigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinaufziehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinaufziehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "drehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "dauern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde operiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was operated on"
+   ]
+  ],
+  [
+   "operieren",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde operiert",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was operated on"
+   ]
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "waren gebrochen",
+    "Zustandspassiv",
+    "passive, a state",
+    "were broken"
+   ]
+  ],
+  [
+   "brechen",
+   "Partizip II",
+   "past participle",
+   [
+    "waren gebrochen",
+    "Zustandspassiv",
+    "passive, a state",
+    "were broken"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte verletzt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had injured"
+   ]
+  ],
+  [
+   "verletzen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte verletzt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had injured"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "klopfen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "laufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinzufügen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinzufügen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "unterhalten",
+   "Infinitiv",
+   "base form",
+   [
+    "unterhalten",
+    "Konjunktiv II mit „würde“",
+    "would + verb",
+    "would talk"
+   ]
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "konnte lachen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could laugh"
+   ]
+  ],
+  [
+   "lachen",
+   "Infinitiv",
+   "base form",
+   [
+    "konnte lachen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could laugh"
+   ]
+  ],
+  [
+   "verlangen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war versichert",
+    "Zustandspassiv",
+    "passive, a state",
+    "was insured"
+   ]
+  ],
+  [
+   "versichern",
+   "Partizip II",
+   "past participle",
+   [
+    "war versichert",
+    "Zustandspassiv",
+    "passive, a state",
+    "was insured"
+   ]
+  ],
+  [
+   "bedauern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ablehnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ablehnen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "gehören",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "fluchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "weinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kämpfen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "einlegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einlegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "bitten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchtelefonieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "durchtelefonieren",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "erwischen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ablesen",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "zuhören",
+   "Präteritum",
+   "simple past, joined at the end of the clause",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   [
+    "wollte verneinen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was about to say no"
+   ]
+  ],
+  [
+   "verneinen",
+   "Infinitiv",
+   "base form",
+   [
+    "wollte verneinen",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "was about to say no"
+   ]
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "enthalten",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "überweisen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wandern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stecken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kaufen",
+   "Infinitiv",
+   "base form",
+   [
+    "kaufen konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could buy"
+   ]
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   [
+    "kaufen konnte",
+    "Modalverb + Infinitiv",
+    "modal verb",
+    "could buy"
+   ]
+  ]
+ ]
+}

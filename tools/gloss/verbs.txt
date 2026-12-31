@@ -1188,3 +1188,122 @@ zaubern|zaubert|zauberte|hat gezaubert
 zuzwinkern|zwinkert zu|zwinkerte zu|hat zugezwinkert
 überholen|überholt|überholte|hat überholt
 verzeihen|verzeiht|verzieh|hat verziehen
+verloben|verlobt|verlobte|hat verlobt
+hervorstoßen|stößt hervor|stieß hervor|hat hervorgestoßen
+packen|packt|packte|hat gepackt
+betrügen|betrügt|betrog|hat betrogen
+lieben|liebt|liebte|hat geliebt
+anbrüllen|brüllt an|brüllte an|hat angebrüllt
+anschreien|schreit an|schrie an|hat angeschrien
+heulen|heult|heulte|hat geheult
+überreden|überredet|überredete|hat überredet
+weglaufen|läuft weg|lief weg|ist weggelaufen
+läuten|läutet|läutete|hat geläutet
+segnen|segnet|segnete|hat gesegnet
+zuflüstern|flüstert zu|flüsterte zu|hat zugeflüstert
+beichten|beichtet|beichtete|hat gebeichtet
+anstarren|starrt an|starrte an|hat angestarrt
+gehorchen|gehorcht|gehorchte|hat gehorcht
+verkriechen|verkriecht|verkroch|hat verkrochen
+schämen|schämt|schämte|hat geschämt
+bemitleiden|bemitleidet|bemitleidete|hat bemitleidet
+schlichten|schlichtet|schlichtete|hat geschlichtet
+zuschlagen|schlägt zu|schlug zu|hat zugeschlagen
+verabscheuen|verabscheut|verabscheute|hat verabscheut
+mitpfeifen|pfeift mit|pfiff mit|hat mitgepfiffen
+runzeln|runzelt|runzelte|hat gerunzelt
+blockieren|blockiert|blockierte|hat blockiert
+hereinfallen|fällt herein|fiel herein|ist hereingefallen
+erwischen|erwischt|erwischte|hat erwischt
+mitlesen|liest mit|las mit|hat mitgelesen
+prusten|prustet|prustete|hat geprustet
+anbeißen|beißt an|biss an|hat angebissen
+klicken|klickt|klickte|hat geklickt
+zirpen|zirpt|zirpte|hat gezirpt
+verhungern|verhungert|verhungerte|ist verhungert
+spotten|spottet|spottete|hat gespottet
+fressen|frisst|fraß|hat gefressen
+heranwachsen|wächst heran|wuchs heran|ist herangewachsen
+verschlingen|verschlingt|verschlang|hat verschlungen
+rösten|röstet|röstete|hat geröstet
+verziehen|verzieht|verzog|hat verzogen
+zurückweichen|weicht zurück|wich zurück|ist zurückgewichen
+kreischen|kreischt|kreischte|hat gekreischt
+filmen|filmt|filmte|hat gefilmt
+zugreifen|greift zu|griff zu|hat zugegriffen
+kauen|kaut|kaute|hat gekaut
+ekeln|ekelt|ekelte|hat geekelt
+vergiften|vergiftet|vergiftete|hat vergiftet
+schlucken|schluckt|schluckte|hat geschluckt
+streicheln|streichelt|streichelte|hat gestreichelt
+mahlen|mahlt|mahlte|hat gemahlen
+verheimlichen|verheimlicht|verheimlichte|hat verheimlicht
+nachnehmen|nimmt nach|nahm nach|hat nachgenommen
+wischen|wischt|wischte|hat gewischt
+verbannen|verbannt|verbannte|hat verbannt
+zusammentragen|trägt zusammen|trug zusammen|hat zusammengetragen
+anhalten|hält an|hielt an|hat angehalten
+losmarschieren|marschiert los|marschierte los|ist losmarschiert
+spendieren|spendiert|spendierte|hat spendiert
+verhaften|verhaftet|verhaftete|hat verhaftet
+vorzählen|zählt vor|zählte vor|hat vorgezählt
+befehlen|befiehlt|befahl|hat befohlen
+amüsieren|amüsiert|amüsierte|hat amüsiert
+schnappen|schnappt|schnappte|hat geschnappt
+beteuern|beteuert|beteuerte|hat beteuert
+verurteilen|verurteilt|verurteilte|hat verurteilt
+begnadigen|begnadigt|begnadigte|hat begnadigt
+wegwischen|wischt weg|wischte weg|hat weggewischt
+mitreißen|reißt mit|riss mit|hat mitgerissen
+stauen|staut|staute|hat gestaut
+zerschlagen|zerschlägt|zerschlug|hat zerschlagen
+klammern|klammert|klammerte|hat geklammert
+aufheulen|heult auf|heulte auf|hat aufgeheult
+verstummen|verstummt|verstummte|ist verstummt
+ertrinken|ertrinkt|ertrank|ist ertrunken
+schrubben|schrubbt|schrubbte|hat geschrubbt
+verwandeln|verwandelt|verwandelte|hat verwandelt
+ankern|ankert|ankerte|hat geankert
+ertönen|ertönt|ertönte|ist ertönt
+strömen|strömt|strömte|ist geströmt
+ernähren|ernährt|ernährte|hat ernährt
+vorhalten|hält vor|hielt vor|hat vorgehalten
+eskalieren|eskaliert|eskalierte|ist eskaliert
+klettern|klettert|kletterte|ist geklettert
+einstürzen|stürzt ein|stürzte ein|ist eingestürzt
+drohen|droht|drohte|hat gedroht
+einberufen|beruft ein|berief ein|hat einberufen
+brüllen|brüllt|brüllte|hat gebrüllt
+übernachten|übernachtet|übernachtete|hat übernachtet
+versinken|versinkt|versank|ist versunken
+anknurren|knurrt an|knurrte an|hat angeknurrt
+kursieren|kursiert|kursierte|ist kursiert
+mitlachen|lacht mit|lachte mit|hat mitgelacht
+einmischen|mischt ein|mischte ein|hat eingemischt
+einsperren|sperrt ein|sperrte ein|hat eingesperrt
+knacken|knackt|knackte|hat geknackt
+vorladen|lädt vor|lud vor|hat vorgeladen
+rüberrutschen|rutscht rüber|rutschte rüber|ist rübergerutscht
+knien|kniet|kniete|hat gekniet
+befahren|befährt|befuhr|hat befahren
+schweben|schwebt|schwebte|hat geschwebt
+herunterlassen|lässt herunter|ließ herunter|hat heruntergelassen
+befestigen|befestigt|befestigte|hat befestigt
+hinaufziehen|zieht hinauf|zog hinauf|hat hinaufgezogen
+operieren|operiert|operierte|hat operiert
+durchtelefonieren|telefoniert durch|telefonierte durch|hat durchtelefoniert
+verneinen|verneint|verneinte|hat verneint
+erschießen|erschießt|erschoss|hat erschossen
+verschlucken|verschluckt|verschluckte|hat verschluckt
+mitspielen|spielt mit|spielte mit|hat mitgespielt
+stinken|stinkt|stank|hat gestunken
+duften|duftet|duftete|hat geduftet
+befreien|befreit|befreite|hat befreit
+umstürzen|stürzt um|stürzte um|ist umgestürzt
+erstarren|erstarrt|erstarrte|ist erstarrt
+rollen|rollt|rollte|ist gerollt
+umschreiben|schreibt um|schrieb um|hat umgeschrieben
+jubeln|jubelt|jubelte|hat gejubelt
+umwerfen|wirft um|warf um|hat umgeworfen
+hauchen|haucht|hauchte|hat gehaucht
+blitzen|blitzt|blitzte|hat geblitzt
