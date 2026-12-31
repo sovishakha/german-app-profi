@@ -13,9 +13,11 @@ import android.webkit.*;
 import java.io.*;
 import java.util.*;
 
-/** Shows the web app from the files inside the APK. The app has no internet permission, so nothing can be loaded or sent. */
+/** Shows the web app from the files inside the APK. The only thing it may reach on the internet is the optional account, at the addresses in ACCOUNT. */
 public class Main extends Activity {
   static final String HOST = "appassets.androidplatform.net";
+  /** Signing in, renewing the sign-in, and the stored progress. */
+  static final List<String> ACCOUNT = Arrays.asList("identitytoolkit.googleapis.com", "securetoken.googleapis.com", "firestore.googleapis.com");
   WebView web;
   volatile TextToSpeech tts;
   volatile boolean german;
@@ -65,6 +67,7 @@ public class Main extends Activity {
           p = p == null || p.equals("/") ? "index.html" : p.substring(1);
           try { return answer(200, "OK", type(p), getAssets().open("site/" + p)); } catch (IOException e) { /* 404 below */ }
         }
+        if ("https".equals(r.getUrl().getScheme()) && ACCOUNT.contains(r.getUrl().getHost())) return null;
         return answer(404, "Not Found", "text/plain", new ByteArrayInputStream(new byte[0]));
       }
       @Override public boolean shouldOverrideUrlLoading(WebView v, String url) { return !url.startsWith("https://" + HOST + "/"); }

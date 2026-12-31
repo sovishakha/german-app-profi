@@ -1,6 +1,6 @@
 #!/bin/bash
 # Builds the Android app from ../site. Needs: apt install aapt apksigner zipalign dalvik-exchange, a JDK 17 or newer, curl for the first run.
-# Built against the Android 14 framework, taken from Maven Central. No reflection, no internet permission: virus scanners distrust both.
+# Built against the Android 14 framework, taken from Maven Central. No reflection: virus scanners distrust it. The internet permission is only for the optional account.
 # The key and its password are not in the repository: KEY names the keystore, KS_PASS or the file KS_PASS_FILE (default ~/.profi-key-password) gives the password.
 # Usage: build.sh <versionCode> <versionName> <out.apk>. The signing key must stay the same, or updates won't install over the old app.
 set -e

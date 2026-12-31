@@ -120,9 +120,9 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4;stro
 .chip.u{opacity:.18;pointer-events:none}
 .line{min-height:116px;border-radius:16px;background:var(--well);padding:12px;display:flex;flex-wrap:wrap;gap:9px;align-content:flex-start}
 .line .chip{background:var(--f);color:var(--k);box-shadow:none}
-textarea,input[type=text]{width:100%;font-size:var(--t3);padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg)}
+textarea,input:is([type=text],[type=email],[type=password]){width:100%;font-size:var(--t3);padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg)}
 textarea{min-height:112px;resize:vertical;line-height:1.5}
-textarea:focus,input[type=text]:focus{border-color:var(--ink);outline:0}
+textarea:focus,input:is([type=text],[type=email],[type=password]):focus{border-color:var(--ink);outline:0}
 .play{width:88px;height:88px;border-radius:50%;background:var(--f);color:var(--k);border:3px solid var(--k);display:grid;place-items:center}
 .play svg{width:40px;height:40px}
 .kw{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.kw span{padding:3px 11px;border-radius:9px;box-shadow:inset 0 0 0 1.5px var(--line);font-size:var(--t5)}
@@ -329,3 +329,4 @@ input[type=time]{font-size:var(--t4);min-height:44px;padding:6px 12px;border-rad
 .btn.xl{display:flex;align-items:center;width:max-content;justify-self:start;margin:12px 0 0;white-space:nowrap}.lesson .btn.xl{margin-top:4px}
 
 #tx_ textarea{min-height:168px}
+.kto{display:grid;gap:14px}.kto h1{font-size:var(--t2)}.kto label{font-weight:600;margin-bottom:-8px}.kto .lnk{justify-self:start}.kto .btn+.btn{margin-top:4px}.gtip+.gtip{margin-top:10px}
