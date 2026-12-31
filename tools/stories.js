@@ -66,4 +66,4 @@ fs.writeFileSync(`${out}/index.json`,JSON.stringify(index,null,1));
 console.log(index);
 // The Krimi, a series of its own beside the stories
 const kr=require('./krimi.js');for(const l of kr)fs.writeFileSync(`${out}/${l.id}.json`,JSON.stringify(l,null,1));
-fs.writeFileSync(`${out}/krimi.json`,JSON.stringify(kr.map(({id,title,level,blurb},i)=>({id,title,level,theme:['Krimi','Drama','Romanze'][i/10|0],blurb,s:(i/10|0)+1,color:['#f0503c','#2fa99b','#ec6a94'][i/10|0],cover:1})),null,1));
+fs.writeFileSync(`${out}/krimi.json`,JSON.stringify(kr.map(({id,title,level,blurb},i)=>({id,title,level,theme:['Krimi','Drama','Romanze','Übernahme'][i/10|0],blurb,s:(i/10|0)+1,color:['#f0503c','#2fa99b','#ec6a94','#6b9bf0'][i/10|0],cover:1})),null,1));

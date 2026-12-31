@@ -1,0 +1,1266 @@
+{
+ "id": "k33",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Das Organigramm kam an einem Freitag um sechzehn Uhr fünfzig.",
+    "Wer unangenehme Nachrichten hat, verschickt sie kurz vor dem Wochenende, das war auch bei Brightwell so.",
+    "Vor dem Schwarzen Brett bildete sich eine Traube von Menschen."
+   ],
+   "enS": [
+    "The organisation chart came on a Friday at ten to five.",
+    "If you have unpleasant news, you send it shortly before the weekend; that was no different at Brightwell.",
+    "A cluster of people formed in front of the noticeboard."
+   ],
+   "en": "The organisation chart came on a Friday at ten to five. If you have unpleasant news, you send it shortly before the weekend; that was no different at Brightwell. A cluster of people formed in front of the noticeboard.",
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "3": 1,
+     "4": 2,
+     "11": 3
+    },
+    {
+     "4": 4
+    }
+   ],
+   "w": [
+    [
+     0,
+     -2,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     -12,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    [
+     26,
+     18,
+     27,
+     27,
+     28,
+     29,
+     30,
+     -32,
+     32,
+     33
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Lauter Kästchen, lauter Linien, und die meisten Pfeile führten nach Chicago.",
+    "„Head of People“, las der Pförtner vor. „Gibt es auch einen für Tiere?“",
+    "Ein paar lachten, aber nur kurz."
+   ],
+   "enS": [
+    "Nothing but boxes, nothing but lines, and most of the arrows led to Chicago.",
+    "“Head of People,” the porter read out. “Is there one for animals too?”",
+    "A few people laughed, but only briefly."
+   ],
+   "en": "Nothing but boxes, nothing but lines, and most of the arrows led to Chicago. “Head of People,” the porter read out. “Is there one for animals too?” A few people laughed, but only briefly.",
+   "f": [
+    {
+     "8": 5
+    },
+    {
+     "3": 6,
+     "6": 7,
+     "7": 8
+    },
+    {
+     "2": 9
+    }
+   ],
+   "w": [
+    [
+     -35,
+     35,
+     34,
+     36,
+     37,
+     38,
+     39,
+     -41,
+     41,
+     42,
+     43
+    ],
+    [
+     44,
+     44,
+     44,
+     45,
+     46,
+     47,
+     45,
+     48,
+     49,
+     22,
+     50,
+     51,
+     52
+    ],
+    [
+     53,
+     54,
+     55,
+     56,
+     57,
+     16
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Yesim fand sich in der Mitte, verbunden mit Courtney durch eine dicke und mit Seidel durch eine gestrichelte Linie.",
+    "Sie berichtete jetzt also an zwei Vorgesetzte, die sich nicht einig waren.",
+    "Zuständig war sie laut Kästchen für „Change“, was auch immer das bedeutete."
+   ],
+   "enS": [
+    "Yesim found herself in the middle, connected to Courtney by a thick line and to Seidel by a dotted one.",
+    "So now she reported to two superiors who did not agree with each other.",
+    "According to the box she was responsible for “Change”, whatever that meant."
+   ],
+   "en": "Yesim found herself in the middle, connected to Courtney by a thick line and to Seidel by a dotted one. So now she reported to two superiors who did not agree with each other. According to the box she was responsible for “Change”, whatever that meant.",
+   "f": [
+    {
+     "1": 10,
+     "6": 11
+    },
+    {
+     "1": 12,
+     "11": 13
+    },
+    {
+     "1": 3,
+     "11": 14
+    }
+   ],
+   "w": [
+    [
+     58,
+     59,
+     29,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     30,
+     67,
+     37,
+     64,
+     68,
+     66,
+     30,
+     -70,
+     36
+    ],
+    [
+     70,
+     71,
+     72,
+     73,
+     3,
+     74,
+     -76,
+     76,
+     29,
+     77,
+     78,
+     79
+    ],
+    [
+     -81,
+     21,
+     15,
+     -82,
+     35,
+     51,
+     82,
+     83,
+     83,
+     83,
+     20,
+     84
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Wo bin ich?“, fragte Eberhard Köhn.",
+    "Er leitete seit zweiundzwanzig Jahren die Prüfabteilung, in der jede Waage geeicht wurde.",
+    "Sein Finger fuhr über das Papier, von oben nach unten und wieder zurück."
+   ],
+   "enS": [
+    "“Where am I?” asked Eberhard Köhn.",
+    "For twenty-two years he had been head of the testing department, where every scale was calibrated.",
+    "His finger moved over the paper, from top to bottom and back again."
+   ],
+   "en": "“Where am I?” asked Eberhard Köhn. For twenty-two years he had been head of the testing department, where every scale was calibrated. His finger moved over the paper, from top to bottom and back again.",
+   "f": [
+    {
+     "3": 15
+    },
+    {
+     "1": 16,
+     "11": 17,
+     "12": 18
+    },
+    {
+     "2": 19
+    }
+   ],
+   "w": [
+    [
+     85,
+     86,
+     87,
+     88,
+     89,
+     90
+    ],
+    [
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     60,
+     61,
+     98,
+     99,
+     -101,
+     101
+    ],
+    [
+     102,
+     103,
+     104,
+     105,
+     20,
+     106,
+     32,
+     107,
+     108,
+     109,
+     37,
+     110,
+     111
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Die Prüfabteilung war da, aber in dem Kästchen für die Leitung stand nur „N. N.“.",
+    "„Vielleicht ein Druckfehler“, sagte Yesim und schämte sich im selben Moment dafür.",
+    "Köhn nahm seine Brille ab, putzte sie und setzte sie wieder auf."
+   ],
+   "enS": [
+    "The testing department was there, but in the box for its head it only said “N. N.”.",
+    "“Perhaps a printing error,” said Yesim and was ashamed of it at that very moment.",
+    "Köhn took off his glasses, cleaned them and put them back on."
+   ],
+   "en": "The testing department was there, but in the box for its head it only said “N. N.”. “Perhaps a printing error,” said Yesim and was ashamed of it at that very moment. Köhn took off his glasses, cleaned them and put them back on.",
+   "f": [
+    {
+     "2": 3,
+     "11": 20
+    },
+    {
+     "3": 21,
+     "6": 22
+    },
+    {
+     "1": 23,
+     "4": 24,
+     "5": 25,
+     "8": 26,
+     "11": 27
+    }
+   ],
+   "w": [
+    [
+     96,
+     97,
+     21,
+     112,
+     56,
+     60,
+     18,
+     35,
+     51,
+     96,
+     113,
+     114,
+     57,
+     -116,
+     115
+    ],
+    [
+     116,
+     53,
+     117,
+     118,
+     58,
+     37,
+     -120,
+     29,
+     120,
+     121,
+     122,
+     123
+    ],
+    [
+     90,
+     124,
+     102,
+     125,
+     124,
+     126,
+     15,
+     37,
+     127,
+     15,
+     110,
+     127
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Früher hat man es einem ins Gesicht gesagt“, meinte er.",
+    "Dann ging er zurück in seine Abteilung und eichte die letzten vierzig Waagen des Tages.",
+    "Keine einzige davon wich ab."
+   ],
+   "enS": [
+    "“In the old days they told you to your face,” he said.",
+    "Then he went back to his department and calibrated the last forty scales of the day.",
+    "Not a single one of them was off."
+   ],
+   "en": "“In the old days they told you to your face,” he said. Then he went back to his department and calibrated the last forty scales of the day. Not a single one of them was off.",
+   "f": [
+    {
+     "1": 28,
+     "7": 29,
+     "8": 30
+    },
+    {
+     "1": 31,
+     "3": 32,
+     "8": 33
+    },
+    {
+     "3": 34,
+     "4": 35
+    }
+   ],
+   "w": [
+    [
+     128,
+     13,
+     129,
+     49,
+     4,
+     130,
+     131,
+     118,
+     132,
+     91
+    ],
+    [
+     133,
+     134,
+     91,
+     134,
+     60,
+     102,
+     135,
+     37,
+     100,
+     38,
+     136,
+     137,
+     99,
+     138,
+     139
+    ],
+    [
+     140,
+     141,
+     142,
+     -144,
+     143
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Das leere Kästchen",
+ "level": "B2",
+ "blurb": "Ein neues Organigramm hängt aus. Manche suchen darauf vergeblich ihren Namen.",
+ "clue": {
+  "at": [
+   4,
+   0
+  ],
+  "q": "Was bedeutet „N. N.“ in einem Organigramm?",
+  "o": [
+   "Die Stelle gibt es, aber es steht noch nicht fest, wer sie bekommt.",
+   "Die Stelle wird gestrichen.",
+   "Der Leiter möchte nicht genannt werden."
+  ],
+  "x": "„N. N.“ steht für einen Namen, der noch unbekannt ist. Die Abteilung bleibt also, nur Köhn soll sie offenbar nicht mehr leiten."
+ },
+ "words": [
+  [
+   "das",
+   "that, this"
+  ],
+  [
+   "das Organigramm, -e",
+   "organisation chart"
+  ],
+  [
+   "kommen",
+   "to come"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "der Freitag, -e",
+   "Friday"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "sechzehn",
+   "sixteen"
+  ],
+  [
+   "Uhr",
+   "o’clock"
+  ],
+  [
+   "fünfzig",
+   "fifty"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "unangenehm",
+   "unpleasant"
+  ],
+  [
+   "die Nachricht, -en",
+   "news, message"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "verschicken",
+   "to send (out)"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "kurz",
+   "short, shortly, briefly"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Wochenende, -n",
+   "weekend"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "Brightwell",
+   "the American company"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "das Schwarze Brett",
+   "noticeboard"
+  ],
+  [
+   "sich bilden",
+   "to form"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Traube, -n",
+   "cluster (of people), grape"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "lauter",
+   "nothing but"
+  ],
+  [
+   "das Kästchen, -",
+   "little box"
+  ],
+  [
+   "die Linie, -n",
+   "line"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die meisten",
+   "most"
+  ],
+  [
+   "der Pfeil, -e",
+   "arrow"
+  ],
+  [
+   "führen",
+   "to lead"
+  ],
+  [
+   "nach",
+   "to"
+  ],
+  [
+   "Chicago",
+   "Chicago"
+  ],
+  [
+   "Head of People",
+   "English job title: head of HR"
+  ],
+  [
+   "vorlesen",
+   "to read out"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Pförtner, -",
+   "gatekeeper, porter"
+  ],
+  [
+   "geben",
+   "to give"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "das Tier, -e",
+   "animal"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "ein paar",
+   "a few"
+  ],
+  [
+   "lachen",
+   "to laugh"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "Yesim",
+   "a first name"
+  ],
+  [
+   "finden",
+   "to find"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Mitte",
+   "middle"
+  ],
+  [
+   "verbinden",
+   "to connect"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "Courtney",
+   "a first name"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "dick",
+   "thick"
+  ],
+  [
+   "Seidel",
+   "a surname"
+  ],
+  [
+   "gestrichelt",
+   "dotted, broken (line)"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "berichten",
+   "to report"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "also",
+   "so, therefore"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Vorgesetzte, -n",
+   "superior, boss"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "sich einig sein",
+   "to agree"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "zuständig",
+   "responsible, in charge"
+  ],
+  [
+   "laut",
+   "according to"
+  ],
+  [
+   "der Change",
+   "change (English word used in companies)"
+  ],
+  [
+   "was auch immer",
+   "whatever"
+  ],
+  [
+   "bedeuten",
+   "to mean"
+  ],
+  [
+   "wo",
+   "where"
+  ],
+  [
+   "sein",
+   "am"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Eberhard",
+   "a first name"
+  ],
+  [
+   "Köhn",
+   "a surname"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "leiten",
+   "to lead, to be in charge of"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "zweiundzwanzig",
+   "twenty-two"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Prüfabteilung, -en",
+   "testing department"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "die Waage, -n",
+   "scale, scales"
+  ],
+  [
+   "eichen",
+   "to calibrate officially"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "der Finger, -",
+   "finger"
+  ],
+  [
+   "fahren",
+   "to move (over something)"
+  ],
+  [
+   "über",
+   "over"
+  ],
+  [
+   "das Papier",
+   "paper"
+  ],
+  [
+   "oben",
+   "up, above"
+  ],
+  [
+   "nach",
+   "after"
+  ],
+  [
+   "unten",
+   "down, at the bottom"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "zurück",
+   "back"
+  ],
+  [
+   "da",
+   "there"
+  ],
+  [
+   "die Leitung, -en",
+   "management, the person in charge"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "N. N.",
+   "name not yet known (Latin: nomen nominandum)"
+  ],
+  [
+   "vielleicht",
+   "maybe, perhaps"
+  ],
+  [
+   "der Druckfehler, -",
+   "printing error"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "sich schämen",
+   "to be ashamed"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "der Moment, -e",
+   "moment"
+  ],
+  [
+   "dafür",
+   "on the other hand, in return"
+  ],
+  [
+   "abnehmen",
+   "to take off"
+  ],
+  [
+   "die Brille, -n",
+   "glasses"
+  ],
+  [
+   "putzen",
+   "to clean"
+  ],
+  [
+   "aufsetzen",
+   "to put on"
+  ],
+  [
+   "früher",
+   "in the past; used to"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "in",
+   "into the · in + das"
+  ],
+  [
+   "jemandem etwas ins Gesicht sagen",
+   "to tell somebody something to their face"
+  ],
+  [
+   "meinen",
+   "to mean, to say, to think"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "zurückgehen",
+   "to go back"
+  ],
+  [
+   "die Abteilung, -en",
+   "department"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "einzig",
+   "only"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "abweichen",
+   "to deviate, to be off"
+  ]
+ ],
+ "forms": [
+  [
+   "kommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verschicken",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bilden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "führen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "vorlesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "vorlesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "geben",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "lachen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "finden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verbinden",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "berichten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "bedeuten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "leiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "eichen",
+   "Partizip II",
+   "past participle",
+   [
+    "geeicht wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was calibrated"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "geeicht wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was calibrated"
+   ]
+  ],
+  [
+   "fahren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schämen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abnehmen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abnehmen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "putzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufsetzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "aufsetzen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat gesagt",
+    "Perfekt",
+    "present perfect",
+    "told"
+   ]
+  ],
+  [
+   "sagen",
+   "Partizip II",
+   "past participle",
+   [
+    "hat gesagt",
+    "Perfekt",
+    "present perfect",
+    "told"
+   ]
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückgehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zurückgehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "eichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abweichen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "abweichen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

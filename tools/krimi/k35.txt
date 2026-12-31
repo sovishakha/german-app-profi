@@ -1,0 +1,27 @@
+# k35 | Projekt Feder | C1 | Eine Tabelle landet beim falschen Empfänger. Danach schläft Yesim schlecht.
+==
+Die Datei hieß „Feder_final_neu3“ und war nicht für Yesim bestimmt. = The file was called “Feder_final_neu3” and was not intended for Yesim.
+Einer der Berater hatte sich beim Adressieren vertippt. = One of the consultants had mistyped the address.
+Sie hätte sie ungelesen löschen müssen, aber sie war Controllerin, und es war eine Tabelle. = She should have deleted it unread, but she was a controller, and it was a spreadsheet.
+==
+In der linken Spalte standen die Kosten von Göppingen, in der rechten die eines Werks in Tennessee. = In the left column were the costs of Göppingen, in the right those of a plant in Tennessee.
+Darunter, fett gedruckt, ein Datum: der einunddreißigste März. = Below, in bold print, a date: the thirty-first of March.
+Yesim las die letzte Zeile dreimal, bevor sie sie begriff. = Yesim read the last line three times before she grasped it.
+„Standort Göppingen: Marke behalten, Fertigung verlagern, Gebäude verwerten.“ = “Göppingen site: keep the brand, relocate production, realise the buildings.”
+==
+Zehn Minuten später rief der Berater an, merklich blass sogar am Telefon. = Ten minutes later the consultant called, noticeably pale even over the phone.
+„Ich muss Sie auf Ihre Verschwiegenheitspflicht hinweisen“, stammelte er. = “I have to point out your duty of confidentiality,” he stammered.
+„Wer davon weiß und redet, riskiert eine fristlose Kündigung.“ = “Anybody who knows about it and talks risks dismissal without notice.”
+==
+In der Pause erzählte die Buchhalterin, sie habe endlich eine Wohnung gekauft, gleich um die Ecke. = During the break the accountant said she had finally bought a flat, just round the corner.
+„Bei Hagedorn ist man ja sicher“, sagte sie und strahlte. = “You’re safe at Hagedorn, after all,” she said, beaming.
+Yesim gratulierte ihr und brachte keinen Bissen mehr hinunter. = Yesim congratulated her and couldn’t get another bite down.
+==
+Abends saß sie bei ihrem Bruder in der Küche und drehte einen Löffel in der Hand. = In the evening she sat in her brother’s kitchen turning a spoon in her hand.
+„Angenommen, jemand wüsste, dass ein Haus abgerissen wird“, begann sie. = “Suppose somebody knew that a house was going to be pulled down,” she began.
+„Und die Leute darin kaufen gerade neue Gardinen.“ = “And the people in it are just buying new curtains.”
+==
+Ihr Bruder schob ihr einen Teller hin. = Her brother pushed a plate towards her.
+„Dann würde ich zuerst nachmessen, ob das Haus wirklich so baufällig ist, wie behauptet wird“, sagte er. = “Then I’d first measure whether the house is really as dilapidated as people claim,” he said.
+Er war Maurer und meinte es vermutlich wörtlich. = He was a bricklayer and probably meant it literally.
+K 4.2 | Warum spricht Yesim von einem Haus und von Gardinen? | Weil sie von der geplanten Schließung nichts verraten darf. ; Weil die Buchhalterin neue Gardinen braucht. ; Weil ihr Bruder ein Haus abreißen will. | „Angenommen, jemand wüsste“: Mit einem erfundenen Fall fragt sie um Rat, ohne ihre Pflicht zu verletzen. Das Haus ist die Fabrik.

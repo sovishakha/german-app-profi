@@ -1307,3 +1307,34 @@ jubeln|jubelt|jubelte|hat gejubelt
 umwerfen|wirft um|warf um|hat umgeworfen
 hauchen|haucht|hauchte|hat gehaucht
 blitzen|blitzt|blitzte|hat geblitzt
+zusammenführen|führt zusammen|führte zusammen|hat zusammengeführt
+eichen|eicht|eichte|hat geeicht
+anhören|hört an|hörte an|hat angehört
+umblättern|blättert um|blätterte um|hat umgeblättert
+entlassen|entlässt|entließ|hat entlassen
+scrollen|scrollt|scrollte|hat gescrollt
+vertippen|vertippt|vertippte|hat vertippt
+verwerten|verwertet|verwertete|hat verwertet
+stammeln|stammelt|stammelte|hat gestammelt
+strahlen|strahlt|strahlte|hat gestrahlt
+gratulieren|gratuliert|gratulierte|hat gratuliert
+abreißen|reißt ab|riss ab|hat abgerissen
+nachmessen|misst nach|maß nach|hat nachgemessen
+einreichen|reicht ein|reichte ein|hat eingereicht
+anzeigen|zeigt an|zeigte an|hat angezeigt
+tagen|tagt|tagte|hat getagt
+verfinstern|verfinstert|verfinsterte|hat verfinstert
+einfrieren|friert ein|fror ein|ist eingefroren
+abwiegen|wiegt ab|wog ab|hat abgewogen
+räumen|räumt|räumte|hat geräumt
+schönreden|redet schön|redete schön|hat schöngeredet
+zumuten|mutet zu|mutete zu|hat zugemutet
+zusehen|sieht zu|sah zu|hat zugesehen
+zusammenfalten|faltet zusammen|faltete zusammen|hat zusammengefaltet
+hinschieben|schiebt hin|schob hin|hat hingeschoben
+hinunterbringen|bringt hinunter|brachte hinunter|hat hinuntergebracht
+aufatmen|atmet auf|atmete auf|hat aufgeatmet
+nachsehen|sieht nach|sah nach|hat nachgesehen
+einpacken|packt ein|packte ein|hat eingepackt
+hineinlegen|legt hinein|legte hinein|hat hineingelegt
+dazulegen|legt dazu|legte dazu|hat dazugelegt

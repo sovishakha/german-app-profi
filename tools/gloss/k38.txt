@@ -1,0 +1,12 @@
+schaltete@1.2 ein@1.2=einschalten|to switch on
+wandte@2.3 ein@2.3=einwenden|to object*
+fror@5.2 ein@5.2=einfrieren|to freeze*
+Vorstand@0.0=der Vorstand, ¨-e|board (of directors)*
+Unter@0.2=unter|below, under
+holte@2.0 Luft@2.0=Luft holen|to take a breath
+danach@2.1=danach|according to it, on that basis
+atmete@3.2 auf@3.2=aufatmen|to breathe a sigh of relief*
+heißt@4.0=heißen|to mean
+hielt@4.1=halten|to hold
+Da@4.1=da|then, at that moment
+lag@5.2 am@5.2=liegen an|to be because of

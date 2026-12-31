@@ -1,0 +1,12 @@
+Alten@2.1=alles bleibt beim Alten|everything stays as it was
+bleibt@2.1=alles bleibt beim Alten|everything stays as it was
+Spur@2.2=eine Spur|a touch, a trace*
+las@2.0 ab@2.0=ablesen|to read out (from a sheet)
+Blatt=das Blatt, ¨-er|sheet (of paper)
+vom@2.0=von|from the
+dafür@3.0=dafür|for it
+faltete@3.1 zusammen@3.1=zusammenfalten|to fold up*
+an@3.2 Stelle@3.2=an jemandes Stelle|in somebody’s place
+fing@4.2 an@4.2=anfangen|to begin
+meisten@5.2=am meisten|most (of all)
+sein@3.1=sein|his

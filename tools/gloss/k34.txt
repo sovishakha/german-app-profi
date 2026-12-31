@@ -1,0 +1,17 @@
+drucken@2.0 aus@2.0=ausdrucken|to print out
+Ruhe@2.2=in aller Ruhe|calmly, without hurrying
+blätterte@2.2 um@2.2=umblättern|to turn the page*
+heute@3.2 auf@3.2 morgen@3.2=von heute auf morgen|from one day to the next*
+geraten@4.0=raten|to advise
+Wollte@5.2=wollen|to want to
+Kündigung=die Kündigung, -en|dismissal, notice
+Anhang@0.0=der Anhang, ¨-e|attachment*
+gesperrt=sperren|to block
+Frist@2.3=die Frist, -en|here: notice period*
+Dafür@3.2=dafür|in return
+Seiten@3.2=die Seite, -n|side
+werde@4.2=werden|will (future)
+Platz@5.0=der Platz, ¨-e|place, seat
+ging@5.2=nicht aus dem Kopf gehen|not to leave one’s mind
+Kopf@5.2=nicht aus dem Kopf gehen|not to leave one’s mind
+sein@0.2=sein|his

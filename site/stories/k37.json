@@ -1,0 +1,1212 @@
+{
+ "id": "k37",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Yesim rechnete zwei Nächte lang, erst am Schreibtisch, dann auf dem Küchenboden.",
+    "Auf den ersten Blick wirkte alles sauber.",
+    "Göppingen war angeblich um vierzig Prozent teurer als Tennessee."
+   ],
+   "enS": [
+    "Yesim calculated for two nights, first at her desk, then on the kitchen floor.",
+    "At first glance everything looked clean.",
+    "Göppingen was supposedly forty per cent more expensive than Tennessee."
+   ],
+   "en": "Yesim calculated for two nights, first at her desk, then on the kitchen floor. At first glance everything looked clean. Göppingen was supposedly forty per cent more expensive than Tennessee.",
+   "f": [
+    {
+     "1": 0
+    },
+    {
+     "4": 1
+    },
+    {
+     "1": 2
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     9,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Dann stieß sie auf die Stromkosten.",
+    "Sie tauchten in Zeile zwölf auf und in Zeile einunddreißig noch einmal, unter einem anderen Namen.",
+    "Die Miete war ebenfalls drin, obwohl die Gebäude der Firma gehörten."
+   ],
+   "enS": [
+    "Then she came across the electricity costs.",
+    "They appeared in line twelve and once more in line thirty-one, under a different name.",
+    "The rent was in there as well, although the buildings belonged to the company."
+   ],
+   "en": "Then she came across the electricity costs. They appeared in line twelve and once more in line thirty-one, under a different name. The rent was in there as well, although the buildings belonged to the company.",
+   "f": [
+    {
+     "1": 3
+    },
+    {
+     "1": 4,
+     "5": 5
+    },
+    {
+     "2": 2,
+     "10": 6
+    }
+   ],
+   "w": [
+    [
+     8,
+     27,
+     28,
+     27,
+     29,
+     30
+    ],
+    [
+     31,
+     32,
+     33,
+     34,
+     35,
+     32,
+     36,
+     33,
+     34,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    [
+     44,
+     45,
+     19,
+     46,
+     47,
+     48,
+     29,
+     49,
+     50,
+     51,
+     52
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am schlimmsten aber war, was fehlte.",
+    "Hagedorn verkaufte vor allem Waagen für Apotheken und Labore, und die mussten amtlich zugelassen sein.",
+    "Die Zulassung galt ausschließlich für die Prüfabteilung in Göppingen."
+   ],
+   "enS": [
+    "Worst of all, however, was what was missing.",
+    "Hagedorn mainly sold scales for pharmacies and laboratories, and these had to be officially approved.",
+    "The approval applied exclusively to the testing department in Göppingen."
+   ],
+   "en": "Worst of all, however, was what was missing. Hagedorn mainly sold scales for pharmacies and laboratories, and these had to be officially approved. The approval applied exclusively to the testing department in Göppingen.",
+   "f": [
+    {
+     "3": 2,
+     "5": 7
+    },
+    {
+     "1": 8,
+     "11": 9,
+     "13": 10,
+     "14": 11
+    },
+    {
+     "2": 12
+    }
+   ],
+   "w": [
+    [
+     53,
+     54,
+     55,
+     19,
+     56,
+     57
+    ],
+    [
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     36,
+     65,
+     36,
+     66,
+     67,
+     -69,
+     69,
+     70
+    ],
+    [
+     44,
+     -72,
+     -73,
+     73,
+     63,
+     44,
+     74,
+     33,
+     18
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Wie lange dauert es, in Tennessee eine neue zu bekommen?“, fragte sie Köhn am nächsten Morgen.",
+    "„Zwei Jahre, wenn man weiß, wie es geht“, sagte er.",
+    "„Und wer weiß, wie es geht?“",
+    "Köhn deutete mit dem Daumen auf seinen Karton."
+   ],
+   "enS": [
+    "“How long does it take to get a new one in Tennessee?” she asked Köhn the next morning.",
+    "“Two years, if you know how it’s done,” he said.",
+    "“And who knows how it’s done?”",
+    "Köhn pointed at his box with his thumb."
+   ],
+   "en": "“How long does it take to get a new one in Tennessee?” she asked Köhn the next morning. “Two years, if you know how it’s done,” he said. “And who knows how it’s done?” Köhn pointed at his box with his thumb.",
+   "f": [
+    {
+     "2": 13,
+     "9": 14,
+     "10": 15
+    },
+    {
+     "4": 16,
+     "7": 17,
+     "8": 18
+    },
+    {
+     "2": 16,
+     "5": 17
+    },
+    {
+     "1": 19
+    }
+   ],
+   "w": [
+    [
+     75,
+     76,
+     77,
+     78,
+     33,
+     26,
+     79,
+     80,
+     81,
+     82,
+     83,
+     28,
+     84,
+     6,
+     85,
+     86
+    ],
+    [
+     2,
+     87,
+     88,
+     89,
+     90,
+     91,
+     78,
+     92,
+     93,
+     94
+    ],
+    [
+     36,
+     95,
+     90,
+     91,
+     78,
+     92
+    ],
+    [
+     84,
+     -97,
+     97,
+     10,
+     98,
+     9,
+     99,
+     100
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Yesim sah in den Eigenschaften der Datei nach, wer sie angelegt hatte.",
+    "Kein Berater, niemand aus Chicago.",
+    "Erstellt worden war sie vier Wochen vor dem Verkauf, von einem gewissen „seidel_privat“."
+   ],
+   "enS": [
+    "Yesim looked in the properties of the file to see who had created it.",
+    "No consultant, nobody from Chicago.",
+    "It had been created four weeks before the sale, by a certain “seidel_privat”."
+   ],
+   "en": "Yesim looked in the properties of the file to see who had created it. No consultant, nobody from Chicago. It had been created four weeks before the sale, by a certain “seidel_privat”.",
+   "f": [
+    {
+     "1": 20,
+     "7": 21,
+     "10": 22,
+     "11": 23
+    },
+    {},
+    {
+     "0": 24,
+     "2": 2
+    }
+   ],
+   "w": [
+    [
+     0,
+     101,
+     33,
+     102,
+     103,
+     50,
+     104,
+     101,
+     95,
+     28,
+     -106,
+     106
+    ],
+    [
+     107,
+     108,
+     109,
+     110,
+     111
+    ],
+    [
+     -113,
+     113,
+     19,
+     28,
+     114,
+     115,
+     116,
+     10,
+     117,
+     118,
+     41,
+     -120,
+     120
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ein doppelter Posten konnte ein Versehen sein.",
+    "Drei Fehler, die alle in dieselbe Richtung zeigten, waren eine Absicht.",
+    "„Wenn eine Waage immer zu viel anzeigt“, sagte Köhn, „hat jemand den Daumen drauf.“"
+   ],
+   "enS": [
+    "One duplicate item could be an oversight.",
+    "Three errors all pointing in the same direction were an intention.",
+    "“If a scale always shows too much,” said Köhn, “somebody has their thumb on it.”"
+   ],
+   "en": "One duplicate item could be an oversight. Three errors all pointing in the same direction were an intention. “If a scale always shows too much,” said Köhn, “somebody has their thumb on it.”",
+   "f": [
+    {
+     "3": 25,
+     "6": 26
+    },
+    {
+     "7": 27,
+     "8": 28
+    },
+    {
+     "6": 29,
+     "7": 18,
+     "9": 30
+    }
+   ],
+   "w": [
+    [
+     121,
+     122,
+     123,
+     124,
+     121,
+     -126,
+     70
+    ],
+    [
+     126,
+     127,
+     44,
+     128,
+     33,
+     129,
+     130,
+     131,
+     132,
+     79,
+     133
+    ],
+    [
+     88,
+     79,
+     62,
+     134,
+     81,
+     135,
+     136,
+     93,
+     84,
+     137,
+     138,
+     12,
+     98,
+     139
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Die Waage lügt nicht",
+ "level": "C1",
+ "blurb": "Zwei Nächte, eine Tabelle und ein Fehler, der keiner ist.",
+ "clue": {
+  "at": [
+   4,
+   2
+  ],
+  "q": "Was beweist das Datum der Datei?",
+  "o": [
+   "Seidel plante die Schließung schon, als Hagedorn noch versprach, alles bleibe beim Alten.",
+   "Die Berater haben sich beim Datum vertippt.",
+   "Chicago hatte die Schließung in Auftrag gegeben."
+  ],
+  "x": "„Vier Wochen vor dem Verkauf“ und „seidel_privat“: Der Plan stammt also weder von den Beratern noch aus Chicago, und er ist älter als die Rede in der Halle."
+ },
+ "words": [
+  [
+   "Yesim",
+   "a first name"
+  ],
+  [
+   "rechnen",
+   "to calculate"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "die Nacht, ¨-e",
+   "night"
+  ],
+  [
+   "lang",
+   "long; for (a period)"
+  ],
+  [
+   "erst",
+   "first"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "der Schreibtisch, -e",
+   "desk"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Küchenboden, ¨-",
+   "kitchen floor"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "erste",
+   "first"
+  ],
+  [
+   "auf den ersten Blick",
+   "at first glance"
+  ],
+  [
+   "wirken",
+   "to seem, to come across"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "sauber",
+   "clean"
+  ],
+  [
+   "Göppingen",
+   "a town near Stuttgart"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "angeblich",
+   "allegedly"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "vierzig",
+   "forty"
+  ],
+  [
+   "das Prozent, -",
+   "per cent"
+  ],
+  [
+   "teuer",
+   "expensive · teurer: more expensive"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "Tennessee",
+   "a state in the USA"
+  ],
+  [
+   "stoßen auf",
+   "to come across"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Stromkosten (Plural)",
+   "electricity costs, plural"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "auftauchen",
+   "to appear, to turn up"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Zeile, -n",
+   "line (of text)"
+  ],
+  [
+   "zwölf",
+   "twelve"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "einunddreißig",
+   "thirty-one"
+  ],
+  [
+   "noch",
+   "still, yet"
+  ],
+  [
+   "noch einmal",
+   "once more"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "andere",
+   "other"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Miete, -n",
+   "rent"
+  ],
+  [
+   "ebenfalls",
+   "also, likewise"
+  ],
+  [
+   "drin",
+   "in it (informal)"
+  ],
+  [
+   "obwohl",
+   "although"
+  ],
+  [
+   "das Gebäude, -",
+   "building"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "gehören",
+   "to belong to"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "schlimm",
+   "bad · am schlimmsten: worst of all"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "fehlen",
+   "to be missing"
+  ],
+  [
+   "Hagedorn",
+   "a surname, and the name of the company"
+  ],
+  [
+   "verkaufen",
+   "to sell"
+  ],
+  [
+   "vor",
+   "in front of"
+  ],
+  [
+   "vor allem",
+   "above all, mainly"
+  ],
+  [
+   "die Waage, -n",
+   "scale, scales"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Apotheke, -n",
+   "pharmacy"
+  ],
+  [
+   "das Labor, -e",
+   "laboratory"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "müssen",
+   "had to"
+  ],
+  [
+   "amtlich",
+   "official, officially"
+  ],
+  [
+   "zulassen",
+   "to approve, to license"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "die Zulassung, -en",
+   "approval, licence"
+  ],
+  [
+   "gelten für",
+   "to apply to"
+  ],
+  [
+   "ausschließlich",
+   "exclusively, only"
+  ],
+  [
+   "die Prüfabteilung, -en",
+   "testing department"
+  ],
+  [
+   "wie",
+   "how"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "dauern",
+   "to take (time), to last"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "bekommen",
+   "to get"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "Köhn",
+   "a surname"
+  ],
+  [
+   "nächste",
+   "next"
+  ],
+  [
+   "der Morgen, -",
+   "morning"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "wenn",
+   "when, if"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "gehen",
+   "to work, to be done"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "wer",
+   "who"
+  ],
+  [
+   "deuten (auf)",
+   "to point (at)"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "der Daumen, -",
+   "thumb"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "der Karton, -s",
+   "cardboard box"
+  ],
+  [
+   "nachsehen",
+   "to check, to look up"
+  ],
+  [
+   "die",
+   "the · dative plural"
+  ],
+  [
+   "die Eigenschaft, -en",
+   "property, feature"
+  ],
+  [
+   "die Datei, -en",
+   "file (computer)"
+  ],
+  [
+   "anlegen",
+   "to create (a file)"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "der Berater, -",
+   "consultant"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "Chicago",
+   "Chicago"
+  ],
+  [
+   "erstellen",
+   "to create, to draw up"
+  ],
+  [
+   "werden",
+   "been · forms the passive perfect"
+  ],
+  [
+   "vier",
+   "four"
+  ],
+  [
+   "die Woche, -n",
+   "week"
+  ],
+  [
+   "vor",
+   "before"
+  ],
+  [
+   "der Verkauf, ¨-e",
+   "sale"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "gewiss",
+   "certain"
+  ],
+  [
+   "seidel_privat",
+   "a user name"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "doppelt",
+   "double, duplicate"
+  ],
+  [
+   "der Posten, -",
+   "item (on a bill)"
+  ],
+  [
+   "können",
+   "could, was able to"
+  ],
+  [
+   "das Versehen, -",
+   "oversight, mistake"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "alle",
+   "everybody, all"
+  ],
+  [
+   "derselbe",
+   "the same"
+  ],
+  [
+   "die Richtung, -en",
+   "direction; towards"
+  ],
+  [
+   "zeigen",
+   "to show"
+  ],
+  [
+   "sein",
+   "were · past of sein"
+  ],
+  [
+   "die Absicht, -en",
+   "intention"
+  ],
+  [
+   "immer",
+   "always"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "anzeigen",
+   "to show, to display"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "drauf",
+   "on it (informal)"
+  ]
+ ],
+ "forms": [
+  [
+   "rechnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wirken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stoßen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "auftauchen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "auftauchen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "gehören",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "fehlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verkaufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "mussten zugelassen sein",
+    "Zustandspassiv mit Modalverb",
+    "passive, a state, with a modal verb",
+    "had to be approved"
+   ]
+  ],
+  [
+   "zulassen",
+   "Partizip II",
+   "past participle",
+   [
+    "mussten zugelassen sein",
+    "Zustandspassiv mit Modalverb",
+    "passive, a state, with a modal verb",
+    "had to be approved"
+   ]
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   [
+    "mussten zugelassen sein",
+    "Zustandspassiv mit Modalverb",
+    "passive, a state, with a modal verb",
+    "had to be approved"
+   ]
+  ],
+  [
+   "gelten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dauern",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "bekommen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "deuten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachsehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "nachsehen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "anlegen",
+   "Partizip II",
+   "past participle",
+   [
+    "angelegt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had created"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "angelegt hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had created"
+   ]
+  ],
+  [
+   "erstellen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "können",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "zeigen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "anzeigen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

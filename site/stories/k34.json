@@ -1,0 +1,1424 @@
+{
+ "id": "k34",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Am Montag bekam Köhn seine Kündigung, als Anhang einer Mail.",
+    "„Heute ist dein letzter Tag, danke für deine Leidenschaft!“, stand darin.",
+    "Um zehn war sein Zugang zum Computer gesperrt."
+   ],
+   "enS": [
+    "On Monday Köhn received his notice, as an attachment to an email.",
+    "“Today is your last day, thank you for your passion!” it said.",
+    "By ten his computer access had been blocked."
+   ],
+   "en": "On Monday Köhn received his notice, as an attachment to an email. “Today is your last day, thank you for your passion!” it said. By ten his computer access had been blocked.",
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "1": 1,
+     "5": 2,
+     "9": 3
+    },
+    {
+     "2": 4,
+     "7": 5
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     -8,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     12,
+     -18,
+     18,
+     19
+    ],
+    [
+     20,
+     21,
+     22,
+     4,
+     23,
+     24,
+     25,
+     26
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um elf stand Hannelore Dietz in Courtneys Büro, unter dem Arm ein dickes rotes Buch.",
+    "„Eine Kündigung per Mail ist in Deutschland ungültig“, erklärte sie.",
+    "„Sie muss auf Papier stehen, mit echter Unterschrift.“"
+   ],
+   "enS": [
+    "At eleven Hannelore Dietz was standing in Courtney’s office, a thick red book under her arm.",
+    "“Notice given by email is invalid in Germany,” she explained.",
+    "“It has to be on paper, with a genuine signature.”"
+   ],
+   "en": "At eleven Hannelore Dietz was standing in Courtney’s office, a thick red book under her arm. “Notice given by email is invalid in Germany,” she explained. “It has to be on paper, with a genuine signature.”",
+   "f": [
+    {
+     "2": 3
+    },
+    {
+     "4": 1,
+     "8": 6
+    },
+    {
+     "1": 7,
+     "4": 8
+    }
+   ],
+   "w": [
+    [
+     20,
+     27,
+     18,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    [
+     40,
+     5,
+     41,
+     9,
+     11,
+     30,
+     42,
+     -44,
+     44,
+     45
+    ],
+    [
+     46,
+     47,
+     48,
+     49,
+     18,
+     50,
+     51,
+     52
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Okay, dann drucken wir sie aus“, sagte Courtney.",
+    "„Außerdem muss der Betriebsrat vorher angehört werden, sonst ist sie ebenfalls unwirksam.“",
+    "Hannelore blätterte in aller Ruhe um.",
+    "„Und bei zweiundzwanzig Dienstjahren beträgt die Frist sieben Monate.“"
+   ],
+   "enS": [
+    "“Okay, then we’ll print it out,” said Courtney.",
+    "“Besides, the works council has to be heard first, otherwise it is also void.”",
+    "Hannelore calmly turned the page.",
+    "“And with twenty-two years of service the notice period is seven months.”"
+   ],
+   "en": "“Okay, then we’ll print it out,” said Courtney. “Besides, the works council has to be heard first, otherwise it is also void.” Hannelore calmly turned the page. “And with twenty-two years of service the notice period is seven months.”",
+   "f": [
+    {
+     "2": 9,
+     "5": 10,
+     "6": 11
+    },
+    {
+     "1": 12,
+     "5": 13,
+     "6": 14,
+     "8": 1
+    },
+    {
+     "1": 15,
+     "5": 16
+    },
+    {
+     "4": 17
+    }
+   ],
+   "w": [
+    [
+     53,
+     54,
+     55,
+     56,
+     45,
+     55,
+     57,
+     58
+    ],
+    [
+     59,
+     47,
+     60,
+     61,
+     62,
+     -64,
+     64,
+     65,
+     11,
+     45,
+     66,
+     -68
+    ],
+    [
+     28,
+     -69,
+     30,
+     69,
+     70,
+     68
+    ],
+    [
+     71,
+     72,
+     73,
+     74,
+     -76,
+     76,
+     -78,
+     78,
+     79
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Courtney sah Yesim an, als hätte die das Gesetz persönlich geschrieben.",
+    "„Sieben Monate? In Chicago packt man einen Karton und ist mittags draußen.“",
+    "„Dafür darf man hier auch nicht von heute auf morgen verschwinden“, sagte Yesim. „Beide Seiten können planen.“"
+   ],
+   "enS": [
+    "Courtney looked at Yesim as if she had written the law personally.",
+    "“Seven months? In Chicago you pack a box and you’re out by noon.”",
+    "“In return, people here can’t disappear from one day to the next either,” said Yesim. “Both sides can plan.”"
+   ],
+   "en": "Courtney looked at Yesim as if she had written the law personally. “Seven months? In Chicago you pack a box and you’re out by noon.” “In return, people here can’t disappear from one day to the next either,” said Yesim. “Both sides can plan.”",
+   "f": [
+    {
+     "1": 18,
+     "5": 19,
+     "10": 20
+    },
+    {
+     "4": 21,
+     "9": 1
+    },
+    {
+     "1": 22,
+     "10": 23,
+     "11": 11,
+     "15": 24,
+     "16": 25
+    }
+   ],
+   "w": [
+    [
+     58,
+     80,
+     81,
+     82,
+     6,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88
+    ],
+    [
+     78,
+     79,
+     30,
+     89,
+     90,
+     91,
+     92,
+     93,
+     71,
+     11,
+     94,
+     95
+    ],
+    [
+     96,
+     97,
+     91,
+     98,
+     99,
+     100,
+     101,
+     -103,
+     102,
+     102,
+     103,
+     57,
+     81,
+     104,
+     105,
+     106,
+     107
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Wer hat dir geraten, Herrn Köhn zu entlassen?“, wollte Hannelore wissen.",
+    "Courtney scrollte lange durch ihr Handy.",
+    "„Seidel hat geschrieben, die Belegschaft werde dafür Verständnis haben und rechtlich sei das kein Thema.“"
+   ],
+   "enS": [
+    "“Who advised you to dismiss Mr Köhn?” Hannelore wanted to know.",
+    "Courtney scrolled through her phone for a long time.",
+    "“Seidel wrote that the workforce would understand and that legally it wasn’t an issue.”"
+   ],
+   "en": "“Who advised you to dismiss Mr Köhn?” Hannelore wanted to know. Courtney scrolled through her phone for a long time. “Seidel wrote that the workforce would understand and that legally it wasn’t an issue.”",
+   "f": [
+    {
+     "1": 26,
+     "3": 27,
+     "7": 28,
+     "8": 29,
+     "10": 30
+    },
+    {
+     "1": 31
+    },
+    {
+     "1": 32,
+     "2": 33,
+     "5": 34,
+     "8": 35,
+     "11": 36
+    }
+   ],
+   "w": [
+    [
+     108,
+     109,
+     110,
+     111,
+     112,
+     3,
+     113,
+     -115,
+     115,
+     28,
+     116
+    ],
+    [
+     58,
+     117,
+     118,
+     119,
+     120,
+     121
+    ],
+    [
+     122,
+     109,
+     88,
+     76,
+     123,
+     124,
+     125,
+     -127,
+     127,
+     71,
+     128,
+     129,
+     85,
+     130,
+     131
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Mittags saß Köhn wieder an seinem Platz, als wäre nichts gewesen.",
+    "„Ich habe den Karton behalten“, sagte er. „Man weiß ja nie.“",
+    "Yesim aber ging eine Frage nicht aus dem Kopf: Wollte Seidel, dass Courtney einen Fehler macht?"
+   ],
+   "enS": [
+    "At noon Köhn was back in his place as if nothing had happened.",
+    "“I’ve kept the box,” he said. “You never know.”",
+    "But one question wouldn’t leave Yesim’s mind: did Seidel want Courtney to make a mistake?"
+   ],
+   "en": "At noon Köhn was back in his place as if nothing had happened. “I’ve kept the box,” he said. “You never know.” But one question wouldn’t leave Yesim’s mind: did Seidel want Courtney to make a mistake?",
+   "f": [
+    {
+     "1": 37,
+     "8": 38,
+     "10": 39
+    },
+    {
+     "1": 40,
+     "4": 41,
+     "5": 11,
+     "8": 42
+    },
+    {
+     "2": 43,
+     "9": 29,
+     "15": 44
+    }
+   ],
+   "w": [
+    [
+     94,
+     132,
+     3,
+     133,
+     82,
+     134,
+     135,
+     6,
+     136,
+     137,
+     138
+    ],
+    [
+     139,
+     127,
+     140,
+     93,
+     141,
+     57,
+     142,
+     91,
+     116,
+     143,
+     144
+    ],
+    [
+     81,
+     145,
+     146,
+     40,
+     147,
+     100,
+     148,
+     34,
+     146,
+     115,
+     122,
+     149,
+     58,
+     92,
+     150,
+     151
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Mit freundlichen Grüßen",
+ "level": "B2",
+ "blurb": "Chicago kündigt per Mail. In Göppingen gelten andere Regeln.",
+ "clue": {
+  "at": [
+   4,
+   2
+  ],
+  "q": "Was fällt an Seidels Auskunft auf?",
+  "o": [
+   "Als deutscher Geschäftsführer hätte er wissen müssen, dass sie falsch ist.",
+   "Er hat sie nur mündlich gegeben.",
+   "Er wollte Köhn vor der Kündigung schützen."
+  ],
+  "x": "„Rechtlich sei das kein Thema“ heißt: Es gebe kein juristisches Problem. Nach dem, was Hannelore erklärt hat, stimmt daran kein Wort."
+ },
+ "words": [
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Montag, -e",
+   "Monday"
+  ],
+  [
+   "bekommen",
+   "to get, to receive"
+  ],
+  [
+   "Köhn",
+   "a surname"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "die Kündigung, -en",
+   "dismissal, notice"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "der Anhang, ¨-e",
+   "attachment"
+  ],
+  [
+   "eine",
+   "a, one · dative feminine"
+  ],
+  [
+   "die Mail, -s",
+   "e-mail"
+  ],
+  [
+   "heute",
+   "today"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "dein",
+   "your"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "der Tag, -e",
+   "day"
+  ],
+  [
+   "danken",
+   "to thank · with dative"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "die Leidenschaft, -en",
+   "passion"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "darin",
+   "in it · da + in"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "der Zugang, ¨-e",
+   "access"
+  ],
+  [
+   "zu",
+   "to the · zu + dem"
+  ],
+  [
+   "der Computer, -",
+   "computer"
+  ],
+  [
+   "sperren",
+   "to block"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "Hannelore",
+   "a first name"
+  ],
+  [
+   "Dietz",
+   "a surname"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "Courtney",
+   "a first name, genitive"
+  ],
+  [
+   "das Büro, -s",
+   "office"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "der Arm, -e",
+   "arm"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "dick",
+   "thick"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "das Buch, ¨-er",
+   "book"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "per",
+   "by, via"
+  ],
+  [
+   "Deutschland",
+   "Germany"
+  ],
+  [
+   "ungültig",
+   "invalid"
+  ],
+  [
+   "erklären",
+   "to explain"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "das Papier",
+   "paper"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "echt",
+   "genuine, real"
+  ],
+  [
+   "die Unterschrift, -en",
+   "signature"
+  ],
+  [
+   "okay",
+   "okay"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "ausdrucken",
+   "to print out"
+  ],
+  [
+   "wir",
+   "we"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "Courtney",
+   "a first name"
+  ],
+  [
+   "außerdem",
+   "besides, also"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Betriebsrat, ¨-e",
+   "works council"
+  ],
+  [
+   "vorher",
+   "before, beforehand"
+  ],
+  [
+   "anhören",
+   "to hear, to listen to"
+  ],
+  [
+   "werden",
+   "to be, to become · forms the passive"
+  ],
+  [
+   "sonst",
+   "otherwise"
+  ],
+  [
+   "ebenfalls",
+   "also, likewise"
+  ],
+  [
+   "unwirksam",
+   "void, without legal effect"
+  ],
+  [
+   "umblättern",
+   "to turn the page"
+  ],
+  [
+   "alle",
+   "of all · genitive"
+  ],
+  [
+   "in aller Ruhe",
+   "calmly, without hurrying"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "zweiundzwanzig",
+   "twenty-two"
+  ],
+  [
+   "das Dienstjahr, -e",
+   "year of service"
+  ],
+  [
+   "betragen",
+   "to amount to"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Frist, -en",
+   "here: notice period"
+  ],
+  [
+   "sieben",
+   "seven"
+  ],
+  [
+   "der Monat, -e",
+   "month"
+  ],
+  [
+   "sehen",
+   "to see"
+  ],
+  [
+   "Yesim",
+   "a first name"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "das Gesetz, -e",
+   "law"
+  ],
+  [
+   "persönlich",
+   "personally, in person"
+  ],
+  [
+   "schreiben",
+   "to write"
+  ],
+  [
+   "Chicago",
+   "Chicago"
+  ],
+  [
+   "packen",
+   "to pack"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Karton, -s",
+   "cardboard box"
+  ],
+  [
+   "mittags",
+   "at midday"
+  ],
+  [
+   "draußen",
+   "outside"
+  ],
+  [
+   "dafür",
+   "in return"
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to"
+  ],
+  [
+   "hier",
+   "here"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "von heute auf morgen",
+   "from one day to the next"
+  ],
+  [
+   "verschwinden",
+   "to disappear"
+  ],
+  [
+   "beide",
+   "both"
+  ],
+  [
+   "die Seite, -n",
+   "side"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "haben",
+   "has"
+  ],
+  [
+   "du",
+   "you, to you · dative of du"
+  ],
+  [
+   "raten",
+   "to advise"
+  ],
+  [
+   "der Herr, -en",
+   "Mr; gentleman"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "entlassen",
+   "to dismiss"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "scrollen",
+   "to scroll"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "durch",
+   "through"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "das Handy, -s",
+   "mobile phone"
+  ],
+  [
+   "Seidel",
+   "a surname"
+  ],
+  [
+   "die Belegschaft, -en",
+   "workforce, staff"
+  ],
+  [
+   "werden",
+   "will (future)"
+  ],
+  [
+   "dafür",
+   "on the other hand, in return"
+  ],
+  [
+   "das Verständnis",
+   "understanding"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "rechtlich",
+   "legally, legal"
+  ],
+  [
+   "sein",
+   "is, was · reported speech"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Thema, Themen",
+   "topic, subject"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "sein",
+   "his, its · dative"
+  ],
+  [
+   "der Platz, ¨-e",
+   "place, seat"
+  ],
+  [
+   "sein",
+   "would be"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "sein",
+   "to be"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "behalten",
+   "to keep"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "ja",
+   "(as you know)"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "nicht aus dem Kopf gehen",
+   "not to leave one’s mind"
+  ],
+  [
+   "die Frage, -n",
+   "question"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "der Fehler, -",
+   "mistake"
+  ],
+  [
+   "machen",
+   "to make, to do"
+  ]
+ ],
+ "forms": [
+  [
+   "bekommen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "danken",
+   "Präsens",
+   "present, ich",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war gesperrt",
+    "Zustandspassiv",
+    "passive, a state",
+    "was blocked"
+   ]
+  ],
+  [
+   "sperren",
+   "Partizip II",
+   "past participle",
+   [
+    "war gesperrt",
+    "Zustandspassiv",
+    "passive, a state",
+    "was blocked"
+   ]
+  ],
+  [
+   "erklären",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "ausdrucken",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "ausdrucken",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   [
+    "muss angehört werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "has to be heard"
+   ]
+  ],
+  [
+   "anhören",
+   "Partizip II",
+   "past participle",
+   [
+    "muss angehört werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "has to be heard"
+   ]
+  ],
+  [
+   "werden",
+   "Infinitiv",
+   "base form",
+   [
+    "muss angehört werden",
+    "Passiv mit Modalverb",
+    "passive with a modal verb",
+    "has to be heard"
+   ]
+  ],
+  [
+   "umblättern",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "umblättern",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "betragen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte geschrieben",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "as if … had written"
+   ]
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "hätte geschrieben",
+    "Konjunktiv II der Vergangenheit",
+    "unreal past",
+    "as if … had written"
+   ]
+  ],
+  [
+   "packen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "dürfen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "verschwinden",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "planen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat geraten",
+    "Perfekt",
+    "present perfect",
+    "advised"
+   ]
+  ],
+  [
+   "raten",
+   "Partizip II",
+   "past participle",
+   [
+    "hat geraten",
+    "Perfekt",
+    "present perfect",
+    "advised"
+   ]
+  ],
+  [
+   "entlassen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "wollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "scrollen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present",
+   [
+    "hat geschrieben",
+    "Perfekt",
+    "present perfect",
+    "wrote"
+   ]
+  ],
+  [
+   "schreiben",
+   "Partizip II",
+   "past participle",
+   [
+    "hat geschrieben",
+    "Perfekt",
+    "present perfect",
+    "wrote"
+   ]
+  ],
+  [
+   "werden",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "werde haben",
+    "Futur im Konjunktiv I",
+    "reported speech, future",
+    "would have"
+   ]
+  ],
+  [
+   "haben",
+   "Infinitiv",
+   "base form",
+   [
+    "werde haben",
+    "Futur im Konjunktiv I",
+    "reported speech, future",
+    "would have"
+   ]
+  ],
+  [
+   "sein",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Konjunktiv II",
+   "would be",
+   0
+  ],
+  [
+   "sein",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe behalten",
+    "Perfekt",
+    "present perfect",
+    "have kept"
+   ]
+  ],
+  [
+   "behalten",
+   "Partizip II",
+   "past participle",
+   [
+    "habe behalten",
+    "Perfekt",
+    "present perfect",
+    "have kept"
+   ]
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "gehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "machen",
+   "Präsens",
+   "present",
+   0
+  ]
+ ]
+}

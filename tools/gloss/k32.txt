@@ -1,0 +1,15 @@
+schaltete@4.2 aus@4.2=ausschalten|to switch off
+wohin@0.2=nicht wissen, wohin mit sich|not to know what to do with oneself
+wusste@0.2=nicht wissen, wohin mit sich|not to know what to do with oneself
+Tor@1.1=das Tor, -e|gate
+Genau@1.2 genommen@1.2=genau genommen|precisely speaking*
+sahen@2.1 zu@2.1=zusehen|to watch
+Arbeiten@2.1=das Arbeiten|working
+da@3.2 liegt@3.2 auf@3.2 Hand@3.2=auf der Hand liegen|to be obvious*
+werden@3.2=werden|to become
+Buchhalterin=die Buchhalterin, -nen|accountant (f.)
+hörte@4.0 auf@4.0=aufhören|to stop
+heißt@4.1=heißen|to mean
+Prozess@4.2=der Prozess, -e|process
+hielt@5.0 an@5.0=anhalten|to stop
+sonst@5.1=sonst|else

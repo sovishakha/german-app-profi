@@ -1,0 +1,1392 @@
+{
+ "id": "k35",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Die Datei hieß „Feder_final_neu3“ und war nicht für Yesim bestimmt.",
+    "Einer der Berater hatte sich beim Adressieren vertippt.",
+    "Sie hätte sie ungelesen löschen müssen, aber sie war Controllerin, und es war eine Tabelle."
+   ],
+   "enS": [
+    "The file was called “Feder_final_neu3” and was not intended for Yesim.",
+    "One of the consultants had mistyped the address.",
+    "She should have deleted it unread, but she was a controller, and it was a spreadsheet."
+   ],
+   "en": "The file was called “Feder_final_neu3” and was not intended for Yesim. One of the consultants had mistyped the address. She should have deleted it unread, but she was a controller, and it was a spreadsheet.",
+   "f": [
+    {
+     "2": 0,
+     "5": 1,
+     "9": 2
+    },
+    {
+     "3": 3,
+     "7": 4
+    },
+    {
+     "1": 5,
+     "4": 6,
+     "5": 7,
+     "8": 1,
+     "12": 1
+    }
+   ],
+   "w": [
+    [
+     0,
+     -2,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     -10
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     -18
+    ],
+    [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     20,
+     5,
+     25,
+     4,
+     26,
+     5,
+     27,
+     28
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der linken Spalte standen die Kosten von Göppingen, in der rechten die eines Werks in Tennessee.",
+    "Darunter, fett gedruckt, ein Datum: der einunddreißigste März.",
+    "Yesim las die letzte Zeile dreimal, bevor sie sie begriff.",
+    "„Standort Göppingen: Marke behalten, Fertigung verlagern, Gebäude verwerten.“"
+   ],
+   "enS": [
+    "In the left column were the costs of Göppingen, in the right those of a plant in Tennessee.",
+    "Below, in bold print, a date: the thirty-first of March.",
+    "Yesim read the last line three times before she grasped it.",
+    "“Göppingen site: keep the brand, relocate production, realise the buildings.”"
+   ],
+   "en": "In the left column were the costs of Göppingen, in the right those of a plant in Tennessee. Below, in bold print, a date: the thirty-first of March. Yesim read the last line three times before she grasped it. “Göppingen site: keep the brand, relocate production, realise the buildings.”",
+   "f": [
+    {
+     "4": 8
+    },
+    {
+     "2": 9
+    },
+    {
+     "1": 10,
+     "9": 11
+    },
+    {
+     "3": 12,
+     "5": 13,
+     "7": 14
+    }
+   ],
+   "w": [
+    [
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     29,
+     38,
+     39,
+     34,
+     40,
+     41,
+     29,
+     42
+    ],
+    [
+     43,
+     44,
+     45,
+     46,
+     47,
+     11,
+     48,
+     49
+    ],
+    [
+     8,
+     50,
+     0,
+     51,
+     52,
+     53,
+     54,
+     20,
+     20,
+     55
+    ],
+    [
+     -57,
+     37,
+     57,
+     58,
+     -60,
+     60,
+     61,
+     -63
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Zehn Minuten später rief der Berater an, merklich blass sogar am Telefon.",
+    "„Ich muss Sie auf Ihre Verschwiegenheitspflicht hinweisen“, stammelte er.",
+    "„Wer davon weiß und redet, riskiert eine fristlose Kündigung.“"
+   ],
+   "enS": [
+    "Ten minutes later the consultant called, noticeably pale even over the phone.",
+    "“I have to point out your duty of confidentiality,” he stammered.",
+    "“Anybody who knows about it and talks risks dismissal without notice.”"
+   ],
+   "en": "Ten minutes later the consultant called, noticeably pale even over the phone. “I have to point out your duty of confidentiality,” he stammered. “Anybody who knows about it and talks risks dismissal without notice.”",
+   "f": [
+    {
+     "3": 15,
+     "6": 16
+    },
+    {
+     "1": 17,
+     "6": 18,
+     "7": 19
+    },
+    {
+     "2": 20,
+     "4": 21,
+     "5": 22
+    }
+   ],
+   "w": [
+    [
+     63,
+     64,
+     65,
+     66,
+     11,
+     12,
+     66,
+     -68,
+     68,
+     69,
+     70,
+     71
+    ],
+    [
+     72,
+     73,
+     18,
+     74,
+     75,
+     -77,
+     -78,
+     -79,
+     79
+    ],
+    [
+     80,
+     81,
+     82,
+     4,
+     83,
+     84,
+     27,
+     -86,
+     86
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Pause erzählte die Buchhalterin, sie habe endlich eine Wohnung gekauft, gleich um die Ecke.",
+    "„Bei Hagedorn ist man ja sicher“, sagte sie und strahlte.",
+    "Yesim gratulierte ihr und brachte keinen Bissen mehr hinunter."
+   ],
+   "enS": [
+    "During the break the accountant said she had finally bought a flat, just round the corner.",
+    "“You’re safe at Hagedorn, after all,” she said, beaming.",
+    "Yesim congratulated her and couldn’t get another bite down."
+   ],
+   "en": "During the break the accountant said she had finally bought a flat, just round the corner. “You’re safe at Hagedorn, after all,” she said, beaming. Yesim congratulated her and couldn’t get another bite down.",
+   "f": [
+    {
+     "3": 23,
+     "7": 24,
+     "11": 25
+    },
+    {
+     "2": 26,
+     "6": 27,
+     "9": 28
+    },
+    {
+     "1": 29,
+     "4": 30,
+     "8": 31
+    }
+   ],
+   "w": [
+    [
+     29,
+     30,
+     87,
+     88,
+     0,
+     89,
+     20,
+     90,
+     91,
+     27,
+     92,
+     93,
+     94,
+     95,
+     0,
+     96
+    ],
+    [
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     20,
+     4,
+     -105
+    ],
+    [
+     8,
+     105,
+     106,
+     4,
+     -108,
+     108,
+     -110,
+     110,
+     107
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Abends saß sie bei ihrem Bruder in der Küche und drehte einen Löffel in der Hand.",
+    "„Angenommen, jemand wüsste, dass ein Haus abgerissen wird“, begann sie.",
+    "„Und die Leute darin kaufen gerade neue Gardinen.“"
+   ],
+   "enS": [
+    "In the evening she sat in her brother’s kitchen turning a spoon in her hand.",
+    "“Suppose somebody knew that a house was going to be pulled down,” she began.",
+    "“And the people in it are just buying new curtains.”"
+   ],
+   "en": "In the evening she sat in her brother’s kitchen turning a spoon in her hand. “Suppose somebody knew that a house was going to be pulled down,” she began. “And the people in it are just buying new curtains.”",
+   "f": [
+    {
+     "1": 32,
+     "10": 33
+    },
+    {
+     "2": 34,
+     "6": 35,
+     "7": 36,
+     "8": 37
+    },
+    {
+     "4": 38
+    }
+   ],
+   "w": [
+    [
+     111,
+     112,
+     20,
+     113,
+     114,
+     115,
+     29,
+     30,
+     116,
+     4,
+     117,
+     118,
+     119,
+     29,
+     30,
+     120
+    ],
+    [
+     -122,
+     122,
+     123,
+     124,
+     46,
+     125,
+     -127,
+     127,
+     128,
+     20
+    ],
+    [
+     4,
+     34,
+     129,
+     130,
+     93,
+     131,
+     132,
+     -134
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Ihr Bruder schob ihr einen Teller hin.",
+    "„Dann würde ich zuerst nachmessen, ob das Haus wirklich so baufällig ist, wie behauptet wird“, sagte er.",
+    "Er war Maurer und meinte es vermutlich wörtlich."
+   ],
+   "enS": [
+    "Her brother pushed a plate towards her.",
+    "“Then I’d first measure whether the house is really as dilapidated as people claim,” he said.",
+    "He was a bricklayer and probably meant it literally."
+   ],
+   "en": "Her brother pushed a plate towards her. “Then I’d first measure whether the house is really as dilapidated as people claim,” he said. He was a bricklayer and probably meant it literally.",
+   "f": [
+    {
+     "2": 39,
+     "6": 40
+    },
+    {
+     "4": 41,
+     "11": 26,
+     "13": 42,
+     "14": 43,
+     "15": 27
+    },
+    {
+     "1": 1,
+     "4": 44
+    }
+   ],
+   "w": [
+    [
+     134,
+     115,
+     135,
+     106,
+     118,
+     136,
+     135
+    ],
+    [
+     137,
+     138,
+     72,
+     139,
+     -141,
+     141,
+     142,
+     125,
+     143,
+     144,
+     -146,
+     99,
+     146,
+     147,
+     127,
+     103,
+     79
+    ],
+    [
+     79,
+     5,
+     -149,
+     4,
+     149,
+     26,
+     150,
+     -152
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Projekt Feder",
+ "level": "C1",
+ "blurb": "Eine Tabelle landet beim falschen Empfänger. Danach schläft Yesim schlecht.",
+ "clue": {
+  "at": [
+   4,
+   2
+  ],
+  "q": "Warum spricht Yesim von einem Haus und von Gardinen?",
+  "o": [
+   "Weil sie von der geplanten Schließung nichts verraten darf.",
+   "Weil die Buchhalterin neue Gardinen braucht.",
+   "Weil ihr Bruder ein Haus abreißen will."
+  ],
+  "x": "„Angenommen, jemand wüsste“: Mit einem erfundenen Fall fragt sie um Rat, ohne ihre Pflicht zu verletzen. Das Haus ist die Fabrik."
+ },
+ "words": [
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Datei, -en",
+   "file (computer)"
+  ],
+  [
+   "heißen",
+   "to be called"
+  ],
+  [
+   "Feder_final_neu3",
+   "the name of the file · die Feder: feather, spring"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "für",
+   "for"
+  ],
+  [
+   "Yesim",
+   "a first name"
+  ],
+  [
+   "bestimmt für",
+   "intended for"
+  ],
+  [
+   "einer",
+   "one (man)"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Berater, -",
+   "consultant"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Adressieren",
+   "addressing"
+  ],
+  [
+   "sich vertippen",
+   "to make a typing error"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "haben",
+   "would have"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "ungelesen",
+   "unread"
+  ],
+  [
+   "löschen",
+   "to delete"
+  ],
+  [
+   "müssen",
+   "to have to, must"
+  ],
+  [
+   "aber",
+   "but"
+  ],
+  [
+   "die Controllerin, -nen",
+   "controller (f.), checks a company’s figures"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Tabelle, -n",
+   "spreadsheet, table"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "link-",
+   "left"
+  ],
+  [
+   "die Spalte, -n",
+   "column"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "die Kosten",
+   "costs · plural"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "Göppingen",
+   "a town near Stuttgart"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "recht-",
+   "right"
+  ],
+  [
+   "ein",
+   "a, of a · genitive"
+  ],
+  [
+   "das Werk, -e",
+   "plant, factory, genitive"
+  ],
+  [
+   "Tennessee",
+   "a state in the USA"
+  ],
+  [
+   "darunter",
+   "below it, underneath"
+  ],
+  [
+   "fett",
+   "bold (print), fat"
+  ],
+  [
+   "drucken",
+   "to print"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Datum, Daten",
+   "date"
+  ],
+  [
+   "einunddreißigste",
+   "thirty-first"
+  ],
+  [
+   "der März",
+   "March"
+  ],
+  [
+   "lesen",
+   "to read"
+  ],
+  [
+   "letzte",
+   "last"
+  ],
+  [
+   "die Zeile, -n",
+   "line (of text)"
+  ],
+  [
+   "dreimal",
+   "three times"
+  ],
+  [
+   "bevor",
+   "before"
+  ],
+  [
+   "begreifen",
+   "to understand, to grasp"
+  ],
+  [
+   "der Standort, -e",
+   "site, location"
+  ],
+  [
+   "die Marke, -n",
+   "brand"
+  ],
+  [
+   "behalten",
+   "to keep"
+  ],
+  [
+   "die Fertigung, -en",
+   "production, manufacturing"
+  ],
+  [
+   "verlagern",
+   "to shift"
+  ],
+  [
+   "das Gebäude, -",
+   "building"
+  ],
+  [
+   "verwerten",
+   "to make use of, here: to turn into money"
+  ],
+  [
+   "zehn",
+   "ten"
+  ],
+  [
+   "die Minute, -n",
+   "minute"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "anrufen",
+   "to phone"
+  ],
+  [
+   "merklich",
+   "noticeably"
+  ],
+  [
+   "blass",
+   "pale"
+  ],
+  [
+   "sogar",
+   "even"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "das Telefon, -e",
+   "telephone"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "ihr",
+   "her"
+  ],
+  [
+   "die Verschwiegenheitspflicht, -en",
+   "duty of confidentiality"
+  ],
+  [
+   "hinweisen (auf)",
+   "to point out"
+  ],
+  [
+   "stammeln",
+   "to stammer"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "wer",
+   "whoever, anyone who"
+  ],
+  [
+   "davon",
+   "of it, about it · da + von"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "reden",
+   "to talk"
+  ],
+  [
+   "riskieren",
+   "to risk"
+  ],
+  [
+   "fristlos",
+   "without notice"
+  ],
+  [
+   "die Kündigung, -en",
+   "resignation, notice"
+  ],
+  [
+   "die Pause, -n",
+   "break"
+  ],
+  [
+   "erzählen",
+   "to tell"
+  ],
+  [
+   "die Buchhalterin, -nen",
+   "bookkeeper (f.)"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "endlich",
+   "finally, at last"
+  ],
+  [
+   "die Wohnung, -en",
+   "flat"
+  ],
+  [
+   "kaufen",
+   "to buy"
+  ],
+  [
+   "gleich",
+   "just, right"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "die Ecke, -n",
+   "corner"
+  ],
+  [
+   "bei",
+   "at (a company)"
+  ],
+  [
+   "Hagedorn",
+   "a surname, and the name of the company"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "ja",
+   "(as you know)"
+  ],
+  [
+   "sicher",
+   "certain, sure"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "strahlen",
+   "to beam"
+  ],
+  [
+   "gratulieren",
+   "to congratulate"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "hinunterbringen",
+   "to get down (food)"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Bissen, -",
+   "bite, mouthful"
+  ],
+  [
+   "mehr",
+   "more"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "sitzen",
+   "to sit"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Bruder, ¨-",
+   "brother"
+  ],
+  [
+   "die Küche, -n",
+   "kitchen"
+  ],
+  [
+   "drehen",
+   "to turn"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Löffel, -",
+   "spoon"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "angenommen",
+   "suppose, supposing"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "wissen",
+   "to know (a fact)"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "das Haus, ¨-er",
+   "house, building"
+  ],
+  [
+   "abreißen",
+   "to pull down, to demolish"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "beginnen",
+   "to begin"
+  ],
+  [
+   "die Leute",
+   "people · plural"
+  ],
+  [
+   "darin",
+   "in it · da + in"
+  ],
+  [
+   "gerade",
+   "just now, at the moment"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "die Gardine, -n",
+   "curtain"
+  ],
+  [
+   "ihr",
+   "their; her"
+  ],
+  [
+   "hinschieben",
+   "to push towards"
+  ],
+  [
+   "der Teller, -",
+   "plate"
+  ],
+  [
+   "dann",
+   "then"
+  ],
+  [
+   "werden",
+   "would"
+  ],
+  [
+   "zuerst",
+   "at first, first"
+  ],
+  [
+   "nachmessen",
+   "to measure (to check)"
+  ],
+  [
+   "ob",
+   "whether, if"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "wirklich",
+   "really"
+  ],
+  [
+   "so",
+   "so, in this way"
+  ],
+  [
+   "baufällig",
+   "dilapidated"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "behaupten",
+   "to claim"
+  ],
+  [
+   "der Maurer, -",
+   "bricklayer"
+  ],
+  [
+   "meinen",
+   "to mean, to say, to think"
+  ],
+  [
+   "vermutlich",
+   "probably"
+  ],
+  [
+   "wörtlich",
+   "literal, literally"
+  ]
+ ],
+ "forms": [
+  [
+   "heißen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bestimmen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte vertippt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had mistyped"
+   ]
+  ],
+  [
+   "vertippen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte vertippt",
+    "Plusquamperfekt",
+    "past perfect",
+    "had mistyped"
+   ]
+  ],
+  [
+   "haben",
+   "Konjunktiv II",
+   "would have",
+   [
+    "hätte löschen müssen",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "right in the past, but not done",
+    "should have deleted"
+   ]
+  ],
+  [
+   "löschen",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte löschen müssen",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "right in the past, but not done",
+    "should have deleted"
+   ]
+  ],
+  [
+   "müssen",
+   "Infinitiv",
+   "base form",
+   [
+    "hätte löschen müssen",
+    "Modalverb im Konjunktiv II der Vergangenheit",
+    "right in the past, but not done",
+    "should have deleted"
+   ]
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "drucken",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "lesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "begreifen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "behalten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verlagern",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "verwerten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "anrufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anrufen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "hinweisen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "stammeln",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "reden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "riskieren",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "erzählen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Konjunktiv I",
+   "reported speech",
+   [
+    "habe gekauft",
+    "Perfekt im Konjunktiv I",
+    "reported speech, past",
+    "had bought"
+   ]
+  ],
+  [
+   "kaufen",
+   "Partizip II",
+   "past participle",
+   [
+    "habe gekauft",
+    "Perfekt im Konjunktiv I",
+    "reported speech, past",
+    "had bought"
+   ]
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "strahlen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "gratulieren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinunterbringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinunterbringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "sitzen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "drehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Konjunktiv II",
+   "unreal",
+   0
+  ],
+  [
+   "abreißen",
+   "Partizip II",
+   "past participle",
+   [
+    "abgerissen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is (going to be) pulled down"
+   ]
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "abgerissen wird",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is (going to be) pulled down"
+   ]
+  ],
+  [
+   "beginnen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "kaufen",
+   "Präsens",
+   "present, plural",
+   0
+  ],
+  [
+   "hinschieben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hinschieben",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "nachmessen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "behaupten",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "meinen",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

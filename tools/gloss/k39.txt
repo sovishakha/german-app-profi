@@ -1,0 +1,12 @@
+einig@4.1=sich einig sein|to agree
+fündig@3.1 wurde@3.1=fündig werden|to find what one is looking for*
+Tisch@1.0=vom Tisch sein|to be off the table, no longer an issue
+hören@2.3 auf@2.3=aufhören|to stop
+Seiten@3.0=die Seite, -n|page
+Seite@3.1=die Seite, -n|page
+Seite@4.0=die Seite, -n|page
+Dazu@2.1=dazu|in addition
+Arbeit@4.1=die Arbeit|work, labour
+dafür@5.1=dafür|for it
+seinen@5.1=sein|his
+sein@5.0=sein|his

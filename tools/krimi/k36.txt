@@ -1,0 +1,28 @@
+# k36 | Wer geht, wer bleibt | C1 | Noch ist niemand entlassen worden. Trotzdem werden es jede Woche weniger.
+==
+Als Erster ging der beste Entwickler, zu einem Konkurrenten nach Ulm. = The first to go was the best developer, to a competitor in Ulm.
+In der Woche darauf reichten zwei Technikerinnen ihre Kündigung ein. = The week after, two technicians handed in their notice.
+„Die Guten finden überall etwas“, sagte Hannelore, „deshalb verliert man sie zuerst.“ = “Good people find something anywhere,” said Hannelore, “that’s why you lose them first.”
+==
+Offiziell war weiterhin alles in Ordnung. = Officially, everything was still fine.
+Im wöchentlichen Rundbrief war von „spannenden Zeiten“ und einer „gemeinsamen Reise“ die Rede. = The weekly newsletter spoke of “exciting times” and a “journey together”.
+„Auf eine Reise nimmt man normalerweise Gepäck mit“, bemerkte der Pförtner, „und keinen Karton.“ = “On a journey you normally take luggage,” the porter remarked, “and not a cardboard box.”
+==
+Brightwell bot den wichtigsten Leuten eine Bleibeprämie an, drei Gehälter, auszahlbar im April. = Brightwell offered the most important people a retention bonus, three months’ pay, payable in April.
+Wer sie bekam, sollte darüber schweigen, und bis mittags wusste es jeder. = Those who got it were supposed to keep quiet about it, and by noon everybody knew.
+Seitdem grüßten sich manche nicht mehr. = Since then some people had stopped greeting each other.
+==
+„Warum hast du eine bekommen und ich nicht?“, fragte die Buchhalterin leise. = “Why did you get one and I didn’t?” the accountant asked quietly.
+Yesim suchte nach einer Antwort, die weder gelogen noch verboten war. = Yesim searched for an answer that was neither a lie nor forbidden.
+„Kauf im Moment keine neue Küche“, sagte sie schließlich. = “Don’t buy a new kitchen at the moment,” she said finally.
+Die Kollegin sah sie lange an und stellte ihre Tasse ab. = Her colleague looked at her for a long time and put down her cup.
+==
+Am Nachmittag lud Seidel Yesim zum Kaffee ein, was er in elf Jahren nie getan hatte. = In the afternoon Seidel invited Yesim for coffee, which he had never done in eleven years.
+„Sie wirken angespannt“, sagte er. „Man munkelt, Sie stellen Zahlen infrage, die Sie gar nicht kennen dürften.“ = “You seem tense,” he said. “Rumour has it that you are questioning figures you shouldn’t even know.”
+Er lächelte dabei, als hätte er ihr ein Kompliment gemacht. = He smiled as if he had paid her a compliment.
+„Menschen mit Familie sollten vorsichtig sein, finden Sie nicht?“ = “People with a family should be careful, don’t you think?”
+==
+Yesim trank ihren Kaffee aus, ohne sich die Zunge zu verbrennen. = Yesim finished her coffee without burning her tongue.
+Bis zu diesem Gespräch hatte sie gezögert. = Until that conversation she had hesitated.
+Jetzt öffnete sie die Tabelle und fing in der ersten Zeile an zu rechnen. = Now she opened the spreadsheet and started calculating in the first line.
+K 4.3 | Was sagt Seidel mit seiner letzten Frage wirklich? | Er droht ihr: Ihre Stelle ist in Gefahr, wenn sie weitermacht. ; Er sorgt sich um ihre Gesundheit. ; Er bietet ihr eine Prämie an. | Die Worte klingen fürsorglich, aber im Zusammenhang sind sie eine Drohung. Als Rat verpackt lässt sie sich später leicht leugnen.

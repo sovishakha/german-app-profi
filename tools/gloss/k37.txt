@@ -1,0 +1,17 @@
+stieß@1.0 auf@1.0=stoßen auf|to come across*
+tauchten@1.1 auf@1.1=auftauchen|to appear, to turn up*
+rechnete@0.0=rechnen|to calculate
+erst@0.0=erst|first
+Blick@0.1=auf den ersten Blick|at first glance
+sauber@0.1=sauber|clean
+einmal@1.1=noch einmal|once more
+drin@1.2=drin|in it (informal)
+allem@2.1=vor allem|above all, mainly
+zugelassen@2.1=zulassen|to approve, to license*
+galt@2.2=gelten für|to apply to*
+geht@3.1=gehen|to work, to be done
+geht@3.2=gehen|to work, to be done
+sah@4.0 nach@4.0=nachsehen|to check, to look up
+Eigenschaften@4.0=die Eigenschaft, -en|property, feature
+vor@4.2=vor|before
+Erstellt@4.2=erstellen|to create, to draw up*

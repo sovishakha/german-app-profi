@@ -2,7 +2,7 @@ import json,re,collections,simplemma
 L=json.load(open('/tmp/fr/L.json'));F=json.load(open('/tmp/fr/F.json'))
 P='/home/user/app/site/stories/'
 # own map surface->headword from the gloss files
-ids=[i['id'] for i in json.load(open(P+'index.json'))];ks=['k%02d'%i for i in range(1,31)]
+ids=[i['id'] for i in json.load(open(P+'index.json'))];ks=['k%02d'%i for i in range(1,41)]
 def base(h):
     h=h.split(',')[0].split(' (')[0].split(' / ')[0].strip()
     h=re.sub(r'^(sich|der|die|das|etwas|jemanden|jemandem) (?=\S)','',h);return h.lower()

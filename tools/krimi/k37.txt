@@ -1,0 +1,27 @@
+# k37 | Die Waage lügt nicht | C1 | Zwei Nächte, eine Tabelle und ein Fehler, der keiner ist.
+==
+Yesim rechnete zwei Nächte lang, erst am Schreibtisch, dann auf dem Küchenboden. = Yesim calculated for two nights, first at her desk, then on the kitchen floor.
+Auf den ersten Blick wirkte alles sauber. = At first glance everything looked clean.
+Göppingen war angeblich um vierzig Prozent teurer als Tennessee. = Göppingen was supposedly forty per cent more expensive than Tennessee.
+==
+Dann stieß sie auf die Stromkosten. = Then she came across the electricity costs.
+Sie tauchten in Zeile zwölf auf und in Zeile einunddreißig noch einmal, unter einem anderen Namen. = They appeared in line twelve and once more in line thirty-one, under a different name.
+Die Miete war ebenfalls drin, obwohl die Gebäude der Firma gehörten. = The rent was in there as well, although the buildings belonged to the company.
+==
+Am schlimmsten aber war, was fehlte. = Worst of all, however, was what was missing.
+Hagedorn verkaufte vor allem Waagen für Apotheken und Labore, und die mussten amtlich zugelassen sein. = Hagedorn mainly sold scales for pharmacies and laboratories, and these had to be officially approved.
+Die Zulassung galt ausschließlich für die Prüfabteilung in Göppingen. = The approval applied exclusively to the testing department in Göppingen.
+==
+„Wie lange dauert es, in Tennessee eine neue zu bekommen?“, fragte sie Köhn am nächsten Morgen. = “How long does it take to get a new one in Tennessee?” she asked Köhn the next morning.
+„Zwei Jahre, wenn man weiß, wie es geht“, sagte er. = “Two years, if you know how it’s done,” he said.
+„Und wer weiß, wie es geht?“ = “And who knows how it’s done?”
+Köhn deutete mit dem Daumen auf seinen Karton. = Köhn pointed at his box with his thumb.
+==
+Yesim sah in den Eigenschaften der Datei nach, wer sie angelegt hatte. = Yesim looked in the properties of the file to see who had created it.
+Kein Berater, niemand aus Chicago. = No consultant, nobody from Chicago.
+Erstellt worden war sie vier Wochen vor dem Verkauf, von einem gewissen „seidel_privat“. = It had been created four weeks before the sale, by a certain “seidel_privat”.
+==
+Ein doppelter Posten konnte ein Versehen sein. = One duplicate item could be an oversight.
+Drei Fehler, die alle in dieselbe Richtung zeigten, waren eine Absicht. = Three errors all pointing in the same direction were an intention.
+„Wenn eine Waage immer zu viel anzeigt“, sagte Köhn, „hat jemand den Daumen drauf.“ = “If a scale always shows too much,” said Köhn, “somebody has their thumb on it.”
+K 4.2 | Was beweist das Datum der Datei? | Seidel plante die Schließung schon, als Hagedorn noch versprach, alles bleibe beim Alten. ; Die Berater haben sich beim Datum vertippt. ; Chicago hatte die Schließung in Auftrag gegeben. | „Vier Wochen vor dem Verkauf“ und „seidel_privat“: Der Plan stammt also weder von den Beratern noch aus Chicago, und er ist älter als die Rede in der Halle.

@@ -1,0 +1,27 @@
+# k38 | Interessant | C1 | Eine Videokonferenz mitten in der Nacht. Alle sprechen dieselbe Sprache und verstehen sich nicht.
+==
+Der Vorstand in Chicago tagte um zwanzig Uhr, in Göppingen war es drei Uhr nachts. = The board in Chicago met at eight in the evening; in Göppingen it was three in the morning.
+Yesim hatte zehn Minuten bekommen, gegen Seidels ausdrücklichen Rat. = Yesim had been given ten minutes, against Seidel’s express advice.
+Unter der Bluse trug sie eine Schlafanzughose. = Below her blouse she was wearing pyjama trousers.
+==
+„Unsere Analyse ist nicht ganz unproblematisch“, begann sie höflich. = “Our analysis is not entirely unproblematic,” she began politely.
+In Chicago nickten sechs freundliche Gesichter. = In Chicago six friendly faces nodded.
+Courtney schaltete kurz ihr Mikrofon ein: „Yesim, sie denken, es gibt ein kleines Problem. Ist es klein?“ = Courtney briefly switched on her microphone: “Yesim, they think there is a small problem. Is it small?”
+==
+Yesim holte Luft. = Yesim took a breath.
+„Nein. Die Zahlen sind falsch, und wenn Sie danach handeln, verlieren Sie elf Millionen im ersten Jahr.“ = “No. The figures are wrong, and if you act on them, you will lose eleven million in the first year.”
+Jetzt nickte niemand mehr. = Now nobody was nodding any more.
+Seidel wandte ein, Frau Arslan sei überarbeitet und mit dem Projekt nicht vertraut. = Seidel objected that Ms Arslan was overworked and not familiar with the project.
+==
+Sie zeigte drei Folien, mehr nicht: den Strom, die Miete, die Zulassung. = She showed three slides, no more: the electricity, the rent, the approval.
+„Bemerkenswert“, sagte der Vorstandsvorsitzende. „Das ist eine sehr interessante Perspektive.“ = “Remarkable,” said the chief executive. “That is a very interesting perspective.”
+Yesim atmete auf, aber Courtneys Miene verfinsterte sich. = Yesim breathed a sigh of relief, but Courtney’s expression darkened.
+==
+Sekunden später kam eine Nachricht von ihr: „Interessant heißt bei ihm: Ich glaube dir kein Wort. Bring einen Beweis!“ = Seconds later came a message from her: “With him, interesting means: I don’t believe a word you say. Bring proof!”
+Da hielt Yesim eine kleine Messingwaage in die Kamera, Baujahr 1898. = Then Yesim held a small brass scale up to the camera, made in 1898.
+„Ohne amtlichen Stempel ist das ein hübsches Spielzeug“, sagte sie. „Mit Stempel ist es ein Geschäft. Den Stempel gibt es nur hier.“ = “Without an official stamp this is a pretty toy,” she said. “With a stamp it’s a business. The stamp only exists here.”
+==
+Es blieb so lange still, dass sie dachte, die Verbindung sei abgebrochen. = It stayed quiet for so long that she thought the connection had been lost.
+„Doktor Seidel“, sagte der Vorstandsvorsitzende dann, „warum steht das nicht in Ihrem Bericht?“ = “Doctor Seidel,” the chief executive then said, “why isn’t that in your report?”
+Seidels Bild fror ein, und es lag diesmal nicht am Internet. = Seidel’s picture froze, and this time it wasn’t because of the internet.
+K 4.0 | Welches Missverständnis klärt Courtneys Nachricht auf? | Yesim hielt eine höfliche Ablehnung für ein Lob. ; Yesim hatte die falschen Folien gezeigt. ; Der Vorstand hatte kein Deutsch verstanden. | „Eine sehr interessante Perspektive“ klang für Yesim nach Zustimmung. Umgekehrt klang ihr „nicht ganz unproblematisch“ in Chicago nach einer Kleinigkeit.

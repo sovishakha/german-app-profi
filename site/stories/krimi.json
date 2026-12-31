@@ -298,5 +298,105 @@
   "s": 3,
   "color": "#ec6a94",
   "cover": 1
+ },
+ {
+  "id": "k31",
+  "title": "Es bleibt alles beim Alten",
+  "level": "B2",
+  "theme": "Übernahme",
+  "blurb": "Eine Waagenfabrik in Göppingen wird verkauft. Aus dem Radio erfährt es die Belegschaft zuerst.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k32",
+  "title": "Synergien",
+  "level": "B2",
+  "theme": "Übernahme",
+  "blurb": "Die neuen Eigentümer kommen. Sie sind sehr freundlich, und genau das macht alle nervös.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k33",
+  "title": "Das leere Kästchen",
+  "level": "B2",
+  "theme": "Übernahme",
+  "blurb": "Ein neues Organigramm hängt aus. Manche suchen darauf vergeblich ihren Namen.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k34",
+  "title": "Mit freundlichen Grüßen",
+  "level": "B2",
+  "theme": "Übernahme",
+  "blurb": "Chicago kündigt per Mail. In Göppingen gelten andere Regeln.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k35",
+  "title": "Projekt Feder",
+  "level": "C1",
+  "theme": "Übernahme",
+  "blurb": "Eine Tabelle landet beim falschen Empfänger. Danach schläft Yesim schlecht.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k36",
+  "title": "Wer geht, wer bleibt",
+  "level": "C1",
+  "theme": "Übernahme",
+  "blurb": "Noch ist niemand entlassen worden. Trotzdem werden es jede Woche weniger.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k37",
+  "title": "Die Waage lügt nicht",
+  "level": "C1",
+  "theme": "Übernahme",
+  "blurb": "Zwei Nächte, eine Tabelle und ein Fehler, der keiner ist.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k38",
+  "title": "Interessant",
+  "level": "C1",
+  "theme": "Übernahme",
+  "blurb": "Eine Videokonferenz mitten in der Nacht. Alle sprechen dieselbe Sprache und verstehen sich nicht.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k39",
+  "title": "Das Kleingedruckte",
+  "level": "C1",
+  "theme": "Übernahme",
+  "blurb": "Am Verhandlungstisch geht es um dreißig Stellen und um einen Bonus.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
+ },
+ {
+  "id": "k40",
+  "title": "Genau genommen",
+  "level": "C1",
+  "theme": "Übernahme",
+  "blurb": "Ein Jahr danach. Manche sind gegangen, manches ist geblieben.",
+  "s": 4,
+  "color": "#6b9bf0",
+  "cover": 1
  }
 ]

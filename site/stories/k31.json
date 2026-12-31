@@ -1,0 +1,1305 @@
+{
+ "id": "k31",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Yesim Arslan erfuhr es im Auto, zwischen Wetterbericht und Stau.",
+    "„Der Waagenhersteller Hagedorn wird von einem amerikanischen Konzern übernommen“, sagte die Stimme im Radio.",
+    "Yesim war Controllerin bei Hagedorn, seit elf Jahren, und wusste von nichts."
+   ],
+   "enS": [
+    "Yesim Arslan found out in the car, between the weather forecast and the traffic jam.",
+    "“The scales manufacturer Hagedorn is being taken over by an American corporation,” said the voice on the radio.",
+    "Yesim had been a controller at Hagedorn for eleven years and knew nothing about it."
+   ],
+   "en": "Yesim Arslan found out in the car, between the weather forecast and the traffic jam. “The scales manufacturer Hagedorn is being taken over by an American corporation,” said the voice on the radio. Yesim had been a controller at Hagedorn for eleven years and knew nothing about it.",
+   "f": [
+    {
+     "2": 0
+    },
+    {
+     "3": 1,
+     "8": 2,
+     "9": 3
+    },
+    {
+     "1": 4,
+     "9": 5
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     -18,
+     18,
+     19,
+     20,
+     21,
+     4,
+     22
+    ],
+    [
+     0,
+     23,
+     -25,
+     25,
+     12,
+     26,
+     27,
+     28,
+     8,
+     29,
+     14,
+     30
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Um neun stand die gesamte Belegschaft in der Halle, zweihundertvierzig Menschen zwischen Kisten voller Küchenwaagen.",
+    "Konrad Hagedorn, der Enkel des Gründers, stieg auf eine Palette.",
+    "Er hatte keine Kinder und keinen Nachfolger, das war kein Geheimnis."
+   ],
+   "enS": [
+    "At nine the entire workforce was standing in the hall, two hundred and forty people between crates full of kitchen scales.",
+    "Konrad Hagedorn, the founder’s grandson, climbed onto a pallet.",
+    "He had no children and no successor, that was no secret."
+   ],
+   "en": "At nine the entire workforce was standing in the hall, two hundred and forty people between crates full of kitchen scales. Konrad Hagedorn, the founder’s grandson, climbed onto a pallet. He had no children and no successor, that was no secret.",
+   "f": [
+    {
+     "2": 6
+    },
+    {
+     "6": 7
+    },
+    {
+     "1": 8,
+     "8": 4
+    }
+   ],
+   "w": [
+    [
+     31,
+     32,
+     33,
+     20,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     6,
+     41,
+     42,
+     43
+    ],
+    [
+     44,
+     12,
+     10,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     -52
+    ],
+    [
+     52,
+     53,
+     54,
+     55,
+     8,
+     56,
+     -58,
+     58,
+     23,
+     59,
+     60
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Die Firma Brightwell aus Chicago ist ein starker Partner“, las er vom Blatt ab.",
+    "„Niemand muss sich Sorgen machen, vorerst bleibt alles beim Alten.“",
+    "Neben ihm nickte Doktor Seidel, der Geschäftsführer, eine Spur zu eifrig."
+   ],
+   "enS": [
+    "“Brightwell from Chicago is a strong partner,” he read from his sheet.",
+    "“Nobody needs to worry, for the time being everything will stay as it is.”",
+    "Next to him Doctor Seidel, the managing director, nodded a touch too eagerly."
+   ],
+   "en": "“Brightwell from Chicago is a strong partner,” he read from his sheet. “Nobody needs to worry, for the time being everything will stay as it is.” Next to him Doctor Seidel, the managing director, nodded a touch too eagerly.",
+   "f": [
+    {
+     "5": 9,
+     "9": 10,
+     "13": 11
+    },
+    {
+     "1": 12,
+     "4": 13
+    },
+    {
+     "2": 14
+    }
+   ],
+   "w": [
+    [
+     20,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     52,
+     70,
+     71,
+     69
+    ],
+    [
+     72,
+     73,
+     74,
+     75,
+     76,
+     -78,
+     78,
+     79,
+     80,
+     78
+    ],
+    [
+     81,
+     82,
+     83,
+     84,
+     85,
+     10,
+     86,
+     50,
+     -88,
+     88,
+     -90
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Wie viel haben Sie dafür gekriegt?“, rief jemand aus der Montage.",
+    "Der alte Hagedorn wurde rot und faltete sein Blatt zusammen.",
+    "„Über den Preis wurde Stillschweigen vereinbart“, antwortete Seidel an seiner Stelle."
+   ],
+   "enS": [
+    "“How much did you get for it?” somebody from assembly shouted.",
+    "Old Hagedorn went red and folded up his sheet.",
+    "“It was agreed that the price would remain confidential,” Seidel answered in his place."
+   ],
+   "en": "“How much did you get for it?” somebody from assembly shouted. Old Hagedorn went red and folded up his sheet. “It was agreed that the price would remain confidential,” Seidel answered in his place.",
+   "f": [
+    {
+     "2": 15,
+     "5": 16,
+     "6": 17
+    },
+    {
+     "3": 18,
+     "6": 19,
+     "9": 20
+    },
+    {
+     "3": 21,
+     "5": 22,
+     "6": 23
+    }
+   ],
+   "w": [
+    [
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     63,
+     37,
+     98
+    ],
+    [
+     10,
+     99,
+     12,
+     100,
+     101,
+     8,
+     -103,
+     103,
+     71,
+     102
+    ],
+    [
+     104,
+     105,
+     106,
+     100,
+     -108,
+     108,
+     109,
+     85,
+     110,
+     111,
+     110
+    ]
+   ]
+  },
+  {
+   "de": [
+    "In der Kantine hatte jeder sofort eine Theorie.",
+    "Hannelore Dietz, die Vorsitzende des Betriebsrats, rührte lange in ihrem Tee.",
+    "„Ich habe drei Übernahmen erlebt“, sagte sie, „und jede fing mit genau diesem Satz an.“"
+   ],
+   "enS": [
+    "In the canteen everybody had a theory straight away.",
+    "Hannelore Dietz, the chair of the works council, stirred her tea for a long time.",
+    "“I’ve been through three takeovers,” she said, “and every one of them began with exactly that sentence.”"
+   ],
+   "en": "In the canteen everybody had a theory straight away. Hannelore Dietz, the chair of the works council, stirred her tea for a long time. “I’ve been through three takeovers,” she said, “and every one of them began with exactly that sentence.”",
+   "f": [
+    {
+     "3": 8
+    },
+    {
+     "6": 24
+    },
+    {
+     "1": 25,
+     "4": 26,
+     "5": 3,
+     "9": 27,
+     "14": 28
+    }
+   ],
+   "w": [
+    [
+     36,
+     37,
+     112,
+     53,
+     113,
+     114,
+     50,
+     115
+    ],
+    [
+     116,
+     117,
+     20,
+     118,
+     46,
+     119,
+     120,
+     121,
+     36,
+     122,
+     123
+    ],
+    [
+     124,
+     92,
+     125,
+     -127,
+     127,
+     19,
+     128,
+     8,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     130
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Am Abend war eine Einladung in Yesims Postfach, auf Englisch, mit zwei Ausrufezeichen.",
+    "Brightwell suchte jemanden, der die beiden Firmen zusammenführt.",
+    "Vorgeschlagen worden war sie von Doktor Seidel, und das wunderte sie am meisten."
+   ],
+   "enS": [
+    "In the evening there was an invitation in Yesim’s inbox, in English, with two exclamation marks.",
+    "Brightwell was looking for somebody to bring the two companies together.",
+    "She had been suggested by Doctor Seidel, and that surprised her most of all."
+   ],
+   "en": "In the evening there was an invitation in Yesim’s inbox, in English, with two exclamation marks. Brightwell was looking for somebody to bring the two companies together. She had been suggested by Doctor Seidel, and that surprised her most of all.",
+   "f": [
+    {
+     "2": 4
+    },
+    {
+     "1": 29,
+     "7": 30
+    },
+    {
+     "0": 31,
+     "2": 4,
+     "9": 32
+    }
+   ],
+   "w": [
+    [
+     135,
+     136,
+     23,
+     50,
+     137,
+     36,
+     138,
+     139,
+     49,
+     140,
+     131,
+     141,
+     142
+    ],
+    [
+     62,
+     143,
+     144,
+     145,
+     146,
+     147,
+     61,
+     -149
+    ],
+    [
+     149,
+     150,
+     23,
+     128,
+     14,
+     84,
+     85,
+     8,
+     58,
+     151,
+     128,
+     152,
+     153
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Es bleibt alles beim Alten",
+ "level": "B2",
+ "blurb": "Eine Waagenfabrik in Göppingen wird verkauft. Aus dem Radio erfährt es die Belegschaft zuerst.",
+ "clue": {
+  "at": [
+   2,
+   1
+  ],
+  "q": "Welches Wort in Hagedorns Satz macht Hannelore misstrauisch?",
+  "o": [
+   "„Vorerst“: Es gilt nur für eine gewisse Zeit.",
+   "„Niemand“: Es stimmt nicht für alle.",
+   "„Sorgen“: Es klingt nach Schulden."
+  ],
+  "x": "„vorerst“ heißt: im Moment ja, später vielleicht nicht mehr. Wer das Wort überhört, hört ein Versprechen, das niemand gegeben hat."
+ },
+ "words": [
+  [
+   "Yesim",
+   "a first name"
+  ],
+  [
+   "Arslan",
+   "a surname"
+  ],
+  [
+   "erfahren",
+   "to find out, to learn"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "das Auto, -s",
+   "car"
+  ],
+  [
+   "zwischen",
+   "between"
+  ],
+  [
+   "der Wetterbericht, -e",
+   "weather forecast"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "der Stau, -s",
+   "traffic jam"
+  ],
+  [
+   "der",
+   "the (masculine)"
+  ],
+  [
+   "der Waagenhersteller, -",
+   "manufacturer of scales"
+  ],
+  [
+   "Hagedorn",
+   "a surname, and the name of the company"
+  ],
+  [
+   "werden",
+   "is, becomes · forms the passive or means: to become"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "amerikanisch",
+   "American"
+  ],
+  [
+   "der Konzern, -e",
+   "(large) corporation, group"
+  ],
+  [
+   "übernehmen",
+   "to take on, to take over"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Stimme, -n",
+   "voice"
+  ],
+  [
+   "das Radio, -s",
+   "radio"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "die Controllerin, -nen",
+   "controller (f.), checks a company’s figures"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "seit",
+   "since, for · with dative"
+  ],
+  [
+   "elf",
+   "eleven"
+  ],
+  [
+   "das Jahr, -e",
+   "year · dative plural"
+  ],
+  [
+   "wissen",
+   "to know"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "um",
+   "at (a time)"
+  ],
+  [
+   "neun",
+   "nine"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "gesamt",
+   "whole, entire"
+  ],
+  [
+   "die Belegschaft, -en",
+   "workforce, staff"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Halle, -n",
+   "hall"
+  ],
+  [
+   "zweihundertvierzig",
+   "two hundred and forty"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "die Kiste, -n",
+   "crate, box"
+  ],
+  [
+   "voller",
+   "full of"
+  ],
+  [
+   "die Küchenwaage, -n",
+   "kitchen scale"
+  ],
+  [
+   "Konrad",
+   "a first name"
+  ],
+  [
+   "der Enkel, -",
+   "grandchild, grandson"
+  ],
+  [
+   "der / das",
+   "of the · genitive"
+  ],
+  [
+   "der Gründer, -",
+   "founder, genitive"
+  ],
+  [
+   "steigen",
+   "to rise"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "die Palette, -n",
+   "pallet"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "kein",
+   "no, not a (feminine or plural)"
+  ],
+  [
+   "das Kind, -er",
+   "child"
+  ],
+  [
+   "kein",
+   "no, not a · accusative masculine"
+  ],
+  [
+   "der Nachfolger, -",
+   "successor"
+  ],
+  [
+   "das",
+   "the (neuter)"
+  ],
+  [
+   "kein",
+   "no, not a"
+  ],
+  [
+   "das Geheimnis, -se",
+   "secret"
+  ],
+  [
+   "die Firma, Firmen",
+   "company"
+  ],
+  [
+   "Brightwell",
+   "the American company"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "Chicago",
+   "Chicago"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "stark",
+   "strong"
+  ],
+  [
+   "der Partner, -",
+   "partner"
+  ],
+  [
+   "ablesen",
+   "to read out (from a sheet)"
+  ],
+  [
+   "von",
+   "from the"
+  ],
+  [
+   "das Blatt, ¨-er",
+   "sheet (of paper)"
+  ],
+  [
+   "niemand",
+   "nobody"
+  ],
+  [
+   "müssen",
+   "must, to have to"
+  ],
+  [
+   "sich",
+   "himself, herself, itself, themselves · reflexive"
+  ],
+  [
+   "die Sorge, -n",
+   "worry"
+  ],
+  [
+   "machen",
+   "to make"
+  ],
+  [
+   "vorerst",
+   "for the time being"
+  ],
+  [
+   "alles bleibt beim Alten",
+   "everything stays as it was"
+  ],
+  [
+   "alles",
+   "everything"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "neben",
+   "next to"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "nicken",
+   "to nod"
+  ],
+  [
+   "der Doktor, -en",
+   "doctor"
+  ],
+  [
+   "Seidel",
+   "a surname"
+  ],
+  [
+   "der Geschäftsführer, -",
+   "managing director"
+  ],
+  [
+   "eine Spur",
+   "a touch, a trace"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "eifrig",
+   "eager, keen"
+  ],
+  [
+   "wie",
+   "how"
+  ],
+  [
+   "viel",
+   "much, a lot of"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "dafür",
+   "for it"
+  ],
+  [
+   "kriegen",
+   "to get (informal)"
+  ],
+  [
+   "rufen",
+   "to call, to shout"
+  ],
+  [
+   "jemand",
+   "somebody"
+  ],
+  [
+   "die Montage",
+   "assembly (putting parts together)"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "rot",
+   "red"
+  ],
+  [
+   "zusammenfalten",
+   "to fold up"
+  ],
+  [
+   "sein",
+   "his"
+  ],
+  [
+   "über",
+   "above, over"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Preis, -e",
+   "price"
+  ],
+  [
+   "das Stillschweigen",
+   "silence, confidentiality"
+  ],
+  [
+   "vereinbaren",
+   "to agree on"
+  ],
+  [
+   "antworten",
+   "to answer"
+  ],
+  [
+   "an jemandes Stelle",
+   "in somebody’s place"
+  ],
+  [
+   "sein",
+   "his · dative feminine, genitive"
+  ],
+  [
+   "die Kantine, -n",
+   "canteen"
+  ],
+  [
+   "jeder",
+   "every, each · dative feminine"
+  ],
+  [
+   "sofort",
+   "immediately, at once"
+  ],
+  [
+   "die Theorie, -n",
+   "theory"
+  ],
+  [
+   "Hannelore",
+   "a first name"
+  ],
+  [
+   "Dietz",
+   "a surname"
+  ],
+  [
+   "die Vorsitzende, -n",
+   "chairwoman"
+  ],
+  [
+   "der Betriebsrat, ¨-e",
+   "works council"
+  ],
+  [
+   "rühren in",
+   "to stir"
+  ],
+  [
+   "lange",
+   "for a long time"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "der Tee, -s",
+   "tea"
+  ],
+  [
+   "ich",
+   "I"
+  ],
+  [
+   "drei",
+   "three"
+  ],
+  [
+   "die Übernahme, -n",
+   "takeover"
+  ],
+  [
+   "erleben",
+   "to experience"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "jeder",
+   "every, each · feminine"
+  ],
+  [
+   "anfangen",
+   "to begin"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "genau",
+   "exactly, precisely"
+  ],
+  [
+   "dieser",
+   "this"
+  ],
+  [
+   "der Satz, ¨-e",
+   "sentence"
+  ],
+  [
+   "an",
+   "on the, at the · an + dem"
+  ],
+  [
+   "der Abend, -e",
+   "evening"
+  ],
+  [
+   "die Einladung, -en",
+   "invitation"
+  ],
+  [
+   "Yesim",
+   "a first name, genitive"
+  ],
+  [
+   "das Postfach, ¨-er",
+   "mailbox"
+  ],
+  [
+   "das Englisch",
+   "English"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "das Ausrufezeichen, -",
+   "exclamation mark"
+  ],
+  [
+   "suchen (nach)",
+   "to look for, to search"
+  ],
+  [
+   "jemand",
+   "somebody · accusative"
+  ],
+  [
+   "die",
+   "of the · genitive plural"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "beide",
+   "both, the two"
+  ],
+  [
+   "zusammenführen",
+   "to bring together"
+  ],
+  [
+   "vorschlagen",
+   "to suggest"
+  ],
+  [
+   "werden",
+   "been · forms the passive perfect"
+  ],
+  [
+   "wundern",
+   "to surprise"
+  ],
+  [
+   "an",
+   "on the · an + dem"
+  ],
+  [
+   "am meisten",
+   "most (of all)"
+  ]
+ ],
+ "forms": [
+  [
+   "erfahren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präsens",
+   "present",
+   [
+    "wird übernommen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is being taken over"
+   ]
+  ],
+  [
+   "übernehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "wird übernommen",
+    "Vorgangspassiv",
+    "passive, an action",
+    "is being taken over"
+   ]
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wissen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "steigen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "ablesen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "ablesen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "müssen",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "machen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "nicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, plural",
+   [
+    "haben gekriegt",
+    "Perfekt",
+    "present perfect",
+    "did (you) get"
+   ]
+  ],
+  [
+   "kriegen",
+   "Partizip II",
+   "past participle",
+   [
+    "haben gekriegt",
+    "Perfekt",
+    "present perfect",
+    "did (you) get"
+   ]
+  ],
+  [
+   "rufen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zusammenfalten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zusammenfalten",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "wurde vereinbart",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was agreed"
+   ]
+  ],
+  [
+   "vereinbaren",
+   "Partizip II",
+   "past participle",
+   [
+    "wurde vereinbart",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was agreed"
+   ]
+  ],
+  [
+   "antworten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "rühren",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, ich",
+   [
+    "habe erlebt",
+    "Perfekt",
+    "present perfect",
+    "have been through"
+   ]
+  ],
+  [
+   "erleben",
+   "Partizip II",
+   "past participle",
+   [
+    "habe erlebt",
+    "Perfekt",
+    "present perfect",
+    "have been through"
+   ]
+  ],
+  [
+   "anfangen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "anfangen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "suchen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zusammenführen",
+   "Präsens",
+   "present, joined at the end of the clause",
+   0
+  ],
+  [
+   "vorschlagen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "wundern",
+   "Präteritum",
+   "simple past",
+   0
+  ]
+ ]
+}

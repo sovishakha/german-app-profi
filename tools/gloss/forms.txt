@@ -1824,3 +1824,71 @@ q10 5.1 hatte gefürchtet gejubelt umgeworfen=Plusquamperfekt|past perfect|had b
 + q04 0.2 fehlen
 + q10 1.1 kleben
 ! q04 5.1 enthalten=enthalten|Partizip II|past participle
+k31 0.1 wird übernommen=Vorgangspassiv|passive, an action|is being taken over
+k31 3.0 haben gekriegt=Perfekt|present perfect|did (you) get
+k31 3.2 wurde vereinbart=Vorgangspassiv|passive, an action|was agreed
+k31 4.2 habe erlebt=Perfekt|present perfect|have been through
+k32 0.2 gesiezt wurde=Vorgangspassiv|passive, an action|was addressed with “Sie”
+k32 1.2 hatte gestanden=Plusquamperfekt|past perfect|had stood, had said
+k32 3.1 hatte mitgezählt=Plusquamperfekt|past perfect|had kept count
+k33 3.1 geeicht wurde=Vorgangspassiv|passive, an action|was calibrated
+k33 5.0 hat gesagt=Perfekt|present perfect|told
+k34 0.2 war gesperrt=Zustandspassiv|passive, a state|was blocked
+k34 2.1 muss angehört werden=Passiv mit Modalverb|passive with a modal verb|has to be heard
+k34 3.0 hätte geschrieben=Konjunktiv II der Vergangenheit|unreal past|as if … had written
+k34 4.0 hat geraten=Perfekt|present perfect|advised
+k34 4.2 hat geschrieben=Perfekt|present perfect|wrote
+k34 4.2 werde haben=Futur im Konjunktiv I|reported speech, future|would have
+k34 5.1 habe behalten=Perfekt|present perfect|have kept
+k35 0.1 hatte vertippt=Plusquamperfekt|past perfect|had mistyped
+k35 0.2 hätte löschen müssen=Modalverb im Konjunktiv II der Vergangenheit|right in the past, but not done|should have deleted
+k35 3.0 habe gekauft=Perfekt im Konjunktiv I|reported speech, past|had bought
+k35 4.1 abgerissen wird=Vorgangspassiv|passive, an action|is (going to be) pulled down
+k36 4.0 getan hatte=Plusquamperfekt|past perfect|had done
+k36 4.2 hätte gemacht=Konjunktiv II der Vergangenheit|unreal past|as if … had paid
+k36 5.1 hatte gezögert=Plusquamperfekt|past perfect|had hesitated
+k37 2.1 mussten zugelassen sein=Zustandspassiv mit Modalverb|passive, a state, with a modal verb|had to be approved
+k37 4.0 angelegt hatte=Plusquamperfekt|past perfect|had created
+k38 0.1 hatte bekommen=Plusquamperfekt|past perfect|had been given
+k38 5.0 sei abgebrochen=Perfekt im Konjunktiv I|reported speech, past|had been cut off
+k39 0.1 hatte gemalt=Plusquamperfekt|past perfect|had painted
+k39 1.0 wurde gestritten=Vorgangspassiv|passive without a subject|people argued
+k39 1.1 sollten wegfallen=Modalverb + Infinitiv|modal verb|were to go
+k39 3.2 eingestellt ist=Zustandspassiv|passive, a state|has ceased
+k39 4.2 hat unterschrieben=Perfekt|present perfect|signed
+k39 5.2 Unterschrieben wurde=Vorgangspassiv|passive without a subject|the signing was done
+k40 0.1 hatte nachgemessen=Plusquamperfekt|past perfect|had measured
+k40 1.0 Schöngeredet wurde=Vorgangspassiv|passive, an action|was glossed over
+k40 1.1 hatten genommen=Plusquamperfekt|past perfect|had taken
+k40 2.0 war geblieben=Plusquamperfekt|past perfect|had stayed
+k40 2.1 gebeten hatte=Plusquamperfekt|past perfect|had asked
+! k35 0.0 bestimmt=bestimmen|Partizip II|past participle
+! k34 5.1 behalten=behalten|Partizip II|past participle
+! k35 3.0 habe=haben|Konjunktiv I|reported speech
+! k35 4.1 wüsste=wissen|Konjunktiv II|unreal
+! k36 3.0 bekommen=bekommen|Partizip II|past participle
+! k38 0.1 bekommen=bekommen|Partizip II|past participle
+! k34 4.2 werde=werden|Konjunktiv I|reported speech
+! k36 3.0 hast=haben|Präsens|present, du
+! k40 3.0 hast=haben|Präsens|present, du
+! k32 5.1 stellst=stellen|Präsens|present, du
+! k36 3.1 verboten=verbieten|Partizip II|past participle
+! k36 3.2 Kauf=kaufen|Imperativ|command, to du
+! k38 4.0 Bring=bringen|Imperativ|command, to du
+! k37 4.2 Erstellt=erstellen|Partizip II|past participle
+! k39 4.2 unterschrieben=unterschreiben|Partizip II|past participle
+! k39 5.2 Unterschrieben=unterschreiben|Partizip II|past participle
+! k31 3.2 vereinbart=vereinbaren|Partizip II|past participle
+! k31 4.2 erlebt=erleben|Partizip II|past participle
++ k31 3.0 haben
++ k32 2.2 wollen
++ k32 3.2 werden
++ k34 3.2 können
++ k35 4.2 kaufen
++ k36 0.2 finden
++ k36 4.1 stellen
++ k36 4.3 finden
++ k38 1.2 denken
++ k38 2.1 handeln verlieren
++ k39 0.1 lassen
++ k39 2.3 hören

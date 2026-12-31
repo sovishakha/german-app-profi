@@ -1,0 +1,1442 @@
+{
+ "id": "k40",
+ "theme": "Krimi",
+ "paragraphs": [
+  {
+   "de": [
+    "Ein Jahr später hing über dem Tor ein neues Schild, auf dem zwei Namen standen.",
+    "„Hagedorn“ war genauso groß wie „Brightwell“, Köhn hatte es nachgemessen.",
+    "Er leitete die Prüfabteilung wieder und lernte abends Englisch, unter Protest."
+   ],
+   "enS": [
+    "A year later a new sign hung above the gate, with two names on it.",
+    "“Hagedorn” was exactly as big as “Brightwell”; Köhn had measured it.",
+    "He was head of the testing department again and was learning English in the evenings, under protest."
+   ],
+   "en": "A year later a new sign hung above the gate, with two names on it. “Hagedorn” was exactly as big as “Brightwell”; Köhn had measured it. He was head of the testing department again and was learning English in the evenings, under protest.",
+   "f": [
+    {
+     "3": 0,
+     "14": 1
+    },
+    {
+     "1": 2,
+     "7": 3,
+     "9": 4
+    },
+    {
+     "1": 5,
+     "6": 6
+    }
+   ],
+   "w": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     0,
+     7,
+     8,
+     9,
+     5,
+     10,
+     11,
+     12
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    [
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     -34
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Schöngeredet wurde nichts.",
+    "Siebenundzwanzig Menschen hatten die Abfindung genommen, und nicht allen ging es gut damit.",
+    "Die Buchhalterin arbeitete jetzt beim Finanzamt und schickte Yesim ab und zu Fotos von ihrer alten Küche."
+   ],
+   "enS": [
+    "Nothing was glossed over.",
+    "Twenty-seven people had taken the severance pay, and not all of them were happy with it.",
+    "The accountant now worked at the tax office and occasionally sent Yesim photos of her old kitchen."
+   ],
+   "en": "Nothing was glossed over. Twenty-seven people had taken the severance pay, and not all of them were happy with it. The accountant now worked at the tax office and occasionally sent Yesim photos of her old kitchen.",
+   "f": [
+    {
+     "0": 7,
+     "1": 8
+    },
+    {
+     "2": 9,
+     "5": 10
+    },
+    {
+     "2": 11,
+     "7": 12
+    }
+   ],
+   "w": [
+    [
+     -35,
+     35,
+     36
+    ],
+    [
+     37,
+     38,
+     20,
+     25,
+     39,
+     40,
+     28,
+     41,
+     42,
+     43,
+     21,
+     43,
+     44
+    ],
+    [
+     25,
+     45,
+     46,
+     47,
+     48,
+     49,
+     28,
+     50,
+     51,
+     52,
+     28,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Courtney war geblieben, länger als geplant.",
+    "Sie siezte den Pförtner, weil er darum gebeten hatte, und er brachte ihr dafür Schwäbisch bei.",
+    "An ihrer Bürotür klebte ein Zettel mit ihrem deutschen Lieblingswort: Feierabend."
+   ],
+   "enS": [
+    "Courtney had stayed, longer than planned.",
+    "She addressed the porter formally because he had asked her to, and in return he taught her Swabian.",
+    "On her office door was a note with her favourite German word: Feierabend."
+   ],
+   "en": "Courtney had stayed, longer than planned. She addressed the porter formally because he had asked her to, and in return he taught her Swabian. On her office door was a note with her favourite German word: Feierabend.",
+   "f": [
+    {
+     "1": 13,
+     "2": 14,
+     "5": 15
+    },
+    {
+     "1": 16,
+     "7": 17,
+     "8": 18,
+     "11": 19,
+     "15": 20
+    },
+    {
+     "3": 21
+    }
+   ],
+   "w": [
+    [
+     59,
+     14,
+     60,
+     61,
+     62,
+     63
+    ],
+    [
+     64,
+     65,
+     66,
+     67,
+     68,
+     23,
+     69,
+     70,
+     20,
+     28,
+     23,
+     71,
+     72,
+     73,
+     74,
+     71
+    ],
+    [
+     75,
+     56,
+     76,
+     77,
+     0,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83
+    ]
+   ]
+  },
+  {
+   "de": [
+    "„Was hast du aus der Sache gelernt?“, fragte sie Yesim, die inzwischen Geschäftsführerin war.",
+    "„Dass man Menschen eine schlechte Nachricht zumuten kann“, sagte Yesim. „Eine schöne Lüge verzeihen sie einem nicht.“",
+    "„Und du?“",
+    "„Dass ‚nicht schlecht‘ bei euch ein Kompliment ist.“"
+   ],
+   "enS": [
+    "“What have you learned from it all?” she asked Yesim, who by now was managing director.",
+    "“That you can expect people to cope with bad news,” said Yesim. “A nice lie is what they don’t forgive you.”",
+    "“And you?”",
+    "“That ‘not bad’ is a compliment with you lot.”"
+   ],
+   "en": "“What have you learned from it all?” she asked Yesim, who by now was managing director. “That you can expect people to cope with bad news,” said Yesim. “A nice lie is what they don’t forgive you.” “And you?” “That ‘not bad’ is a compliment with you lot.”",
+   "f": [
+    {
+     "1": 22,
+     "6": 23,
+     "7": 24,
+     "13": 2
+    },
+    {
+     "6": 25,
+     "7": 26,
+     "8": 27,
+     "13": 28
+    },
+    {},
+    {
+     "7": 29
+    }
+   ],
+   "w": [
+    [
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     29,
+     90,
+     91,
+     51,
+     25,
+     92,
+     93,
+     14
+    ],
+    [
+     94,
+     95,
+     38,
+     96,
+     97,
+     98,
+     -100,
+     100,
+     101,
+     51,
+     96,
+     102,
+     103,
+     104,
+     91,
+     105,
+     41
+    ],
+    [
+     28,
+     86
+    ],
+    [
+     94,
+     41,
+     97,
+     106,
+     107,
+     0,
+     108,
+     109
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Eines Nachmittags stand Konrad Hagedorn im Werksverkauf, einen Hut in der Hand.",
+    "Er wolle nur eine Küchenwaage kaufen, sagte er, eine ganz gewöhnliche.",
+    "An der Kasse zog er seinen alten Hausausweis aus der Tasche und steckte ihn schnell wieder ein.",
+    "„Den vollen Preis, bitte“, sagte er leise."
+   ],
+   "enS": [
+    "One afternoon Konrad Hagedorn was standing in the factory shop, a hat in his hand.",
+    "He only wanted to buy a kitchen scale, he said, a perfectly ordinary one.",
+    "At the till he pulled his old staff pass out of his pocket and quickly put it away again.",
+    "“The full price, please,” he said quietly."
+   ],
+   "en": "One afternoon Konrad Hagedorn was standing in the factory shop, a hat in his hand. He only wanted to buy a kitchen scale, he said, a perfectly ordinary one. At the till he pulled his old staff pass out of his pocket and quickly put it away again. “The full price, please,” he said quietly.",
+   "f": [
+    {
+     "2": 30
+    },
+    {
+     "1": 31,
+     "5": 32,
+     "6": 27
+    },
+    {
+     "3": 33,
+     "12": 34,
+     "16": 35
+    },
+    {
+     "4": 27
+    }
+   ],
+   "w": [
+    [
+     110,
+     110,
+     12,
+     111,
+     13,
+     112,
+     113,
+     114,
+     115,
+     116,
+     88,
+     117
+    ],
+    [
+     23,
+     118,
+     119,
+     96,
+     120,
+     121,
+     101,
+     23,
+     96,
+     122,
+     123
+    ],
+    [
+     124,
+     88,
+     125,
+     126,
+     23,
+     127,
+     57,
+     128,
+     87,
+     88,
+     129,
+     28,
+     130,
+     131,
+     132,
+     27,
+     130
+    ],
+    [
+     66,
+     133,
+     134,
+     135,
+     101,
+     23,
+     136
+    ]
+   ]
+  },
+  {
+   "de": [
+    "Yesim packte ihm die Waage ein und legte etwas dazu, die kleine aus Messing.",
+    "„Die gehört eigentlich Ihnen“, sagte sie.",
+    "Er stellte sie auf den Tresen, legte rechts nichts hinein und links auch nicht.",
+    "Sie stand vollkommen gerade."
+   ],
+   "enS": [
+    "Yesim wrapped up the scale for him and added something, the little brass one.",
+    "“This one is really yours,” she said.",
+    "He put it on the counter, placed nothing on the right and nothing on the left.",
+    "It stood perfectly level."
+   ],
+   "en": "Yesim wrapped up the scale for him and added something, the little brass one. “This one is really yours,” she said. He put it on the counter, placed nothing on the right and nothing on the left. It stood perfectly level.",
+   "f": [
+    {
+     "1": 36,
+     "5": 37,
+     "7": 38,
+     "9": 39
+    },
+    {
+     "1": 40,
+     "4": 27
+    },
+    {
+     "1": 41,
+     "6": 42,
+     "9": 43
+    },
+    {
+     "1": 30
+    }
+   ],
+   "w": [
+    [
+     51,
+     137,
+     138,
+     25,
+     139,
+     137,
+     28,
+     140,
+     141,
+     140,
+     142,
+     143,
+     87,
+     -145
+    ],
+    [
+     145,
+     146,
+     147,
+     148,
+     101,
+     91
+    ],
+    [
+     23,
+     149,
+     91,
+     9,
+     66,
+     150,
+     151,
+     152,
+     36,
+     151,
+     28,
+     153,
+     154,
+     41
+    ],
+    [
+     64,
+     12,
+     155,
+     156
+    ]
+   ]
+  }
+ ],
+ "distractors": [],
+ "glossary": [],
+ "mcq": [],
+ "writing": [],
+ "build": [],
+ "core": [],
+ "title": "Genau genommen",
+ "level": "C1",
+ "blurb": "Ein Jahr danach. Manche sind gegangen, manches ist geblieben.",
+ "clue": {
+  "at": [
+   4,
+   3
+  ],
+  "q": "Warum betont Hagedorn, dass er den vollen Preis zahlt?",
+  "o": [
+   "Er meint, kein Recht mehr auf den Rabatt für Mitarbeiter zu haben.",
+   "Er findet die Waagen zu billig.",
+   "Er glaubt, Yesim wolle ihn betrügen."
+  ],
+  "x": "Er hat den Hausausweis schon in der Hand und steckt ihn wieder ein. Mit dem vollen Preis gibt er zu, dass er nicht mehr dazugehört."
+ },
+ "words": [
+  [
+   "ein",
+   "a, one"
+  ],
+  [
+   "das Jahr, -e",
+   "year"
+  ],
+  [
+   "später",
+   "later"
+  ],
+  [
+   "hängen",
+   "to hang"
+  ],
+  [
+   "über",
+   "about"
+  ],
+  [
+   "der / das",
+   "the · dative"
+  ],
+  [
+   "das Tor, -e",
+   "gate"
+  ],
+  [
+   "neu",
+   "new"
+  ],
+  [
+   "das Schild, -er",
+   "sign"
+  ],
+  [
+   "auf",
+   "on"
+  ],
+  [
+   "zwei",
+   "two"
+  ],
+  [
+   "der Name, -n",
+   "name"
+  ],
+  [
+   "stehen",
+   "to stand"
+  ],
+  [
+   "Hagedorn",
+   "a surname, and the name of the company"
+  ],
+  [
+   "sein",
+   "was · past of sein"
+  ],
+  [
+   "genauso",
+   "just the same, in the same way"
+  ],
+  [
+   "groß",
+   "big, large"
+  ],
+  [
+   "wie",
+   "how, as, like"
+  ],
+  [
+   "Brightwell",
+   "the American company"
+  ],
+  [
+   "Köhn",
+   "a surname"
+  ],
+  [
+   "haben",
+   "had"
+  ],
+  [
+   "es",
+   "it"
+  ],
+  [
+   "nachmessen",
+   "to measure (to check)"
+  ],
+  [
+   "er",
+   "he"
+  ],
+  [
+   "leiten",
+   "to lead, to be in charge of"
+  ],
+  [
+   "die",
+   "the (feminine)"
+  ],
+  [
+   "die Prüfabteilung, -en",
+   "testing department"
+  ],
+  [
+   "wieder",
+   "again"
+  ],
+  [
+   "und",
+   "and"
+  ],
+  [
+   "lernen",
+   "to learn"
+  ],
+  [
+   "abends",
+   "in the evening"
+  ],
+  [
+   "das Englisch",
+   "English"
+  ],
+  [
+   "unter",
+   "under"
+  ],
+  [
+   "der Protest, -e",
+   "protest"
+  ],
+  [
+   "schönreden",
+   "to gloss over, to make sound better"
+  ],
+  [
+   "werden",
+   "was, became · past of werden"
+  ],
+  [
+   "nichts",
+   "nothing"
+  ],
+  [
+   "siebenundzwanzig",
+   "twenty-seven"
+  ],
+  [
+   "der Mensch, -en",
+   "person, human being; plural: people"
+  ],
+  [
+   "die Abfindung, -en",
+   "severance pay"
+  ],
+  [
+   "nehmen",
+   "to take"
+  ],
+  [
+   "nicht",
+   "not"
+  ],
+  [
+   "alle",
+   "all"
+  ],
+  [
+   "es geht jemandem gut mit etwas",
+   "somebody is happy with something"
+  ],
+  [
+   "damit",
+   "with it, with that"
+  ],
+  [
+   "die Buchhalterin, -nen",
+   "accountant (f.)"
+  ],
+  [
+   "arbeiten",
+   "to work"
+  ],
+  [
+   "jetzt",
+   "now"
+  ],
+  [
+   "bei",
+   "at the · bei + dem"
+  ],
+  [
+   "das Finanzamt, ¨-er",
+   "tax office"
+  ],
+  [
+   "schicken",
+   "to send"
+  ],
+  [
+   "Yesim",
+   "a first name"
+  ],
+  [
+   "ab",
+   "from … on"
+  ],
+  [
+   "zu",
+   "to · before an infinitive"
+  ],
+  [
+   "das Foto, -s",
+   "photo"
+  ],
+  [
+   "von",
+   "from, by"
+  ],
+  [
+   "ihr",
+   "her · dative feminine"
+  ],
+  [
+   "alt",
+   "old"
+  ],
+  [
+   "die Küche, -n",
+   "kitchen"
+  ],
+  [
+   "Courtney",
+   "a first name"
+  ],
+  [
+   "bleiben",
+   "to stay, to remain"
+  ],
+  [
+   "lang",
+   "long · länger: longer"
+  ],
+  [
+   "als",
+   "when; as; than (after a comparative)"
+  ],
+  [
+   "planen",
+   "to plan"
+  ],
+  [
+   "Sie",
+   "you (formal)"
+  ],
+  [
+   "siezen",
+   "to address with “Sie”"
+  ],
+  [
+   "der",
+   "the · accusative masculine"
+  ],
+  [
+   "der Pförtner, -",
+   "gatekeeper, porter"
+  ],
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "darum",
+   "for it"
+  ],
+  [
+   "bitten (um)",
+   "to ask for"
+  ],
+  [
+   "beibringen",
+   "to teach"
+  ],
+  [
+   "sie",
+   "her · dative of sie"
+  ],
+  [
+   "dafür",
+   "in return"
+  ],
+  [
+   "das Schwäbisch",
+   "Swabian, a German dialect"
+  ],
+  [
+   "an",
+   "on"
+  ],
+  [
+   "die Bürotür, -en",
+   "office door"
+  ],
+  [
+   "kleben",
+   "to stick"
+  ],
+  [
+   "der Zettel, -",
+   "note, slip of paper"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "ihr",
+   "her · dative"
+  ],
+  [
+   "deutsch",
+   "German"
+  ],
+  [
+   "das Lieblingswort, ¨-er",
+   "favourite word"
+  ],
+  [
+   "der Feierabend, -e",
+   "end of the working day"
+  ],
+  [
+   "was",
+   "what"
+  ],
+  [
+   "haben",
+   "to have"
+  ],
+  [
+   "du",
+   "you"
+  ],
+  [
+   "aus",
+   "out of, from"
+  ],
+  [
+   "die",
+   "the · feminine, dative or genitive"
+  ],
+  [
+   "die Sache, -n",
+   "thing, matter"
+  ],
+  [
+   "fragen",
+   "to ask"
+  ],
+  [
+   "sie",
+   "she"
+  ],
+  [
+   "inzwischen",
+   "by now, meanwhile"
+  ],
+  [
+   "die Geschäftsführerin, -nen",
+   "managing director (f.)"
+  ],
+  [
+   "dass",
+   "that (conjunction)"
+  ],
+  [
+   "man",
+   "one, you, people"
+  ],
+  [
+   "eine",
+   "a, one (feminine)"
+  ],
+  [
+   "schlecht",
+   "bad"
+  ],
+  [
+   "die Nachricht, -en",
+   "message"
+  ],
+  [
+   "jemandem etwas zumuten",
+   "to expect somebody to bear something"
+  ],
+  [
+   "können",
+   "can, to be able to"
+  ],
+  [
+   "sagen",
+   "to say"
+  ],
+  [
+   "schön",
+   "beautiful, nice"
+  ],
+  [
+   "die Lüge, -n",
+   "lie"
+  ],
+  [
+   "verzeihen",
+   "to forgive"
+  ],
+  [
+   "ein",
+   "a, one · dative"
+  ],
+  [
+   "bei",
+   "at, with, by"
+  ],
+  [
+   "ihr",
+   "you · dative of ihr (several people)"
+  ],
+  [
+   "das Kompliment, -e",
+   "compliment"
+  ],
+  [
+   "sein",
+   "is"
+  ],
+  [
+   "eines Nachmittags",
+   "one afternoon"
+  ],
+  [
+   "Konrad",
+   "a first name"
+  ],
+  [
+   "in",
+   "in the · in + dem"
+  ],
+  [
+   "der Werksverkauf",
+   "factory shop"
+  ],
+  [
+   "ein",
+   "a, one · accusative masculine"
+  ],
+  [
+   "der Hut, ¨-e",
+   "hat"
+  ],
+  [
+   "in",
+   "in"
+  ],
+  [
+   "die Hand, ¨-e",
+   "hand"
+  ],
+  [
+   "wollen",
+   "to want to"
+  ],
+  [
+   "nur",
+   "only"
+  ],
+  [
+   "die Küchenwaage, -n",
+   "kitchen scale"
+  ],
+  [
+   "kaufen",
+   "to buy"
+  ],
+  [
+   "ganz",
+   "quite, completely"
+  ],
+  [
+   "gewöhnlich",
+   "ordinary"
+  ],
+  [
+   "an",
+   "on, at"
+  ],
+  [
+   "die Kasse, -n",
+   "till, checkout"
+  ],
+  [
+   "ziehen",
+   "to pull"
+  ],
+  [
+   "sein",
+   "his, its"
+  ],
+  [
+   "der Hausausweis, -e",
+   "staff pass"
+  ],
+  [
+   "die Tasche, -n",
+   "pocket, bag"
+  ],
+  [
+   "einstecken",
+   "to put in one’s pocket"
+  ],
+  [
+   "er",
+   "him, it · accusative of er"
+  ],
+  [
+   "schnell",
+   "quickly, fast"
+  ],
+  [
+   "voll",
+   "full"
+  ],
+  [
+   "der Preis, -e",
+   "price"
+  ],
+  [
+   "bitte",
+   "please"
+  ],
+  [
+   "leise",
+   "quiet"
+  ],
+  [
+   "einpacken",
+   "to wrap up"
+  ],
+  [
+   "er",
+   "him · dative of er"
+  ],
+  [
+   "die Waage, -n",
+   "scale, scales"
+  ],
+  [
+   "dazulegen",
+   "to add, to put with it"
+  ],
+  [
+   "etwas",
+   "something"
+  ],
+  [
+   "die",
+   "the (plural)"
+  ],
+  [
+   "klein",
+   "small, little"
+  ],
+  [
+   "das Messing",
+   "brass"
+  ],
+  [
+   "die",
+   "the (feminine or plural)"
+  ],
+  [
+   "gehören",
+   "to belong to"
+  ],
+  [
+   "eigentlich",
+   "actually"
+  ],
+  [
+   "Ihnen",
+   "you · dative, polite"
+  ],
+  [
+   "stellen",
+   "to put"
+  ],
+  [
+   "der Tresen, -",
+   "counter"
+  ],
+  [
+   "hineinlegen",
+   "to put in"
+  ],
+  [
+   "rechts",
+   "on the right"
+  ],
+  [
+   "links",
+   "on the left"
+  ],
+  [
+   "auch",
+   "also, too"
+  ],
+  [
+   "vollkommen",
+   "completely, perfectly"
+  ],
+  [
+   "gerade",
+   "straight, level"
+  ]
+ ],
+ "forms": [
+  [
+   "hängen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past, plural",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "hatte nachgemessen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had measured"
+   ]
+  ],
+  [
+   "nachmessen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatte nachgemessen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had measured"
+   ]
+  ],
+  [
+   "leiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "lernen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schönreden",
+   "Partizip II",
+   "past participle",
+   [
+    "Schöngeredet wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was glossed over"
+   ]
+  ],
+  [
+   "werden",
+   "Präteritum",
+   "simple past",
+   [
+    "Schöngeredet wurde",
+    "Vorgangspassiv",
+    "passive, an action",
+    "was glossed over"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past, plural",
+   [
+    "hatten genommen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had taken"
+   ]
+  ],
+  [
+   "nehmen",
+   "Partizip II",
+   "past participle",
+   [
+    "hatten genommen",
+    "Plusquamperfekt",
+    "past perfect",
+    "had taken"
+   ]
+  ],
+  [
+   "arbeiten",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "schicken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "sein",
+   "Präteritum",
+   "simple past",
+   [
+    "war geblieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had stayed"
+   ]
+  ],
+  [
+   "bleiben",
+   "Partizip II",
+   "past participle",
+   [
+    "war geblieben",
+    "Plusquamperfekt",
+    "past perfect",
+    "had stayed"
+   ]
+  ],
+  [
+   "planen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "siezen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "bitten",
+   "Partizip II",
+   "past participle",
+   [
+    "gebeten hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had asked"
+   ]
+  ],
+  [
+   "haben",
+   "Präteritum",
+   "simple past",
+   [
+    "gebeten hatte",
+    "Plusquamperfekt",
+    "past perfect",
+    "had asked"
+   ]
+  ],
+  [
+   "beibringen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "beibringen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "kleben",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "haben",
+   "Präsens",
+   "present, du",
+   0
+  ],
+  [
+   "lernen",
+   "Partizip II",
+   "past participle",
+   0
+  ],
+  [
+   "fragen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "zumuten",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "können",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "sagen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "verzeihen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "sein",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "wollen",
+   "Konjunktiv I",
+   "reported speech",
+   0
+  ],
+  [
+   "kaufen",
+   "Infinitiv",
+   "base form",
+   0
+  ],
+  [
+   "ziehen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einstecken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einstecken",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "einpacken",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "einpacken",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "dazulegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "dazulegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ],
+  [
+   "gehören",
+   "Präsens",
+   "present",
+   0
+  ],
+  [
+   "stellen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hineinlegen",
+   "Präteritum",
+   "simple past",
+   0
+  ],
+  [
+   "hineinlegen",
+   "Verbteil",
+   "separable prefix",
+   0
+  ]
+ ]
+}

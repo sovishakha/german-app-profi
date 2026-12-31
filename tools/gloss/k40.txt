@@ -1,0 +1,17 @@
+darum@2.1=darum|for it
+Eines@4.0 Nachmittags@4.0=eines Nachmittags|one afternoon
+Tor@0.0=das Tor, -e|gate
+ging@1.1 gut@1.1=es geht jemandem gut mit etwas|somebody is happy with something
+Buchhalterin=die Buchhalterin, -nen|accountant (f.)
+brachte@2.1 bei@2.1=beibringen|to teach
+dafür@2.1=dafür|in return
+An@2.2=an|on
+klebte@2.2=kleben|to stick
+zog@4.2=ziehen|to pull
+steckte@4.2 ein@4.2=einstecken|to put in one’s pocket
+packte@5.0 ein@5.0=einpacken|to wrap up
+legte@5.0 dazu@5.0=dazulegen|to add, to put with it
+gehört@5.1=gehören|to belong to
+legte@5.2 hinein@5.2=hineinlegen|to put in
+genommen@1.1=nehmen|to take
+gerade@5.3=gerade|straight, level

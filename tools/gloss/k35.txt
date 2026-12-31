@@ -1,0 +1,8 @@
+bestimmt@0.0=bestimmt für|intended for*
+Tabelle=die Tabelle, -n|spreadsheet, table
+blass@2.0=blass|pale
+rief@2.0 an@2.0=anrufen|to phone
+gleich@3.0=gleich|just, right
+Bei@3.1=bei|at (a company)
+brachte@3.2 hinunter@3.2=hinunterbringen|to get down (food)*
+schob@5.0 hin@5.0=hinschieben|to push towards

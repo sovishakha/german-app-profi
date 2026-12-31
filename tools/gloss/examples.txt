@@ -1531,3 +1531,32 @@ jubeln | nach dem Tor | cheer/cheers/cheered + after the goal | Der Saal=The hal
 umwerfen | die Vase | knock/knocks/knocked + over the vase
 hauchen | einen Gruß ins Telefon | breathe/breathes/breathed + a greeting into the phone
 blitzen | über den Bergen | flash/flashes/flashed + over the mountains | Es=It
+zusammenführen | die beiden Abteilungen | bring/brings/brought + the two departments together
+eichen | die Waage im Labor | calibrate/calibrates/calibrated + the scale in the lab
+anhören | den Betriebsrat | hear/hears/heard + the works council
+umblättern | die Seite | turn/turns/turned + the page
+scrollen | durch die Nachrichten | scroll/scrolls/scrolled + through the news
+vertippen | bei der Adresse | mistype/mistypes/mistyped + the address
+verwerten | alte Kisten | make/makes/made + use of old crates
+stammeln | eine Entschuldigung | stammer/stammers/stammered + an apology
+strahlen | vor Freude | beam/beams/beamed + with joy
+gratulieren | der Kollegin zum Geburtstag | congratulate/congratulates/congratulated + the colleague on her birthday
+abreißen | das alte Haus | pull/pulls/pulled + down the old house
+nachmessen | die Breite der Tür | measure/measures/measured + the width of the door
+anzeigen | das genaue Gewicht | show/shows/showed + the exact weight | Die Waage=The scale
+tagen | hinter verschlossenen Türen | meet/meets/met + behind closed doors | Der Vorstand=The board
+verfinstern | am Nachmittag | darken/darkens/darkened + in the afternoon | Der Himmel=The sky
+einfrieren | mitten im Satz | freeze/freezes/froze + in the middle of the sentence | Das Bild=The picture
+abwiegen | zwei Kilo Mehl | weigh/weighs/weighed + out two kilos of flour
+räumen | die Wohnung | clear/clears/cleared + the flat
+schönreden | die schlechten Zahlen | gloss/glosses/glossed + over the bad figures
+zumuten | dem Team eine lange Reise | expect/expects/expected + the team to put up with a long journey
+zusehen | dem Maurer bei der Arbeit | watch/watches/watched + the bricklayer at work
+zusammenfalten | den Brief | fold/folds/folded + up the letter
+hinschieben | dem Gast den Stuhl | push/pushes/pushed + the chair towards the guest
+hinunterbringen | keinen Bissen | get/gets/got + no food down at all
+aufatmen | nach der Prüfung | breathe/breathes/breathed + a sigh of relief after the exam
+nachsehen | im Kalender | check/checks/checked + in the calendar
+einpacken | das Geschenk | wrap/wraps/wrapped + up the present
+hineinlegen | einen Zettel | put/puts/put + a note in
+dazulegen | ein Foto | add/adds/added + a photo
