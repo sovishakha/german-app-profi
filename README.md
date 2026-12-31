@@ -76,6 +76,14 @@ A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes 
 - The Android app has the INTERNET permission again, but Main.java lets only three Google addresses through.
 - Test: `tools/dev/account.js` against Google's local emulator (`firebase-tools`, project demo-profi, auth 9099, firestore 8085).
 
+## The website's own design
+- `site/web.js` and `site/web.css` draw the website in windows from 760 px (and 500 px height): top menu, wide start page, story page, series, and exercises with the task on the left and the answer on the right. Smaller windows and phones get the app's layout. `android/build.sh` leaves both files and `all.txt` out, so **the app never changes through them**.
+- app.js knows the website only through `WEB` (undefined in the app): `WEB.view(name)` may draw a page itself, `WEB.top()` the top bar, `WEB.list()` the stories, `WEB.max()` the largest reading size, `WEB.text()` the texts. `WEB.init({...})` hands over what web.js may use. Every other page is written by app.js as always and then arranged by `arrange()`. A new exercise needs nothing: whatever stands before its answers (`ANS`) goes on the stage. A new page with a menu goes into `FREE`.
+- Drawings: walls and floors reach from -900 to 1300, so `scene()` shows them uncropped across the window and `wall()` finds the colour. A drawing whose floor line is higher than 222 is cut on the left, so the line doesn't run through the title.
+- `site/all.txt` holds all texts in one file, written by `tools/sw.js`. Run sw.js after every change to `site/stories/`, or the website shows the old texts.
+- Keys: 1 to 9 choose an answer, Enter goes on, Ctrl+Enter checks a text, the space bar reads a scene aloud, arrows turn the page.
+- Test: `node tools/dev/web.js` (about 15 s). Phone layout and app must stay the same as before in every change here.
+
 ## Added in 0.24
 
 - Season 4 of the Büro-Serien, "Freundliche Übernahme" (`tools/krimi/k31.txt` to `k40.txt`, B2 to C1, drawings in `tools/art/z-5.js`): a German scales factory is bought by an American corporation. Synergies, organisation chart, dismissal by e-mail, confidentiality, retention bonuses, negotiations with the works council.

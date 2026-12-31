@@ -10,7 +10,9 @@ V=14-robolectric-10818077; SDK=${SDK_JAR:-$HOME/.cache/android-all-$V.jar}; W=$(
 [ -f "$KEY" ] || { echo "no signing key at $KEY"; exit 1; }
 [ -n "$KS_PASS" ] || { [ -f "$PASSFILE" ] && KS_PASS=$(cat "$PASSFILE"); }
 [ -n "$KS_PASS" ] || { echo "no key password: set KS_PASS or put it in $PASSFILE"; exit 1; }; export KS_PASS
-mkdir -p $W/assets/site $W/classes $W/gen; cp -r ../site/. $W/assets/site; rm -f $W/assets/site/{sw.js,manifest.webmanifest}
+mkdir -p $W/assets/site $W/classes $W/gen; cp -r ../site/. $W/assets/site; rm -f $W/assets/site/{sw.js,manifest.webmanifest,web.css,web.js,all.txt}
+# web.css and web.js are the website's desktop design; the app keeps its own
+sed -i '/web\.css\|web\.js/d' $W/assets/site/index.html
 aapt2 compile --dir res -o $W/res.zip
 aapt2 link -I $SDK --manifest AndroidManifest.xml --java $W/gen -A $W/assets --min-sdk-version 24 --target-sdk-version 34 --version-code $1 --version-name $2 -o $W/a.apk $W/res.zip
 javac -nowarn --release 8 -classpath $SDK -d $W/classes $(find java $W/gen -name '*.java') 2>&1 | grep -v '^warning\|^Note\|^[0-9]* warning\|^Picked' || true

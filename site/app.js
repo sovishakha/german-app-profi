@@ -1,4 +1,6 @@
 {
+// The website's own desktop design (web.js). The Android app doesn't contain it, so there WEB is undefined and nothing changes.
+const WEB=window.ProfiWeb;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const strip=s=>s.replace(/\{\{|\}\}/g,'');
@@ -144,7 +146,7 @@ const spoken=hw=>hw.replace(/,.*$| \/.*$/,'').replace(/ ?\(.*?\)/g,'').replace(/
 
 /* ---------- stories ---------- */
 let INDEX=[],KRIMI=[],DECK=[],TOPICS=[],VERBS={};const ST={},ART={};
-const text=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u);return r.text()};
+const text=async u=>{const w=await WEB?.text(u);if(w)return w;const r=await fetch(u);if(!r.ok)throw Error(u);return r.text()};
 async function art(id,n){return(await(ART[id]=ART[id]||text(`art/${id}.json`).then(JSON.parse).catch(e=>{delete ART[id];throw e})))[n]}
 const items=l=>({read:['read'],h:l.paragraphs.map((_,i)=>'h'+i),q:l.mcq.map((_,i)=>'q'+i),g:topicsOf(l.id).flatMap((_,i)=>[0,1,2].map(j=>'m'+(i*3+j))),b:l.build.map((_,i)=>'b'+i),d:dict(l).map((_,i)=>'d'+i),p:['p0','p1','p2','p3'],w:l.writing.map((_,i)=>'w'+i),...(l.task&&{j:holes(l.task).map((_,i)=>'j'+i)}),...(l.talk&&{o:['o0','o1','o2','o3']})});
 // Work stories carry one more exercise: an email, minutes or a phone message with gaps.
@@ -240,11 +242,11 @@ function top_(){const st=settings();FX.on.snd=st.snd;FX.on.hap=st.hap;
   `<button data-a="profil" aria-label="Profil öffnen. Serie: ${s.n} Tage"><span class="fl">${ic.flame}</span>${s.n}</button><button data-a="profil" data-pts aria-label="Profil öffnen. ${total()} Punkte"><span>${shown??total()} P</span></button>`;
  const n=due().length;
  $('#tabs').hidden=deep;
- $('#tabs').innerHTML=[['home','Geschichten',ic.book],['play','Üben',ic.bolt],['words','Wortkasten',ic.box],['profil','Profil',ic.me]].map(([k,t,i])=>`<button data-a="${k}" ${V.name===k?'aria-current="page"':''}>${i}${t}${k==='words'&&n?`<b>${n}</b>`:''}</button>`).join('')}
+ $('#tabs').innerHTML=[['home','Geschichten',ic.book],['play','Üben',ic.bolt],['words','Wortkasten',ic.box],['profil','Profil',ic.me]].map(([k,t,i])=>`<button data-a="${k}" ${V.name===k?'aria-current="page"':''}>${i}${t}${k==='words'&&n?`<b>${n}</b>`:''}</button>`).join('');WEB?.top(deep,s)}
 // The bar shrinks once the page is scrolled and stays small while reading
 const slim=()=>{const t=$('#top'),y=$('#main').scrollTop;t.classList.toggle('sm',V.name==='read'||(t.classList.contains('sm')?y>4:y>32))};
 $('#main').addEventListener('scroll',slim,{passive:true});
-function render(){hush();xlang();top_();const my=++seq;queueMicrotask(slim);const ik=introOf();if(ik&&!window.NOINTRO&&!read_('_in',{})[ik])return intro(ik);({home,krimi,profil,konto,about,grammatik,fehler,tests,test,tend,unit,hear,speak,talk,story,read,quiz,gaps:grammar,job,topic:topicView,build,dictation,write,play,words:box,blitz,pairs,review,result})[V.name](my)}
+function render(){hush();xlang();top_();const my=++seq;queueMicrotask(slim);const ik=introOf();if(ik&&!window.NOINTRO&&!read_('_in',{})[ik])return intro(ik);(WEB?.view(V.name)||{home,krimi,profil,konto,about,grammatik,fehler,tests,test,tend,unit,hear,speak,talk,story,read,quiz,gaps:grammar,job,topic:topicView,build,dictation,write,play,words:box,blitz,pairs,review,result}[V.name])(my)}
 // The first time an exercise is opened, a page says what to expect. After that it goes straight to the exercise.
 const INTRO={
  krimi:['lens',['Büro-Serien',['Zum Lesen und Mitfiebern: ein Krimi, ein Drama, eine Romanze und eine Firmenübernahme, je zehn Folgen. Sie wählen, womit Sie anfangen.','Jede Folge stellt eine Frage. Die Antwort steht im Text, wenn Sie genau lesen.','Nach je drei fertigen Geschichten öffnet sich eine weitere Folge.']],['Office series',['Reading for fun: a crime story, a drama, a romance and a company takeover, ten episodes each. You choose where to start.','Every episode asks a question. The answer is in the text, if you read closely.','Another episode opens after every three finished stories.']]],
@@ -301,7 +303,7 @@ function home(my){
  <h2 class="lh" id="gs">Geschichten</h2><div id="gl"></div></div></div>`);
  if(id)fillArt('#uc',id,INDEX.find(q=>q.id===id).cover,my);fillArt('#kp',(kNext()||KRIMI.at(-1)).id,1,my);list(my)}
 let eye=null;
-function list(my=seq){const c=settings().fl??ST[current()]?.level??'all',job_=i=>ST[i.id].task||ST[i.id].talk,on=INDEX.filter(i=>c==='all'||(c==='job'?job_(i):i.level===c));
+function list(my=seq){if(WEB?.list(my))return;const c=settings().fl??ST[current()]?.level??'all',job_=i=>ST[i.id].task||ST[i.id].talk,on=INDEX.filter(i=>c==='all'||(c==='job'?job_(i):i.level===c));
  $('#gl').innerHTML=chips('fl',[...LV().map(v=>[v,v]),['job','Beruf'],['all','Alle']],c)+`${c==='A2+'?'<p class="d" style="margin-bottom:12px">Leichte Geschichten zum Auffrischen</p>':''}<section class="cards">${on.slice().sort((a,b)=>a.level.localeCompare(b.level)).map(i=>{const v=Math.round(overall(ST[i.id])*100);return`<button class="sc" style="--c:${i.color}" data-a="story" data-id="${i.id}"><div id="c-${i.id}" data-n="${i.cover}" style="aspect-ratio:4/3"></div><div class="tx"><p class="m">${['all','job'].includes(c)?i.level+' · ':''}${esc(i.theme)}</p><h2>${esc(i.title)}</h2><p class="m">${esc(i.blurb)}</p>${v?`<div class="bar" role="img" aria-label="${v} Prozent"><i style="width:${v}%"></i></div>`:''}</div></button>`}).join('')}</section>${{'B1+':'B1',B2:'B2',C1:'C1'}[c]?`<button class="tip" style="margin-top:22px" data-a="tests"><span><b>Test ${c==='B1+'?'B1':c}</b><span class="d">Am Ende der Stufe: Was sitzt schon?</span></span>${ic.next}</button>`:''}`;
  // drawings load only when they come near the screen
  eye?.disconnect();eye=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;eye.unobserve(e.target);fillArt('#'+e.target.id,e.target.id.slice(2),+e.target.dataset.n,my)}),{root:$('#main'),rootMargin:'700px'});$$('.sc>div:first-child').forEach(e=>eye.observe(e));fitW($('#gl'))}
@@ -487,7 +489,7 @@ function turn(d){const p=$('#pages');if(!p)return;const i=Math.max(0,Math.min($$
 function bounds(svg){if(svg._b)return svg._b;let a=300,b=0;for(const e of svg.children){const x=e.getBBox();if(!x.height&&!x.width||x.width>398)continue;a=Math.min(a,x.y);b=Math.max(b,x.y+x.height)}a=Math.max(0,a-12);b=Math.min(300,b+12);return svg._b=b-a<120?[0,300]:[a,b-a]}
 function fit(){const pg=$('#pages');if(!pg)return;const W=pg.clientWidth,H=pg.clientHeight,ps=$$('.page:not(.end):not([hidden])'),two=matchMedia('(min-width:820px),(min-width:560px) and (max-height:520px)').matches;if(!W||!H)return;
  const of=p=>p.querySelector('.art svg'),pic=p=>{const s=of(p);return s?bounds(s):[0,300]},txt=p=>p.querySelector('.de').offsetHeight+30;
- let z=20;const set=()=>pg.style.setProperty('--fs',z+'px');set();
+ let z=WEB?.max()||20;const set=()=>pg.style.setProperty('--fs',z+'px');set();
  if(two){ps.forEach(p=>{p.querySelector('.art').style.height='';const s=of(p);s?.setAttribute('viewBox','0 0 400 300');s?.setAttribute('preserveAspectRatio','xMidYMax meet')});while(z>16&&ps.some(p=>txt(p)>H)){z-=.5;set()}return}
  while(z>16&&ps.some(p=>H-txt(p)<pic(p)[1]*W/400*(z>18?1:.8))){z-=.5;set()}
  for(const p of ps){const[y,h]=pic(p),s=of(p),px=Math.max(Math.min(300*W/400,H-txt(p)),Math.min(h*W/400*.8,H*.34)),v=Math.min(300,px*400/W);p.querySelector('.art').style.height=px+'px';
@@ -846,6 +848,7 @@ document.addEventListener('keydown',e=>{const typing=/INPUT|TEXTAREA/.test(e.tar
 window.wortBack=()=>{if(!$('#over').hidden)$('#over').hidden=true;else if(!$('#sheet').hidden)closeSheet();else if(TABS.includes(V.name))go('home');else if(V.name==='home')return false;else A.up();return true};
 
 /* ---------- start ---------- */
+WEB?.init({get V(){return V},get S(){return S},get INDEX(){return INDEX},get KRIMI(){return KRIMI},get flow(){return flow},get seq(){return seq},ST,SERIES,UNITS,ACT,LV,esc,ic,put,art,items,share,overall,current,unitOf,stepDone,storyDone,hasEx,nameOf,nameIs,plan,planText,warm,today_,settings,pts,total,goalOf,streak,weekRow,due,errText,chips,newFrom,dict,scene,colour,kNext,kOpen,kDone,kWhen,kFo,kOf,kSeas,kIn,read_,render,go,turn,closeSheet});
 (async()=>{try{
  [INDEX,KRIMI]=(await Promise.all(['index','krimi'].map(f=>text(`stories/${f}.json`)))).map(x=>JSON.parse(x));
  [DECK,TOPICS,VERBS,TX]=(await Promise.all(['new','grammar','verbs','tests'].map(f=>text(`stories/${f}.json`)))).map(x=>JSON.parse(x));

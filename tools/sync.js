@@ -3,7 +3,7 @@ const {chromium}=require('/opt/node22/lib/node_modules/playwright');const http=r
 const T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',svg:'image/svg+xml'};
 const srv=http.createServer((q,r)=>fs.readFile(path.join(root,q.url==='/'?'index.html':q.url),(e,b)=>{r.writeHead(e?404:200,{'content-type':T[q.url.split('.').pop()]||'text/html'});r.end(b)})).listen(8124);
 (async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome'});let store=null;const subs=[];
-const dev=async()=>{const c=await require('./dev/quiet')(b,{reducedMotion:'reduce',serviceWorkers:'block'}),p=await c.newPage();p.on('pageerror',e=>console.log('FAIL',e.message));
+const dev=async()=>{const c=await require('./dev/quiet')(b,{reducedMotion:'reduce',serviceWorkers:'block',viewport:{width:390,height:844}}),p=await c.newPage();p.on('pageerror',e=>console.log('FAIL',e.message));
 await p.exposeFunction('_set',async v=>{store=v;for(const s of subs)await s.evaluate(v=>window._cb?.(v),v)});await p.exposeFunction('_get',()=>store);
 await p.addInitScript(()=>{const snap=v=>({exists:!!v,data:()=>v,metadata:{fromCache:false}});window.claude={use:async n=>n==='user'?{id:async()=>'u1'}:{doc:()=>({set:v=>_set(v),onSnapshot:async cb=>{window._cb=v=>cb(snap(v));cb(snap(await _get()))}})}}});
 subs.push(p);await p.goto('http://localhost:8124/#stories');await p.waitForSelector('.unit svg');return p};
