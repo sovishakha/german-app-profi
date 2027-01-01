@@ -40,7 +40,7 @@ function top(deep,s){const V=X.V,t=V.id?X.ST[V.id].title:V.title;root.dataset.vi
 
 /* ---------- start page ---------- */
 const stage=(inner,c='')=>`<section class="stage ${c}"><div class="scn"></div><div class="on">${inner}</div></section>`;
-const steps=(id,u)=>{const ks=X.UNITS[u].s.filter(k=>X.hasEx(id,k)&&(k!=='warm'||X.today_()['w'+u]||X.planText(X.warm(u)))),nx=X.UNITS[u].s.find(k=>!X.stepDone(id,u,k));
+const steps=(id,u)=>{const ks=X.UNITS[u].s.filter(k=>X.hasEx(id,k)),nx=X.UNITS[u].s.find(k=>!X.stepDone(id,u,k));
  return{ks,nx,begun:ks.some(k=>X.stepDone(id,u,k)),bar:`<div class="steps">${ks.map(k=>`<i class="${X.stepDone(id,u,k)?'d':k===nx?'n':''}"></i>`).join('')}</div>`}};
 function home(my){const fresh=!X.total()&&!Object.keys(X.S.done).length,nm=X.nameIs(),id=X.current(),i=X.INDEX.find(q=>q.id===id),n=X.today_().u||0,k=X.kNext(),kk=k||X.KRIMI.at(-1);let h;
  if(!id)h=`<h1 class="xl_">Alle Geschichten gelesen</h1><p class="lead">Ihre Wörter und Regeln kommen weiter zurück, damit sie sitzen bleiben.</p><div class="row"><button class="btn" data-a="play">Üben</button></div>`;

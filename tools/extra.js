@@ -15,15 +15,29 @@ let cur;for(const f of fs.readdirSync(path.join(__dirname,'grammar/x')).sort())f
 for(const t of topics)if(!t.e||count[t.id]!==9)fail('no English '+t.id);
 // Every verb in the same short sentence through its forms. ['...','*bold*'] marks the verb parts.
 const all={...Object.fromEntries(fs.readFileSync(path.join(__dirname,'gloss/verbs.txt'),'utf8').trim().split('\n').map(l=>{const a=l.split('|');return[a[0],a.slice(1)]})),...vf},ex={};
+function rows(l,k,tail,en,sub,v){if(/^sich /.test(tail)||tail==='sich'){tail=tail.slice(5);k='sich '+k;v=v.map(f=>f.replace(/^\S+/,'$& sich'))}
+ const[sd,se]=sub.split('='),[vs,rest='']=en.replace(/ \+ -$/,'').split(' + '),e=vs.split('/');if(e.length!==3)fail(l);
+ const inf=k.replace(/ (auf|an|um|über|von|mit|für|zu|aus|bei)$/,'').replace(/^(etwas|jemanden) /,''),refl=/^sich /.test(inf),cl=tail[0]===','||tail.startsWith('so, ');
+ const tidy=x=>x.replace(/ +/g,' ').replace(/ ([,.])/g,'$1').trim();
+ const fin=f=>{const w=f.split(' '),a=w.shift(),r=w[0]==='sich'?(w.shift(),'sich '):'',b=w.length?` *${w.join(' ')}*`:'';const c=cl?tail.indexOf(','):-1;return tidy(cl?`${sd} *${a}* ${tail.slice(0,c)}${b}${tail.slice(c)}.`:`${sd} *${a}* ${r}${tail}${b}.`)};
+ const E=i=>`${se} ${e[i]}${rest?' '+rest:''}.`,iv=` *${inf.replace(/^sich /,'')}*`,c=tail.indexOf(',');
+ return[[tidy(cl?tail.slice(0,c)+iv+tail.slice(c):(refl?'sich ':'')+tail+iv),(e[0][0]==='='?e[0].slice(1):/^not /.test(e[0])?'not to '+e[0].slice(4):'to '+e[0])+(rest?' '+rest:'')],[fin(v[0]),E(1)],[fin(v[1]),E(2)],[fin(v[2]),E(2)]]}
 for(const l of fs.readFileSync(path.join(__dirname,'gloss/examples.txt'),'utf8').trim().split('\n')){if(l[0]==='#')continue;
  const[k,tail,en,sub='Er=He']=l.split(' | '),v=all[k];if(!v||ex[k]){fail('example '+k);continue}
- const[sd,se]=sub.split('='),[vs,rest='']=en.split(' + '),e=vs.split('/');if(e.length!==3)fail(l);
- const inf=k.replace(/ (auf|an|um|über|von|mit|für|zu|aus|bei)$/,'').replace(/^(etwas|jemanden) /,''),refl=/^sich /.test(inf);
- const fin=f=>{const w=f.split(' '),a=w.shift(),r=w[0]==='sich'?(w.shift(),'sich '):'';return`${sd} *${a}* ${r}${tail}${w.length?` *${w.join(' ')}*`:''}.`};
- const E=i=>`${se} ${e[i]}${rest?' '+rest:''}.`;
- ex[k]=[[(refl?'sich ':'')+tail+` *${inf.replace(/^sich /,'')}*`,(/^not /.test(e[0])?'not to '+e[0].slice(4):'to '+e[0])+(rest?' '+rest:'')],[fin(v[0]),E(1)],[fin(v[1]),E(2)],[fin(v[2]),E(2)]]}
+ ex[k]=rows(l,k,tail,en,sub,v)}
 for(const k in all)if(!ex[k])fail('no example for '+k);
 if(process.argv[2])for(const k in ex)console.log(ex[k].map(x=>x[0]).join(' / '),'|',ex[k].map(x=>x[1]).slice(0,3).join(' / '));
+// Verbs taught in a second meaning: what it matches, the forms in that meaning, the link to the other meaning in both languages.
+const senses={},hit=new Map();let sn=0;
+for(const l of fs.readFileSync(path.join(__dirname,'gloss/senses.txt'),'utf8').trim().split('\n')){if(l[0]==='#')continue;
+ const f=l.split(' | ').map(x=>x.trim()),[k,m,tail,en,sub='-',de='-',e2='-',vf2]=f;if(!all[k]||f.length<4||f.length>8||f.length===6||(de==='-')!==(e2==='-')){fail('sense '+l);continue}
+ const s=[m.split(';'),tail==='-'?0:rows(l,k,tail,en,sub==='-'?'Er=He':sub,vf2?vf2.split(' / '):all[k]),...(de==='-'?[]:[de,e2])];(senses[k]=senses[k]||[]).push(s);hit.set(s,0);sn++}
+{ // every match must be met by a word of a story or of the extra words
+ const sense=require('./sense.js'),all_=new Map(),add=(d,e)=>{const r=sense(ex,senses,d,e);if(r&&r.s)hit.set(r.s,1)};
+ for(const {id} of ['index','krimi'].flatMap(f=>JSON.parse(fs.readFileSync(out+f+'.json')))){const l=JSON.parse(fs.readFileSync(out+id+'.json'));l.words.forEach(w=>add(w[0],w[1]));(l.glossary||[]).forEach(g=>add(g[0],g[1]))}
+ deck.forEach(d=>add(d[0],d[1]));for(const[k,n]of hit)if(!n)fail('sense never met: '+k[0].join())}
+if(process.argv[2]==='senses')for(const k in senses)for(const s of senses[k])if(s[1])console.log(k,'|',s[1].map(x=>x[0]).join(' / '),'|',s[1].map(x=>x[1]).slice(0,3).join(' / '));
+fs.writeFileSync(out+'senses.json',JSON.stringify(senses).replace(/\]\],/g,']],\n'));
 fs.writeFileSync(out+'verbs.json',JSON.stringify(ex).replace(/\]\],/g,']],\n'));
 fs.writeFileSync(out+'new.json',JSON.stringify(deck,null,0).replace(/\],\[/g,'],\n['));fs.writeFileSync(out+'grammar.json',JSON.stringify(topics,null,1));
 // Texts of the level tests: level, kind, title, text, questions with the right answer first

@@ -145,7 +145,7 @@ const sents=t=>t.split(/(?<=[\p{L}“]{3}[.!?])\s+/u);
 const spoken=hw=>hw.replace(/,.*$| \/.*$/,'').replace(/ ?\(.*?\)/g,'').replace(/ ?… ?/g,' … ');
 
 /* ---------- stories ---------- */
-let INDEX=[],KRIMI=[],DECK=[],TOPICS=[],VERBS={};const ST={},ART={};
+let INDEX=[],KRIMI=[],DECK=[],TOPICS=[],VERBS={},SENSES={};const ST={},ART={};
 const text=async u=>{const w=await WEB?.text(u);if(w)return w;const r=await fetch(u);if(!r.ok)throw Error(u);return r.text()};
 async function art(id,n){return(await(ART[id]=ART[id]||text(`art/${id}.json`).then(JSON.parse).catch(e=>{delete ART[id];throw e})))[n]}
 const items=l=>({read:['read'],h:l.paragraphs.map((_,i)=>'h'+i),q:l.mcq.map((_,i)=>'q'+i),g:topicsOf(l.id).flatMap((_,i)=>[0,1,2].map(j=>'m'+(i*3+j))),b:l.build.map((_,i)=>'b'+i),d:dict(l).map((_,i)=>'d'+i),p:['p0','p1','p2','p3'],w:l.writing.map((_,i)=>'w'+i),...(l.task&&{j:holes(l.task).map((_,i)=>'j'+i)}),...(l.talk&&{o:['o0','o1','o2','o3']})});
@@ -204,22 +204,20 @@ const planText=p=>[p.w.length&&p.w.length+' wiederholen',p.n.length&&p.n.length+
 
 /* ---------- units: every visit has one clear job ----------
    Each story gives two units. The first brings new language in (read, listen, understand, keep words),
-   the second uses it (grammar, word order, dictation, speaking, writing). Both begin with words that are due. */
-const UNITS=[{n:'Verstehen',t:'Lesen, hören und Neues behalten',s:['warm','read','h','q','mine']},{n:'Anwenden',t:'Das Gelesene selbst benutzen',s:['warm','g','b','j','d','p','o','w']}];
+   the second uses it (grammar, word order, dictation, speaking, writing). Words that are due are a job of their own, with their own button. */
+const UNITS=[{n:'Verstehen',t:'Lesen, hören und Neues behalten',s:['read','h','q','mine']},{n:'Anwenden',t:'Das Gelesene selbst benutzen',s:['g','b','j','d','p','o','w']}];
 let flow=null;
 const mark_=(id,k)=>{(S.done[id]=S.done[id]||{})['x.'+k]=1;save()};
 const storyNew=id=>{const l=ST[id],seen=new Set(),o=[];l.paragraphs.forEach((p,i)=>p.w.forEach((ks,j)=>ks.forEach(k=>{if(k>=0||seen.has(k))return;seen.add(k);const e=entry(l,-k-1);if(!S.words[e.de])o.push([e.de,meaning(e.en),l.level,strip(p.de[j]),p.enS?.[j]||'',id,i+'.'+j])})));return o};
-const warm=u=>{const p=plan();if(!u)p.n=[];return p};
-const stepDone=(id,u,k)=>!hasEx(id,k)||(k==='warm'?!!today_()['w'+u]||!planText(warm(u)):!!S.done[id]?.['x.'+k]||(k==='mine'?false:share(id,items(ST[id])[k])===1));
-const unitDone=(id,u)=>UNITS[u].s.every(k=>k==='warm'||stepDone(id,u,k));
+const stepDone=(id,u,k)=>!hasEx(id,k)||!!S.done[id]?.['x.'+k]||k!=='mine'&&share(id,items(ST[id])[k])===1;
+const unitDone=(id,u)=>UNITS[u].s.every(k=>stepDone(id,u,k));
 const storyDone=id=>unitDone(id,0)&&unitDone(id,1);
 // The story of the day: the one chosen or begun, else the next one from the chosen starting level.
 function current(){const c=read_('_unit',{}).id;if(ST[c]&&!storyDone(c))return c;const at=Math.max(0,INDEX.findIndex(x=>x.level===settings().st));return[...INDEX.slice(at),...INDEX.slice(0,at)].find(x=>x.level!=='A2+'&&!storyDone(x.id))?.id}
 const unitOf=id=>unitDone(id,0)?1:0;
 function step(){if(!flow)return go('home');const{id,u}=flow,k=UNITS[u].s.find(k=>!stepDone(id,u,k));
- if(k!=='warm'&&!today_()['w'+u])note('_day',{...today_(),['w'+u]:1}); // words due from now on wait for the next visit
  if(!k){const d=today_();note('_day',{...d,u:(d.u||0)+1});return go('unit',{id,u})}
- k==='warm'?session('warm',{u}):k==='mine'?session('mine',{id}):go(VIEW[k],{id})}
+ k==='mine'?session('mine',{id}):go(VIEW[k],{id})}
 
 /* ---------- views ---------- */
 let V={name:'home'},tick=0,seq=0;
@@ -268,7 +266,7 @@ const INTRO={
  speak:['mic',['Sprechen',['Sprechen Sie Sätze laut nach und hören Sie sich danach selbst an.','Am Ende erzählen Sie eine Szene mit eigenen Worten. Das können Sie als Text ansehen und für eine KI kopieren, die Ihr Deutsch prüft.','Aufnahmen werden nicht gespeichert.']],['Speaking',['Repeat sentences aloud, then listen to yourself.','At the end you retell a scene in your own words. You can see that as text and copy it for an AI tool that checks your German.','Recordings are not stored.']]],
  talk:['talk',['Vortrag',['Reden Sie frei über ein Thema, mit Stichpunkten als Hilfe.','Danach beantworten Sie Fragen, wie in einer Prüfung.']],['Short talk',['Speak freely about a topic, with key points to help you.','Then you answer questions, as in an exam.']]],
  write:['pen',['Schreiben',['Schreiben Sie ein paar eigene Sätze.','Danach vergleichen Sie mit einer Musterantwort oder kopieren den Text für eine KI, die ihn korrigiert.']],['Writing',['Write a few sentences of your own.','Then compare them with a model answer, or copy the text for an AI tool to correct.']]]};
-const introOf=()=>{const n=V.name;return n==='review'?(['today','warm'].includes(V.mode)?'heute':V.mode==='mine'?'mine':V.mode==='mix'?'mix':V.mode==='err'?'err':''):n==='blitz'?(V.m==='w'?'blitz':'artikel'):INTRO[n]?n:''};
+const introOf=()=>{const n=V.name;return n==='review'?(V.mode==='today'?'heute':V.mode==='mine'?'mine':V.mode==='mix'?'mix':V.mode==='err'?'err':''):n==='blitz'?(V.m==='w'?'blitz':'artikel'):INTRO[n]?n:''};
 function intro(k){const en=S.text._about?.v==='en',[i,de,eng]=INTRO[k],[t,l]=en?eng:de;
  put(`<div class="wrap narrow ex intro"${en?' lang="en"':''}><span class="av">${ic[i]}</span><h1>${t}</h1><ul class="tick">${l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="row"><button class="btn" data-a="seen" data-k="${k}">${en?'Start':'Los geht’s'}</button><button class="btn alt" data-a="lang" lang="${en?'de':'en'}">${ic.lang} ${en?'Deutsch':'English'}</button></div></div>`)}
 const put=h=>{$('#main').innerHTML=h;fitW()};
@@ -283,21 +281,21 @@ function fitW(root=document){const all=[...root.querySelectorAll(FITS)],todo=[];
  todo.forEach(([e,z,h])=>{e.style.fontSize=`var(--t${SIZES.indexOf(z)+1})`;e.style.hyphens=h})}
 const fillArt=(sel,id,n,my)=>art(id,n).then(s=>{if(my!==seq)return;const e=$(sel);if(e){e.innerHTML=s;if(sel==='#hero')FX.blink(e.firstElementChild)}}).catch(()=>{});
 
-const nameOf=k=>k==='warm'?'Wörter wiederholen':ACT.find(a=>a[0]===k)[1];
+const nameOf=k=>ACT.find(a=>a[0]===k)[1];
 const weekRow=s=>`<div><div class="week">${[6,5,4,3,2,1,0].map(i=>{const d=back(i),k=day(d),on=met(k),r=s.rests.includes(k);return`<span class="${on?'on':r?'rest':''} ${i?'':'now'}"><i>${on?ic.check:r?'–':''}</i>${['So','Mo','Di','Mi','Do','Fr','Sa'][d.getDay()]}</span>`}).join('')}</div>${[6,5,4,3,2,1].some(i=>s.rests.includes(day(back(i))))?'<p class="d">– Ruhetag: Einer pro Woche ist frei.</p>':''}</div>`;
 const nameIs=()=>read_('_name',{n:''}).n;
 const LV=()=>[...new Set(INDEX.map(i=>i.level))].sort((a,b)=>a.localeCompare(b));
 const chips=(a,list,cur)=>`<div class="fs" role="group" aria-label="Stufe wählen">${list.map(([v,t])=>`<button data-a="${a}" data-v="${v}" aria-pressed="${v===cur}">${t}</button>`).join('')}</div>`;
 // First what Profi is and the story of the day, then short ways to everything else, then all stories by level.
 function home(my){
- const p=pts(day()),G=goalOf(),fresh_=!total()&&!Object.keys(S.done).length,nm=nameIs(),id=current(),n=today_().u||0,pl=plan(),nw=pl.w.length+pl.n.length;let card='';
- if(id){const i=INDEX.find(q=>q.id===id),u=unitOf(id),U=UNITS[u],ks=U.s.filter(k=>hasEx(id,k)&&(k!=='warm'||today_()['w'+u]||planText(warm(u)))),nx=U.s.find(k=>!stepDone(id,u,k)),begun=ks.some(k=>stepDone(id,u,k));
+ const p=pts(day()),G=goalOf(),fresh_=!total()&&!Object.keys(S.done).length,nm=nameIs(),id=current(),n=today_().u||0,pl=plan();let card='';
+ if(id){const i=INDEX.find(q=>q.id===id),u=unitOf(id),U=UNITS[u],ks=U.s.filter(k=>hasEx(id,k)),nx=U.s.find(k=>!stepDone(id,u,k)),begun=ks.some(k=>stepDone(id,u,k));
   card=`<section class="unit" style="--c:${i.color}"><div class="cv" id="uc"></div><div class="tx"><p class="m">${fresh_?'Ihre erste Geschichte':n&&!begun?'Für heute geschafft. Als Nächstes:':'Ihre Geschichte heute'}</p><h2>${esc(i.title)}</h2><div class="steps">${ks.map(k=>`<i class="${stepDone(id,u,k)?'d':k===nx?'n':''}"></i>`).join('')}</div><p class="m">${U.n}, Schritt ${ks.indexOf(nx)+1} von ${ks.length}: ${nameOf(nx)}</p><button class="btn" data-a="unit">${begun?'Weiter':n?'Gleich weitermachen':'Los geht’s'}</button></div></section>`}
  const hi=fresh_?`<h1>Von B1 zum Profi</h1><p>Profi bringt Ihr Deutsch auf C1, für Alltag und Beruf: kurze Geschichten lesen, neue Wörter behalten, selbst sprechen und schreiben.</p><button class="lnk" data-a="about" data-v="en" lang="en">How Profi works, in English</button><p class="d" id="lst">Wo stehen Sie heute?</p><div class="seg big2" role="group" aria-labelledby="lst">${LV().filter(v=>v!=='A2+').map(v=>`<button data-a="start" data-v="${v}" aria-pressed="${(settings().st||'B1')===v}">${v}</button>`).join('')}</div>`
   :`<h1>${nm?'Hallo, '+esc(nm)+'!':'Schön, dass Sie da sind!'}</h1><button class="gl" data-a="profil" aria-label="Tagesziel: ${p} von ${G} Punkten. Profil öffnen"><span class="bar"><i style="width:${Math.min(100,p/G*100)}%"></i></span><span>${p>=G?'Tagesziel geschafft':`heute ${p} von ${G} P`}</span></button>`;
  const tile=(a,i,t)=>`<button data-a="${a}">${ic[i]}<b>${t}</b></button>`;
- put(`<div><div class="band${fresh_?' hello':''}"><div class="wrap">${hi}${card}</div></div><div class="wrap" style="padding-top:18px">${id?'':todayCard()}
- <div class="qk">${nw?tile('today','box','Wortschatz'):tile('words','box','Wortkasten')}${tile('grammatik','gap','Grammatik')}${errText()?tile('fehler','again','Meine Fehler'):tile('play','bolt','Spiele')}</div>
+ put(`<div><div class="band${fresh_?' hello':''}"><div class="wrap">${hi}${card}</div></div><div class="wrap" style="padding-top:18px">${!fresh_&&(planText(pl)||!id)?todayCard():''}
+ <div class="qk">${tile('words','box','Wortkasten')}${tile('grammatik','gap','Grammatik')}${errText()?tile('fehler','again','Meine Fehler'):tile('play','bolt','Spiele')}</div>
  ${kCard()}
  ${S.text._about?'':`<button class="tip" data-a="about"><span><b>So funktioniert Profi</b><span class="d" lang="en">How it works, also in English</span></span>${ic.next}</button>`}
  <h2 class="lh" id="gs">Geschichten</h2><div id="gl"></div></div></div>`);
@@ -312,11 +310,11 @@ const GUIDE={
  de:{sw:'Read this in English',h:'In kleinen Schritten zu C1',p:'Für alle, die B1 schon können und Deutsch in Alltag und Beruf sicher benutzen wollen.',
   way:[['book','Verstehen','Eine kurze Geschichte lesen, hören und Fragen beantworten.'],['mic','Benutzen','Mit derselben Geschichte schreiben, sprechen und Grammatik üben.'],['again','Behalten','Neue Wörter und Ihre Fehler kommen wieder, bis sie sitzen.']],
   all:'Das alles können Sie tun',go:'Zu den Geschichten',
-  parts:[['check','Jeden Tag',['Ganz oben steht Ihre Geschichte für heute. Sie hat zwei Teile: am ersten Tag verstehen, am nächsten selbst benutzen.','Profi führt Sie Schritt für Schritt durch die Übungen. Sie können jederzeit aufhören und später an derselben Stelle weitermachen.','Lieber eine andere Geschichte? Öffnen Sie sie und tippen Sie auf „Als Tagesgeschichte nehmen“.']],
+  parts:[['check','Jeden Tag',['Ganz oben steht Ihre Geschichte für heute. Sie hat zwei Teile: am ersten Tag verstehen, am nächsten selbst benutzen.','Profi führt Sie Schritt für Schritt durch die Übungen. Sie können jederzeit aufhören. „Weiter“ bringt Sie genau zu der Übung, die in dieser Geschichte noch fehlt.','Darunter steht „Wortschatz für heute“: die Wörter, die heute wiederkommen, und ein paar neue.','Lieber eine andere Geschichte? Öffnen Sie sie und tippen Sie auf „Als Tagesgeschichte nehmen“.']],
    ['book','Geschichten lesen',['112 Geschichten mit Zeichnungen, von B1 bis C1, dazu zehn leichte auf A2+ zum Auffrischen. Mit den Knöpfen darüber wählen Sie eine Stufe oder nur den Beruf.','16 davon sind reine Arbeitsgeschichten: Bewerbung, Besprechung, Reklamation, Verhandlung und mehr.','Tippen Sie auf ein Wort oder einen Gegenstand im Bild, dann sehen Sie die Bedeutung. Bei Verben sehen Sie auch die Formen.','Ganze Sätze übersetzen: Text gedrückt halten, markieren und im Menü „Übersetzen“ wählen, wenn eine Übersetzer-App installiert ist.','Unterstrichen sind nur Wörter, die für diese Stufe neu sind.','Unten können Sie sich die Szene vorlesen lassen, in drei Geschwindigkeiten, oder die englische Übersetzung öffnen.']],
    ['talk','Übungen zu jeder Geschichte',['Verstehen: Lesen, Hören, Fragen, neue Wörter.','Anwenden: Grammatik, Sätze bauen, Diktat, Sprechen, Schreiben.','Arbeitsgeschichten haben auch E-Mails und Telefonnotizen, auf C1 dazu einen kurzen Vortrag.','Beim Sprechen nehmen Sie sich auf und hören sich an. Aufnahmen werden nicht gespeichert.','Was Sie frei erzählen, können Sie als Text ansehen und mit fertigem Auftrag in eine KI kopieren. Das Aufschreiben macht die Spracherkennung Ihres Handys. Fehlt ihr das deutsche Sprachpaket, kann sie dafür das Internet benutzen.','Für Ihre Texte gibt es Redemittel und eine Musterantwort. Oder Sie kopieren den Text mit fertigem Auftrag in eine KI Ihrer Wahl.']],
    ['gap','Grammatik',['143 Regeln von A1 bis C1, jede mit einer kurzen Erklärung und Sätzen zum Üben.','Alle Erklärungen gibt es auf Deutsch und auf Englisch. Der Knopf steht bei jeder Erklärung, und Profi merkt sich Ihre Wahl.','Üben Sie eine Regel allein oder zehn gemischte Sätze. Eine Regel, die Sie sich merken, kommt bei „Wortschatz für heute“ wieder.']],
-   ['box','Wortkasten',['Hier liegen die Wörter, die Sie sich merken wollen. Jedes Wort aus einer Geschichte kann hinein.','„Wortschatz für heute“ fragt sie morgen und dann immer seltener ab. Fünfmal richtig heißt: gelernt.','„Neue Wörter entdecken“ zeigt über 1.000 Wörter, die in keiner Geschichte stehen.']],
+   ['box','Wortkasten',['Hier liegen die Wörter, die Sie sich merken wollen. Jedes Wort aus einer Geschichte kann hinein.','Hat ein Verb eine zweite Bedeutung, sehen Sie, wie die Bedeutungen zusammenhängen, und die Formen passen dazu.','„Wortschatz für heute“ fragt sie morgen und dann immer seltener ab. Fünfmal richtig heißt: gelernt.','„Neue Wörter entdecken“ zeigt über 1.000 Wörter, die in keiner Geschichte stehen.']],
    ['lens','Büro-Serien',['Staffel 1, „Nebenstelle 117“: ein Krimi in zehn Folgen, von B1 bis C1.','Staffel 2, „Wer wird hier Chef?“: ein Drama um Macht, Geld und Gerüchte in zehn Folgen, von B2 bis C1.','Staffel 3, „Nur Kollegen?“: eine Romanze, die schiefgeht, in zehn Folgen auf B2. Sie zeigt, wie man im Gespräch erzählt, wie über andere geredet wird und was am Arbeitsplatz nicht in Ordnung ist.','Staffel 4, „Freundliche Übernahme“: Ein amerikanischer Konzern kauft eine deutsche Firma, in zehn Folgen, von B2 bis C1. Es geht um Kündigung, Betriebsrat, Verhandlungen und Missverständnisse.','In jeder Folge finden Sie einen Hinweis im Text. Sie wählen die Staffel. Die erste Folge ist offen, danach öffnet sich nach je drei fertigen Geschichten eine weitere.']],
    ['again','Meine Fehler',['Regeln und Wörter, die Sie falsch hatten, landen hier von selbst.','Sie üben sie mit anderen Sätzen. Nach dreimal richtig verschwinden sie wieder.']],
    ['q','Stufentest',['Am Ende von B1, B2 und C1: 25 Fragen zu Grammatik, Wörtern, Lesen und Hören.','Danach wissen Sie, was sitzt. Ihre Fehler kommen zu „Meine Fehler“.']],
@@ -326,11 +324,11 @@ const GUIDE={
  en:{sw:'Auf Deutsch lesen',h:'Small steps to C1',p:'For everyone who already knows B1 and wants to use German with confidence, in daily life and at work.',
   way:[['book','Understand','Read a short story, listen to it and answer questions.'],['mic','Use it','Write, speak and practise grammar with the same story.'],['again','Keep it','New words and your own mistakes come back until they stick.']],
   all:'Everything you can do',go:'Go to the stories',
-  parts:[['check','Every day',['Your story for today is at the very top. It has two parts: understand it on the first day, use it yourself on the next.','Profi takes you through the exercises step by step. You can stop at any time and carry on later where you left off.','Prefer another story? Open it and tap “Als Tagesgeschichte nehmen” (make it today’s story).']],
+  parts:[['check','Every day',['Your story for today is at the very top. It has two parts: understand it on the first day, use it yourself on the next.','Profi takes you through the exercises step by step. You can stop at any time. “Weiter” takes you straight to the exercise that is still open in this story.','Below it is “Wortschatz für heute” (today’s words): the words that come back today, and a few new ones.','Prefer another story? Open it and tap “Als Tagesgeschichte nehmen” (make it today’s story).']],
    ['book','Reading stories (Geschichten)',['112 illustrated stories from B1 to C1, plus ten easy ones at A2+ for revision. Use the buttons above them to pick a level, or only work topics (Beruf).','16 of them are pure work stories: applications, meetings, complaints, negotiations and more.','Tap a word, or an object in a drawing, to see what it means. For verbs you also see the forms.','To translate whole sentences, press and hold the text, select it and choose “Translate” in the menu, if a translation app is installed.','Only words that are new at this level are underlined.','At the bottom you can have the scene read aloud, at three speeds, or open the English translation.']],
    ['talk','Exercises for every story',['Understand (Verstehen): reading, listening, questions, new words.','Use (Anwenden): grammar, sentence building, dictation, speaking, writing.','Work stories also have e-mails and phone notes, and a short talk at C1.','When speaking, you record yourself and listen back. Recordings are not stored.','What you say in your own words can be shown as text and copied, with ready-made instructions, into any AI tool. Your phone’s own speech recognition writes it down. Without the German language pack it may use the internet for that.','For your own texts there are useful phrases and a model answer. Or copy the text with ready-made instructions into any AI tool.']],
    ['gap','Grammar (Grammatik)',['143 rules from A1 to C1, each with a short explanation and practice sentences.','Every explanation comes in German and in English. The button is next to each one, and Profi remembers your choice.','Practise one rule, or ten mixed sentences. A rule you bookmark comes back in “Wortschatz für heute”, your daily practice.']],
-   ['box','Word box (Wortkasten)',['The words you want to remember live here. Any word from a story can go in.','“Wortschatz für heute” asks for them tomorrow and then less and less often. Five right answers mean the word is learned.','“Neue Wörter entdecken” shows more than 1,000 words that are in no story.']],
+   ['box','Word box (Wortkasten)',['The words you want to remember live here. Any word from a story can go in.','If a verb is used in a second meaning, you see how the meanings are linked, and the forms match.','“Wortschatz für heute” asks for them tomorrow and then less and less often. Five right answers mean the word is learned.','“Neue Wörter entdecken” shows more than 1,000 words that are in no story.']],
    ['lens','Office series (Büro-Serien)',['Season 1, “Nebenstelle 117”: a crime story in ten episodes, from B1 to C1.','Season 2, “Wer wird hier Chef?” (Who will be the boss?): a drama about power, money and rumours in ten episodes, from B2 to C1.','Season 3, “Nur Kollegen?” (Just colleagues?): an office romance gone wrong, in ten episodes at B2. It shows how people tell things in conversation, how they talk about others, and what is not acceptable at work.','Season 4, “Freundliche Übernahme” (Friendly takeover): an American corporation buys a German company, in ten episodes from B2 to C1. It is about dismissals, the works council, negotiations and misunderstandings.','Each episode hides a clue in its German. You choose the season. The first episode is open, and another one opens after every three finished stories.']],
    ['again','My mistakes (Meine Fehler)',['Rules and words you got wrong are collected here automatically.','You practise them in other sentences. After three right answers they disappear again.']],
    ['q','Level test (Stufentest)',['At the end of B1, B2 and C1: 25 questions on grammar, words, reading and listening.','It shows what is solid. Your mistakes go to “Meine Fehler”.']],
@@ -459,8 +457,8 @@ const FORM={kenter:()=>kdo(async(m,p)=>{const neu=V.neu,v=V;if(!/^\S+@\S+\.\S+$/
  kerase:()=>kdo(async(m,p)=>{if(!p)throw{code:'wrong'};await run;await SY.erase(p);localStorage.removeItem(KEY+'_own');V.del=0;sy={st:'',at:0};toast('Konto gelöscht')})};
 document.addEventListener('submit',e=>{e.preventDefault();FORM[e.target.dataset.f]?.()});
 function wiped(){const{snd,hap,r,xl}=settings();S={...fresh(),e:Math.max(Date.now(),(S.e||0)+1)};shown=null;combo=0;flow=null;note('_set',{n:5,l:'B1',snd,hap,...(r?{r}:{}),...(xl?{xl}:{})});clearTimeout(timer);push();$('#over').hidden=true;go('home');$('#main').scrollTop=0;toast('Alles auf Anfang')}
-function unit(){const{id,u}=V,U=UNITS[u],c=current(),sk=[...new Set(U.s.filter(k=>k!=='warm').map(k=>SKILL[k]))];
- put(`<div class="wrap narrow ex" style="text-align:center;align-items:center;padding-top:36px"><p class="big chk">${ic.check}</p><h1>Einheit geschafft!</h1><p>${u?'Sie haben die Geschichte selbst benutzt.':'Sie haben die Geschichte verstanden.'}</p><div class="kw" style="justify-content:center">${sk.map(k=>`<span>${k}</span>`).join('')}</div>${c?`<p class="d">Nächstes Mal: ${UNITS[unitOf(c)].n}, ${esc(INDEX.find(i=>i.id===c).title)}</p>`:''}<div class="row"><button class="btn" data-a="home">Fertig für heute</button>${c?'<button class="btn alt" data-a="unit">Weitermachen</button>':''}</div>${u&&kNext()&&kOpen(kNext().id)?`<button class="tip" data-a="krimi"><span><b>Büro-Serien: Folge ${kFo(kNext().id)} ist offen</b><span class="d">${esc(kNext().title)}</span></span>${ic.next}</button>`:''}${APP?.remind&&!S.text._rem?`<button class="tip" data-a="bell" data-v="1"><span><b>Täglich erinnern?</b><span class="d">Um 19 Uhr, nur wenn Ihr Tagesziel noch offen ist</span></span>${ic.next}</button>`:''}</div>`);
+function unit(){const{id,u}=V,U=UNITS[u],c=current(),sk=[...new Set(U.s.map(k=>SKILL[k]))];
+ put(`<div class="wrap narrow ex" style="text-align:center;align-items:center;padding-top:36px"><p class="big chk">${ic.check}</p><h1>Einheit geschafft!</h1><p>${u?'Sie haben die Geschichte selbst benutzt.':'Sie haben die Geschichte verstanden.'}</p><div class="kw" style="justify-content:center">${sk.map(k=>`<span>${k}</span>`).join('')}</div>${c?`<p class="d">Nächstes Mal: ${UNITS[unitOf(c)].n}, ${esc(INDEX.find(i=>i.id===c).title)}</p>`:''}<div class="row"><button class="btn" data-a="home">Fertig für heute</button>${c?'<button class="btn alt" data-a="unit">Weitermachen</button>':''}</div>${planText(plan())?todayCard():''}${u&&kNext()&&kOpen(kNext().id)?`<button class="tip" data-a="krimi"><span><b>Büro-Serien: Folge ${kFo(kNext().id)} ist offen</b><span class="d">${esc(kNext().title)}</span></span>${ic.next}</button>`:''}${APP?.remind&&!S.text._rem?`<button class="tip" data-a="bell" data-v="1"><span><b>Täglich erinnern?</b><span class="d">Um 19 Uhr, nur wenn Ihr Tagesziel noch offen ist</span></span>${ic.next}</button>`:''}</div>`);
  FX.both('win');FX.pop($('.chk'),1.4);FX.burst(...FX.mid($('.chk')),60,cols(),1.4)}
 
 function todayCard(){const p=plan(),t=planText(p);return t?`<button class="today" data-a="today"><span><b>${p.w.length+p.n.length?'Wortschatz':'Grammatik'} für heute</b></span>${ic.next}</button>`:`<div class="today done"><span><b>Wortschatz für heute fertig</b><span>Morgen kommen die nächsten Wörter.</span></span>${ic.check}</div>`}
@@ -507,15 +505,21 @@ let SH=null;
 // The same short sentence in every form, so only the verb changes. `hit` marks the form that stands in the story.
 const ROWS=[['Infinitiv','base form, as in a dictionary'],['Präsens','present'],['Präteritum','past, mostly in writing'],['Perfekt','past, mostly when speaking']];
 const BOTH=['sein','haben','werden','können','müssen','wollen']; // here the Präteritum is normal in speech too
-function forms(k,hit){const x=VERBS[k];if(!x)return'';const b=t=>esc(t).replace(/\*(.*?)\*/g,'<b>$1</b>');
+// A verb taught in a second meaning shows its forms in that meaning (same rules as tools/sense.js) and a line on how the meanings are linked.
+// A match is =headword, =headword&meaning, a piece of the main meaning, ^its beginning or ~any part, notes included.
+const mainOf=en=>/\bhere: /.test(en)?en.split(/\bhere: /)[1]:en.split(/[,;·]/)[0];
+const hasM=(en,m)=>m[0]==='~'?en.includes(m.slice(1)):m[0]==='^'?en.startsWith(m.slice(1)):[' ','('].some(c=>(' '+mainOf(en)).includes(c+m));
+const senseOf=(k,de,en='')=>(SENSES[k]||[]).find(s=>s[0].some(m=>m[0]==='='?m.slice(1).split('&').every((x,i)=>i?hasM(en,x):x===de):de===k&&hasM(en,m)));
+const link=s=>s&&s[2]?`<div class="lk_"><p>${bi(s[2],s[3])}</p>${biBtn()}</div>`:'';
+function forms(k,hit,sn){const x=sn&&sn[1]||VERBS[k];if(!x)return'';const b=t=>esc(t).replace(/\*(.*?)\*/g,'<b>$1</b>');
  const row=(n,e,de,en,on)=>`<div class="vr${on?' on':''}"><p class="vl"><b>${esc(n)}</b> <span lang="en">${esc(e)}</span></p>${on?`<p class="vh_">Im Text: <b>${esc(hit.w)}</b></p>`:''}${de?`<p class="vx">${b(de)}</p>`:''}${en?`<p class="ve" lang="en">${esc(en)}</p>`:''}</div>`;
  const at=hit?ROWS.findIndex(r=>r[0]===hit.n):-1;
  return`<div class="vt">${hit&&at<0?row(hit.n,hit.e,'',hit.t,true):''}${ROWS.map((r,i)=>row(r[0],BOTH.includes(k)&&i>1?['past, written and spoken','past, less common with this verb'][i-2]:r[1],x[i][0],x[i][1],i===at)).join('')}</div>`}
-function verb(l,k,w,sib){const[inf,name,en,ch]=l.forms[k],part=name==='Verbteil';
+function verb(l,k,w,sib,g){const[inf,name,en,ch]=l.forms[k],part=name==='Verbteil',sn=g&&senseOf(inf,g.de,g.en);
  const s=part&&sib?l.forms[sib.f]:null,hit=ch?{n:ch[1],e:ch[2],w:ch[0],t:ch[3]}:s?{n:s[1],e:s[2],w:sib.w+' … '+w}:part?null:{n:name,e:en,w};
- return`<div class="vb"><p><b>${esc(w)}</b> ${part?`gehört zum trennbaren Verb <b>${esc(inf)}</b>`:name==='Infinitiv'?'ist der Infinitiv, die Grundform':`ist ${esc(name)} von <b>${esc(inf)}</b>`}</p>${forms(inf,hit)}</div>`}
+ return`<div class="vb"><p><b>${esc(w)}</b> ${part?`gehört zum trennbaren Verb <b>${esc(inf)}</b>`:name==='Infinitiv'?'ist der Infinitiv, die Grundform':`ist ${esc(name)} von <b>${esc(inf)}</b>`}</p>${link(sn)}${forms(inf,hit,sn)}</div>`}
 const verbKey=de=>{if(/^(der|die|das) /.test(de))return;if(VERBS[de])return de;return de.replace(/\(.*?\)/g,'').split(/[ ,]+/).reverse().find(w=>VERBS[w])};
-const pattern=(de,fold)=>{const k=verbKey(de);return!k?'':fold?`<details class="vd"><summary>Verbformen</summary>${forms(k)}</details>`:forms(k)};
+const pattern=(de,en,fold)=>{const k=/^(of )?(his|its)\b/.test(en)?0:verbKey(de);if(!k)return'';const s=senseOf(k,de,en),f=forms(k,null,s);return link(s)+(fold?`<details class="vd"><summary>Verbformen</summary>${f}</details>`:f)};
 function sheet(de,en,ctx,vb='',p){SH={de,en,p};const k=has(de);
  $('#sheet').innerHTML=`<div class="row" style="flex-wrap:nowrap"><h2 style="flex:1;overflow-wrap:anywhere">${esc(de)}</h2><button class="ic" data-a="say" data-t="${esc(spoken(de))}" aria-label="Anhören">${ic.say}</button><button class="ic" data-a="shut" aria-label="Schließen">${ic.x}</button></div>
  <p class="mean">${esc(meaning(en))}${en.includes(' · ')?`<br><span class="d">${esc(en.split(' · ').slice(1).join(' · '))}</span>`:''}</p>${vb}
@@ -740,13 +744,12 @@ function result(){const r=V,end=r.secs??r.hit,well=r.secs!=null||r.of&&r.hit>=r.
  queueMicrotask(()=>{const e=$('.big');if(!e)return;FX.count(0,end,Math.min(900,end*70),v=>{if(e.isConnected)e.textContent=v},1);if(well)later(()=>{if(V!==r)return;FX.both('win');FX.pop(e,1.25);FX.burst(...FX.mid(e),r.rec?70:36,cols(),r.rec?1.5:1.1)},Math.min(900,end*70)+60)});
  put(`<div class="wrap narrow ex" style="text-align:center;align-items:center;padding-top:36px"><p class="big">${r.secs??r.hit}</p><h2>${r.secs!=null?'Sekunden':r.of?`von ${r.of} richtig`:'Treffer'}</h2>${r.rec?'<p class="rec">Neuer Rekord!</p>':''}<p class="soft">+${r.pts} Punkte</p>${r.up?.length?`<p><b>Neu in „Gelernt“:</b> ${r.up.map(esc).join('; ')}</p>`:''}
  ${r.miss.length?`<div style="width:100%;text-align:left"><h3>Diese Wörter noch einmal ansehen</h3><ul class="wl">${r.miss.map(w=>`<li><button class="ic" data-a="say" data-t="${esc(spoken(w.de))}" aria-label="Anhören">${ic.say}</button><span><b>${esc(w.de)}</b><br><span class="d">${esc(w.en)}</span></span><span></span><span></span></li>`).join('')}</ul>${r.miss.every(w=>has(w.de))?'<p class="d" style="margin-top:10px">Sie liegen im Wortkasten und kommen bald wieder.</p>':'<button class="btn alt" data-a="keepall" style="margin-top:12px">Alle in den Wortkasten</button>'}</div>`:''}
- <div class="row">${flow?'<button class="btn" data-a="step">Weiter</button>':r.to==='q'?'<button class="btn" data-a="act" data-k="q">Zu den Fragen</button>':r.to==='k'?'<button class="btn" data-a="krimi">Zur Serie</button>':r.redo?`<button class="btn" data-a="redo">${r.more||'Noch einmal'}</button>`:''}${flow?'':'<button class="btn alt" data-a="play">Andere Übung</button>'}</div></div>`)}
+ <div class="row">${flow?'<button class="btn" data-a="step">Weiter</button>':r.to==='q'?'<button class="btn" data-a="act" data-k="q">Zu den Fragen</button>':r.to==='k'?'<button class="btn" data-a="krimi">Zur Serie</button>':r.redo?`<button class="btn" data-a="redo">${r.more||'Noch einmal'}</button>`:''}${flow?'':r.home?`<button class="btn${r.redo?' alt':''}" data-a="home">Fertig</button>`:'<button class="btn alt" data-a="play">Andere Übung</button>'}</div></div>`)}
 // A finished step of the daily unit is marked, then the next one starts
-function done1(v){if(v.mode==='warm')note('_day',{...today_(),['w'+v.u]:1});if(v.mode==='mine')mark_(v.id,'mine');if(flow)step();else go(isK(v.id)?'krimi':v.id?'story':'play',isK(v.id)?{}:{id:v.id})}
+function done1(v){if(v.mode==='mine')mark_(v.id,'mine');if(flow)step();else go(isK(v.id)?'krimi':v.id?'story':'play',isK(v.id)?{}:{id:v.id})}
 /* one session: words to repeat, new words, grammar sentences */
 function session(mode,o={}){let q,p;
  if(mode==='today'){p=plan();q=[...p.w.map(de=>({k:'w',de})),...p.n.map(d=>({k:'n',d})),...(p.g?gsteps(p.g.id):[])]}
- else if(mode==='warm'){p=warm(o.u);q=[...p.w.map(de=>({k:'w',de})),...p.n.map(d=>({k:'n',d})),...(p.g?gsteps(p.g.id):[])];if(!q.length)return done1({mode,...o})}
  else if(mode==='mine'){const w=newFrom(o.id).slice(0,12);q=w.map(([de])=>({k:'w',de}));if(flow||!q.length)q.push(...storyNew(o.id).slice(0,Math.max(0,5-w.length)).map(d=>({k:'n',d})));if(!q.length)return done1({mode,...o})}
  else if(mode==='wq'){const d=due();q=shuffle(d.length?d:learning().filter(([,w])=>w.en)).slice(0,20).map(([de])=>({k:'w',de}))}
  else if(mode==='err'){const g=errs('g:').slice(0,4).flatMap(e=>{const n=gs(e.id).next;return[e.j[0],n===e.j[0]?(n+1)%9:n].map(j=>({k:'g',t:e.id,j}))});q=[...errs('w:').slice(0,6).map(e=>({k:'w',de:e.id,en:e.en})),...shuffle(g)]}
@@ -754,7 +757,7 @@ function session(mode,o={}){let q,p;
  else if(mode==='mix'){const now=Date.now(),r=t=>{const g=gs(t.id);return g.b&&g.due<=now?0:g.b?2:1};q=shuffle(glist(glevel())).sort((a,b)=>r(a)-r(b));q=[...q,...q,...q,...q].slice(0,10).map((t,i,a)=>({k:'g',t:t.id,j:(gs(t.id).next+a.slice(0,i).filter(x=>x===t).length)%9}))}
  else q=gsteps(o.t);
  if(!q.length)return go('play');
- go('review',{...o,mode,q,i:0,hit:0,of:0,pt:0,miss:[],up:[],title:{today:'Wortschatz für heute',mine:'Neue Wörter',warm:'Wörter wiederholen',topic:'Grammatik',mix:'Grammatik',err:'Meine Fehler',wq:'Wörter üben',more:'Neue Wörter'}[mode]})}
+ go('review',{...o,mode,q,i:0,hit:0,of:0,pt:0,miss:[],up:[],title:{today:'Wortschatz für heute',mine:'Neue Wörter',topic:'Grammatik',mix:'Grammatik',err:'Meine Fehler',wq:'Wörter üben',more:'Neue Wörter'}[mode]})}
 const put_=(x)=>{const g=V.q.findIndex((y,i)=>i>V.i&&y.k==='g');V.q.splice(g<0?V.q.length:g,0,x)};
 function review(){if(V.i>=V.q.length)return done_();const s=V.q[V.i],bar=`<div class="steps">${V.q.map((_,i)=>`<i class="${i<V.i?'d':i===V.i?'n':''}"></i>`).join('')}</div>`,wrap=h=>put(`<div class="wrap narrow ex">${bar}${h}</div>`);
  if(s.k==='g'){if(s.f)V.gh=0;return wrap(gask(topic(s.t),s.j))}
@@ -765,10 +768,10 @@ function review(){if(V.i>=V.q.length)return done_();const s=V.q[V.i],bar=`<div c
 const tally=(ok,p)=>{V.of++;if(ok){V.hit++;V.pt+=p;award(p)}};
 function judged(ok,p){train('Wortschatz');score('v',ok);const w=V.w;ok?fixed('w:'+w.de):missed('w:'+w.de,0,w.en);const s=V.q[V.i],x=example(w.de,S.words[w.de]);feel(ok,$('.opt.no')||$('.opt.ok')||$('#ty'));if(grade(w.de,ok))V.up.push(spoken(w.de));tally(ok,p);
  if(!ok){if(!V.miss.some(m=>m.de===w.de))V.miss.push(w);if((s.n||0)<2)put_({...s,n:(s.n||0)+1})}
- reveal('#fb',`<div class="fb ${ok?'g':'b'}"><b>${ok?'Richtig.':'Merken:'}</b> ${esc(w.de)} = ${esc(w.en)}${x?`<p class="xs">${esc(x[0])}</p>`:''}${pattern(w.de,1)}</div><div class="row" style="margin-top:14px"><button class="btn" data-a="nxr">Weiter</button></div>`);$('[data-a=nxr]').focus()}
-function done_(){const v=V;if(v.mode==='warm')note('_day',{...today_(),['w'+v.u]:1});if(v.mode==='mine')mark_(v.id,'mine');if(!v.of&&flow)return step();
+ reveal('#fb',`<div class="fb ${ok?'g':'b'}"><b>${ok?'Richtig.':'Merken:'}</b> ${esc(w.de)} = ${esc(w.en)}${x?`<p class="xs">${esc(x[0])}</p>`:''}${pattern(w.de,w.en,1)}</div><div class="row" style="margin-top:14px"><button class="btn" data-a="nxr">Weiter</button></div>`);$('[data-a=nxr]').focus()}
+function done_(){const v=V;if(v.mode==='mine')mark_(v.id,'mine');if(!v.of&&flow)return step();
  const left=v.mode==='today'&&due().length;
- go('result',{id:v.id,title:v.title,hit:v.hit,of:v.of,miss:v.miss,up:v.up,pts:v.pt,to:v.mode==='mine'?isK(v.id)?'k':'q':'',redo:v.mode==='topic'?'drill':['more','mix'].includes(v.mode)||v.mode==='err'&&errText()?v.mode:left?'today':'',more:v.mode==='topic'?'Drei weitere Sätze':v.mode==='err'?'Weiter üben':v.mode==='mix'?'Zehn weitere Sätze':v.mode==='more'?'Fünf weitere Wörter':'Weitere fällige Wörter',t:v.t,mode:v.mode})}
+ go('result',{id:v.id,home:v.home,title:v.title,hit:v.hit,of:v.of,miss:v.miss,up:v.up,pts:v.pt,to:v.mode==='mine'?isK(v.id)?'k':'q':'',redo:v.mode==='topic'?'drill':['more','mix'].includes(v.mode)||v.mode==='err'&&errText()?v.mode:left?'today':'',more:v.mode==='topic'?'Drei weitere Sätze':v.mode==='err'?'Weiter üben':v.mode==='mix'?'Zehn weitere Sätze':v.mode==='more'?'Fünf weitere Wörter':'Weitere fällige Wörter',t:v.t,mode:v.mode})}
 const count=k=>{const d=today_();note('_day',{...d,[k]:(d[k]||0)+1})};
 
 const when=w=>{const d=Math.ceil((w.due-Date.now())/DAY);return d<1?'heute':d===1?'morgen':'in '+d+' Tagen'};
@@ -797,7 +800,7 @@ const A={
 play:()=>go('play'),words:()=>go('words'),story:b=>go('story',{id:b.dataset.id}),
  up:()=>{const n=V.name,id=V.id;if(isK(id)){go('krimi',{s:KRIMI[kNo(id)].s});return}if(n==='krimi'){go('home');$('#main').scrollTop=homeY;return}if(n==='story'){go('home');$('#main').scrollTop=homeY;return}
   if(n==='test'){paused=V;go('tests');return}if(n==='tend'){go('tests');return}if(V.mode==='err'){go('fehler');return}
-  if(['unit','about'].includes(n)||V.mode==='warm')go('home');else if(n==='konto')V.del?go('konto'):go('profil');else if(V.solo||!id&&!['topic','review','result'].includes(n))go('play');else if(['wq','more'].includes(V.mode))go('words');else if(n==='topic'||['topic','mix'].includes(V.mode))go('grammatik');else id?go('story',{id}):go('play')},
+  if(['unit','about'].includes(n)||V.home)go('home');else if(n==='konto')V.del?go('konto'):go('profil');else if(V.solo||!id&&!['topic','review','result'].includes(n))go('play');else if(['wq','more'].includes(V.mode))go('words');else if(n==='topic'||['topic','mix'].includes(V.mode))go('grammatik');else id?go('story',{id}):go('play')},
  act:b=>go(VIEW[b.dataset.k],{id:V.id}),pg:b=>turn(+b.dataset.d),aloud:()=>V.al?quiet():aloud(V.page),speed:()=>{const a=V.al;note('_set',{...settings(),r:faster()});if(a)aloud(a.i,a.j);paintCtl()},
  en:b=>{const e=$('#en'+V.page);e.hidden=!e.hidden;b.setAttribute('aria-expanded',!e.hidden);const t=e.parentElement;t.scrollTop=e.hidden?0:t.scrollHeight>t.clientHeight?t.scrollTop+e.getBoundingClientRect().top-t.getBoundingClientRect().top-8:0},
  say:b=>{const t=b.dataset.t;hush();say(t,.92*(t.length>30?speed():1))},shut:closeSheet,close:()=>{$('#over').hidden=true},
@@ -809,9 +812,9 @@ play:()=>go('play'),words:()=>go('words'),story:b=>go('story',{id:b.dataset.id})
   else{const s=V.q[V.i],ok=gjudge(b,s.f,'<button class="btn" data-a="nxr">Weiter</button>');tally(ok,5);if(ok)V.gh++;
    // a mistake brings the rule back tomorrow, a right answer lets it rest for a week
    if(V.mode==='mix'){const g=gs(s.t);setTopic(s.t,{b:g.b||1,due:ok?Math.max(g.due,Date.now()+DAY*7):Date.now()+DAY,next:(s.j+1)%9})}
-   if(s.z){const g=gs(s.t),n=V.gh===3?Math.min(5,(g.b||1)+1):V.gh===2?Math.max(1,g.b):1;setTopic(s.t,{b:n,due:Date.now()+DAY*Math.max(1,STEPS[n-1]),next:(g.next+3)%9});if(['today','warm'].includes(V.mode))count('g')}}},
+   if(s.z){const g=gs(s.t),n=V.gh===3?Math.min(5,(g.b||1)+1):V.gh===2?Math.max(1,g.b):1;setTopic(s.t,{b:n,due:Date.now()+DAY*Math.max(1,STEPS[n-1]),next:(g.next+3)%9});if(V.mode==='today')count('g')}}},
  mark:b=>{const g=gs(b.dataset.t);setTopic(b.dataset.t,{saved:g.saved?0:1});toast(g.saved?'Nicht mehr gemerkt':'Thema gemerkt');if(V.name==='topic')render();else{b.textContent=g.saved?'Thema merken':'Gemerkt';b.setAttribute('aria-pressed',!g.saved)}},
- topic:b=>go('topic',{t:b.dataset.t}),drill:b=>session('topic',{t:b.dataset?.t||V.t}),today:()=>session('today'),mine:()=>session('mine',{id:V.id}),
+ topic:b=>go('topic',{t:b.dataset.t}),drill:b=>session('topic',{t:b.dataset?.t||V.t}),today:()=>session('today',{home:V.home||['home','unit'].includes(V.name)}),mine:()=>session('mine',{id:V.id}),
  learn:()=>{const d=V.q[V.i].d;keep(d[0],d[1],d[5]||'neu',d[6]);if(!d[5])count('n');train('Wortschatz');put_({k:'w',de:d[0]});FX.both('save');V.i++;render();turned()},
  know:()=>{const d=V.q[V.i].d;S.words[d[0]]={en:d[1],src:d[5]||'neu',...(d[6]?{p:d[6]}:{}),b:5,l:1,due:0,t:Date.now()};save();V.kn=(V.kn||0)+1;if(V.kn<=5){const q=V.q.filter(x=>x.k==='n').map(x=>x.d[0]),n=(d[5]?storyNew(d[5]):unseen()).find(x=>!q.includes(x[0]));if(n){let i=V.i;while(V.q[i+1]?.k==='n')i++;V.q.splice(i+1,0,{k:'n',d:n})}}else if(!d[5])count('n');V.i++;render();turned()},
  tab:b=>{V.l=b.dataset.l;render()},set:b=>{const k=b.dataset.k,v=k==='st'||k==='xl'?b.dataset.v:+b.dataset.v;note('_set',{...settings(),[k]:v,...(k==='st'?{l:v.slice(0,2)}:{})});if(k==='snd'||k==='hap'){FX.on[k]=v;if(v)k==='snd'?FX.play('good',1):FX.buzz('win')}const y=$('#main').scrollTop;render();$('#main').scrollTop=y;$(`[data-a=set][data-k="${k}"][data-v="${b.dataset.v}"]`)?.focus()},wipe,wiped,profil:()=>go('profil'),
@@ -848,10 +851,10 @@ document.addEventListener('keydown',e=>{const typing=/INPUT|TEXTAREA/.test(e.tar
 window.wortBack=()=>{if(!$('#over').hidden)$('#over').hidden=true;else if(!$('#sheet').hidden)closeSheet();else if(TABS.includes(V.name))go('home');else if(V.name==='home')return false;else A.up();return true};
 
 /* ---------- start ---------- */
-WEB?.init({get V(){return V},get S(){return S},get INDEX(){return INDEX},get KRIMI(){return KRIMI},get flow(){return flow},get seq(){return seq},ST,SERIES,UNITS,ACT,LV,esc,ic,put,art,items,share,overall,current,unitOf,stepDone,storyDone,hasEx,nameOf,nameIs,plan,planText,warm,today_,settings,pts,total,goalOf,streak,weekRow,due,errText,chips,newFrom,dict,scene,colour,kNext,kOpen,kDone,kWhen,kFo,kOf,kSeas,kIn,read_,render,go,turn,closeSheet});
+WEB?.init({get V(){return V},get S(){return S},get INDEX(){return INDEX},get KRIMI(){return KRIMI},get flow(){return flow},get seq(){return seq},ST,SERIES,UNITS,ACT,LV,esc,ic,put,art,items,share,overall,current,unitOf,stepDone,storyDone,hasEx,nameOf,nameIs,plan,planText,today_,settings,pts,total,goalOf,streak,weekRow,due,errText,chips,newFrom,dict,scene,colour,kNext,kOpen,kDone,kWhen,kFo,kOf,kSeas,kIn,read_,render,go,turn,closeSheet});
 (async()=>{try{
  [INDEX,KRIMI]=(await Promise.all(['index','krimi'].map(f=>text(`stories/${f}.json`)))).map(x=>JSON.parse(x));
- [DECK,TOPICS,VERBS,TX]=(await Promise.all(['new','grammar','verbs','tests'].map(f=>text(`stories/${f}.json`)))).map(x=>JSON.parse(x));
+ [DECK,TOPICS,VERBS,SENSES,TX]=(await Promise.all(['new','grammar','verbs','senses','tests'].map(f=>text(`stories/${f}.json`)))).map(x=>JSON.parse(x));
  const st=await Promise.all([...KRIMI,...INDEX].map(i=>text(`stories/${i.id}.json`)));
  st.forEach(s=>{const l=JSON.parse(s);ST[l.id]=l});repair();remind();route();syncNow();document.fonts?.ready.then(()=>fitW())
 }catch(e){put('<p class="wait">Die Geschichten konnten nicht geladen werden. Bitte laden Sie die Seite neu.</p>')}})();

@@ -175,7 +175,7 @@ details.lesson{display:block}details.lesson p{margin-top:10px}
 .ve{font-size:var(--t5);color:var(--soft)}
 .vr.on{background:var(--f);color:var(--k);border-radius:10px;border-top-color:transparent}.vr.on+.vr{border-top-color:transparent}
 .vr.on .vl span,.vr.on .ve{color:var(--k)}.vh_{font-size:var(--t5)}
-.vd{margin-top:10px}.vd summary{font-weight:700;cursor:pointer;min-height:32px}
+.lk_{margin:10px 0;font-size:var(--t4);line-height:1.45}.lk_ .btn{margin-top:8px}.vd{margin-top:10px}.vd summary{font-weight:700;cursor:pointer;min-height:32px}
 .stick{position:sticky;bottom:-24px;margin:0 -20px -24px;padding:10px 20px 20px;background:var(--bg);border-top:1px solid var(--line)}
 #sheet .ctx{font:400 var(--t4)/1.5 Literata,serif;border-top:1px solid var(--line);padding-top:12px;margin-bottom:14px}
 #toast{position:fixed;right:10px;top:9px;transform:translateY(-14px);background:var(--k);color:#fff;border:2px solid #fff;font-weight:800;padding:9px 20px;border-radius:30px;opacity:0;pointer-events:none;transition:.25s;z-index:7;white-space:nowrap}

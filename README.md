@@ -13,7 +13,7 @@ Plain HTML/CSS/JS, no framework. `site/` is the whole app and can go on any stat
 - `tools/test.js`, `tools/sync.js`: browser tests. `tools/play.js`: plays every exercise of every story and checks the layout at 320 and 390 px.
 - `tools/fit.js`: checks at eight screen sizes that drawing and text of each scene fit on one screen. `tools/speed.js`: reading aloud.
 - `tools/look.js`: type scale (five sizes, `--t1` to `--t5` in app.css), one-line descriptions, shrinking bar.
-- Last APK: versionCode 25, 0.25. Raise both for the next one.
+- Last APK: versionCode 26, 0.26. Raise both for the next one.
 New version in the repository: `tools/dev/togit.sh` (after `ship.sh`) copies and commits it without key, password or APKs.
 Android: `android/build.sh <code> <name> <out.apk>` wraps `site/` in a WebView app (de.wortschatz.geschichten) with the phone's own German voice. Raise the code each time. Keep `android/wortschatz.keystore` (neither the key nor its password is in the repository; see the top of build.sh): without the same key an update can't be installed over the old app and progress is lost.
 Flow: read and save words, quiz on them after the story, `session('today')` = up to 12 due words + new words + one grammar topic. Five right answers (0, 1, 3, 7, 21 days) move a word to Gelernt; a mistake anywhere puts it back to the start. Settings, today's count and grammar topics sit in `S.text` (`_set`, `_day`, `gr.<id>`).
@@ -43,7 +43,7 @@ A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes 
 - `tools/dev/mistakes.js` tests all of this; `tools/dev/ship.sh <code> <version>` builds, checks and copies a version.
 
 ## Learning flow (0.8)
-- Each story is two units (UNITS in app.js). "Verstehen": due words, Lesen, Hören, Fragen, new words. "Anwenden": due words + new deck words + known grammar, Grammatik, Sätze bauen, Diktat, Sprechen, Schreiben. "Heute" shows the next one. A step counts once worked through (`done[id]['x.'+k]`), right or wrong.
+- Each story is two units (UNITS in app.js). "Verstehen": Lesen, Hören, Fragen, new words. "Anwenden": Grammatik, Sätze bauen, Diktat, Sprechen, Schreiben. "Heute" shows the next one. A step counts once worked through (`done[id]['x.'+k]`), right or wrong.
 - Profil: statistics, name (`_name`), daily goal, all settings, reset. A reset writes a newer `e` into the progress; merge() lets the newer `e` win whole, so an old copy on another device can't restore it.
 - Recordings (Sprechen) stay in memory only. "Text mit Auftrag kopieren" (aiPrompt) copies the learner's text with task, story, level, words, grammar and the wanted answer. No AI in the app.
 - Never change: package id de.wortschatz.geschichten, signing key, storage key wortschatz_app_v1. Otherwise progress is lost on update.
@@ -68,6 +68,11 @@ A workplace crime series beside the stories: ten episodes, B1 to C1, six scenes 
 - `tools/build/*.txt` + `tools/build.js`: pieces and notes for "Sätze bauen" (the notes in the original file were often wrong); `own-en.txt` holds the English notes of w01 to w16.
 - `plan()` adds no words from beyond the stories while more than 20 reviews are due.
 - Tests: `dev/english.js [dir]` (the switch), `dev/weeks.js <level> <days> <share right>` (follows a learner over weeks and checks streak, reviews, Krimi, reset).
+
+## Added in 0.26
+
+- **Second meanings of verbs**: `tools/gloss/senses.txt` holds every verb meaning that differs from the verb's example in `examples.txt`: what it matches, its own sentence, and one line in German and English on how the two meanings are linked. `extra.js` builds `stories/senses.json` and reports lines that no word meets. The review card, the new-word card and the sheet of a tapped word show the forms in the taught meaning (`senseOf` in app.js, the same rules in `tools/sense.js`). After adding a word with a new meaning of a known verb, add a line here.
+- **Home page**: "Weiter" in the story block opens the next exercise still open in that story, never a word review. The words of the day have their own button "Wortschatz für heute" below the block and at the end of a unit. The units no longer begin with due words.
 
 ## Added in 0.25
 
